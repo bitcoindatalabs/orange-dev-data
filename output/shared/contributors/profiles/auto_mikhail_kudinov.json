@@ -45,20 +45,20 @@
   "avg_pr_ack_velocity_days": null,
   "avg_concept_lead_time_days": null,
   "review_reciprocity": null,
-  "hybrid_score": 0.028,
-  "p2016_hybrid_score": 0.0471,
-  "modern_hybrid_score": 0.1711,
+  "hybrid_score": 0.0278,
+  "p2016_hybrid_score": 0.0468,
+  "modern_hybrid_score": 0.1686,
   "impact_score": 2.0,
   "p2016_impact_score": 3.0,
   "modern_impact_score": 10.0,
-  "threads_started": 2.0,
-  "replies_sent": 11.0,
+  "threads_started": 3.0,
+  "replies_sent": 12.0,
   "ml_threads": 1.0,
-  "delving_threads": 1.0,
-  "ml_responses": 10.0,
+  "delving_threads": 2.0,
+  "ml_responses": 11.0,
   "delving_responses": 1.0,
   "first_active": "2025-12-08T14:28:55",
-  "last_active": "2026-05-21T04:54:46",
+  "last_active": null,
   "dev_type": "Participant",
   "expertise_domains": [
     "Cryptography",
@@ -67,28 +67,28 @@
   ],
   "expertise_by_source": {
     "discussion": {
-      "Consensus": 0.066,
-      "Script": 0.066,
-      "Cryptography": 0.868
+      "Cryptography": 0.835,
+      "Consensus": 0.082,
+      "Script": 0.082
     }
   },
   "expertise_domain_scores": {
-    "Consensus": 0.066,
-    "Script": 0.066,
-    "Cryptography": 0.868
+    "Cryptography": 0.8358,
+    "Consensus": 0.0821,
+    "Script": 0.0821
   },
-  "p2016_posts": 13.0,
-  "modern_posts": 13.0,
-  "p2016_ml_posts": 11.0,
-  "p2016_delving_posts": 2.0,
-  "modern_ml_posts": 11.0,
-  "modern_delving_posts": 2.0,
+  "p2016_posts": 15.0,
+  "modern_posts": 15.0,
+  "p2016_ml_posts": 12.0,
+  "p2016_delving_posts": 3.0,
+  "modern_ml_posts": 12.0,
+  "modern_delving_posts": 3.0,
   "is_engineer": false,
   "is_reviewer": false,
   "is_researcher": true,
   "is_bip_author": false,
   "global_first_active": "2025-12-08T14:28:55",
-  "global_last_active": "2026-05-21T04:54:46",
+  "global_last_active": null,
   "github_location": null,
   "github_company": null,
   "github_bio": null,
@@ -105,10 +105,10 @@
     "link": "https://gnusha.org/pi/bitcoindev/3e815d03-5e21-41ed-ba1a-4f9b2120a986n@googlegroups.com"
   },
   "last_message": {
-    "source": "mailing_list",
-    "subject": "Re: [bitcoindev] One Time Signatures as an Advantage?",
-    "date": "2026-05-21",
-    "link": "https://gnusha.org/pi/bitcoindev/CAPcK4uTy3Rj6NxhQPQhY0Ps8JFH1S8bDj29PW7autqTYhH4-kw@mail.gmail.com"
+    "source": "delving",
+    "subject": "Re: SHRINCS: 324-byte stateful post-quantum signatures with static backups",
+    "date": "2026-11-24",
+    "link": "https://delvingbitcoin.org/t/shrincs-324-byte-stateful-post-quantum-signatures-with-static-backups/2158/23"
   },
   "social_history": {
     "2025": {
@@ -116,10 +116,11 @@
     },
     "2026": {
       "bitvm": 1,
-      "covenants": 2,
-      "quantum": 9,
-      "script-opcodes": 2,
-      "taproot": 2
+      "covenants": 3,
+      "quantum": 11,
+      "script-opcodes": 3,
+      "signatures-sighash": 1,
+      "taproot": 3
     }
   }
 }

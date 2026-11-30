@@ -1,132 +1,167 @@
 {
-  "start_date": "2026-11-16",
-  "end_date": "2026-11-22",
+  "start_date": "2026-11-23",
+  "end_date": "2026-11-29",
   "stats": {
+    "total_merged": 26,
+    "subsystem_merged": {},
+    "total_reviews": 449,
+    "total_threads": 25,
+    "new_contributors": 1
+  },
+  "previous_stats": {
     "total_merged": 32,
     "subsystem_merged": {
       "bitcoin-core/gui": 1
     },
-    "total_reviews": 455,
+    "total_reviews": 452,
     "total_threads": 28,
     "new_contributors": 1
   },
-  "previous_stats": {
-    "total_merged": 19,
-    "subsystem_merged": {},
-    "total_reviews": 527,
-    "total_threads": 23,
-    "new_contributors": 0
-  },
   "social_hook": {
-    "headline": "Protocol velocity across privacy & wallet tooling:",
+    "headline": "Protocol velocity across privacy & security:",
     "bullets": [
       "Silent Payments (BIP 352) advances",
-      "Critical wallet safety enhancements merged"
+      "Strengthened supply chain security for official releases"
     ]
   },
   "tldr": [
-    "A significant technical discussion centered on the potential of zero-knowledge proofs, specifically STARKs, for verifying Bitcoin's UTXO set, indicating a forward-looking research direction for more efficient and trust-minimized state verification.",
-    "Wallet development focused on enhancing security and user experience, including the deprecation of the `encryptwallet` RPC for existing wallets, refinements to RBF behavior to prevent locktime backdating, and foundational testing for future privacy features like BIP352 (Silent Payments)."
+    "Significant technical discussions are advancing on the integration of post-quantum cryptography, exploring how to handle PQ signatures within the script stack and evaluating specific proposals like SHRINCS for future-proofing Bitcoin's security.",
+    "Core architectural improvements continue, notably with the modularization of the wallet by extracting legacy migration logic and a fundamental change to how witness stacks are stored in `CScriptWitness`, enhancing maintainability and preparing for future protocol extensions."
   ],
   "meeting": {
-    "date": "2026-11-19",
-    "url": "https://achow101.com/ircmeetings/2026/bitcoin-core-dev.2026-11-19_16_00.log.json",
-    "participant_count": 15,
+    "date": "2026-11-26",
+    "url": "https://achow101.com/ircmeetings/2026/bitcoin-core-dev.2026-11-26_16_00.log.json",
+    "participant_count": 19,
     "key_participants": [
+      "fanquake",
       "fjahr",
-      "johnny9dev",
       "sedited",
-      "b10c",
-      "brunoerg"
+      "brunoerg",
+      "jonatack",
+      "abubakarsadiq"
     ],
     "active_participants": [
+      "fanquake",
       "fjahr",
-      "johnny9dev",
       "sedited",
-      "b10c",
-      "brunoerg"
+      "brunoerg",
+      "jonatack",
+      "abubakarsadiq",
+      "sipa",
+      "maxedw"
     ],
     "topics_discussed": [
-      "Fuzzing WG: No update reported by eugenesiegel and marcofleon.",
-      "Kernel WG: sedited noted several open pull requests, including #36692, focused on improving tests.",
-      "QML GUI WG: johnny9dev reported 248 of 329 issues resolved, with 7 pre-PR fixes. Cleanup and deslop are in progress. Desktop notifications are the final feature before staging.",
-      "QA WG: No update reported by brunoerg.",
-      "Address Relay: b10c investigated address-refresh spam expiration over the weekend, identifying potential fixes."
+      "Kernel WG Update & Formal Verification (sedited): Test improvements still being worked on (PR 36692). sedited is designing a new validation engine. Also, sedited has been using clankers to write TLA+ specifications for code review and writing, which uncovered bugs. Shared Antithesis blog post on verifying formal models.",
+      "QA WG Update (brunoerg): `bcore-mutation-rag` (historical-bug-based mutation testing using LLMs, RAG, embedding) is being developed. `bcore-mutation-plan` (automating mutation testing for PRs) is being worked on with viniciuscestarii. Ephyra (agentic property-based testing) is being tried on the codebase, finding interesting bugs, with initial use for cluster mempool and TxGraph.",
+      "BIP Editors Discussion (fanquake): 2 new BIP editors have been proposed (Edil & Daniela). Discussion is open on the `bitcoindev` mailing list.",
+      "BIP 54 Implementation (fanquake): Increased activity in PR 35793 (Implement BIP 54 (Consensus Cleanup) without mainnet activation by darosior). Code appears stable, with nits/changes punted to followups. Call for review and testing on Testnet 5.",
+      "Mainnet Seeds (fanquake): PR 36818 (seeds: drop 21.ninja as a makeseeds source by 0xB10C) pointed out a potential single current source of mainnet seeds. If Virtu doesn't return, a new seed will be needed for v33 and backported to release branches. willcl-ark was mentioned as running infra; call for other volunteers.",
+      "Anthropics OSS Scanner (fanquake): Bitcoin Core is enrolled in Anthropics oss-scanner. An initial report has been received, detailing 10 medium and 23 low-severity findings (mixture of new and known issues). Developers are working through the report, which is considered high quality."
     ],
     "decisions_made": [],
-    "action_items": [],
+    "action_items": [
+      "Review/weigh in on BIP editor proposals (Edil & Daniela) on the `bitcoindev` mailing list.",
+      "Review/test PR 35793 (BIP 54 implementation) on Testnet 5.",
+      "Volunteer to run a mainnet seed in PR 36818 if running infra.",
+      "Work through Anthropics OSS scanner report findings."
+    ],
     "mentioned_prs": [
-      36692
+      36692,
+      35793,
+      36818
     ],
     "card_topics": [
-      "Kernel WG: sedited highlighted open PRs, including #36692, aimed at improving Bitcoin Core kernel tests.",
-      "QML GUI WG: johnny9dev resolved 248 of 329 reported issues; desktop notifications are the final feature before staging.",
-      "Address Relay: b10c investigated address-refresh spam expiration, identifying potential fixes for the relay mechanism."
+      "Kernel WG & Formal Verification: sedited working on test improvements (PR 36692), designing new validation engine, and using clankers for TLA+ specs.",
+      "QA WG & Mutation Testing: brunoerg developing `bcore-mutation-rag` (LLM-based historical bug testing) and `bcore-mutation-plan` (PR automation with viniciuscestarii).",
+      "BIP Editors: Discussion on `bitcoindev` mailing list for 2 new proposed editors, Edil & Daniela, with calls for community input on the thread.",
+      "BIP 54 Implementation: PR 35793 (darosior) for Consensus Cleanup is stable; review and Testnet 5 testing encouraged to validate rules.",
+      "Mainnet Seeds: PR 36818 (0xB10C) highlights single seed source; new seed needed for v33 if Virtu doesn't return, volunteers requested.",
+      "Security Audit: Anthropics OSS scanner provided a report with 10 medium, 23 low findings, currently being addressed by developers."
     ],
-    "spotlight_debate": "",
+    "spotlight_debate": "BIP 54 Implementation: PR 35793 (darosior) for Consensus Cleanup is stable; review and Testnet 5 testing encouraged to validate rules.",
     "referenced_artifacts": [
       {
-        "label": "PR #36692",
-        "icon": "git-pull-request"
+        "label": "bcore-mutation-rag",
+        "icon": "code"
       },
       {
-        "label": "QML GUI Issues: 329",
-        "icon": "bug"
+        "label": "bcore-mutation-plan",
+        "icon": "code"
+      },
+      {
+        "label": "Ephyra",
+        "icon": "code"
+      },
+      {
+        "label": "TLA+",
+        "icon": "code"
+      },
+      {
+        "label": "bitcoindev",
+        "icon": "envelope"
+      },
+      {
+        "label": "Testnet 5",
+        "icon": "network-wired"
+      },
+      {
+        "label": "v33",
+        "icon": "tag"
+      },
+      {
+        "label": "Anthropics OSS Scanner",
+        "icon": "shield-alt"
+      },
+      {
+        "label": "Antithesis Blog",
+        "icon": "blog"
       }
     ],
-    "narrative_summary": "The engineering sync on 2026-11-19 included updates on core development areas. sedited reported on the Kernel Working Group, noting several open pull requests, specifically PR #36692, which are focused on enhancing existing tests for the kernel. No updates were provided by the Fuzzing or QA Working Groups.\n\njohnny9dev provided a detailed update for the QML GUI Working Group, indicating significant progress on issue resolution. Of 329 reported issues, 248 have been resolved and tested, with an additional 7 fixed in pre-PR stages. Cleanup and deslop efforts are underway, and the implementation of desktop notifications remains the final feature before the GUI is ready for staging.\n\nRegarding network operations, b10c reported on investigations into address relay behavior. Analysis focused on address-refresh spam expiring over the past weekend, leading to the identification of potential fixes for the address relay mechanism. Further details on these proposed solutions are expected soon.",
-    "x_priority_takeaway": "QML GUI staging preparation ongoing.",
+    "narrative_summary": "Bitcoin Core engineering sync noted ongoing test improvements, with PR 36692 by sedited. The BIP 54 (Consensus Cleanup) implementation in PR 35793 by darosior is stable, with calls for developer review and Testnet 5 testing. PR 36818 by 0xB10C highlighted a potential single mainnet seed source, prompting a request for new seed volunteers for v33 and backports.\n\nQA tooling saw brunoerg detail `bcore-mutation-rag`, a historical-bug-based mutation testing tool using LLMs, and `bcore-mutation-plan` with viniciuscestarii for PR automation. Ephyra property-based testing found bugs. sedited reported using clankers to generate TLA+ specifications for code review, uncovering issues, and shared an Antithesis blog on formal model verification.\n\nDiscussion opened on the `bitcoindev` mailing list regarding two proposed new BIP editors, Edil and Daniela. Bitcoin Core is enrolled in the Anthropics OSS scanner, which delivered a report detailing 10 medium and 23 low-severity findings, currently being addressed. Reports were noted as high quality, including both known and new issues.",
+    "x_priority_takeaway": "Review BIP 54 PR 35793 and volunteer for mainnet seeds.",
     "x_bullet_points": [
-      "QML GUI: 248 issues resolved.",
-      "Kernel: PR #36692 for tests.",
-      "Address relay: Spam fixes explored."
+      "BIP 54 review needed",
+      "New seed volunteers",
+      "Mutation testing advances"
     ],
-    "linkedin_context": "The engineering sync on 2026-11-19 included updates on core development areas. sedited reported on the Kernel Working Group, noting several open pull requests, specifically PR #36692, which are focused on enhancing existing tests for the kernel. No updates were provided by the Fuzzing or QA Working Groups.\n\njohnny9dev provided a detailed update for the QML GUI Working Group, indicating significant progress on issue resolution. Of 329 reported issues, 248 have been resolved and tested, with an additional 7 fixed in pre-PR stages. Cleanup and deslop efforts are underway, and the implementation of desktop notifications remains the final feature before the GUI is ready for staging.\n\nRegarding network operations, b10c reported on investigations into address relay behavior. Analysis focused on address-refresh spam expiring over the past weekend, leading to the identification of potential fixes for the address relay mechanism. Further details on these proposed solutions are expected soon.",
-    "_text_hash": "5379b2abc26d6ad45716ad9028ad5ddd"
+    "linkedin_context": "Bitcoin Core engineering sync noted ongoing test improvements, with PR 36692 by sedited. The BIP 54 (Consensus Cleanup) implementation in PR 35793 by darosior is stable, with calls for developer review and Testnet 5 testing. PR 36818 by 0xB10C highlighted a potential single mainnet seed source, prompting a request for new seed volunteers for v33 and backports.\n\nQA tooling saw brunoerg detail `bcore-mutation-rag`, a historical-bug-based mutation testing tool using LLMs, and `bcore-mutation-plan` with viniciuscestarii for PR automation. Ephyra property-based testing found bugs. sedited reported using clankers to generate TLA+ specifications for code review, uncovering issues, and shared an Antithesis blog on formal model verification.\n\nDiscussion opened on the `bitcoindev` mailing list regarding two proposed new BIP editors, Edil and Daniela. Bitcoin Core is enrolled in the Anthropics OSS scanner, which delivered a report detailing 10 medium and 23 low-severity findings, currently being addressed. Reports were noted as high quality, including both known and new issues.",
+    "_text_hash": "7ba7218d33b3af1fd9e54bb765cc6238"
   },
   "categories": {
     "merged": [
       {
+        "name": "Security & Consensus",
+        "prs": [
+          {
+            "number": 36908,
+            "repo": "bitcoin/bitcoin",
+            "title": "mining: avoid checkBlock crash when chain has no tip",
+            "author": {
+              "username": "danielabrozzoni",
+              "uuid": "auto_daniela_brozzoni"
+            },
+            "summary": "This PR prevents a node crash when processing block checks while the chain lacks an active tip. It improves the robustness of block validation handling during unusual startup or synchronization states.",
+            "technical_summary": "The checkBlock routine is updated to explicitly check whether the active chain state contains a valid tip before performing dependent operations. Previously, missing tip states could lead to null pointer dereferences or unhandled assertion failures during validation. By introducing a guard clause, the mining subsystem safely aborts or handles the edge case without terminating the process.",
+            "importance": 7,
+            "review_count": 7
+          }
+        ]
+      },
+      {
         "name": "Performance & Optimization",
         "prs": [
           {
-            "number": 36890,
+            "number": 36895,
             "repo": "bitcoin/bitcoin",
-            "title": "Update secp256k1 subtree to latest master",
+            "title": "Keep witness stacks in serialized form in CScriptWitness",
             "author": {
-              "username": "hebasto",
-              "uuid": "can_hennadii_stepanov"
+              "username": "sipa",
+              "uuid": "can_pieter_wuille"
             },
-            "summary": "This PR updates the embedded `secp256k1` library to its latest master version. This brings in the latest cryptographic optimizations, bug fixes, and security improvements from the underlying elliptic curve cryptography library.",
-            "technical_summary": "Bitcoin Core uses `libsecp256k1` for signature verification and generation. This PR updates the git subtree or submodule reference to the most recent commit on the `secp256k1` master branch. This ensures Bitcoin Core benefits from any performance enhancements, security patches, or new features implemented in the upstream library.",
-            "importance": 17,
-            "review_count": 17
-          },
-          {
-            "number": 36586,
-            "repo": "bitcoin/bitcoin",
-            "title": "coins: warn of low disk space before chainstate compaction",
-            "author": {
-              "username": "l0rinc",
-              "uuid": "can_lorinc_pap"
-            },
-            "summary": "This PR adds a warning mechanism to alert users about low disk space before initiating chainstate compaction. This helps prevent critical disk space issues during a resource-intensive operation, improving node stability and user experience.",
-            "technical_summary": "Before starting the chainstate compaction process, the node now performs a check on the available disk space. If the free space falls below a predefined threshold, a warning message is logged and potentially displayed to the user. This proactive check allows users to address disk space constraints before the compaction process potentially fails or causes the system to run out of space.",
-            "importance": 15,
-            "review_count": 15
-          },
-          {
-            "number": 36501,
-            "repo": "bitcoin/bitcoin",
-            "title": "refactor : Reorder CBlockIndex members to save 8 bytes",
-            "author": {
-              "username": "bartoli",
-              "uuid": "auto_olivier_barthelemy"
-            },
-            "summary": "This PR optimizes memory usage by reordering members within the `CBlockIndex` structure. This small change contributes to a more efficient use of memory, especially for nodes storing a large number of block indexes.",
-            "technical_summary": "The `CBlockIndex` structure contains various members of different sizes. By reordering these members according to their size, the compiler can pack them more efficiently, reducing padding bytes. This specific change saves 8 bytes per `CBlockIndex` instance, leading to cumulative memory savings across the blockchain index.",
-            "importance": 14,
-            "review_count": 14
+            "summary": "This PR optimizes the storage of witness stacks within `CScriptWitness` by keeping them in their serialized form. This reduces redundant serialization/deserialization operations, leading to performance improvements and potentially lower memory overhead.",
+            "technical_summary": "`CScriptWitness` stores the witness data for a transaction input. Previously, this data might have been stored in a parsed form, requiring re-serialization for hashing or network transmission. By storing it directly in its serialized byte-array form, this change avoids unnecessary parsing and re-serialization, improving efficiency for operations that frequently access witness data.",
+            "importance": 29,
+            "review_count": 29
           }
         ]
       },
@@ -134,17 +169,30 @@
         "name": "Network & Privacy",
         "prs": [
           {
-            "number": 36637,
+            "number": 36716,
             "repo": "bitcoin/bitcoin",
-            "title": "torcontrol: send -torpassword hex-encoded to avoid escaping bugs",
+            "title": "net: only monitor select exceptions while connecting",
             "author": {
-              "username": "jpk68",
-              "uuid": "auto_jpk68"
+              "username": "Sjors",
+              "uuid": "can_sjors_provoost"
             },
-            "summary": "This PR improves the robustness of Tor control communication by hex-encoding the Tor password. This prevents potential escaping bugs that could arise from special characters in the password, ensuring reliable Tor connectivity.",
-            "technical_summary": "The `torcontrol` module's implementation for sending the `-torpassword` argument to the Tor daemon is modified. Instead of sending the password as a plain string, it is now hex-encoded. This encoding ensures that any special characters within the password are safely transmitted without being misinterpreted by shell or command-line parsing mechanisms, thereby preventing connection failures or authentication issues.",
-            "importance": 9,
-            "review_count": 9
+            "summary": "This PR refines the networking code to only monitor specific, expected exceptions during the peer connection process. This improves the robustness of the connection logic by preventing the masking of unexpected errors.",
+            "technical_summary": "The modification targets the exception handling blocks within the peer connection establishment routines in the networking layer. Instead of a broad `catch(...)` or similar, the code is updated to specifically catch and handle only known and anticipated exceptions (e.g., `std::system_error` with specific error codes related to network issues). This ensures that truly unexpected errors are not silently caught and ignored, allowing for better debugging and more resilient error recovery.",
+            "importance": 45,
+            "review_count": 45
+          },
+          {
+            "number": 36818,
+            "repo": "bitcoin/bitcoin",
+            "title": "seeds: drop 21.ninja as a makeseeds source",
+            "author": {
+              "username": "0xB10C",
+              "uuid": "can_0xb10c"
+            },
+            "summary": "This PR removes `21.ninja` from the list of sources used to generate DNS seeds for Bitcoin Core. This ensures that the project relies on active and reliable seed providers for initial peer discovery.",
+            "technical_summary": "The modification involves removing the `21.ninja` domain from the `makeseeds` script or configuration files. This script is responsible for querying various DNS seed providers to generate the hardcoded seed nodes included in Bitcoin Core releases. By dropping this source, the project avoids relying on potentially defunct or unreliable seed providers, improving the robustness of initial peer discovery.",
+            "importance": 10,
+            "review_count": 10
           }
         ]
       },
@@ -152,69 +200,17 @@
         "name": "Wallet & User Tools",
         "prs": [
           {
-            "number": 36040,
+            "number": 34193,
             "repo": "bitcoin/bitcoin",
-            "title": "Wallet: Don't backdate locktime rbf",
+            "title": "wallet: make migration more robust against failures",
             "author": {
-              "username": "Bicaru20",
-              "uuid": "auto_bicaru20"
+              "username": "furszy",
+              "uuid": "auto_matias_furszyfer"
             },
-            "summary": "This PR prevents the wallet from backdating the locktime of Replace-by-Fee (RBF) transactions. This ensures that RBF transactions adhere to expected locktime behavior, preventing potential issues with transaction validity or unexpected delays.",
-            "technical_summary": "The wallet logic for creating or modifying RBF transactions is updated to explicitly disallow setting a locktime that is earlier than the original transaction's locktime or the current block height/time. This prevents a scenario where an RBF replacement could inadvertently become invalid or have its confirmation delayed due to an invalid locktime, ensuring that RBF replacements always progress forward in time.",
-            "importance": 38,
-            "review_count": 38
-          },
-          {
-            "number": 36387,
-            "repo": "bitcoin/bitcoin",
-            "title": "wallet: rpc: Deprecate `encryptwallet` RPC for encrypting existing wallets.",
-            "author": {
-              "username": "davidgumberg",
-              "uuid": "auto_david_gumberg"
-            },
-            "summary": "This PR deprecates the `encryptwallet` RPC for wallets that are already encrypted. This prevents accidental re-encryption attempts and guides users towards appropriate wallet management tools.",
-            "technical_summary": "The `encryptwallet` RPC previously allowed re-encrypting an already encrypted wallet, which is an invalid operation. This change modifies the RPC to return an error when called on an already encrypted wallet, preventing potential misuse. Users are now directed to use `walletpassphrasechange` for password updates.",
-            "importance": 21,
-            "review_count": 21
-          },
-          {
-            "number": 36342,
-            "repo": "bitcoin/bitcoin",
-            "title": "wallet: reject recipient amounts above MAX_MONEY",
-            "author": {
-              "username": "Bruce039",
-              "uuid": "auto_bruce039"
-            },
-            "summary": "This PR enhances wallet security by ensuring it rejects transaction recipient amounts exceeding the `MAX_MONEY` limit. This prevents users from accidentally creating invalid transactions that would be rejected by the network.",
-            "technical_summary": "The wallet's transaction creation or recipient validation logic is updated to include a check against the `MAX_MONEY` constant (21 million BTC). If a user attempts to specify an output amount greater than this value, the wallet will now explicitly reject the transaction before broadcasting, providing immediate feedback and preventing the creation of consensus-invalid transactions.",
-            "importance": 13,
-            "review_count": 13
-          },
-          {
-            "number": 36864,
-            "repo": "bitcoin/bitcoin",
-            "title": "rpc: deprecate iswatchonly field of getaddressinfo",
-            "author": {
-              "username": "w0xlt",
-              "uuid": "auto_w0xlt"
-            },
-            "summary": "This PR deprecates the `iswatchonly` field in the `getaddressinfo` RPC, signaling that this field will be removed in future versions. This change streamlines the RPC interface by removing redundant or less useful information, encouraging users to adopt more robust methods for wallet queries.",
-            "technical_summary": "This PR modifies the `getaddressinfo` RPC handler to mark the `iswatchonly` field as deprecated. This typically involves adding a deprecation warning to the RPC output or documentation, and potentially updating internal data structures or logic to phase out reliance on this field. The change aims to simplify the RPC interface by removing a field that might be redundant with other address properties or less relevant in modern wallet architectures, guiding developers towards more precise query methods and reducing API surface area.",
-            "importance": 7,
-            "review_count": 7
-          },
-          {
-            "number": 947,
-            "repo": "bitcoin-core/gui",
-            "title": "Update RPC console wallet when the active wallet changes",
-            "author": {
-              "username": "kwsantiago",
-              "uuid": "auto_kyle"
-            },
-            "summary": "This GUI pull request ensures the RPC console wallet context updates correctly whenever the active wallet changes. It fixes synchronization bugs between the UI and backend wallet state.",
-            "technical_summary": "The Qt-based GUI codebase is updated to listen for active wallet context modification signals and propagate them directly to the RPC console model. Previously, switching the active wallet via the UI selector did not consistently refresh the execution context of commands evaluated within the RPC console tab. This patch binds the console's evaluation scope to the primary GUI wallet selection notifier.",
-            "importance": 3,
-            "review_count": 3
+            "summary": "This PR improves the reliability of wallet migrations, making them more robust against unexpected failures. This ensures users' wallets are safer and less prone to data loss or corruption during upgrades.",
+            "technical_summary": "The change likely enhances the existing wallet migration process by implementing more resilient mechanisms, possibly involving atomic updates or a robust recovery strategy. This minimizes the risk of leaving the wallet in an inconsistent or corrupt state if an error occurs mid-migration, by either completing the migration successfully or reverting cleanly.",
+            "importance": 22,
+            "review_count": 22
           }
         ]
       },
@@ -222,316 +218,277 @@
         "name": "Maintenance & Tech Debt",
         "prs": [
           {
-            "number": 36451,
+            "number": 34909,
             "repo": "bitcoin/bitcoin",
-            "title": "refactor: Use NotNull for CreateNewBlock and pimpls",
+            "title": "wallet, refactor: modularise wallet by extracting out legacy wallet migration",
             "author": {
-              "username": "maflcko",
-              "uuid": "can_marcofalke"
+              "username": "rkrux",
+              "uuid": "auto_rkrux"
             },
-            "summary": "This refactoring PR adopts the NotNull pointer wrapper for CreateNewBlock and pointer-to-implementation (pimpl) idioms. It enforces stricter null-safety guarantees at the type system level.",
-            "technical_summary": "The changes introduce the NotNull smart pointer wrapper into block assembly pathways, specifically targeting CreateNewBlock and selected pimpl patterns. By leveraging the type system to statically guarantee non-null invariants, the code reduces defensive runtime assertions and invalid pointer dereference risks. This improves overall codebase robustness and readability without altering consensus-critical block generation logic.",
-            "importance": 19,
-            "review_count": 19
+            "summary": "This PR refactors the wallet codebase by extracting legacy wallet migration functionality into a separate module, improving modularity and maintainability. This separation of concerns makes the wallet code cleaner and easier to develop future features upon.",
+            "technical_summary": "This PR implements a significant refactoring within the `wallet` module by identifying and isolating all code related to legacy wallet migration. This involves creating new files or namespaces specifically for these legacy operations and abstracting them away from the core wallet logic. The goal is to reduce interdependencies, improve the overall architectural clarity, and pave the way for easier development of new wallet features and potentially a future default wallet format.",
+            "importance": 33,
+            "review_count": 33
           },
           {
-            "number": 36087,
+            "number": 35474,
             "repo": "bitcoin/bitcoin",
-            "title": "util: Add and use AssertUnreachable",
+            "title": "node: move index ownership to NodeContext",
             "author": {
-              "username": "maflcko",
-              "uuid": "can_marcofalke"
+              "username": "w0xlt",
+              "uuid": "auto_w0xlt"
             },
-            "summary": "This PR introduces a new utility function, `AssertUnreachable`, to clearly mark code paths that should never be reached. This improves code clarity and helps developers identify logical errors during development and testing.",
-            "technical_summary": "`AssertUnreachable` is a macro or function that, when hit, indicates a severe logical error in the program's flow. It typically triggers an assertion failure or crash in debug builds, documenting and enforcing invariants. Its primary purpose is to make unexpected code execution immediately apparent to developers.",
+            "summary": "This PR moves index ownership into the central NodeContext structure, improving architectural modularity. It decouples index lifecycle management from global variables.",
+            "technical_summary": "The patch transitions the ownership and initialization lifecycle of chainstate indexes from disparate global scopes into the NodeContext container. This architectural refactoring makes the node components more testable and modular by encapsulating state within the primary context object passed across subsystems. Initialization and shutdown sequences are updated to properly allocate and destroy indexes via the context lifecycle.",
+            "importance": 17,
+            "review_count": 17
+          },
+          {
+            "number": 36293,
+            "repo": "bitcoin/bitcoin",
+            "title": "contrib: exclude inactive keys from the binary quorum by default",
+            "author": {
+              "username": "l0rinc",
+              "uuid": "can_lorinc_pap"
+            },
+            "summary": "Excludes inactive keys from binary quorums by default in contrib scripts. This hardens operational tooling and reduces unnecessary attack surfaces.",
+            "technical_summary": "Updates contributor scripts to filter out inactive public keys when generating binary quorums. By default, keys that are marked inactive or retired are omitted from the quorum participation list. This prevents stale keys from being inadvertently included in administrative multisig or threshold operations.",
             "importance": 14,
             "review_count": 14
           },
           {
-            "number": 36835,
+            "number": 35756,
             "repo": "bitcoin/bitcoin",
-            "title": "test: add BIP352 scanning to the functional test framework",
+            "title": "cmake: De-duplicate libraries where possible",
             "author": {
-              "username": "rustaceanrob",
-              "uuid": "auto_robert_netzke"
+              "username": "hebasto",
+              "uuid": "can_hennadii_stepanov"
             },
-            "summary": "This PR integrates testing for BIP352 (Silent Payments) scanning into Bitcoin Core's functional test framework. This addition is crucial for validating the correct implementation and behavior of Silent Payments, a privacy-enhancing feature.",
-            "technical_summary": "The change introduces new test cases and utilities within the functional test framework to simulate and verify the scanning process for BIP352 Silent Payments. This involves creating test transactions conforming to BIP352, generating blocks, and then asserting that the wallet or node correctly identifies and processes these payments, ensuring the privacy feature functions as intended.",
+            "summary": "This PR de-duplicates library dependencies within the CMake build system to clean up configuration overhead. It helps streamline the compilation process for developers building Bitcoin Core from source.",
+            "technical_summary": "The CMake configuration files were audited to identify and eliminate redundant library inclusions and repeated link targets. By optimizing target link lists, the build system avoids passing identical libraries multiple times to the linker. This reduces unnecessary build system complexity and slightly improves CMake generation performance.",
             "importance": 13,
             "review_count": 13
           },
           {
-            "number": 36894,
+            "number": 35765,
             "repo": "bitcoin/bitcoin",
-            "title": "net_processing: set fDisconnect instead of calling DisconnectNode",
+            "title": "depends: keep local source archives in WORK_PATH",
             "author": {
-              "username": "Crypt-iQ",
-              "uuid": "auto_eugene_siegel"
+              "username": "willcl-ark",
+              "uuid": "auto_will_clark"
             },
-            "summary": "This PR refactors how nodes are disconnected in `net_processing` by setting a flag instead of directly calling `DisconnectNode`. This streamlines the disconnection process, making it more consistent and potentially preventing race conditions or unexpected behavior.",
-            "technical_summary": "Instead of directly invoking `DisconnectNode`, which might have immediate side effects or require specific locking, this PR introduces a `fDisconnect` flag on the peer object. The actual disconnection logic is then handled asynchronously or in a centralized loop that checks this flag, ensuring a more controlled and robust shutdown of the connection within the `net_processing` component.",
+            "summary": "This PR modifies the `depends` system to retain local source archives of external dependencies within the `WORK_PATH` directory. This improves the build process by enabling offline builds and speeding up subsequent dependency compilations.",
+            "technical_summary": "The change alters the behavior of the `depends` build system, specifically how it handles downloaded source tarballs for external libraries. Previously, these archives might have been removed after extraction or stored in a temporary location. This PR ensures they are persistently stored within the `WORK_PATH` directory, allowing the `depends` system to reuse them for future builds without re-downloading, which is particularly beneficial for developers working offline or needing to rebuild frequently.",
             "importance": 12,
             "review_count": 12
           },
           {
-            "number": 36889,
+            "number": 36109,
             "repo": "bitcoin/bitcoin",
-            "title": "cmake: Switch `include_directories` -> `target_include_directories`",
+            "title": "test: fix coinbases built on arbitrary parents",
             "author": {
-              "username": "hebasto",
-              "uuid": "can_hennadii_stepanov"
+              "username": "l0rinc",
+              "uuid": "can_lorinc_pap"
             },
-            "summary": "This PR updates the build system configuration to use `target_include_directories` instead of `include_directories` in CMake. This modernizes the build system, improving its robustness and making include paths more precise and encapsulated for specific targets.",
-            "technical_summary": "In CMake, `include_directories` adds include paths globally, potentially leading to unintended dependencies. `target_include_directories` associates include paths directly with specific targets (executables, libraries), ensuring only necessary paths are exposed. This change improves modularity and prevents potential build issues from overly broad include paths.",
+            "summary": "Fixes coinbases constructed on arbitrary parents in test frameworks. This ensures test scenarios accurately reflect consensus constraints.",
+            "technical_summary": "Corrects the construction logic for coinbase transactions built on top of non-standard or arbitrary parent blocks within the testing framework. Previously, assumptions about parent block topology could lead to invalid test blocks or unintended validation failures. This fix allows tests to cleanly exercise edge cases involving unconventional block trees.",
+            "importance": 11,
+            "review_count": 11
+          },
+          {
+            "number": 36773,
+            "repo": "bitcoin/bitcoin",
+            "title": "doc: fix up some release notes",
+            "author": {
+              "username": "fanquake",
+              "uuid": "can_michael_ford"
+            },
+            "summary": "This PR fixes formatting and errors in the release notes documentation. It ensures accurate documentation for users and developers tracking the release cycle.",
+            "technical_summary": "The pull request modifies text files under the documentation directory to correct typos, formatting, and outdated descriptions. No codebase files, build flags, or operational logic are altered in this patch. Reviewers verified the text adjustments against the actual changes included in the release cycle.",
+            "importance": 10,
+            "review_count": 10
+          },
+          {
+            "number": 36958,
+            "repo": "bitcoin/bitcoin",
+            "title": "test: drop `jinja2` dependency from `combine_logs.py`",
+            "author": {
+              "username": "fanquake",
+              "uuid": "can_michael_ford"
+            },
+            "summary": "Drops the jinja2 dependency from the combine_logs.py test utility. This simplifies the test environment requirements by removing an external Python package.",
+            "technical_summary": "The PR refactors combine_logs.py to eliminate its reliance on the jinja2 template engine. String formatting or native Python constructs are likely used instead to generate log outputs. This reduces the number of external Python dependencies required to run the Bitcoin Core test suite, easing developer onboarding and CI environment setup.",
+            "importance": 8,
+            "review_count": 8
+          },
+          {
+            "number": 36709,
+            "repo": "bitcoin/bitcoin",
+            "title": "guix: compute --build triplet when lowering, not at load time",
+            "author": {
+              "username": "jespada",
+              "uuid": "auto_jorge_espada"
+            },
+            "summary": "Fixes Guix build triplet computation timing to happen during lowering rather than at load time. This improves the robustness of the reproducible build system.",
+            "technical_summary": "The Guix build script evaluation order was adjusted so that target triplets are computed lazily or at the lowering phase rather than eagerly when files are initially loaded. This prevents premature evaluation issues where environment variables or build configurations might not be fully populated. It ensures deterministic and correct cross-compilation target identification across different host architectures.",
+            "importance": 8,
+            "review_count": 8
+          },
+          {
+            "number": 36916,
+            "repo": "bitcoin/bitcoin",
+            "title": "test: avoid BSD ephemeral-port collisions in HTTP clients",
+            "author": {
+              "username": "willcl-ark",
+              "uuid": "auto_will_clark"
+            },
+            "summary": "This PR fixes a testing issue on BSD-based systems by preventing ephemeral-port collisions in HTTP client tests. This improves the reliability and stability of the test suite on these platforms.",
+            "technical_summary": "The modification addresses a specific issue where rapid creation and destruction of HTTP client connections in tests on BSD systems could lead to ephemeral port reuse before the OS fully releases them, causing test failures. The fix likely involves introducing delays, retries, or using specific socket options to mitigate these collisions, ensuring tests pass consistently across different operating systems.",
             "importance": 7,
             "review_count": 7
           },
           {
-            "number": 36875,
+            "number": 36982,
             "repo": "bitcoin/bitcoin",
-            "title": "scripted-diff: Drop `IWYU pragma: keep` from build config includes",
+            "title": "test: handle mainnet logs in `combine_logs.py`",
             "author": {
-              "username": "hebasto",
-              "uuid": "can_hennadii_stepanov"
+              "username": "l0rinc",
+              "uuid": "can_lorinc_pap"
             },
-            "summary": "This scripted-diff removes outdated Include-What-You-Use (IWYU) pragmas from build configuration includes. It streamlines code annotations and keeps header dependency tracking clean.",
-            "technical_summary": "Using a scripted-diff, this PR strips out obsolete `IWYU pragma: keep` directives from build-related configuration include blocks across the codebase. These pragmas are no longer required by the current static analysis tooling configuration. Consequently, it reduces visual clutter in header blocks without modifying actual compile-time dependencies or binary outputs.",
+            "summary": "Enhances combine_logs.py to properly handle mainnet logs. This improves the diagnostic utility of log combination tools for production network scenarios.",
+            "technical_summary": "The combine_logs.py script was updated to parse, sort, and interleave mainnet log formats correctly alongside existing regression and testnet log handling. This involves adjusting timestamp parsing regexes and node directory structures expected by the script. Consequently, developers can more easily analyze complex multi-node integration test failures running on mainnet-like parameter sets.",
             "importance": 7,
             "review_count": 7
           },
           {
-            "number": 36742,
+            "number": 36966,
             "repo": "bitcoin/bitcoin",
-            "title": "lint: shellcheck files with shell shebang",
+            "title": "bench: fix `InputType` ODR violation",
             "author": {
-              "username": "maflcko",
-              "uuid": "can_marcofalke"
+              "username": "fanquake",
+              "uuid": "can_michael_ford"
             },
-            "summary": "This PR integrates `shellcheck` into the linting process for shell scripts. This improves code quality and reliability by automatically identifying common issues and potential bugs in shell scripts.",
-            "technical_summary": "`shellcheck` is a static analysis tool for shell scripts. This PR adds a step to the continuous integration (CI) or local linting scripts to run `shellcheck` against all files identified as shell scripts (e.g., by their shebang `#!/bin/bash`). This ensures that shell scripts adhere to best practices and are free from common pitfalls.",
-            "importance": 6,
-            "review_count": 6
+            "summary": "Fixes a One Definition Rule (ODR) violation in the benchmarking harness. This prevents potential undefined behavior during linking.",
+            "technical_summary": "Resolves an ODR violation related to the `InputType` symbol within the benchmark binaries. The fix typically involves properly scoping, internalizing, or correctly declaring symbols shared across translation units to adhere to the C++ One Definition Rule. This ensures cross-platform compilation stability and avoids silent linker bugs.",
+            "importance": 7,
+            "review_count": 7
           },
           {
-            "number": 36868,
+            "number": 36921,
             "repo": "bitcoin/bitcoin",
-            "title": "test: remove unused nodes and restarts from wallet tests",
+            "title": "test: fix `mining_prioritisetransaction` check that always passes",
             "author": {
               "username": "w0xlt",
               "uuid": "auto_w0xlt"
             },
-            "summary": "This PR refactors wallet functional tests by removing unnecessary test nodes and restarts. This optimization makes the test suite run faster and more efficiently, improving developer productivity and reducing CI resource usage.",
-            "technical_summary": "This PR analyzes existing wallet functional tests to identify and eliminate redundant `add_nodes()` calls and `stop_node()`/`start_node()` sequences. By optimizing the test setup and teardown, it reduces the overhead associated with node initialization and state resets, leading to faster test execution. This cleanup improves the overall efficiency of the test suite without altering test coverage or behavior, making the CI pipeline more performant.",
+            "summary": "This PR corrects a flaw in a test for `mining_prioritisetransaction` where the check always passed, rendering it ineffective. The fix ensures the test accurately verifies the intended behavior of transaction prioritization for mining.",
+            "technical_summary": "The change targets a specific assertion or condition within a test case for the `prioritisetransaction` RPC. The original check was incorrectly formulated or lacked the necessary conditions to actually fail when the `prioritisetransaction` logic was not working as expected. The fix involves refining the test's assertion logic to correctly validate the impact of `prioritisetransaction` on transaction selection for block templates, ensuring the test provides meaningful coverage.",
             "importance": 6,
             "review_count": 6
           },
           {
-            "number": 36869,
+            "number": 36967,
             "repo": "bitcoin/bitcoin",
-            "title": "refactor, memusage: Make fields of STL helper structs public",
+            "title": "lint: check copyright headers",
             "author": {
-              "username": "hebasto",
-              "uuid": "can_hennadii_stepanov"
+              "username": "fanquake",
+              "uuid": "can_michael_ford"
             },
-            "summary": "This PR modifies STL helper structs in the memusage module to make their fields public. This change improves code ergonomics and accessibility for memory estimation utilities.",
-            "technical_summary": "The pull request refactors specific Standard Template Library (STL) helper structures within memusage.h/cpp by changing internal field visibility to public. This eliminates unnecessary getter and setter boilerplates, allowing direct member access across internal memory calculation routines. It has no runtime impact on consensus or node behavior, acting purely as a structural code clean-up.",
+            "summary": "This PR introduces a new linting check to ensure all source files have correct and consistent copyright headers. This helps maintain code ownership clarity and project standards.",
+            "technical_summary": "The change involves modifying the project's linting configuration or adding a new script to the CI pipeline. This new check will scan source code files to verify the presence and correctness of copyright headers, typically looking for specific patterns or dates. Files failing this check will now trigger a linting error, enforcing a consistent code style and legal attribution.",
             "importance": 6,
             "review_count": 6
           },
           {
-            "number": 36924,
+            "number": 36950,
             "repo": "bitcoin/bitcoin",
-            "title": "test: Speed up interface_ipc_mining.py and fix large timeout-factor bug",
-            "author": {
-              "username": "maflcko",
-              "uuid": "can_marcofalke"
-            },
-            "summary": "This PR improves the efficiency of a specific interface test and corrects a bug related to its timeout factor. These changes make the test suite run faster and more reliably, improving developer productivity.",
-            "technical_summary": "The PR targets `interface_ipc_mining.py`, optimizing its execution by likely reducing redundant operations or improving test setup/teardown. Additionally, it addresses a bug where a timeout factor was incorrectly applied or calculated, potentially leading to flaky or excessively long test runs. The fix ensures timeouts are appropriate for the test's expected duration.",
-            "importance": 5,
-            "review_count": 5
-          },
-          {
-            "number": 36704,
-            "repo": "bitcoin/bitcoin",
-            "title": "doc: fix docs and enable `-Wdocumentation-pedantic`",
-            "author": {
-              "username": "fanquake",
-              "uuid": "can_michael_ford"
-            },
-            "summary": "This PR improves the quality and accuracy of Bitcoin Core's documentation by fixing existing issues and enabling a stricter documentation warning flag. This ensures that developer-facing documentation is clear, consistent, and up-to-date.",
-            "technical_summary": "The changes involve reviewing and correcting various documentation strings, comments, or external documentation files. Crucially, it enables the `-Wdocumentation-pedantic` compiler flag, which enforces stricter rules for documentation comments (e.g., Doxygen style). This flag will now catch potential documentation errors or inconsistencies during compilation, preventing future regressions.",
-            "importance": 5,
-            "review_count": 5
-          },
-          {
-            "number": 36893,
-            "repo": "bitcoin/bitcoin",
-            "title": "[30.x] Backport #35878 and prep for v30.5",
-            "author": {
-              "username": "fanquake",
-              "uuid": "can_michael_ford"
-            },
-            "summary": "This PR backports a specific change, #35878, to the `30.x` release branch and prepares it for the `v30.5` point release. This ensures that the `v30.5` release includes a critical update and is ready for distribution.",
-            "technical_summary": "This PR specifically cherry-picks or applies the changes from PR #35878 onto the `30.x` release branch. Additionally, it includes any necessary preparatory steps for the `v30.5` point release, which might involve updating version strings, release notes, or other metadata. This ensures the `30.x` branch is stable and correctly configured for the upcoming maintenance release, facilitating a smooth release process.",
-            "importance": 5,
-            "review_count": 5
-          },
-          {
-            "number": 36862,
-            "repo": "bitcoin/bitcoin",
-            "title": "test: use long timeout for event waits in interface_ipc_mining",
-            "author": {
-              "username": "ViniciusCestarii",
-              "uuid": "auto_vinicius_cestari"
-            },
-            "summary": "This test framework update increases timeouts for event waits in the interface_ipc_mining integration test. It prevents false-positive test failures on heavily loaded systems.",
-            "technical_summary": "The test harness configuration for interface_ipc_mining.py is updated to utilize a longer timeout threshold when awaiting asynchronous event loops over IPC boundaries. Slower CI runner nodes frequently triggered race conditions or timeout exceptions under high resource contention. Adjusting these thresholds stabilizes the test suite without altering any production node codebase logic.",
-            "importance": 5,
-            "review_count": 5
-          },
-          {
-            "number": 36848,
-            "repo": "bitcoin/bitcoin",
-            "title": "test: drop flaky \"server too slow\" check from interface_http.py",
-            "author": {
-              "username": "pinheadmz",
-              "uuid": "auto_matthew_zipkin"
-            },
-            "summary": "This test improvement drops a flaky \"server too slow\" check from interface_http.py. It eliminates intermittent CI test failures caused by noisy runner environments.",
-            "technical_summary": "The PR removes a brittle response-time assertion (`server too slow`) within the HTTP functional test suite. Operating system scheduling jitter and background load spikes on CI infrastructure often caused benign execution delays to breach strict timing boundaries. Removing this check hardens the test suite against environmental noise while maintaining core functional assertions.",
-            "importance": 5,
-            "review_count": 5
-          },
-          {
-            "number": 36867,
-            "repo": "bitcoin/bitcoin",
-            "title": "test: remove legacy wallet leftovers from wallet functional tests",
-            "author": {
-              "username": "w0xlt",
-              "uuid": "auto_w0xlt"
-            },
-            "summary": "This PR cleans up the functional tests for the wallet by removing outdated elements related to legacy wallet features. This improves the test suite's clarity and maintainability, ensuring tests accurately reflect current wallet functionality.",
-            "technical_summary": "This PR refactors existing wallet functional tests by identifying and removing test cases or setup logic specifically designed for legacy wallet features that are no longer relevant. It likely involves deleting or modifying test helper functions, `setup()` methods, or specific assertions that targeted deprecated wallet behaviors. The change streamlines the test suite, reduces technical debt, and ensures test coverage remains focused on current wallet implementations.",
-            "importance": 4,
-            "review_count": 4
-          },
-          {
-            "number": 36727,
-            "repo": "bitcoin/bitcoin",
-            "title": "[32.x] Backports",
-            "author": {
-              "username": "fanquake",
-              "uuid": "can_michael_ford"
-            },
-            "summary": "This PR incorporates a collection of previously approved changes from the main development branch into the `32.x` release branch. This ensures that the upcoming `32.x` release benefits from recent bug fixes, minor improvements, and updated features.",
-            "technical_summary": "This PR bundles multiple commits, cherry-picked or rebased, from the `master` or a more recent development branch onto the `32.x` release branch. The specific changes are not detailed in the title but typically include bug fixes, minor performance enhancements, or non-disruptive feature updates. This process ensures that the `32.x` branch remains up-to-date with critical improvements before its official release, maintaining stability and functionality.",
-            "importance": 4,
-            "review_count": 4
-          },
-          {
-            "number": 36914,
-            "repo": "bitcoin/bitcoin",
-            "title": "test: simplify wallet_basic and rpc_getblockfilter tests",
-            "author": {
-              "username": "maflcko",
-              "uuid": "can_marcofalke"
-            },
-            "summary": "This PR simplifies the functional tests for basic wallet operations and the `getblockfilter` RPC. By making these tests more concise and easier to understand, it enhances the maintainability and reliability of Bitcoin Core's test suite.",
-            "technical_summary": "This PR refactors the `wallet_basic` and `rpc_getblockfilter` functional tests to reduce complexity and improve readability. This likely involves consolidating redundant test steps, utilizing more efficient test helpers, or restructuring test cases to be more modular. The goal is to achieve the same test coverage with less code, making future test development and debugging more straightforward and efficient.",
-            "importance": 4,
-            "review_count": 4
-          },
-          {
-            "number": 36927,
-            "repo": "bitcoin/bitcoin",
-            "title": "[32.x] build: remove *dev* errors from dev-mode",
-            "author": {
-              "username": "fanquake",
-              "uuid": "can_michael_ford"
-            },
-            "summary": "This PR cleans up the build process by removing 'dev' related errors that appear in development mode. This improves the developer experience by reducing noise and focusing error messages on actual issues.",
-            "technical_summary": "In development mode, certain checks or warnings might be enabled that are specific to development practices. This PR likely identifies and suppresses or reclassifies messages that are not true errors but rather development-specific diagnostics, ensuring that developers only see actionable error messages. This involves adjusting compiler flags or build script logic for dev builds.",
-            "importance": 3,
-            "review_count": 3
-          },
-          {
-            "number": 36901,
-            "repo": "bitcoin/bitcoin",
-            "title": "[31.x] Backports",
-            "author": {
-              "username": "fanquake",
-              "uuid": "can_michael_ford"
-            },
-            "summary": "This PR integrates a set of approved changes from the main development branch into the `31.x` release branch. This ensures that the upcoming `31.x` release includes important bug fixes, minor enhancements, and updated functionality.",
-            "technical_summary": "This PR aggregates several commits, either cherry-picked or rebased, from the `master` or a more recent development branch onto the `31.x` release branch. The specific content of these backports is not specified but generally comprises bug fixes, small performance improvements, or non-breaking feature updates. This procedure maintains the `31.x` branch's currency with essential developments prior to its official release, enhancing its robustness.",
-            "importance": 3,
-            "review_count": 3
-          },
-          {
-            "number": 36892,
-            "repo": "bitcoin/bitcoin",
-            "title": "[31.x] Backport #35878 and prep for v31.3",
-            "author": {
-              "username": "fanquake",
-              "uuid": "can_michael_ford"
-            },
-            "summary": "This PR backports a specific change, #35878, to the `31.x` release branch and prepares it for the `v31.3` point release. This ensures that the `v31.3` release includes a critical update and is ready for distribution.",
-            "technical_summary": "This PR specifically cherry-picks or applies the changes from PR #35878 onto the `31.x` release branch. Additionally, it includes any necessary preparatory steps for the `v31.3` point release, which might involve updating version strings, release notes, or other metadata. This ensures the `31.x` branch is stable and correctly configured for the upcoming maintenance release, facilitating a smooth release process.",
-            "importance": 3,
-            "review_count": 3
-          },
-          {
-            "number": 36888,
-            "repo": "bitcoin/bitcoin",
-            "title": "test: construct `coinselection_tests` output declaratively",
+            "title": "test, bench: construct inputs/outputs declaratively in descriptor, bip352, group_outputs and ephemeral spends",
             "author": {
               "username": "yuvicc",
               "uuid": "auto_i_am_yuvi"
             },
-            "summary": "This PR refactors the `coinselection_tests` to use a more declarative style for constructing test outputs. This makes the tests easier to read, understand, and maintain, improving the quality and reliability of the coin selection logic.",
-            "technical_summary": "Previously, test outputs in `coinselection_tests` might have been constructed imperatively. This change likely introduces helper functions or data structures that allow defining the desired test output state in a single, concise declaration. This reduces boilerplate and improves the clarity of test scenarios for coin selection.",
-            "importance": 2,
-            "review_count": 2
+            "summary": "Improves test and benchmark code by constructing inputs and outputs declaratively across multiple modules. This makes test setup cleaner and more readable.",
+            "technical_summary": "Refactors test and benchmark suites\u2014specifically targeting descriptor, bip352, group_outputs, and ephemeral spends modules\u2014to use declarative data structures for transaction input and output generation. By replacing imperative setup boilerplate with declarative initializers, the code becomes less error-prone and easier to extend. This standardizes how test vectors and mock transactions are instantiated.",
+            "importance": 6,
+            "review_count": 6
           },
           {
-            "number": 36903,
+            "number": 36957,
             "repo": "bitcoin/bitcoin",
-            "title": "doc: archive release notes",
+            "title": "doc: add 389 (multipath) and 394 (rawtr) to bips.md",
+            "author": {
+              "username": "jeanpablojp",
+              "uuid": "auto_jean_pablo"
+            },
+            "summary": "This PR updates the `bips.md` documentation file to include references to BIP 389 (Multipath Payments) and BIP 394 (rawtr). This keeps the project's BIP documentation current and comprehensive.",
+            "technical_summary": "The change involves editing the `bips.md` markdown file to add entries for BIP 389 and BIP 394. This typically includes the BIP number, title, and potentially a link to the official BIP specification. This ensures that the project's internal documentation accurately reflects relevant Bitcoin Improvement Proposals.",
+            "importance": 4,
+            "review_count": 4
+          },
+          {
+            "number": 36830,
+            "repo": "bitcoin/bitcoin",
+            "title": "test: make `tx_mempool_block_doublespend` cases independent",
+            "author": {
+              "username": "alexanderwiederin",
+              "uuid": "auto_alexander_wiederin"
+            },
+            "summary": "Refactors tx_mempool_block_doublespend integration test cases to be completely independent. This reduces flaky test behavior.",
+            "technical_summary": "The python functional test `tx_mempool_block_doublespend.py` was updated to isolate test scenarios so they no longer share mutable node state across sub-tests. Each test case now initializes or resets its mempool and blockchain state independently. This eliminates ordering dependencies and makes CI test runs significantly more reliable.",
+            "importance": 4,
+            "review_count": 4
+          },
+          {
+            "number": 36782,
+            "repo": "bitcoin/bitcoin",
+            "title": "doc: fix comments referring to nonexistent functions",
             "author": {
               "username": "fanquake",
               "uuid": "can_michael_ford"
             },
-            "summary": "This PR archives older release notes, moving them to a dedicated historical section. This helps keep the documentation organized and ensures that current release notes are easily accessible, while still preserving historical records.",
-            "technical_summary": "This PR involves relocating existing release note files (e.g., `release-notes/release-notes-X.Y.Z.md`) from their primary location to an archive directory (e.g., `doc/release-notes/archive/`). This is a pure documentation management task, updating file paths and potentially internal links within the documentation system to reflect the new structure. No code changes are involved, only documentation file organization.",
-            "importance": 2,
-            "review_count": 2
+            "summary": "Fixes code comments that reference nonexistent functions. This improves codebase documentation clarity for developers.",
+            "technical_summary": "Scans and corrects stale docstrings and inline source code comments that point to legacy or renamed functions which no longer exist in the codebase. Removing these phantom references reduces confusion during code reviews and architectural audits. It is a purely documentation-focused maintenance task.",
+            "importance": 4,
+            "review_count": 4
           },
           {
-            "number": 36912,
+            "number": 36936,
             "repo": "bitcoin/bitcoin",
-            "title": "doc: relax clang-format loop and template declaration rules",
-            "author": {
-              "username": "maflcko",
-              "uuid": "can_marcofalke"
-            },
-            "summary": "This PR adjusts the `clang-format` configuration to relax certain rules for loop and template declarations. This change aims to improve code readability and maintainability by allowing more natural formatting in specific common code patterns.",
-            "technical_summary": "The PR modifies the `.clang-format` configuration file, specifically targeting rules related to the formatting of `for`, `while`, `do-while` loops and template declarations. By relaxing these rules, it allows `clang-format` to apply less rigid formatting in these contexts, potentially aligning better with common C++ idioms and developer preferences without sacrificing overall code consistency.",
-            "importance": 1,
-            "review_count": 1
-          },
-          {
-            "number": 36902,
-            "repo": "bitcoin/bitcoin",
-            "title": "[30.x] More Backports",
+            "title": "ci: add `CMAKE_LINK_WARNING_AS_ERROR` to macOS jobs",
             "author": {
               "username": "fanquake",
               "uuid": "can_michael_ford"
             },
-            "summary": "This PR incorporates additional approved changes from the main development branch into the `30.x` release branch. This ensures that the `30.x` release continues to benefit from recent bug fixes and minor improvements, enhancing its stability and functionality.",
-            "technical_summary": "This PR bundles further commits, cherry-picked or rebased, from the `master` or a more recent development branch onto the `30.x` release branch. These backports typically consist of bug fixes, minor performance enhancements, or non-disruptive feature updates. This ongoing process ensures the `30.x` branch remains current with important improvements for its maintenance cycle, contributing to its long-term reliability.",
-            "importance": 1,
-            "review_count": 1
+            "summary": "Enables strict warning-to-error compilation flags for macOS CI jobs. This prevents new compiler warnings from creeping into Apple builds.",
+            "technical_summary": "Adds the `CMAKE_LINK_WARNING_AS_ERROR` flag to the CI configuration pipelines targeting macOS. This ensures that any linker warnings generated during the build process are treated as fatal errors, forcing developers to address deprecations and misconfigurations immediately. It improves overall code health across different operating systems.",
+            "importance": 3,
+            "review_count": 3
+          },
+          {
+            "number": 37000,
+            "repo": "bitcoin/bitcoin",
+            "title": "docs: update asmap-data URL with new github org",
+            "author": {
+              "username": "jurraca",
+              "uuid": "auto_jurraca"
+            },
+            "summary": "This PR updates the documentation to reflect a new GitHub organization for the `asmap-data` repository. This ensures users can find the correct source for `asmap` data.",
+            "technical_summary": "The change involves modifying the `asmap-data` URL within the project's documentation files, specifically updating the GitHub organization hosting the repository. This is a straightforward text change in relevant markdown or configuration files to point to the new location, ensuring documentation accuracy.",
+            "importance": 2,
+            "review_count": 2
+          },
+          {
+            "number": 36863,
+            "repo": "bitcoin/bitcoin",
+            "title": "test: fix wallet tests that check the wrong wallet",
+            "author": {
+              "username": "w0xlt",
+              "uuid": "auto_w0xlt"
+            },
+            "summary": "This PR fixes a bug in the wallet test suite where tests inadvertently checked assertions against the incorrect wallet instance. It ensures test reliability and prevents false positives or negatives during CI runs.",
+            "technical_summary": "The python-based functional tests for the wallet were refactored to correctly scope wallet handles when querying balances or transaction histories. Prior to this fix, tests could query a default or previously loaded wallet instead of the newly instantiated test wallet, masking potential regression bugs. The updated assertions explicitly target the intended wallet context for accurate verification.",
+            "importance": 2,
+            "review_count": 2
           }
         ]
       }
@@ -541,18 +498,6 @@
         "name": "Performance & Optimization",
         "prs": [
           {
-            "number": 36890,
-            "repo": "bitcoin/bitcoin",
-            "title": "Update secp256k1 subtree to latest master",
-            "author": {
-              "username": "hebasto",
-              "uuid": "can_hennadii_stepanov"
-            },
-            "event_count": 17,
-            "summary": "This PR updates the embedded `secp256k1` library to its latest master version. This brings in the latest cryptographic optimizations, bug fixes, and security improvements from the underlying elliptic curve cryptography library.",
-            "technical_summary": "Bitcoin Core uses `libsecp256k1` for signature verification and generation. This PR updates the git subtree or submodule reference to the most recent commit on the `secp256k1` master branch. This ensures Bitcoin Core benefits from any performance enhancements, security patches, or new features implemented in the upstream library."
-          },
-          {
             "number": 36895,
             "repo": "bitcoin/bitcoin",
             "title": "Keep witness stacks in serialized form in CScriptWitness",
@@ -560,9 +505,55 @@
               "username": "sipa",
               "uuid": "can_pieter_wuille"
             },
-            "event_count": 13,
+            "event_count": 16,
             "summary": "This PR optimizes the storage of witness stacks within `CScriptWitness` by keeping them in their serialized form. This reduces redundant serialization/deserialization operations, leading to performance improvements and potentially lower memory overhead.",
             "technical_summary": "`CScriptWitness` stores the witness data for a transaction input. Previously, this data might have been stored in a parsed form, requiring re-serialization for hashing or network transmission. By storing it directly in its serialized byte-array form, this change avoids unnecessary parsing and re-serialization, improving efficiency for operations that frequently access witness data."
+          },
+          {
+            "number": 36870,
+            "repo": "bitcoin/bitcoin",
+            "title": "mining: use steady clock for waitNext timeout",
+            "author": {
+              "username": "ViniciusCestarii",
+              "uuid": "auto_vinicius_cestari"
+            },
+            "event_count": 9,
+            "summary": "This PR improves the reliability of the mining process by using a steady clock for internal timeouts. This ensures that block template updates and transaction processing are not negatively affected by system clock adjustments.",
+            "technical_summary": "The change modifies the `waitNext` function within the mining component to utilize `std::chrono::steady_clock` instead of `std::chrono::system_clock` for calculating timeout durations. This prevents issues where system clock changes (e.g., due to NTP synchronization) could lead to incorrect timeout calculations, potentially causing premature wake-ups or excessive delays in block template generation and transaction selection, thereby improving mining efficiency."
+          }
+        ]
+      },
+      {
+        "name": "Network & Privacy",
+        "prs": [
+          {
+            "number": 36716,
+            "repo": "bitcoin/bitcoin",
+            "title": "net: only monitor select exceptions while connecting",
+            "author": {
+              "username": "Sjors",
+              "uuid": "can_sjors_provoost"
+            },
+            "event_count": 29,
+            "summary": "This PR refines the networking code to only monitor specific, expected exceptions during the peer connection process. This improves the robustness of the connection logic by preventing the masking of unexpected errors.",
+            "technical_summary": "The modification targets the exception handling blocks within the peer connection establishment routines in the networking layer. Instead of a broad `catch(...)` or similar, the code is updated to specifically catch and handle only known and anticipated exceptions (e.g., `std::system_error` with specific error codes related to network issues). This ensures that truly unexpected errors are not silently caught and ignored, allowing for better debugging and more resilient error recovery."
+          }
+        ]
+      },
+      {
+        "name": "Wallet & User Tools",
+        "prs": [
+          {
+            "number": 34534,
+            "repo": "bitcoin/bitcoin",
+            "title": "rpc: Manual prune lock management (Take 2)",
+            "author": {
+              "username": "fjahr",
+              "uuid": "can_fabian_jahr"
+            },
+            "event_count": 8,
+            "summary": "This PR introduces new RPC commands for manual management of the prune lock, allowing advanced users to control when blocks can be pruned. This provides greater flexibility for node operators in managing disk space and data retention policies.",
+            "technical_summary": "The implementation adds new RPCs (e.g., `setprunelock`, `getprunelockinfo`) that allow users to programmatically acquire and release a 'prune lock'. This lock prevents the node from pruning blocks below a specified height, giving explicit control over which historical blocks are retained, enabling more granular disk space management for various operational needs."
           }
         ]
       },
@@ -570,40 +561,16 @@
         "name": "Maintenance & Tech Debt",
         "prs": [
           {
-            "number": 36147,
+            "number": 36318,
             "repo": "bitcoin/bitcoin",
-            "title": "ci: add native freeBSD ci job",
+            "title": "validation: Ensure Invalid ValidationState has result",
             "author": {
-              "username": "willcl-ark",
-              "uuid": "auto_will_clark"
+              "username": "optout21",
+              "uuid": "auto_optout21"
             },
-            "event_count": 25,
-            "summary": "This PR adds a new Continuous Integration job specifically for FreeBSD. This expands the testing matrix, ensuring Bitcoin Core remains compatible and stable on another important operating system.",
-            "technical_summary": "The change introduces a new workflow or job definition within the existing CI system (e.g., GitHub Actions, GitLab CI). This job will provision a FreeBSD environment and execute a subset or full suite of Bitcoin Core's tests, including compilation and functional tests. It helps catch platform-specific issues early in the development cycle."
-          },
-          {
-            "number": 36894,
-            "repo": "bitcoin/bitcoin",
-            "title": "net_processing: set fDisconnect instead of calling DisconnectNode",
-            "author": {
-              "username": "Crypt-iQ",
-              "uuid": "auto_eugene_siegel"
-            },
-            "event_count": 12,
-            "summary": "This PR refactors how nodes are disconnected in `net_processing` by setting a flag instead of directly calling `DisconnectNode`. This streamlines the disconnection process, making it more consistent and potentially preventing race conditions or unexpected behavior.",
-            "technical_summary": "Instead of directly invoking `DisconnectNode`, which might have immediate side effects or require specific locking, this PR introduces a `fDisconnect` flag on the peer object. The actual disconnection logic is then handled asynchronously or in a centralized loop that checks this flag, ensuring a more controlled and robust shutdown of the connection within the `net_processing` component."
-          },
-          {
-            "number": 36896,
-            "repo": "bitcoin/bitcoin",
-            "title": "test: use Jacobian coordinates in `FastGEMul`",
-            "author": {
-              "username": "brunoerg",
-              "uuid": "can_bruno_garcia"
-            },
-            "event_count": 11,
-            "summary": "This PR updates a test to use Jacobian coordinates for cryptographic operations. It ensures the correctness and efficiency of underlying elliptic curve arithmetic implementations within Bitcoin Core.",
-            "technical_summary": "This change modifies an existing test case, likely within the cryptography module, to leverage Jacobian coordinates for group element multiplication. Jacobian coordinates offer performance benefits by reducing the number of expensive field inversions compared to affine coordinates, making the test more representative of optimized cryptographic computations. The PR ensures that the `FastGEMul` function correctly handles these coordinate systems."
+            "event_count": 10,
+            "summary": "This PR ensures that any `ValidationState` marked as invalid always contains a specific error result. This improves the robustness and clarity of error reporting within the validation subsystem.",
+            "technical_summary": "The modification enforces that when `ValidationState::Invalid()` is called, a corresponding `ValidationResult` is explicitly set. Previously, it was possible for an invalid state to be returned without a specific error code or reason, making debugging and error handling more difficult. This guarantees that all invalid states provide actionable information, improving the reliability of error propagation through the validation logic."
           }
         ]
       }
@@ -612,70 +579,70 @@
   "discussions": [
     {
       "source": "Delving",
-      "subject": "A STARK proof of Bitcoin's UTXO set at block 972,500, with circuits proven in Lean",
+      "subject": "Handling PQ signatures on the stack",
       "author": {
-        "username": "Henri",
-        "uuid": "auto_henri"
+        "username": "conduition",
+        "uuid": "auto_conduition"
       },
-      "link": "https://delvingbitcoin.org/t/a-stark-proof-of-bitcoins-utxo-set-at-block-972-500-with-circuits-proven-in-lean/3070/4",
-      "message_count": 3,
-      "summary": "Developers are exploring innovative cryptographic proofs (STARKs) to make verifying Bitcoin's entire history faster and more efficient, aiming to enhance accessibility and scalability for all users.",
-      "technical_summary": "A STARK prover for Bitcoin consensus is under development, demonstrating the ability to prove Bitcoin's state. However, a significant performance bottleneck has been identified: 70.7 seconds of a 72-second proof generation are spent reading a 9.4 GB snapshot from disk to recompute its hash. The current debate focuses on optimizing this by re-evaluating the necessary structure of this hash, with suggestions to explore alternatives like a Merkle tree ordered by `txid/vout` or an MMR to drastically reduce I/O and computation overhead."
+      "link": "https://delvingbitcoin.org/t/handling-pq-signatures-on-the-stack/3128/1",
+      "message_count": 6,
+      "summary": "This initiative seeks to enhance Bitcoin's scripting capabilities, making it more efficient and flexible for handling larger data elements. This could unlock new possibilities for complex transactions and applications on the network.",
+      "technical_summary": "The initial PR proposes refactoring the script interpreter to store stack elements as reference-counted objects, a foundational step for optimizing large stack element handling. The latest discussion introduces a debate on opcode blacklisting, specifically for `OP_DUP`. An alternative is suggested for duplicating elements larger than 520 bytes: requiring the witness to contain the element twice, then using `OP_ROLL 1 OP_SWAP` as a workaround, rather than relying on an unrestricted `OP_DUP` for large data."
     },
     {
       "source": "Delving",
-      "subject": "We made the bitcoin-dev mailing list readable: 15 years, 24,699 messages",
+      "subject": "Exploiting Wallet Rebroadcast to Link Addresses to Node IPs and More",
       "author": {
-        "username": "LearnBitcoin.com",
-        "uuid": "auto_learnbitcoin_com"
+        "username": "Abubakar Sadiq Ismail",
+        "uuid": "can_abubakar_sadiq_ismail"
       },
-      "link": "https://delvingbitcoin.org/t/we-made-the-bitcoin-dev-mailing-list-readable-15-years-24-699-messages/2985/5",
-      "message_count": 2,
-      "summary": "Developers have created a reliable, readable mirror of the bitcoin-dev mailing list archive. This ensures the history and discussions of Bitcoin development remain permanently accessible to everyone.",
-      "technical_summary": "The discussion highlights the fragility of relying on single hosting providers, as demonstrated by the Linux Foundation temporarily taking down its mailing list archive. The newly introduced mirror provides distinct advantages over public-inbox by featuring single-page threads with folded quotes, stable permalinks tied directly to Message-IDs, and three dedicated indexes. This setup guarantees long-term archival resilience against dead links and disappearing repositories. Going forward, developers must ensure continuous syncing and redundancy to maintain these archives independently."
-    },
-    {
-      "source": "Delving",
-      "subject": "Open Question on a hypothetical minor \"slow-sliding MTP\" attack introduced by BIP 54",
-      "author": {
-        "username": "Antoine Riard",
-        "uuid": "can_antoine_riard"
-      },
-      "link": "https://delvingbitcoin.org/t/open-question-on-a-hypothetical-minor-slow-sliding-mtp-attack-introduced-by-bip-54/3101/1",
-      "message_count": 2,
-      "summary": "Developers are reviewing BIP54 and analyzing how Median Time Past (MTP) is used in forward blocks. The goal is to ensure these proposals maintain Bitcoin's high security standards.",
-      "technical_summary": "The discussion centers on potential subtle security implications introduced by BIP54, specifically regarding the usage of Median Time Past (MTP) by forward blocks. Reviewers are scrutinizing timing assumptions, block validation rules, and potential edge cases in the proposed specification. Careful analysis of the timestamp logic is required to prevent unintended consensus vulnerabilities or manipulation vectors. Further peer review and edge-case testing of the MTP mechanism within the proposed framework are needed before proceeding."
+      "link": "https://delvingbitcoin.org/t/exploiting-wallet-rebroadcast-to-link-addresses-to-node-ips-and-more/3123/1",
+      "message_count": 4,
+      "summary": "Bitcoin Core developers are discussing ways to protect user transaction privacy from active network spying. The goal is to make it harder for malicious observers to figure out where a transaction originally came from.",
+      "technical_summary": "The discussion evaluates PR 36482 and its effectiveness against transaction source deanonymization attacks, such as those inspired by LinkingLion. Abubakar Sadiq Ismail and mzumsande analyze an adaptive variant of the attack, concluding that the current pull request only marginally increases the attacker's cost rather than preventing the exploit. The participants are weighing whether this minor cost increase is sufficient or if a more robust architectural defense is required to mitigate probabilistic source-linking."
     },
     {
       "source": "Mailing List",
       "subject": "Re: [bitcoindev] RFC: Two years of BIP Editing, time for some new faces?",
       "author": {
-        "username": "Mark Erhardt",
-        "uuid": "can_mark_erhardt"
+        "username": "Jean Pablo",
+        "uuid": "auto_jean_pablo"
       },
-      "link": "https://gnusha.org/pi/bitcoindev/62bb6c9b-d3a4-4b5e-97e7-60a2c8c91a2a@murch.one",
-      "message_count": 1,
-      "summary": "To ensure new Bitcoin improvements are reviewed and published efficiently, the community is discussing adding more editors to the BIP team, benefiting everyone by speeding up proposal processing.",
-      "technical_summary": "Murch has initiated a discussion regarding the current capacity constraints of the BIP Editor team, noting a recent inability to keep pace with incoming Bitcoin Improvement Proposals (BIPs). The core proposal is to expand the team to alleviate bottlenecks in the review and publication process, which necessitates defining selection criteria and a formal onboarding process for new editors."
+      "link": "https://gnusha.org/pi/bitcoindev/76a6341d-c327-4dec-b4b6-991c6c9551a9n@googlegroups.com",
+      "message_count": 2,
+      "summary": "The Bitcoin community is actively strengthening the team responsible for reviewing and documenting future improvements, ensuring high standards for new features. This proactive effort helps maintain the quality and reliability of Bitcoin's development process.",
+      "technical_summary": "The Bitcoin community is addressing the need for additional BIP editors to maintain the quality and consistency of Bitcoin Improvement Proposals. Jean Pablo, author of BIP 394 (rawtr() descriptor) and contributor to BIP 360, has volunteered for the role. The ongoing discussion, previously highlighted by Murch, emphasizes 'refreshing the team' rather than lowering expectations, signaling a commitment to rigorous standards for BIP documentation and review. This initiative aims to streamline the BIP process and ensure timely, high-quality updates to Bitcoin's protocol specifications."
+    },
+    {
+      "source": "Delving",
+      "subject": "SHRINCS: 324-byte stateful post-quantum signatures with static backups",
+      "author": {
+        "username": "Jonas Nick",
+        "uuid": "can_jonas_nick"
+      },
+      "link": "https://delvingbitcoin.org/t/shrincs-324-byte-stateful-post-quantum-signatures-with-static-backups/2158/23",
+      "message_count": 2,
+      "summary": "Developers are exploring stateful hash-based signature schemes to make certain types of cryptographic signatures much more efficient. This could improve overall wallet and transaction efficiency for specific use cases.",
+      "technical_summary": "The discussion focuses on integrating stateful hash-based signature schemes, which offer high efficiency when public key signature volume remains restricted. The primary architectural challenge centers on safe state management to prevent catastrophic key reuse vulnerabilities. Developers are analyzing how to safely track and persist state across restarts without introducing consensus risks or severe user friction. The path forward requires establishing robust state synchronization and update mechanisms tailored to Bitcoin's trustless environment."
     },
     {
       "source": "Mailing List",
-      "subject": "Re: [bitcoindev] Quantum Landmines and Vulnerable Coin Auctions",
+      "subject": "Re: [bitcoindev] RFC: Two years of BIP Editing, time for some new faces?",
       "author": {
-        "username": "Cory Fields",
-        "uuid": "can_cory_fields"
+        "username": "plebhash",
+        "uuid": "auto_plebhash"
       },
-      "link": "https://gnusha.org/pi/bitcoindev/ffd99327-f633-4e2e-bc54-cc1389ffebccn@googlegroups.com",
-      "message_count": 1,
-      "summary": "Bitcoin Core developers are beginning to explore a new, conceptually interesting idea. The specific benefits and details are yet to be outlined as the discussion is in its earliest stages.",
-      "technical_summary": "The current thread, featuring initial input from 'conduition' and a response from Cory Fields, indicates the very early conceptualization of an unspecified 'neat idea'. No technical specifics, architectural considerations, or concrete action items have been presented, suggesting the discussion is pre-proposal. Further context is needed to identify the technical problem being addressed or the proposed solution's details."
+      "link": "https://gnusha.org/pi/bitcoindev/3509edd4-e522-44f0-9a6e-f6f44d66bd55n@googlegroups.com",
+      "message_count": 2,
+      "summary": "The project is seeing strong contributions in documentation and code review, with community members highlighting individuals who are enhancing the clarity and quality of Bitcoin Core's resources.",
+      "technical_summary": "The latest updates feature community endorsements for key contributors. Plebhash highlights Prof Edil's proven ability to curate technical documentation, citing successful refinement during the Vinteum Mining Deep Dive. Concurrently, Olaoluwa Osuntokun vouches for Daniela as a consistent and emerging code reviewer, based on recent activity snapshots. While no specific technical arguments or architectural debates are presented, these contributions are vital for maintaining the project's technical clarity and code quality."
     }
   ],
   "shoutouts": {
     "new_contributors": [
       {
-        "username": "bartoli",
-        "uuid": "auto_olivier_barthelemy"
+        "username": "jespada",
+        "uuid": "auto_jorge_espada"
       }
     ],
     "top_authors": [
@@ -684,21 +651,14 @@
           "username": "fanquake",
           "uuid": "can_michael_ford"
         },
-        "count": 8
-      },
-      {
-        "user": {
-          "username": "maflcko",
-          "uuid": "can_marcofalke"
-        },
         "count": 6
       },
       {
         "user": {
-          "username": "hebasto",
-          "uuid": "can_hennadii_stepanov"
+          "username": "l0rinc",
+          "uuid": "can_lorinc_pap"
         },
-        "count": 4
+        "count": 3
       },
       {
         "user": {
@@ -709,8 +669,15 @@
       },
       {
         "user": {
-          "username": "Crypt-iQ",
-          "uuid": "auto_eugene_siegel"
+          "username": "willcl-ark",
+          "uuid": "auto_will_clark"
+        },
+        "count": 2
+      },
+      {
+        "user": {
+          "username": "danielabrozzoni",
+          "uuid": "auto_daniela_brozzoni"
         },
         "count": 1
       }
@@ -718,48 +685,52 @@
     "top_reviewers": [
       {
         "user": {
-          "username": "maflcko",
-          "uuid": "can_marcofalke"
-        },
-        "count": 58
-      },
-      {
-        "user": {
-          "username": "hebasto",
-          "uuid": "can_hennadii_stepanov"
-        },
-        "count": 45
-      },
-      {
-        "user": {
           "username": "fanquake",
           "uuid": "can_michael_ford"
         },
-        "count": 38
+        "count": 48
       },
       {
         "user": {
-          "username": "fjahr",
-          "uuid": "can_fabian_jahr"
+          "username": "maflcko",
+          "uuid": "can_marcofalke"
         },
-        "count": 22
+        "count": 42
       },
       {
         "user": {
           "username": "l0rinc",
           "uuid": "can_lorinc_pap"
         },
+        "count": 25
+      },
+      {
+        "user": {
+          "username": "Sjors",
+          "uuid": "can_sjors_provoost"
+        },
         "count": 19
+      },
+      {
+        "user": {
+          "username": "hebasto",
+          "uuid": "can_hennadii_stepanov"
+        },
+        "count": 18
       }
     ],
     "all_active": [
       {
-        "username": "achow101",
-        "uuid": "can_ava_chow"
+        "username": "0xB10C",
+        "uuid": "can_0xb10c"
       },
       {
-        "username": "adezo24h1",
-        "uuid": "auto_adezo24h1"
+        "username": "678537201w-art",
+        "uuid": "auto_678537201w_art"
+      },
+      {
+        "username": "achow101",
+        "uuid": "can_ava_chow"
       },
       {
         "username": "ajtowns",
@@ -770,6 +741,10 @@
         "uuid": "auto_alexander_wiederin"
       },
       {
+        "username": "AndreaDiazCorreia",
+        "uuid": "auto_andrea_diaz"
+      },
+      {
         "username": "andrewtoth",
         "uuid": "can_andrew_toth"
       },
@@ -778,24 +753,24 @@
         "uuid": "auto_igo_ar_jula_a_sa"
       },
       {
-        "username": "bartoli",
-        "uuid": "auto_olivier_barthelemy"
+        "username": "ariard",
+        "uuid": "can_antoine_riard"
       },
       {
         "username": "Bicaru20",
         "uuid": "auto_bicaru20"
       },
       {
-        "username": "Bruce039",
-        "uuid": "auto_bruce039"
+        "username": "bitcoinmakerheadhunter",
+        "uuid": "auto_anthony_sides"
       },
       {
         "username": "brunoerg",
         "uuid": "can_bruno_garcia"
       },
       {
-        "username": "Conradgabe",
-        "uuid": "auto_isuekebho_gabriel"
+        "username": "conduition",
+        "uuid": "auto_conduition"
       },
       {
         "username": "cprkrn",
@@ -806,6 +781,10 @@
         "uuid": "auto_eugene_siegel"
       },
       {
+        "username": "cyb3ralbert",
+        "uuid": "auto_cyb3ralbert"
+      },
+      {
         "username": "danielabrozzoni",
         "uuid": "auto_daniela_brozzoni"
       },
@@ -814,24 +793,16 @@
         "uuid": "can_antoine_poinsot"
       },
       {
-        "username": "davidgumberg",
-        "uuid": "auto_david_gumberg"
+        "username": "devdavidejesus",
+        "uuid": "auto_davi_de_jesus"
       },
       {
-        "username": "diegoviola",
-        "uuid": "auto_diego_viola"
-      },
-      {
-        "username": "ekzyis",
-        "uuid": "auto_ekzyis"
+        "username": "enessubass",
+        "uuid": "auto_enes_subas"
       },
       {
         "username": "enochaz",
         "uuid": "auto_enoch_azariah"
-      },
-      {
-        "username": "erickcestari",
-        "uuid": "auto_erick_cestari"
       },
       {
         "username": "Eunovo",
@@ -850,20 +821,20 @@
         "uuid": "auto_frankomosh"
       },
       {
+        "username": "furszy",
+        "uuid": "auto_matias_furszyfer"
+      },
+      {
+        "username": "GEREMIAA",
+        "uuid": "auto_geremiaa"
+      },
+      {
         "username": "hebasto",
         "uuid": "can_hennadii_stepanov"
       },
       {
         "username": "hodlinator",
         "uuid": "can_hodlinator"
-      },
-      {
-        "username": "HowHsu",
-        "uuid": "auto_hao_xu"
-      },
-      {
-        "username": "Husteem",
-        "uuid": "auto_naim_hussain"
       },
       {
         "username": "instagibbs",
@@ -878,36 +849,32 @@
         "uuid": "auto_jan_b"
       },
       {
+        "username": "jaromil",
+        "uuid": "auto_jaromil"
+      },
+      {
         "username": "jeanpablojp",
         "uuid": "auto_jean_pablo"
       },
       {
-        "username": "jlopp",
-        "uuid": "can_jameson_lopp"
+        "username": "jespada",
+        "uuid": "auto_jorge_espada"
       },
       {
         "username": "jonatack",
         "uuid": "can_jon_atack"
       },
       {
-        "username": "jpk68",
-        "uuid": "auto_jpk68"
+        "username": "jurraca",
+        "uuid": "auto_jurraca"
       },
       {
-        "username": "kriss39",
-        "uuid": "auto_kriss39"
-      },
-      {
-        "username": "kwsantiago",
-        "uuid": "auto_kyle"
+        "username": "KY-U",
+        "uuid": "auto_ky_u"
       },
       {
         "username": "l0rinc",
         "uuid": "can_lorinc_pap"
-      },
-      {
-        "username": "LakshyaBagani",
-        "uuid": "auto_lakshyabagani"
       },
       {
         "username": "m3dwards",
@@ -922,16 +889,16 @@
         "uuid": "auto_mercy_mbao"
       },
       {
-        "username": "midnightmagic",
-        "uuid": "auto_midnight_magic"
-      },
-      {
-        "username": "murchandamus",
-        "uuid": "can_mark_erhardt"
+        "username": "musaHaruna",
+        "uuid": "auto_musa_haruna"
       },
       {
         "username": "mzumsande",
         "uuid": "can_martin_zumsande"
+      },
+      {
+        "username": "naiyoma",
+        "uuid": "auto_naiyoma"
       },
       {
         "username": "nebula-21",
@@ -944,6 +911,14 @@
       {
         "username": "optout21",
         "uuid": "auto_optout21"
+      },
+      {
+        "username": "otaliptus",
+        "uuid": "auto_otaliptus"
+      },
+      {
+        "username": "pablomartin4btc",
+        "uuid": "auto_pablo_martin"
       },
       {
         "username": "pinheadmz",
@@ -962,24 +937,36 @@
         "uuid": "auto_chukwu_dike"
       },
       {
+        "username": "purpleKarrot",
+        "uuid": "auto_daniel_pfeifer"
+      },
+      {
         "username": "pzafonte",
         "uuid": "auto_peter_zafonte"
       },
       {
-        "username": "real-or-random",
-        "uuid": "can_tim_ruffing"
+        "username": "randomlogin",
+        "uuid": "auto_alexander_shevtsov"
+      },
+      {
+        "username": "rkrux",
+        "uuid": "auto_rkrux"
+      },
+      {
+        "username": "Rob1Ham",
+        "uuid": "auto_rob_hamilton"
       },
       {
         "username": "rustaceanrob",
         "uuid": "auto_robert_netzke"
       },
       {
-        "username": "ryanofsky",
-        "uuid": "can_russell_yanofsky"
+        "username": "rxbryan",
+        "uuid": "auto_bryan_elee"
       },
       {
-        "username": "sedited",
-        "uuid": "auto_reproducibility_matters"
+        "username": "ryanofsky",
+        "uuid": "can_russell_yanofsky"
       },
       {
         "username": "seduless",
@@ -994,12 +981,12 @@
         "uuid": "can_sjors_provoost"
       },
       {
-        "username": "StephenChi-hi",
-        "uuid": "auto_stephenchi_hi"
+        "username": "stickies-v",
+        "uuid": "auto_stickies_v"
       },
       {
-        "username": "supertestnet",
-        "uuid": "auto_supertestnet"
+        "username": "TheButterZone",
+        "uuid": "auto_thebutterzone"
       },
       {
         "username": "theStack",
@@ -1010,12 +997,12 @@
         "uuid": "can_cory_fields"
       },
       {
-        "username": "ValeraFinebits",
-        "uuid": "auto_valerafinebits"
-      },
-      {
         "username": "vasild",
         "uuid": "can_vasil_dimov"
+      },
+      {
+        "username": "vicjuma",
+        "uuid": "auto_victor_oluoch"
       },
       {
         "username": "ViniciusCestarii",
@@ -1026,20 +1013,16 @@
         "uuid": "auto_w0xlt"
       },
       {
+        "username": "Waridi318",
+        "uuid": "auto_rose_njeri"
+      },
+      {
         "username": "willcl-ark",
         "uuid": "auto_will_clark"
       },
       {
         "username": "winterrdog",
         "uuid": "auto_deacon_st_george"
-      },
-      {
-        "username": "wp5mvk46vz-hue",
-        "uuid": "auto_wp5mvk46vz_hue"
-      },
-      {
-        "username": "xyzconstant",
-        "uuid": "auto_xyzconstant"
       },
       {
         "username": "yancyribbens",
@@ -1054,8 +1037,8 @@
         "uuid": "auto_i_am_yuvi"
       },
       {
-        "username": "Zeegaths",
-        "uuid": "auto_mary_wangui"
+        "username": "Zippo76",
+        "uuid": "auto_zippo76"
       }
     ]
   }

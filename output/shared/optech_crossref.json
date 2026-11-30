@@ -1,8 +1,13 @@
 {
+  "36387": {
+    "optech_url": "https://bitcoinops.org/en/newsletters/2026/11/27/",
+    "date": "2026-11-27",
+    "snippet": "deprecates the `encryptwallet` RPC, which encrypts an\n  existing unencrypted wallet. The RPC now requires Bitcoin Core to be started\n  with the `-deprecatedrpc=encryptwallet` flag and is scheduled for removal in\n  a future major release. Encrypting an existing wallet cannot guarantee\n  removal of unencrypted private-key material from disk. It can also generate a\n  new [seed][topic bip32], so earlier backups may not be able to recover funds\n  sent to newly generated addresses. Users who want to encrypt their wallet\n  should instead create an encrypted wallet by supplying the `passphrase`\n  argument to `createwallet` (see [Newsletter #47][news47 createwallet]).\n  Existing encrypted wallets remain supported."
+  },
   "36757": {
     "optech_url": "https://bitcoinops.org/en/newsletters/2026/11/20/",
     "date": "2026-11-20",
-    "snippet": "fixes a privacy leak in address discovery over [Tor\n  and I2P][topic anonymity networks]. Previously, when a node connected\n  outbound to a malicious Tor or I2P peer, that peer could claim to see the\n  node at an arbitrary routable IP address in its `version` message. Bitcoin\n  Core could then advertise that address back to the peer, along with its own\n  clearnet listening port. A distinctive port could then help correlate the\n  connection with a clearnet node that was observed using the same port (see\n  [Newsletter #52][news52 port] for an earlier Tor listening-port fix). Bitcoin\n  Core now ignores the address that Tor and I2P peers report seeing the\n  node at."
+    "snippet": "fixes a privacy leak in address discovery over [Tor\n  and I2P][topic anonymity networks]. Previously, when a node connected\n  outbound to a malicious Tor or I2P peer, that peer could claim to see the\n  node at an arbitrary routable IP address in its `version` message. Bitcoin\n  Core could then advertise that address back to the peer, along with its own\n  clearnet listening port. A distinctive port could then help correlate the\n  connection with a clearnet node that was observed using the same port (see\n  [Newsletter #52][news52 port] for an earlier Tor listening-port fix). Bitcoin\n  Core now ignores the address that Tor and I2P peers report seeing the\n  node at. {% assign timestamp=\"54:26\" %}"
   },
   "36142": {
     "optech_url": "https://bitcoinops.org/en/newsletters/2026/11/13/",

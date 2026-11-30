@@ -1,38 +1,38 @@
 {
-  "generated_at": "2026-11-22",
+  "generated_at": "2026-11-29",
   "groups": {
-    "committers": 1298,
-    "reviewers": 5383,
-    "research": 1763,
+    "committers": 1301,
+    "reviewers": 5394,
+    "research": 1770,
     "standards": 165,
-    "total_active": 6690,
-    "total_registry": 7411
+    "total_active": 6706,
+    "total_registry": 7429
   },
   "venn_4": {
     "0001": 9,
-    "0010": 1157,
+    "0010": 1162,
     "0011": 21,
-    "0100": 3917,
+    "0100": 3924,
     "0101": 9,
-    "0110": 236,
+    "0110": 237,
     "0111": 43,
     "1000": 107,
     "1001": 1,
     "1010": 11,
     "1011": 1,
-    "1100": 883,
+    "1100": 885,
     "1101": 1,
-    "1110": 214,
+    "1110": 215,
     "1111": 80
   },
   "venn_summary": {
     "code_only": 107,
-    "review_only": 3917,
-    "research_only": 1157,
+    "review_only": 3924,
+    "research_only": 1162,
     "standards_only": 9,
     "all_four": 80,
-    "code_review": 883,
-    "review_research": 236,
+    "code_review": 885,
+    "review_research": 237,
     "research_standards": 21
   },
   "rd_focus": {},
@@ -41,35 +41,35 @@
     "value": "BIP 70"
   },
   "spotlight": {
-    "name": "Olivier BARTHELEMY",
-    "uuid": "auto_olivier_barthelemy",
-    "github_login": "bartoli",
-    "description": "First-time core contributor recently merged PR #36501 (refactor : Reorder CBlockIndex members to save 8 bytes)."
+    "name": "Jorge Espada",
+    "uuid": "auto_jorge_espada",
+    "github_login": "jespada",
+    "description": "First-time core contributor recently merged PR #36709 (guix: compute --build triplet when lowering, not at load time)."
   },
   "onboarding": {
     "new_coders_90d": 26,
-    "new_coders_30d": 5,
+    "new_coders_30d": 6,
     "new_coders_7d": 1,
-    "new_discussants_90d": 81,
-    "new_discussants_7d": 4,
+    "new_discussants_90d": 86,
+    "new_discussants_7d": 7,
     "window_days": 90
   },
   "prs": {
-    "total_merged": 17294,
-    "merged_30d": 159,
-    "merged_prev_30d": 140,
-    "merged_7d": 32,
-    "merged_prev_7d": 19
+    "total_merged": 17320,
+    "merged_30d": 155,
+    "merged_prev_30d": 143,
+    "merged_7d": 26,
+    "merged_prev_7d": 32
   },
   "commits": {
-    "commits_30d": 432,
-    "commits_prev_30d": 491,
-    "commits_7d": 99,
-    "commits_prev_7d": 52
+    "commits_30d": 364,
+    "commits_prev_30d": 555,
+    "commits_7d": 53,
+    "commits_prev_7d": 107
   },
   "bips": {
     "total": 219,
-    "active_recently": 100
+    "active_recently": 101
   },
   "discussion_pulse": {
     "topics": [
@@ -77,19 +77,19 @@
         "category": "quantum",
         "label": "Quantum",
         "count": 96,
-        "share": 19.6
-      },
-      {
-        "category": "mining",
-        "label": "Mining",
-        "count": 46,
-        "share": 9.4
+        "share": 20.0
       },
       {
         "category": "taproot",
         "label": "Taproot",
-        "count": 44,
-        "share": 9.0
+        "count": 51,
+        "share": 10.6
+      },
+      {
+        "category": "mining",
+        "label": "Mining",
+        "count": 39,
+        "share": 8.1
       }
     ],
     "top_bips": [

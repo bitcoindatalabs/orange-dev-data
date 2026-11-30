@@ -1,8 +1,8 @@
 {
-  "display_name": "Anonymous_6373",
+  "display_name": "Keith Mukai",
   "github_login_final": null,
-  "delving_username_final": "willcl-ark",
-  "uuid": "auto_6373",
+  "delving_username_final": "kdmukai",
+  "uuid": "auto_keith_mukai",
   "badges": null,
   "roles": null,
   "total_commits": 0.0,
@@ -51,35 +51,38 @@
   "impact_score": 0.0,
   "p2016_impact_score": 0.0,
   "modern_impact_score": 0.0,
-  "threads_started": 5.0,
-  "replies_sent": 1.0,
+  "threads_started": 1.0,
+  "replies_sent": 0.0,
   "ml_threads": 0.0,
-  "delving_threads": 5.0,
+  "delving_threads": 1.0,
   "ml_responses": 0.0,
-  "delving_responses": 1.0,
+  "delving_responses": 0.0,
   "first_active": null,
   "last_active": null,
   "dev_type": "Participant",
   "expertise_domains": [
-    "Mining",
-    "Network"
+    "Cryptography",
+    "Script",
+    "Consensus"
   ],
   "expertise_by_source": {
     "discussion": {
-      "Mining": 0.561,
-      "Network": 0.439
+      "Cryptography": 0.5,
+      "Consensus": 0.25,
+      "Script": 0.25
     }
   },
   "expertise_domain_scores": {
-    "Mining": 0.561,
-    "Network": 0.439
+    "Cryptography": 0.5,
+    "Consensus": 0.25,
+    "Script": 0.25
   },
-  "p2016_posts": 6.0,
-  "modern_posts": 6.0,
+  "p2016_posts": 1.0,
+  "modern_posts": 1.0,
   "p2016_ml_posts": 0.0,
-  "p2016_delving_posts": 6.0,
+  "p2016_delving_posts": 1.0,
   "modern_ml_posts": 0.0,
-  "modern_delving_posts": 6.0,
+  "modern_delving_posts": 1.0,
   "is_engineer": false,
   "is_reviewer": false,
   "is_researcher": false,
@@ -94,31 +97,25 @@
   "github_followers": null,
   "activity_status": "",
   "is_top_50": false,
-  "delving_url": "https://delvingbitcoin.org/u/willcl-ark",
+  "delving_url": "https://delvingbitcoin.org/u/kdmukai",
   "first_message": {
     "source": "delving",
-    "subject": "Re: Bitcointap: an strace-like tool for bitcoin ebpf USDT tracepoints",
-    "date": "2025-05-15",
-    "link": "https://delvingbitcoin.org/t/bitcointap-an-strace-like-tool-for-bitcoin-ebpf-usdt-tracepoints/1694/2"
+    "subject": "Re: SHRINCS: 324-byte stateful post-quantum signatures with static backups",
+    "date": "2026-11-25",
+    "link": "https://delvingbitcoin.org/t/shrincs-324-byte-stateful-post-quantum-signatures-with-static-backups/2158/24"
   },
   "last_message": {
     "source": "delving",
-    "subject": "Re: TCP hole punching for Bitcoin nodes behind home NATs?",
-    "date": "2026-05-18",
-    "link": "https://delvingbitcoin.org/t/tcp-hole-punching-for-bitcoin-nodes-behind-home-nats/2497/17"
+    "subject": "Re: SHRINCS: 324-byte stateful post-quantum signatures with static backups",
+    "date": "2026-11-25",
+    "link": "https://delvingbitcoin.org/t/shrincs-324-byte-stateful-post-quantum-signatures-with-static-backups/2158/24"
   },
   "social_history": {
-    "2025": {
-      "mining": 1
-    },
     "2026": {
-      "core-dev": 2,
-      "lightning": 1,
-      "mempool-fees": 2,
-      "mining": 3,
-      "p2p-network": 2,
-      "payment-protocol": 2,
-      "security": 3
+      "covenants": 1,
+      "quantum": 1,
+      "script-opcodes": 1,
+      "taproot": 1
     }
   }
 }

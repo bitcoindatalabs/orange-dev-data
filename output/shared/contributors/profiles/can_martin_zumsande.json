@@ -37,32 +37,32 @@
   "modern_bips_authored": 0.0,
   "first_bip_date": null,
   "last_bip_date": null,
-  "avg_review_latency_days": 99.50610054303645,
-  "reviews_count": 587.0,
-  "avg_approval_latency_days": 89.64643155146426,
-  "approvals_count": 373.0,
-  "tier1_reviews_count": 585.0,
+  "avg_review_latency_days": 99.36933262935372,
+  "reviews_count": 589.0,
+  "avg_approval_latency_days": 89.38324071839698,
+  "approvals_count": 375.0,
+  "tier1_reviews_count": 587.0,
   "tier2_reviews_count": 2.0,
-  "p2016_reviews_count": 587.0,
-  "modern_reviews_count": 295.0,
+  "p2016_reviews_count": 589.0,
+  "modern_reviews_count": 296.0,
   "first_review_date": "2019-05-29T12:47:29",
-  "last_review_date": "2026-11-19T18:08:23",
-  "prs_authored": 153.0,
-  "tier1_prs_authored": 153.0,
+  "last_review_date": "2026-11-25T16:27:50",
+  "prs_authored": 154.0,
+  "tier1_prs_authored": 154.0,
   "tier2_prs_authored": 0.0,
-  "avg_pr_ack_velocity_days": 7.741067786536536,
-  "avg_concept_lead_time_days": 10.639082397003746,
-  "review_reciprocity": 3.8366013071895426,
-  "hybrid_score": 0.5544,
-  "p2016_hybrid_score": 0.5544,
-  "modern_hybrid_score": 0.5157,
+  "avg_pr_ack_velocity_days": 7.689291029704201,
+  "avg_concept_lead_time_days": 10.5211629372428,
+  "review_reciprocity": 3.824675324675325,
+  "hybrid_score": 0.5545,
+  "p2016_hybrid_score": 0.5545,
+  "modern_hybrid_score": 0.5159,
   "impact_score": 28.0,
   "p2016_impact_score": 28.0,
   "modern_impact_score": 27.0,
-  "threads_started": 5.0,
+  "threads_started": 6.0,
   "replies_sent": 1.0,
   "ml_threads": 0.0,
-  "delving_threads": 5.0,
+  "delving_threads": 6.0,
   "ml_responses": 0.0,
   "delving_responses": 1.0,
   "first_active": null,
@@ -71,38 +71,38 @@
   "expertise_domains": [
     "Infrastructure",
     "Network",
-    "Mining"
+    "Mempool"
   ],
   "expertise_by_source": {
     "discussion": {
-      "Mining": 0.256,
-      "Network": 0.744
+      "Mempool": 0.341,
+      "Network": 0.659
     },
     "code": {
       "Infrastructure": 0.717,
-      "Consensus": 0.117,
       "Network": 0.153,
+      "Consensus": 0.117,
       "Wallet": 0.014
     }
   },
   "expertise_domain_scores": {
-    "Consensus": 0.0702,
-    "Mining": 0.1023,
     "Infrastructure": 0.4299,
-    "Network": 0.3892
+    "Mempool": 0.1363,
+    "Consensus": 0.0702,
+    "Network": 0.3552
   },
-  "p2016_posts": 6.0,
-  "modern_posts": 6.0,
+  "p2016_posts": 7.0,
+  "modern_posts": 7.0,
   "p2016_ml_posts": 0.0,
-  "p2016_delving_posts": 6.0,
+  "p2016_delving_posts": 7.0,
   "modern_ml_posts": 0.0,
-  "modern_delving_posts": 6.0,
+  "modern_delving_posts": 7.0,
   "is_engineer": true,
   "is_reviewer": true,
   "is_researcher": false,
   "is_bip_author": false,
   "global_first_active": "2019-05-29T12:47:29",
-  "global_last_active": "2026-11-19T18:08:23",
+  "global_last_active": "2026-11-25T16:27:50",
   "github_location": null,
   "github_company": null,
   "github_bio": null,
@@ -178,9 +178,9 @@
   },
   "last_message": {
     "source": "delving",
-    "subject": "Re: Stats on compact block reconstructions",
-    "date": "2026-09-28",
-    "link": "https://delvingbitcoin.org/t/stats-on-compact-block-reconstructions/1052/55"
+    "subject": "Re: Exploiting Wallet Rebroadcast to Link Addresses to Node IPs and More",
+    "date": "2026-11-25",
+    "link": "https://delvingbitcoin.org/t/exploiting-wallet-rebroadcast-to-link-addresses-to-node-ips-and-more/3123/2"
   },
   "social_history": {
     "2023": {
@@ -197,10 +197,10 @@
     "2026": {
       "hard-fork-block-size": 1,
       "lightning": 1,
-      "mempool-fees": 1,
+      "mempool-fees": 2,
       "mining": 1,
       "p2p-network": 1,
-      "security": 1,
+      "security": 2,
       "other": 2
     }
   }
