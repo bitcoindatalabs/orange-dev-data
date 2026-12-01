@@ -56,7 +56,7 @@
   "tier1_reviews_count": 2554.0,
   "tier2_reviews_count": 156.0,
   "p2016_reviews_count": 2709.0,
-  "modern_reviews_count": 1338.0,
+  "modern_reviews_count": 1337.0,
   "first_review_date": "2016-01-22T02:42:34",
   "last_review_date": "2026-11-25T20:31:44",
   "prs_authored": 583.0,
@@ -65,7 +65,7 @@
   "avg_pr_ack_velocity_days": 17.353096720835207,
   "avg_concept_lead_time_days": 37.236870253796965,
   "review_reciprocity": 4.646655231560892,
-  "hybrid_score": 3.4756,
+  "hybrid_score": 3.4755,
   "p2016_hybrid_score": 2.6055,
   "modern_hybrid_score": 2.0376,
   "impact_score": 88.0,
@@ -86,31 +86,31 @@
     "Infrastructure"
   ],
   "expertise_by_source": {
-    "discussion": {
-      "Ecosystem": 0.235,
-      "Wallet": 0.765
-    },
     "code": {
       "Infrastructure": 0.378,
-      "Consensus": 0.008,
       "Mempool": 0.001,
-      "Wallet": 0.577,
-      "Script": 0.036
+      "Consensus": 0.008,
+      "Script": 0.036,
+      "Wallet": 0.577
+    },
+    "discussion": {
+      "Wallet": 0.765,
+      "Ecosystem": 0.235
     },
     "bips": {
-      "Consensus": 0.167,
       "Infrastructure": 0.278,
       "Privacy": 0.056,
+      "Consensus": 0.167,
       "Script": 0.5
     }
   },
   "expertise_domain_scores": {
     "Infrastructure": 0.2523,
-    "Ecosystem": 0.047,
-    "Consensus": 0.0859,
-    "Script": 0.2607,
     "Wallet": 0.3259,
-    "Privacy": 0.028
+    "Consensus": 0.0859,
+    "Privacy": 0.028,
+    "Ecosystem": 0.047,
+    "Script": 0.2607
   },
   "p2016_posts": 130.0,
   "modern_posts": 39.0,
@@ -258,11 +258,11 @@
       "Wallet": 51.95
     },
     "2026": {
-      "Build & CI": 51.5,
+      "Build & CI": 55.5,
       "Consensus": 10.25,
       "Documentation": 7.0,
       "GUI": 5.73,
-      "Merge": 247.0,
+      "Merge": 259.0,
       "Node & RPC": 6.32,
       "Script": 9.0,
       "Tests": 48.82,
@@ -386,7 +386,7 @@
     {
       "number": 389,
       "title": "Multipath Descriptor Key Expressions",
-      "status": "Draft",
+      "status": "Deployed",
       "theme": "Script & Smart Contracts",
       "link": "https://github.com/bitcoin/bips/blob/master/bip-0389.mediawiki"
     },

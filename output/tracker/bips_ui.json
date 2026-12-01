@@ -37,8 +37,8 @@
     "title": "Schnorr Signatures for secp256k1",
     "status": "Deployed",
     "theme": "Other",
-    "maturity_score": 0.44,
-    "social_mention_count": 29,
+    "maturity_score": 0.45,
+    "social_mention_count": 30,
     "revision_count": 198,
     "code_mention_count": 60,
     "authors": "Pieter Wuille, Jonas Nick, Tim Ruffing"
@@ -1419,15 +1419,15 @@
     "authors": "Craig Raw"
   },
   {
-    "bip_id": "120",
-    "title": "Proof of Payment",
-    "status": "Closed",
-    "theme": "Other",
+    "bip_id": "389",
+    "title": "Multipath Descriptor Key Expressions",
+    "status": "Deployed",
+    "theme": "Script & Smart Contracts",
     "maturity_score": 0.03,
-    "social_mention_count": 1,
-    "revision_count": 14,
-    "code_mention_count": 0,
-    "authors": "Kalle Rosenbaum"
+    "social_mention_count": 0,
+    "revision_count": 13,
+    "code_mention_count": 2,
+    "authors": "Ava Chow"
   },
   {
     "bip_id": "150",
@@ -1595,15 +1595,15 @@
     "authors": "Johnson Lau"
   },
   {
-    "bip_id": "135",
-    "title": "Generalized version bits voting",
+    "bip_id": "120",
+    "title": "Proof of Payment",
     "status": "Closed",
     "theme": "Other",
     "maturity_score": 0.03,
     "social_mention_count": 1,
-    "revision_count": 15,
+    "revision_count": 14,
     "code_mention_count": 0,
-    "authors": "Sancho Panza"
+    "authors": "Kalle Rosenbaum"
   },
   {
     "bip_id": "117",
@@ -1617,15 +1617,15 @@
     "authors": "Mark Friedenbach, Kalle Alm, BtcDrak"
   },
   {
-    "bip_id": "64",
-    "title": "getutxo message",
+    "bip_id": "135",
+    "title": "Generalized version bits voting",
     "status": "Closed",
     "theme": "Other",
-    "maturity_score": 0.02,
-    "social_mention_count": 0,
-    "revision_count": 10,
-    "code_mention_count": 8,
-    "authors": "Mike Hearn"
+    "maturity_score": 0.03,
+    "social_mention_count": 1,
+    "revision_count": 15,
+    "code_mention_count": 0,
+    "authors": "Sancho Panza"
   },
   {
     "bip_id": "60",
@@ -1639,15 +1639,15 @@
     "authors": "Amir Taaki"
   },
   {
-    "bip_id": "73",
-    "title": "Use \"Accept\" header for response type negotiation with Payment Request URLs",
-    "status": "Deployed",
+    "bip_id": "64",
+    "title": "getutxo message",
+    "status": "Closed",
     "theme": "Other",
     "maturity_score": 0.02,
     "social_mention_count": 0,
-    "revision_count": 11,
-    "code_mention_count": 0,
-    "authors": "Stephen Pair"
+    "revision_count": 10,
+    "code_mention_count": 8,
+    "authors": "Mike Hearn"
   },
   {
     "bip_id": "50",
@@ -1683,15 +1683,15 @@
     "authors": "Stefan Thomas"
   },
   {
-    "bip_id": "83",
-    "title": "Dynamic Hierarchical Deterministic Key Trees",
-    "status": "Closed",
+    "bip_id": "73",
+    "title": "Use \"Accept\" header for response type negotiation with Payment Request URLs",
+    "status": "Deployed",
     "theme": "Other",
     "maturity_score": 0.02,
     "social_mention_count": 0,
-    "revision_count": 12,
+    "revision_count": 11,
     "code_mention_count": 0,
-    "authors": "Eric Lombrozo"
+    "authors": "Stephen Pair"
   },
   {
     "bip_id": "103",
@@ -1771,6 +1771,17 @@
     "authors": "Suhas Daftuar"
   },
   {
+    "bip_id": "83",
+    "title": "Dynamic Hierarchical Deterministic Key Trees",
+    "status": "Closed",
+    "theme": "Other",
+    "maturity_score": 0.02,
+    "social_mention_count": 0,
+    "revision_count": 12,
+    "code_mention_count": 0,
+    "authors": "Eric Lombrozo"
+  },
+  {
     "bip_id": "348",
     "title": "CHECKSIGFROMSTACK",
     "status": "Draft",
@@ -1782,26 +1793,15 @@
     "authors": "Brandon Black, Jeremy Rubin"
   },
   {
-    "bip_id": "337",
-    "title": "Compressed Transactions",
-    "status": "Draft",
+    "bip_id": "328",
+    "title": "Derivation Scheme for MuSig2 Aggregate Keys",
+    "status": "Complete",
     "theme": "Other",
     "maturity_score": 0.02,
     "social_mention_count": 0,
     "revision_count": 9,
-    "code_mention_count": 0,
-    "authors": "Tom Briar"
-  },
-  {
-    "bip_id": "385",
-    "title": "raw() and addr() Output Script Descriptors",
-    "status": "Deployed",
-    "theme": "Script & Smart Contracts",
-    "maturity_score": 0.02,
-    "social_mention_count": 0,
-    "revision_count": 11,
-    "code_mention_count": 0,
-    "authors": "Pieter Wuille, Ava Chow"
+    "code_mention_count": 8,
+    "authors": "Ava Chow"
   },
   {
     "bip_id": "384",
@@ -1811,6 +1811,17 @@
     "maturity_score": 0.02,
     "social_mention_count": 0,
     "revision_count": 12,
+    "code_mention_count": 0,
+    "authors": "Pieter Wuille, Ava Chow"
+  },
+  {
+    "bip_id": "385",
+    "title": "raw() and addr() Output Script Descriptors",
+    "status": "Deployed",
+    "theme": "Script & Smart Contracts",
+    "maturity_score": 0.02,
+    "social_mention_count": 0,
+    "revision_count": 11,
     "code_mention_count": 0,
     "authors": "Pieter Wuille, Ava Chow"
   },
@@ -1826,17 +1837,6 @@
     "authors": "Pieter Wuille, Ava Chow"
   },
   {
-    "bip_id": "389",
-    "title": "Multipath Descriptor Key Expressions",
-    "status": "Draft",
-    "theme": "Script & Smart Contracts",
-    "maturity_score": 0.02,
-    "social_mention_count": 0,
-    "revision_count": 12,
-    "code_mention_count": 2,
-    "authors": "Ava Chow"
-  },
-  {
     "bip_id": "443",
     "title": "OP_CHECKCONTRACTVERIFY",
     "status": "Draft",
@@ -1848,15 +1848,15 @@
     "authors": "Salvatore Ingala"
   },
   {
-    "bip_id": "197",
-    "title": "Hashed Time-Locked Collateral Contract",
+    "bip_id": "337",
+    "title": "Compressed Transactions",
     "status": "Draft",
     "theme": "Other",
     "maturity_score": 0.02,
     "social_mention_count": 0,
-    "revision_count": 10,
+    "revision_count": 9,
     "code_mention_count": 0,
-    "authors": "Matthew Black, Tony Cai"
+    "authors": "Tom Briar"
   },
   {
     "bip_id": "320",
@@ -1958,15 +1958,15 @@
     "authors": "Eric Lombrozo, William Swanson"
   },
   {
-    "bip_id": "328",
-    "title": "Derivation Scheme for MuSig2 Aggregate Keys",
-    "status": "Complete",
-    "theme": "Other",
+    "bip_id": "343",
+    "title": "Mandatory activation of taproot deployment",
+    "status": "Closed",
+    "theme": "Consensus & Soft Forks",
     "maturity_score": 0.02,
     "social_mention_count": 0,
-    "revision_count": 9,
-    "code_mention_count": 8,
-    "authors": "Ava Chow"
+    "revision_count": 12,
+    "code_mention_count": 0,
+    "authors": "Shinobius, Michael Folkson"
   },
   {
     "bip_id": "156",
@@ -1980,15 +1980,15 @@
     "authors": "Brad Denby, Andrew Miller, Giulia Fanti, Surya Bakshi, Shaileshh Bojja Venkatakrishnan, Pramod Viswanath"
   },
   {
-    "bip_id": "343",
-    "title": "Mandatory activation of taproot deployment",
-    "status": "Closed",
-    "theme": "Consensus & Soft Forks",
+    "bip_id": "197",
+    "title": "Hashed Time-Locked Collateral Contract",
+    "status": "Draft",
+    "theme": "Other",
     "maturity_score": 0.02,
     "social_mention_count": 0,
-    "revision_count": 12,
+    "revision_count": 10,
     "code_mention_count": 0,
-    "authors": "Shinobius, Michael Folkson"
+    "authors": "Matthew Black, Tony Cai"
   },
   {
     "bip_id": "339",
@@ -2079,15 +2079,15 @@
     "authors": "Rusty Russell, Julian Moik"
   },
   {
-    "bip_id": "448",
-    "title": "Taproot-native (Re)bindable Transactions",
-    "status": "Draft",
-    "theme": "Consensus & Soft Forks",
+    "bip_id": "461",
+    "title": "Deterministic ECDSA Signatures",
+    "status": "Complete",
+    "theme": "Other",
     "maturity_score": 0.01,
-    "social_mention_count": 7,
-    "revision_count": 1,
-    "code_mention_count": 0,
-    "authors": "Gregory Sanders, Antoine Poinsot, Steven Roose"
+    "social_mention_count": 0,
+    "revision_count": 3,
+    "code_mention_count": 2,
+    "authors": "Liam Gilligan"
   },
   {
     "bip_id": "179",
@@ -2139,7 +2139,7 @@
     "status": "Draft",
     "theme": "Consensus & Soft Forks",
     "maturity_score": 0.01,
-    "social_mention_count": 1,
+    "social_mention_count": 2,
     "revision_count": 3,
     "code_mention_count": 0,
     "authors": "Jameson Lopp, Christian Papathanasiou, Ian Smith, Joe Ross, Steve Vaile, Pierre-Luc Dallaire-Demers"
@@ -2158,11 +2158,11 @@
   {
     "bip_id": "433",
     "title": "Pay to Anchor (P2A)",
-    "status": "Draft",
+    "status": "Deployed",
     "theme": "Other",
     "maturity_score": 0.01,
     "social_mention_count": 0,
-    "revision_count": 6,
+    "revision_count": 7,
     "code_mention_count": 0,
     "authors": "Gregory Sanders"
   },
@@ -2176,6 +2176,17 @@
     "revision_count": 5,
     "code_mention_count": 2,
     "authors": "Gloria Zhao"
+  },
+  {
+    "bip_id": "448",
+    "title": "Taproot-native (Re)bindable Transactions",
+    "status": "Draft",
+    "theme": "Consensus & Soft Forks",
+    "maturity_score": 0.01,
+    "social_mention_count": 7,
+    "revision_count": 1,
+    "code_mention_count": 0,
+    "authors": "Gregory Sanders, Antoine Poinsot, Steven Roose"
   },
   {
     "bip_id": "434",
@@ -2200,17 +2211,6 @@
     "authors": "Matt Corallo"
   },
   {
-    "bip_id": "139",
-    "title": "Wallet Metadata Export Format",
-    "status": "Draft",
-    "theme": "Wallet & Keys",
-    "maturity_score": 0.0,
-    "social_mention_count": 0,
-    "revision_count": 1,
-    "code_mention_count": 0,
-    "authors": "Pyth"
-  },
-  {
     "bip_id": "128",
     "title": "Timelock-Recovery Storage Format",
     "status": "Draft",
@@ -2222,15 +2222,15 @@
     "authors": "Oren Z"
   },
   {
-    "bip_id": "346",
-    "title": "OP_TXHASH",
+    "bip_id": "139",
+    "title": "Wallet Metadata Export Format",
     "status": "Draft",
-    "theme": "Consensus & Soft Forks",
+    "theme": "Wallet & Keys",
     "maturity_score": 0.0,
     "social_mention_count": 0,
-    "revision_count": 2,
+    "revision_count": 1,
     "code_mention_count": 0,
-    "authors": "Steven Roose, Brandon Black"
+    "authors": "Pyth"
   },
   {
     "bip_id": "376",
@@ -2266,24 +2266,24 @@
     "authors": "Anthony Towns"
   },
   {
-    "bip_id": "391",
-    "title": "Binary Output Descriptors",
-    "status": "Closed",
-    "theme": "Script & Smart Contracts",
+    "bip_id": "346",
+    "title": "OP_TXHASH",
+    "status": "Draft",
+    "theme": "Consensus & Soft Forks",
     "maturity_score": 0.0,
     "social_mention_count": 0,
-    "revision_count": 1,
+    "revision_count": 2,
     "code_mention_count": 0,
-    "authors": "SeedHammer"
+    "authors": "Steven Roose, Brandon Black"
   },
   {
     "bip_id": "394",
     "title": "rawtr() Output Script Descriptors",
-    "status": "Draft",
+    "status": "Deployed",
     "theme": "Script & Smart Contracts",
     "maturity_score": 0.0,
     "social_mention_count": 0,
-    "revision_count": 1,
+    "revision_count": 2,
     "code_mention_count": 2,
     "authors": "jeanpablojp"
   },
@@ -2310,15 +2310,15 @@
     "authors": "Craig Raw"
   },
   {
-    "bip_id": "442",
-    "title": "OP_PAIRCOMMIT",
-    "status": "Draft",
-    "theme": "Consensus & Soft Forks",
+    "bip_id": "391",
+    "title": "Binary Output Descriptors",
+    "status": "Closed",
+    "theme": "Script & Smart Contracts",
     "maturity_score": 0.0,
     "social_mention_count": 0,
-    "revision_count": 2,
+    "revision_count": 1,
     "code_mention_count": 0,
-    "authors": "moonsettler, Brandon Black"
+    "authors": "SeedHammer"
   },
   {
     "bip_id": "446",
@@ -2332,15 +2332,15 @@
     "authors": "Gregory Sanders, Antoine Poinsot, Steven Roose"
   },
   {
-    "bip_id": "449",
-    "title": "OP_TWEAKADD - x-only key tweak addition",
+    "bip_id": "442",
+    "title": "OP_PAIRCOMMIT",
     "status": "Draft",
     "theme": "Consensus & Soft Forks",
     "maturity_score": 0.0,
     "social_mention_count": 0,
-    "revision_count": 1,
+    "revision_count": 2,
     "code_mention_count": 0,
-    "authors": "Jeremy Rubin"
+    "authors": "moonsettler, Brandon Black"
   },
   {
     "bip_id": "450",
@@ -2352,6 +2352,17 @@
     "revision_count": 2,
     "code_mention_count": 0,
     "authors": "Yuri S Villas Boas, Andr\u00e9 Fidencio Gon\u00e7alves"
+  },
+  {
+    "bip_id": "449",
+    "title": "OP_TWEAKADD - x-only key tweak addition",
+    "status": "Draft",
+    "theme": "Consensus & Soft Forks",
+    "maturity_score": 0.0,
+    "social_mention_count": 0,
+    "revision_count": 1,
+    "code_mention_count": 0,
+    "authors": "Jeremy Rubin"
   },
   {
     "bip_id": "451",
@@ -2396,16 +2407,5 @@
     "revision_count": 1,
     "code_mention_count": 0,
     "authors": "Fabian Jahr"
-  },
-  {
-    "bip_id": "461",
-    "title": "Deterministic ECDSA Signatures",
-    "status": "Draft",
-    "theme": "Other",
-    "maturity_score": 0.0,
-    "social_mention_count": 0,
-    "revision_count": 2,
-    "code_mention_count": 2,
-    "authors": "Liam Gilligan"
   }
 ]

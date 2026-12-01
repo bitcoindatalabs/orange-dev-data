@@ -84,25 +84,25 @@
     "Consensus"
   ],
   "expertise_by_source": {
-    "discussion": {
-      "Mining": 0.194,
-      "Network": 0.806
-    },
     "code": {
       "Infrastructure": 0.798,
       "Network": 0.028,
-      "Consensus": 0.152,
       "Mempool": 0.017,
-      "Wallet": 0.002,
-      "Script": 0.003
+      "Consensus": 0.152,
+      "Script": 0.003,
+      "Wallet": 0.002
+    },
+    "discussion": {
+      "Mining": 0.194,
+      "Network": 0.806
     }
   },
   "expertise_domain_scores": {
     "Infrastructure": 0.4788,
-    "Mempool": 0.0102,
     "Mining": 0.0776,
-    "Consensus": 0.0912,
-    "Network": 0.3392
+    "Mempool": 0.0102,
+    "Network": 0.3392,
+    "Consensus": 0.0912
   },
   "p2016_posts": 2.0,
   "modern_posts": 1.0,

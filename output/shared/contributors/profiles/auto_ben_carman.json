@@ -25,7 +25,7 @@
   "first_commit": "2018-12-28T11:21:16",
   "last_commit": "2026-11-05T11:19:34",
   "p2016_authored_commits": 140.0,
-  "modern_authored_commits": 69.0,
+  "modern_authored_commits": 68.0,
   "co_authored_commits": 2.0,
   "bips_authored": 0.0,
   "p2016_bips_authored": 0.0,
@@ -69,20 +69,20 @@
     "Consensus"
   ],
   "expertise_by_source": {
-    "discussion": {
-      "Consensus": 0.381,
-      "Script": 0.619
-    },
     "code": {
       "Infrastructure": 0.978,
       "Wallet": 0.022
+    },
+    "discussion": {
+      "Consensus": 0.381,
+      "Script": 0.619
     }
   },
   "expertise_domain_scores": {
     "Infrastructure": 0.5868,
+    "Wallet": 0.0132,
     "Consensus": 0.1524,
-    "Script": 0.2476,
-    "Wallet": 0.0132
+    "Script": 0.2476
   },
   "p2016_posts": 8.0,
   "modern_posts": 5.0,
@@ -138,7 +138,7 @@
       "Wallet": 1.0
     },
     "2026": {
-      "Build & CI": 35.0,
+      "Build & CI": 39.0,
       "Tests": 5.0,
       "Wallet": 1.0
     }

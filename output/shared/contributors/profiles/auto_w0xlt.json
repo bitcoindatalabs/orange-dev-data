@@ -57,9 +57,9 @@
   "avg_pr_ack_velocity_days": 9.24572045038866,
   "avg_concept_lead_time_days": 7.721215277777778,
   "review_reciprocity": 5.045112781954887,
-  "hybrid_score": 0.8705,
-  "p2016_hybrid_score": 0.8759,
-  "modern_hybrid_score": 0.813,
+  "hybrid_score": 0.8736,
+  "p2016_hybrid_score": 0.879,
+  "modern_hybrid_score": 0.818,
   "impact_score": 41.0,
   "p2016_impact_score": 41.0,
   "modern_impact_score": 39.0,
@@ -78,28 +78,28 @@
     "Privacy"
   ],
   "expertise_by_source": {
-    "discussion": {
-      "L2": 0.122,
-      "Privacy": 0.878
-    },
     "code": {
-      "Infrastructure": 0.701,
-      "Network": 0.068,
-      "Consensus": 0.065,
-      "Wallet": 0.157,
-      "Script": 0.009
+      "Infrastructure": 0.714,
+      "Network": 0.067,
+      "Consensus": 0.061,
+      "Script": 0.009,
+      "Wallet": 0.148
+    },
+    "discussion": {
+      "Privacy": 0.878,
+      "L2": 0.122
     },
     "bips": {
       "Network": 1.0
     }
   },
   "expertise_domain_scores": {
-    "Infrastructure": 0.2103,
-    "Consensus": 0.0195,
-    "Network": 0.5204,
-    "L2": 0.0244,
-    "Wallet": 0.0471,
-    "Privacy": 0.1756
+    "Infrastructure": 0.2143,
+    "Network": 0.5203,
+    "Wallet": 0.0444,
+    "Consensus": 0.0183,
+    "Privacy": 0.1757,
+    "L2": 0.0244
   },
   "p2016_posts": 7.0,
   "modern_posts": 0.0,
@@ -161,13 +161,13 @@
     "2026": {
       "Build & CI": 0.83,
       "Consensus": 4.0,
-      "Documentation": 6.5,
+      "Documentation": 7.5,
       "Node & RPC": 9.5,
       "P2P Network": 0.33,
       "Script": 0.5,
-      "Tests": 20.17,
+      "Tests": 29.67,
       "Utilities": 11.67,
-      "Wallet": 1.5
+      "Wallet": 2.0
     }
   },
   "bip_list": [

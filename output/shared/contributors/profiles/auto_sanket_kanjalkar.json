@@ -78,15 +78,15 @@
     "Mempool"
   ],
   "expertise_by_source": {
-    "discussion": {
-      "Cryptography": 0.214,
-      "Consensus": 0.19,
-      "Script": 0.595
-    },
     "code": {
       "Infrastructure": 0.5,
       "Mempool": 0.167,
       "Script": 0.333
+    },
+    "discussion": {
+      "Consensus": 0.19,
+      "Cryptography": 0.214,
+      "Script": 0.595
     },
     "bips": {
       "Script": 1.0
@@ -95,8 +95,8 @@
   "expertise_domain_scores": {
     "Infrastructure": 0.15,
     "Mempool": 0.0501,
-    "Cryptography": 0.0428,
     "Consensus": 0.038,
+    "Cryptography": 0.0428,
     "Script": 0.719
   },
   "p2016_posts": 17.0,

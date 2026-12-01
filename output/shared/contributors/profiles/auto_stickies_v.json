@@ -46,7 +46,7 @@
   "tier1_reviews_count": 607.0,
   "tier2_reviews_count": 3.0,
   "p2016_reviews_count": 610.0,
-  "modern_reviews_count": 401.0,
+  "modern_reviews_count": 400.0,
   "first_review_date": "2021-10-20T18:13:51",
   "last_review_date": "2026-11-27T18:05:53",
   "prs_authored": 68.0,
@@ -76,24 +76,24 @@
     "Consensus"
   ],
   "expertise_by_source": {
-    "discussion": {
-      "Mempool": 1.0
-    },
     "code": {
       "Infrastructure": 0.723,
       "Network": 0.033,
-      "Consensus": 0.149,
       "Mempool": 0.053,
-      "Wallet": 0.04,
-      "Script": 0.002
+      "Consensus": 0.149,
+      "Script": 0.002,
+      "Wallet": 0.04
+    },
+    "discussion": {
+      "Mempool": 1.0
     }
   },
   "expertise_domain_scores": {
     "Infrastructure": 0.4338,
     "Mempool": 0.4318,
-    "Consensus": 0.0894,
     "Network": 0.0198,
-    "Wallet": 0.024
+    "Wallet": 0.024,
+    "Consensus": 0.0894
   },
   "p2016_posts": 2.0,
   "modern_posts": 2.0,

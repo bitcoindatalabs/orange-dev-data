@@ -78,14 +78,14 @@
     "Mempool"
   ],
   "expertise_by_source": {
-    "discussion": {
-      "Consensus": 0.261,
-      "Script": 0.261,
-      "L2": 0.478
-    },
     "code": {
       "Infrastructure": 0.667,
       "Mempool": 0.333
+    },
+    "discussion": {
+      "Consensus": 0.261,
+      "L2": 0.478,
+      "Script": 0.261
     },
     "bips": {
       "Consensus": 1.0
@@ -95,8 +95,8 @@
     "Infrastructure": 0.2001,
     "Mempool": 0.0999,
     "Consensus": 0.5522,
-    "Script": 0.0522,
-    "L2": 0.0956
+    "L2": 0.0956,
+    "Script": 0.0522
   },
   "p2016_posts": 25.0,
   "modern_posts": 0.0,

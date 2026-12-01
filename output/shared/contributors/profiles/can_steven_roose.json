@@ -78,25 +78,25 @@
     "Script"
   ],
   "expertise_by_source": {
-    "discussion": {
-      "Consensus": 0.255,
-      "Script": 0.745
-    },
     "code": {
       "Infrastructure": 0.75,
       "Consensus": 0.125,
       "Wallet": 0.125
     },
+    "discussion": {
+      "Consensus": 0.255,
+      "Script": 0.745
+    },
     "bips": {
-      "Consensus": 0.75,
-      "Infrastructure": 0.25
+      "Infrastructure": 0.25,
+      "Consensus": 0.75
     }
   },
   "expertise_domain_scores": {
     "Infrastructure": 0.35,
+    "Wallet": 0.0375,
     "Consensus": 0.4635,
-    "Script": 0.149,
-    "Wallet": 0.0375
+    "Script": 0.149
   },
   "p2016_posts": 54.0,
   "modern_posts": 32.0,

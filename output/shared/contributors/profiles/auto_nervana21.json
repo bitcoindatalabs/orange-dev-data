@@ -5,24 +5,24 @@
   "uuid": "auto_nervana21",
   "badges": null,
   "roles": null,
-  "total_commits": 6.0,
-  "authored_commits": 6.0,
-  "tier1_authored_commits": 6.0,
+  "total_commits": 7.0,
+  "authored_commits": 7.0,
+  "tier1_authored_commits": 7.0,
   "tier2_authored_commits": 0.0,
   "merge_commits": 0.0,
   "tier1_merge_commits": 0.0,
   "tier2_merge_commits": 0.0,
   "self_merges": 0.0,
-  "total_additions": 48.0,
-  "total_deletions": 8.0,
+  "total_additions": 50.0,
+  "total_deletions": 10.0,
   "first_core_commit": "2025-05-20T19:02:44+00:00",
-  "last_core_commit": "2026-10-27T18:41:08+00:00",
+  "last_core_commit": "2026-11-30T16:42:16+00:00",
   "first_ecosystem_commit": null,
   "last_ecosystem_commit": null,
   "first_commit": "2025-05-20T19:02:44",
-  "last_commit": "2026-10-27T18:41:08",
-  "p2016_authored_commits": 6.0,
-  "modern_authored_commits": 6.0,
+  "last_commit": "2026-11-30T16:42:16",
+  "p2016_authored_commits": 7.0,
+  "modern_authored_commits": 7.0,
   "co_authored_commits": 2.0,
   "bips_authored": 0.0,
   "p2016_bips_authored": 0.0,
@@ -39,15 +39,15 @@
   "modern_reviews_count": 62.0,
   "first_review_date": "2025-07-16T23:05:27",
   "last_review_date": "2026-11-29T13:47:34",
-  "prs_authored": 17.0,
-  "tier1_prs_authored": 14.0,
+  "prs_authored": 18.0,
+  "tier1_prs_authored": 15.0,
   "tier2_prs_authored": 3.0,
-  "avg_pr_ack_velocity_days": 11.850943813131313,
+  "avg_pr_ack_velocity_days": 10.86414448302469,
   "avg_concept_lead_time_days": 24.457089947089948,
-  "review_reciprocity": 3.6470588235294117,
-  "hybrid_score": 0.2738,
-  "p2016_hybrid_score": 0.2778,
-  "modern_hybrid_score": 0.3029,
+  "review_reciprocity": 3.4444444444444446,
+  "hybrid_score": 0.274,
+  "p2016_hybrid_score": 0.278,
+  "modern_hybrid_score": 0.3032,
   "impact_score": 15.0,
   "p2016_impact_score": 15.0,
   "modern_impact_score": 17.0,
@@ -66,20 +66,20 @@
     "Wallet"
   ],
   "expertise_by_source": {
-    "discussion": {
-      "Mempool": 0.667,
-      "Wallet": 0.333
-    },
     "code": {
       "Infrastructure": 0.917,
       "Consensus": 0.083
+    },
+    "discussion": {
+      "Mempool": 0.667,
+      "Wallet": 0.333
     }
   },
   "expertise_domain_scores": {
     "Infrastructure": 0.5502,
     "Mempool": 0.2668,
-    "Consensus": 0.0498,
-    "Wallet": 0.1332
+    "Wallet": 0.1332,
+    "Consensus": 0.0498
   },
   "p2016_posts": 2.0,
   "modern_posts": 2.0,
@@ -92,7 +92,7 @@
   "is_researcher": true,
   "is_bip_author": false,
   "global_first_active": "2025-05-20T19:02:44",
-  "global_last_active": "2026-11-29T13:47:34",
+  "global_last_active": "2026-11-30T16:42:16",
   "github_location": "Earth",
   "github_company": null,
   "github_bio": "Bitcoin. Rust.\r\nGPG: 4B2D601F1E63068E",
@@ -109,7 +109,7 @@
     },
     "2026": {
       "Consensus": 0.5,
-      "Node & RPC": 1.0,
+      "Node & RPC": 2.0,
       "Tests": 2.0,
       "Utilities": 0.5
     }

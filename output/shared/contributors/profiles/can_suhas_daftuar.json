@@ -78,17 +78,17 @@
     "Mempool"
   ],
   "expertise_by_source": {
-    "discussion": {
-      "Mempool": 0.738,
-      "Mining": 0.148,
-      "Network": 0.115
-    },
     "code": {
       "Infrastructure": 0.553,
       "Network": 0.17,
-      "Consensus": 0.1,
       "Mempool": 0.154,
+      "Consensus": 0.1,
       "Wallet": 0.023
+    },
+    "discussion": {
+      "Mining": 0.148,
+      "Mempool": 0.738,
+      "Network": 0.115
     },
     "bips": {
       "Infrastructure": 0.5,
@@ -97,10 +97,10 @@
   },
   "expertise_domain_scores": {
     "Infrastructure": 0.4158,
-    "Mempool": 0.1938,
     "Mining": 0.0296,
-    "Consensus": 0.03,
-    "Network": 0.3239
+    "Mempool": 0.1938,
+    "Network": 0.3239,
+    "Consensus": 0.03
   },
   "p2016_posts": 52.0,
   "modern_posts": 32.0,

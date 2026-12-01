@@ -47,25 +47,25 @@
   "modern_bips_authored": 0.0,
   "first_bip_date": null,
   "last_bip_date": null,
-  "avg_review_latency_days": 112.90134123093682,
-  "reviews_count": 1690.0,
-  "avg_approval_latency_days": 80.74933627416726,
-  "approvals_count": 1294.0,
-  "tier1_reviews_count": 1687.0,
+  "avg_review_latency_days": 112.97674950680921,
+  "reviews_count": 1692.0,
+  "avg_approval_latency_days": 80.68019336833979,
+  "approvals_count": 1296.0,
+  "tier1_reviews_count": 1689.0,
   "tier2_reviews_count": 3.0,
-  "p2016_reviews_count": 1690.0,
-  "modern_reviews_count": 1482.0,
+  "p2016_reviews_count": 1692.0,
+  "modern_reviews_count": 1483.0,
   "first_review_date": "2018-06-19T18:26:49",
-  "last_review_date": "2026-11-18T07:32:35",
+  "last_review_date": "2026-11-30T15:47:13",
   "prs_authored": 113.0,
   "tier1_prs_authored": 113.0,
   "tier2_prs_authored": 0.0,
   "avg_pr_ack_velocity_days": 4.8100331439393935,
   "avg_concept_lead_time_days": 7.887764190821256,
-  "review_reciprocity": 14.955752212389381,
-  "hybrid_score": 1.6544,
+  "review_reciprocity": 14.973451327433628,
+  "hybrid_score": 1.6545,
   "p2016_hybrid_score": 0.6569,
-  "modern_hybrid_score": 0.6657,
+  "modern_hybrid_score": 0.6658,
   "impact_score": 63.0,
   "p2016_impact_score": 33.0,
   "modern_impact_score": 33.0,
@@ -84,17 +84,17 @@
     "Consensus"
   ],
   "expertise_by_source": {
-    "discussion": {
-      "Mempool": 1.0
-    },
     "code": {
       "Infrastructure": 0.84,
       "Network": 0.016,
-      "Consensus": 0.113,
       "Mempool": 0.005,
-      "Wallet": 0.015,
+      "Consensus": 0.113,
       "Script": 0.01,
+      "Wallet": 0.015,
       "Cryptography": 0.001
+    },
+    "discussion": {
+      "Mempool": 1.0
     }
   },
   "expertise_domain_scores": {
@@ -113,7 +113,7 @@
   "is_researcher": true,
   "is_bip_author": false,
   "global_first_active": "2018-06-19T18:26:49",
-  "global_last_active": "2026-11-18T07:32:35",
+  "global_last_active": "2026-11-30T15:47:13",
   "github_location": null,
   "github_company": null,
   "github_bio": "0x9303b33a305224cb\r\n",
@@ -178,11 +178,11 @@
       "Wallet": 0.25
     },
     "2026": {
-      "Build & CI": 45.33,
+      "Build & CI": 47.33,
       "Consensus": 2.17,
       "Documentation": 4.0,
       "GUI": 0.5,
-      "Merge": 377.0,
+      "Merge": 421.0,
       "Node & RPC": 2.83,
       "P2P Network": 1.5,
       "Tests": 8.5,

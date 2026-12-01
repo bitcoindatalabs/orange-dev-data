@@ -45,16 +45,16 @@
   "modern_bips_authored": 0.0,
   "first_bip_date": null,
   "last_bip_date": null,
-  "avg_review_latency_days": 196.7343192137914,
+  "avg_review_latency_days": 196.63092053544037,
   "reviews_count": 1757.0,
-  "avg_approval_latency_days": 154.6944219190275,
+  "avg_approval_latency_days": 154.54956259430435,
   "approvals_count": 1314.0,
   "tier1_reviews_count": 1756.0,
   "tier2_reviews_count": 1.0,
   "p2016_reviews_count": 1757.0,
-  "modern_reviews_count": 424.0,
+  "modern_reviews_count": 423.0,
   "first_review_date": "2016-10-03T19:45:46",
-  "last_review_date": "2026-11-25T20:52:15",
+  "last_review_date": "2026-11-30T16:11:16",
   "prs_authored": 380.0,
   "tier1_prs_authored": 379.0,
   "tier2_prs_authored": 1.0,
@@ -63,7 +63,7 @@
   "review_reciprocity": 4.623684210526315,
   "hybrid_score": 1.6681,
   "p2016_hybrid_score": 0.6671,
-  "modern_hybrid_score": 0.581,
+  "modern_hybrid_score": 0.5811,
   "impact_score": 63.0,
   "p2016_impact_score": 33.0,
   "modern_impact_score": 29.0,
@@ -85,16 +85,16 @@
     "code": {
       "Infrastructure": 0.744,
       "Network": 0.01,
-      "Consensus": 0.035,
       "Mempool": 0.002,
-      "Wallet": 0.206,
-      "Script": 0.003
+      "Consensus": 0.035,
+      "Script": 0.003,
+      "Wallet": 0.206
     }
   },
   "expertise_domain_scores": {
     "Infrastructure": 0.744,
-    "Consensus": 0.035,
-    "Wallet": 0.206
+    "Wallet": 0.206,
+    "Consensus": 0.035
   },
   "p2016_posts": 0.0,
   "modern_posts": 0.0,
@@ -107,7 +107,7 @@
   "is_researcher": false,
   "is_bip_author": false,
   "global_first_active": "2011-01-20T19:19:42",
-  "global_last_active": "2026-11-25T20:52:15",
+  "global_last_active": "2026-11-30T16:11:16",
   "github_location": null,
   "github_company": "@chaincodelabs ",
   "github_bio": null,
@@ -244,16 +244,16 @@
       "Wallet": 4.53
     },
     "2026": {
-      "Build & CI": 3.7,
+      "Build & CI": 3.95,
       "Consensus": 0.2,
-      "Documentation": 3.95,
+      "Documentation": 5.2,
       "GUI": 0.5,
       "Mempool": 0.25,
-      "Merge": 23.0,
+      "Merge": 28.0,
       "Node & RPC": 5.73,
-      "Tests": 18.53,
-      "Utilities": 16.65,
-      "Wallet": 1.48
+      "Tests": 18.78,
+      "Utilities": 16.9,
+      "Wallet": 2.48
     }
   }
 }

@@ -78,12 +78,12 @@
     "Wallet"
   ],
   "expertise_by_source": {
-    "discussion": {
-      "Script": 0.254,
-      "Wallet": 0.746
-    },
     "code": {
       "Infrastructure": 1.0
+    },
+    "discussion": {
+      "Wallet": 0.746,
+      "Script": 0.254
     },
     "bips": {
       "Script": 1.0
@@ -91,8 +91,8 @@
   },
   "expertise_domain_scores": {
     "Infrastructure": 0.3,
-    "Script": 0.5508,
-    "Wallet": 0.1492
+    "Wallet": 0.1492,
+    "Script": 0.5508
   },
   "p2016_posts": 0.0,
   "modern_posts": 0.0,

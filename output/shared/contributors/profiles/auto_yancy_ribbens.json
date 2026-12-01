@@ -66,22 +66,22 @@
     "Wallet"
   ],
   "expertise_by_source": {
-    "discussion": {
-      "Mempool": 0.654,
-      "Mining": 0.272,
-      "L2": 0.074
-    },
     "code": {
       "Infrastructure": 0.667,
       "Wallet": 0.333
+    },
+    "discussion": {
+      "Mining": 0.272,
+      "Mempool": 0.654,
+      "L2": 0.074
     }
   },
   "expertise_domain_scores": {
     "Infrastructure": 0.4002,
-    "Mempool": 0.2616,
     "Mining": 0.1088,
-    "L2": 0.0296,
-    "Wallet": 0.1998
+    "Mempool": 0.2616,
+    "Wallet": 0.1998,
+    "L2": 0.0296
   },
   "p2016_posts": 20.0,
   "modern_posts": 0.0,

@@ -76,22 +76,22 @@
     "Mempool"
   ],
   "expertise_by_source": {
-    "discussion": {
-      "Mempool": 0.34,
-      "Network": 0.4,
-      "L2": 0.26
-    },
     "code": {
       "Infrastructure": 0.835,
       "Network": 0.134,
       "Consensus": 0.03
+    },
+    "discussion": {
+      "Mempool": 0.34,
+      "Network": 0.4,
+      "L2": 0.26
     }
   },
   "expertise_domain_scores": {
     "Infrastructure": 0.5013,
     "Mempool": 0.1361,
-    "Consensus": 0.018,
     "Network": 0.2405,
+    "Consensus": 0.018,
     "L2": 0.1041
   },
   "p2016_posts": 19.0,
@@ -140,7 +140,7 @@
     },
     "2026": {
       "Node & RPC": 1.5,
-      "P2P Network": 3.0,
+      "P2P Network": 4.0,
       "Tests": 8.5,
       "Utilities": 1.0
     }

@@ -39,25 +39,25 @@
   "modern_bips_authored": 0.0,
   "first_bip_date": null,
   "last_bip_date": null,
-  "avg_review_latency_days": 895.1185525782751,
-  "reviews_count": 2298.0,
+  "avg_review_latency_days": 894.9852079275905,
+  "reviews_count": 2299.0,
   "avg_approval_latency_days": 612.0349404825158,
   "approvals_count": 1563.0,
   "tier1_reviews_count": 1707.0,
-  "tier2_reviews_count": 592.0,
-  "p2016_reviews_count": 2298.0,
-  "modern_reviews_count": 824.0,
+  "tier2_reviews_count": 593.0,
+  "p2016_reviews_count": 2299.0,
+  "modern_reviews_count": 822.0,
   "first_review_date": "2019-03-06T22:22:01",
-  "last_review_date": "2026-11-24T19:26:17",
+  "last_review_date": "2026-11-30T16:18:50",
   "prs_authored": 422.0,
   "tier1_prs_authored": 363.0,
   "tier2_prs_authored": 59.0,
-  "avg_pr_ack_velocity_days": 4.386568763185654,
+  "avg_pr_ack_velocity_days": 4.3926924509288465,
   "avg_concept_lead_time_days": 8.038818177210057,
-  "review_reciprocity": 5.4454976303317535,
+  "review_reciprocity": 5.447867298578199,
   "hybrid_score": 0.6747,
   "p2016_hybrid_score": 0.6816,
-  "modern_hybrid_score": 0.5823,
+  "modern_hybrid_score": 0.5819,
   "impact_score": 33.0,
   "p2016_impact_score": 34.0,
   "modern_impact_score": 29.0,
@@ -76,25 +76,25 @@
     "Consensus"
   ],
   "expertise_by_source": {
-    "discussion": {
-      "Ecosystem": 0.841,
-      "Consensus": 0.159
-    },
     "code": {
       "Infrastructure": 0.805,
       "Network": 0.108,
-      "Consensus": 0.028,
       "Mempool": 0.003,
-      "Wallet": 0.056,
-      "Script": 0.0
+      "Consensus": 0.028,
+      "Script": 0.0,
+      "Wallet": 0.056
+    },
+    "discussion": {
+      "Consensus": 0.159,
+      "Ecosystem": 0.841
     }
   },
   "expertise_domain_scores": {
     "Infrastructure": 0.483,
-    "Ecosystem": 0.3364,
-    "Consensus": 0.0804,
     "Network": 0.0648,
-    "Wallet": 0.0336
+    "Wallet": 0.0336,
+    "Consensus": 0.0804,
+    "Ecosystem": 0.3364
   },
   "p2016_posts": 10.0,
   "modern_posts": 10.0,
@@ -107,7 +107,7 @@
   "is_researcher": true,
   "is_bip_author": false,
   "global_first_active": "2011-05-01T13:41:49",
-  "global_last_active": "2026-11-24T19:26:17",
+  "global_last_active": "2026-11-30T16:18:50",
   "github_location": null,
   "github_company": null,
   "github_bio": null,

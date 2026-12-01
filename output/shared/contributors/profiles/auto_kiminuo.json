@@ -69,23 +69,23 @@
     "Consensus"
   ],
   "expertise_by_source": {
-    "discussion": {
-      "Ecosystem": 0.67,
-      "Consensus": 0.33
-    },
     "code": {
       "Infrastructure": 0.764,
       "Network": 0.006,
-      "Consensus": 0.03,
       "Mempool": 0.003,
+      "Consensus": 0.03,
       "Wallet": 0.197
+    },
+    "discussion": {
+      "Consensus": 0.33,
+      "Ecosystem": 0.67
     }
   },
   "expertise_domain_scores": {
     "Infrastructure": 0.4584,
-    "Ecosystem": 0.268,
+    "Wallet": 0.1182,
     "Consensus": 0.15,
-    "Wallet": 0.1182
+    "Ecosystem": 0.268
   },
   "p2016_posts": 1.0,
   "modern_posts": 0.0,

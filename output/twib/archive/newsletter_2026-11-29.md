@@ -1,14 +1,14 @@
 # 📰 This Week in Bitcoin (2026-11-23 to 2026-11-29)
 
 ## 📌 The TL;DR
-- Significant technical discussions are advancing on the integration of post-quantum cryptography, exploring how to handle PQ signatures within the script stack and evaluating specific proposals like SHRINCS for future-proofing Bitcoin's security.
-- Core architectural improvements continue, notably with the modularization of the wallet by extracting legacy migration logic and a fundamental change to how witness stacks are stored in `CScriptWitness`, enhancing maintainability and preparing for future protocol extensions.
+- Significant architectural refactoring of the wallet, particularly the modularization of legacy migration, to improve maintainability and robustness for future development.
+- Active discussions around post-quantum cryptography, including specific schemes like SHRINCS and general approaches to handling PQ signatures on the stack, highlighting long-term protocol security considerations.
 
 ## 🚢 Core Code (Merged This Week)
 The most critical pull requests merged into Bitcoin Core, ordered by community review activity.
 
 #### [#36716: net: only monitor select exceptions while connecting](https://github.com/bitcoin/bitcoin/pull/36716)
-**Author:** [@Sjors](https://github.com/Sjors) | **[Network & Privacy]** *(Activity: 45 review events)*
+**Author:** [@Sjors](https://github.com/Sjors) | **[Network & Privacy]** *(Activity: 46 review events)*
 > This PR refines the networking code to only monitor specific, expected exceptions during the peer connection process. This improves the robustness of the connection logic by preventing the masking of unexpected errors.
 
 **Technical Details:** The modification targets the exception handling blocks within the peer connection establishment routines in the networking layer. Instead of a broad `catch(...)` or similar, the code is updated to specifically catch and handle only known and anticipated exceptions (e.g., `std::system_error` with specific error codes related to network issues). This ensures that truly unexpected errors are not silently caught and ignored, allowing for better debugging and more resilient error recovery.
@@ -145,17 +145,17 @@ The most critical pull requests merged into Bitcoin Core, ordered by community r
 
 **Technical Details:** Scans and corrects stale docstrings and inline source code comments that point to legacy or renamed functions which no longer exist in the codebase. Removing these phantom references reduces confusion during code reviews and architectural audits. It is a purely documentation-focused maintenance task.
 
+#### [#37000: docs: update asmap-data URL with new github org](https://github.com/bitcoin/bitcoin/pull/37000)
+**Author:** [@jurraca](https://github.com/jurraca) | **[Maintenance & Tech Debt]** *(Activity: 3 review events)*
+> This PR updates the documentation to reflect a new GitHub organization for the `asmap-data` repository. This ensures users can find the correct source for `asmap` data.
+
+**Technical Details:** The change involves modifying the `asmap-data` URL within the project's documentation files, specifically updating the GitHub organization hosting the repository. This is a straightforward text change in relevant markdown or configuration files to point to the new location, ensuring documentation accuracy.
+
 #### [#36936: ci: add `CMAKE_LINK_WARNING_AS_ERROR` to macOS jobs](https://github.com/bitcoin/bitcoin/pull/36936)
 **Author:** [@fanquake](https://github.com/fanquake) | **[Maintenance & Tech Debt]** *(Activity: 3 review events)*
 > Enables strict warning-to-error compilation flags for macOS CI jobs. This prevents new compiler warnings from creeping into Apple builds.
 
 **Technical Details:** Adds the `CMAKE_LINK_WARNING_AS_ERROR` flag to the CI configuration pipelines targeting macOS. This ensures that any linker warnings generated during the build process are treated as fatal errors, forcing developers to address deprecations and misconfigurations immediately. It improves overall code health across different operating systems.
-
-#### [#37000: docs: update asmap-data URL with new github org](https://github.com/bitcoin/bitcoin/pull/37000)
-**Author:** [@jurraca](https://github.com/jurraca) | **[Maintenance & Tech Debt]** *(Activity: 2 review events)*
-> This PR updates the documentation to reflect a new GitHub organization for the `asmap-data` repository. This ensures users can find the correct source for `asmap` data.
-
-**Technical Details:** The change involves modifying the `asmap-data` URL within the project's documentation files, specifically updating the GitHub organization hosting the repository. This is a straightforward text change in relevant markdown or configuration files to point to the new location, ensuring documentation accuracy.
 
 #### [#36863: test: fix wallet tests that check the wrong wallet](https://github.com/bitcoin/bitcoin/pull/36863)
 **Author:** [@w0xlt](https://github.com/w0xlt) | **[Maintenance & Tech Debt]** *(Activity: 2 review events)*

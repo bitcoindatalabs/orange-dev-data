@@ -43,25 +43,25 @@
   "modern_bips_authored": 1.0,
   "first_bip_date": "2026-08-14T15:06:46",
   "last_bip_date": "2026-08-14T15:06:46",
-  "avg_review_latency_days": 253.059267029267,
-  "reviews_count": 107.0,
-  "avg_approval_latency_days": 44.253708163438674,
-  "approvals_count": 99.0,
-  "tier1_reviews_count": 102.0,
+  "avg_review_latency_days": 251.4940637860082,
+  "reviews_count": 108.0,
+  "avg_approval_latency_days": 44.102947180134684,
+  "approvals_count": 100.0,
+  "tier1_reviews_count": 103.0,
   "tier2_reviews_count": 5.0,
-  "p2016_reviews_count": 107.0,
-  "modern_reviews_count": 107.0,
+  "p2016_reviews_count": 108.0,
+  "modern_reviews_count": 108.0,
   "first_review_date": "2026-08-03T23:45:59",
-  "last_review_date": "2026-11-27T18:34:49",
-  "prs_authored": 16.0,
-  "tier1_prs_authored": 9.0,
+  "last_review_date": "2026-11-30T15:29:43",
+  "prs_authored": 17.0,
+  "tier1_prs_authored": 10.0,
   "tier2_prs_authored": 7.0,
   "avg_pr_ack_velocity_days": 32.81896329365079,
   "avg_concept_lead_time_days": 32.52355902777778,
-  "review_reciprocity": 6.6875,
-  "hybrid_score": 0.6699,
-  "p2016_hybrid_score": 0.6724,
-  "modern_hybrid_score": 0.6865,
+  "review_reciprocity": 6.352941176470588,
+  "hybrid_score": 0.6704,
+  "p2016_hybrid_score": 0.6729,
+  "modern_hybrid_score": 0.687,
   "impact_score": 33.0,
   "p2016_impact_score": 33.0,
   "modern_impact_score": 34.0,
@@ -80,14 +80,14 @@
     "Infrastructure"
   ],
   "expertise_by_source": {
-    "discussion": {
-      "Cryptography": 0.556,
-      "Consensus": 0.278,
-      "Wallet": 0.167
-    },
     "code": {
       "Infrastructure": 0.455,
       "Wallet": 0.545
+    },
+    "discussion": {
+      "Wallet": 0.167,
+      "Consensus": 0.278,
+      "Cryptography": 0.556
     },
     "bips": {
       "Script": 1.0
@@ -95,10 +95,10 @@
   },
   "expertise_domain_scores": {
     "Infrastructure": 0.1365,
-    "Cryptography": 0.1112,
+    "Wallet": 0.1969,
     "Consensus": 0.0556,
-    "Script": 0.4999,
-    "Wallet": 0.1969
+    "Cryptography": 0.1112,
+    "Script": 0.4999
   },
   "p2016_posts": 8.0,
   "modern_posts": 8.0,
@@ -111,7 +111,7 @@
   "is_researcher": true,
   "is_bip_author": true,
   "global_first_active": "2026-08-03T23:45:59",
-  "global_last_active": "2026-11-27T18:34:49",
+  "global_last_active": "2026-11-30T15:29:43",
   "github_location": "Portugal",
   "github_company": null,
   "github_bio": "👨🏻‍💻 Build · Break · Learn · Repeat\r\n🤖 AI · ⛓️ Blockchain · ₿ Bitcoin ❤️",
@@ -124,6 +124,7 @@
   "delving_url": "https://delvingbitcoin.org/u/jeanpablojp",
   "commit_history": {
     "2026": {
+      "Documentation": 1.0,
       "Tests": 5.0,
       "Wallet": 6.0
     }
@@ -132,7 +133,7 @@
     {
       "number": 394,
       "title": "rawtr() Output Script Descriptors",
-      "status": "Draft",
+      "status": "Deployed",
       "theme": "Script & Smart Contracts",
       "link": "https://github.com/bitcoin/bips/blob/master/bip-0394.mediawiki"
     }

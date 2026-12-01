@@ -78,31 +78,31 @@
     "Mining"
   ],
   "expertise_by_source": {
+    "code": {
+      "Infrastructure": 0.684,
+      "Network": 0.138,
+      "Mempool": 0.026,
+      "Consensus": 0.104,
+      "Script": 0.002,
+      "Wallet": 0.048
+    },
     "discussion": {
       "Mining": 0.533,
       "Consensus": 0.467
     },
-    "code": {
-      "Infrastructure": 0.684,
-      "Network": 0.138,
-      "Consensus": 0.104,
-      "Mempool": 0.026,
-      "Wallet": 0.048,
-      "Script": 0.002
-    },
     "bips": {
-      "Consensus": 0.125,
       "Infrastructure": 0.75,
+      "Consensus": 0.125,
       "L2": 0.125
     }
   },
   "expertise_domain_scores": {
     "Infrastructure": 0.5799,
     "Mining": 0.1065,
-    "Consensus": 0.187,
     "Network": 0.0414,
-    "L2": 0.0625,
-    "Wallet": 0.0144
+    "Wallet": 0.0144,
+    "Consensus": 0.187,
+    "L2": 0.0625
   },
   "p2016_posts": 311.0,
   "modern_posts": 116.0,

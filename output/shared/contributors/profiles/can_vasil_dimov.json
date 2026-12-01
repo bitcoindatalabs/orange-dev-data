@@ -74,25 +74,25 @@
     "Ecosystem"
   ],
   "expertise_by_source": {
-    "discussion": {
-      "Ecosystem": 0.333,
-      "Mempool": 0.222,
-      "Network": 0.444
-    },
     "code": {
       "Infrastructure": 0.689,
       "Network": 0.275,
-      "Consensus": 0.012,
       "Mempool": 0.012,
+      "Consensus": 0.012,
       "Wallet": 0.012,
       "Cryptography": 0.001
+    },
+    "discussion": {
+      "Mempool": 0.222,
+      "Network": 0.444,
+      "Ecosystem": 0.333
     }
   },
   "expertise_domain_scores": {
     "Infrastructure": 0.4133,
-    "Ecosystem": 0.1332,
     "Mempool": 0.096,
-    "Network": 0.3425
+    "Network": 0.3425,
+    "Ecosystem": 0.1332
   },
   "p2016_posts": 4.0,
   "modern_posts": 1.0,
@@ -190,7 +190,7 @@
       "Documentation": 4.0,
       "GUI": 0.25,
       "Node & RPC": 3.67,
-      "P2P Network": 12.67,
+      "P2P Network": 13.67,
       "Tests": 21.08,
       "Utilities": 4.58,
       "Wallet": 1.5

@@ -18,15 +18,15 @@
     "new_contributors": 1
   },
   "social_hook": {
-    "headline": "Protocol velocity across privacy & security:",
+    "headline": "Accelerating Bitcoin's Privacy and Core Wallet Evolution",
     "bullets": [
-      "Silent Payments (BIP 352) advances",
-      "Strengthened supply chain security for official releases"
+      "Advanced integration and testing infrastructure for Silent Payments (BIP 352), bringing us closer to enhanced transaction privacy and fungibility.",
+      "Significant refactoring of the core wallet architecture, improving robustness, modularity, and laying groundwork for safer future upgrades and feature development."
     ]
   },
   "tldr": [
-    "Significant technical discussions are advancing on the integration of post-quantum cryptography, exploring how to handle PQ signatures within the script stack and evaluating specific proposals like SHRINCS for future-proofing Bitcoin's security.",
-    "Core architectural improvements continue, notably with the modularization of the wallet by extracting legacy migration logic and a fundamental change to how witness stacks are stored in `CScriptWitness`, enhancing maintainability and preparing for future protocol extensions."
+    "Significant architectural refactoring of the wallet, particularly the modularization of legacy migration, to improve maintainability and robustness for future development.",
+    "Active discussions around post-quantum cryptography, including specific schemes like SHRINCS and general approaches to handling PQ signatures on the stack, highlighting long-term protocol security considerations."
   ],
   "meeting": {
     "date": "2026-11-26",
@@ -178,8 +178,8 @@
             },
             "summary": "This PR refines the networking code to only monitor specific, expected exceptions during the peer connection process. This improves the robustness of the connection logic by preventing the masking of unexpected errors.",
             "technical_summary": "The modification targets the exception handling blocks within the peer connection establishment routines in the networking layer. Instead of a broad `catch(...)` or similar, the code is updated to specifically catch and handle only known and anticipated exceptions (e.g., `std::system_error` with specific error codes related to network issues). This ensures that truly unexpected errors are not silently caught and ignored, allowing for better debugging and more resilient error recovery.",
-            "importance": 45,
-            "review_count": 45
+            "importance": 46,
+            "review_count": 46
           },
           {
             "number": 36818,
@@ -452,6 +452,19 @@
             "review_count": 4
           },
           {
+            "number": 37000,
+            "repo": "bitcoin/bitcoin",
+            "title": "docs: update asmap-data URL with new github org",
+            "author": {
+              "username": "jurraca",
+              "uuid": "auto_jurraca"
+            },
+            "summary": "This PR updates the documentation to reflect a new GitHub organization for the `asmap-data` repository. This ensures users can find the correct source for `asmap` data.",
+            "technical_summary": "The change involves modifying the `asmap-data` URL within the project's documentation files, specifically updating the GitHub organization hosting the repository. This is a straightforward text change in relevant markdown or configuration files to point to the new location, ensuring documentation accuracy.",
+            "importance": 3,
+            "review_count": 3
+          },
+          {
             "number": 36936,
             "repo": "bitcoin/bitcoin",
             "title": "ci: add `CMAKE_LINK_WARNING_AS_ERROR` to macOS jobs",
@@ -463,19 +476,6 @@
             "technical_summary": "Adds the `CMAKE_LINK_WARNING_AS_ERROR` flag to the CI configuration pipelines targeting macOS. This ensures that any linker warnings generated during the build process are treated as fatal errors, forcing developers to address deprecations and misconfigurations immediately. It improves overall code health across different operating systems.",
             "importance": 3,
             "review_count": 3
-          },
-          {
-            "number": 37000,
-            "repo": "bitcoin/bitcoin",
-            "title": "docs: update asmap-data URL with new github org",
-            "author": {
-              "username": "jurraca",
-              "uuid": "auto_jurraca"
-            },
-            "summary": "This PR updates the documentation to reflect a new GitHub organization for the `asmap-data` repository. This ensures users can find the correct source for `asmap` data.",
-            "technical_summary": "The change involves modifying the `asmap-data` URL within the project's documentation files, specifically updating the GitHub organization hosting the repository. This is a straightforward text change in relevant markdown or configuration files to point to the new location, ensuring documentation accuracy.",
-            "importance": 2,
-            "review_count": 2
           },
           {
             "number": 36863,
