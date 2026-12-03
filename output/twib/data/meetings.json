@@ -1,5 +1,88 @@
 [
   {
+    "date": "2026-12-03",
+    "url": "https://achow101.com/ircmeetings/2026/bitcoin-core-dev.2026-12-03_16_00.log.json",
+    "participant_count": 23,
+    "key_participants": [
+      "fanquake",
+      "fjahr",
+      "sedited",
+      "l0rinc",
+      "darosior",
+      "stratospher"
+    ],
+    "active_participants": [
+      "fanquake",
+      "fjahr",
+      "sedited",
+      "l0rinc",
+      "darosior",
+      "stratospher",
+      "marcofleon",
+      "eugenesiegel",
+      "stringintech",
+      "brunoerg"
+    ],
+    "topics_discussed": [
+      "Kernel WG Update: sedited presented an alternative validation architecture in benchcoin PR 201 and documented in a blog post, achieving reindex-chainstate in 6 to 11 minutes by removing UTXO set manipulation bottlenecks.",
+      "addr-relay WG Update: stratospher discussed addrman data analysis using the isTerrible logic branch under stress, noting resistance to recent spam waves and noting b10c's upcoming writeup on home-node IP rotation spam.",
+      "AssumeUTXO and Validation Refactoring: fanquake and l0rinc highlighted ongoing conceptual debates in PR 36598 regarding removing AssumeUTXO versus fjahr's single-chainstate alternative in PR 37094.",
+      "Seed Nodes and DNS Infrastructure: fanquake noted the removal of 21.ninja from makeseeds in PR 36818, willcl-ark's proposal to add fish.foo in PR 36997, and achow101's DNS seed suspension issue 37041.",
+      "Build Systems and Tooling: darosior raised default ASmap activation for v33 in issue 37095, while fanquake highlighted the secp256k1 Autotools to CMake deprecation and an LLVM MSan false positive workaround in PR 37047."
+    ],
+    "decisions_made": [],
+    "action_items": [
+      "Review benchcoin PR 201 and sedited's alternative validation architecture design notes.",
+      "Provide feedback on AssumeUTXO removal PR 36598 and fjahr's single-chainstate alternative PR 37094.",
+      "Review seed node PR 36997 to add fish.foo as a makeseeds source.",
+      "Review issue 37095 regarding enabling -asmap by default for the v33 release milestone."
+    ],
+    "mentioned_prs": [
+      36598,
+      37094,
+      36818,
+      36997,
+      37041,
+      37095,
+      37047
+    ],
+    "card_topics": [
+      "Kernel WG: sedited presented an alternative validation architecture in benchcoin PR 201 reducing reindex-chainstate times to 6-11 minutes.",
+      "addr-relay WG: stratospher reported on addrman resilience using the isTerrible branch, with b10c preparing a writeup on ISP dynamic IP spam.",
+      "AssumeUTXO Debate: l0rinc and fjahr opened PRs 36598 and 37094 respectively, debating whether to remove AssumeUTXO or validate snapshots via a single chainstate.",
+      "Seed Management: 21.ninja was dropped in PR 36818, willcl-ark proposed adding fish.foo in PR 36997, and achow101 reported DNS seed suspensions in issue 37041.",
+      "v33 Release Planning: darosior opened issue 37095 discussing enabling -asmap by default, while fanquake highlighted the secp256k1 CMake migration."
+    ],
+    "spotlight_debate": "Validation Architecture vs AssumeUTXO: sedited demonstrated a non-UTXO-bottleneck validation model achieving rapid IBD times, while developers debated the removal of AssumeUTXO versus single-chainstate snapshot validation.",
+    "referenced_artifacts": [
+      {
+        "label": "Milestone v33",
+        "icon": "flag"
+      },
+      {
+        "label": "benchcoin PR 201",
+        "icon": "code-branch"
+      },
+      {
+        "label": "PR 36598",
+        "icon": "git-pull-request"
+      },
+      {
+        "label": "PR 37094",
+        "icon": "git-pull-request"
+      }
+    ],
+    "narrative_summary": "Bitcoin Core developers met on IRC for the engineering sync to review working group updates and v33 release milestone tracking. sedited presented an alternative validation architecture implemented in benchcoin pull request 201, demonstrating reindex-chainstate speeds dropping to between six and eleven minutes by removing UTXO set manipulation bottlenecks.\n\nIn networking and discovery updates, stratospher reported on addrman durability under stress using the isTerrible logic branch, while b10c prepared a documentation writeup addressing home-node IP rotation spam in new tables. fanquake highlighted seed node adjustments including the removal of 21.ninja in pull request 36818 and willcl-ark's proposal to add fish.foo in pull request 36997, alongside achow101's DNS seed suspension tracking in issue 37041.\n\nDiscussion also focused on validation mechanics and release parameters. l0rinc and fjahr opened competing pull requests 36598 and 37094 regarding AssumeUTXO removal and single-chainstate snapshot validation models. Additionally, darosior initiated discussion in issue 37095 regarding enabling -asmap by default for the v33 release, while fanquake noted downstream packager migration impacts from secp256k1 Autotools deprecation.",
+    "x_priority_takeaway": "Review benchcoin PR 201 and v33 milestone issues including -asmap default.",
+    "x_bullet_points": [
+      "sedited presents benchcoin validation refactor",
+      "AssumeUTXO removal vs single-chainstate debated",
+      "v33 milestone tracks -asmap and seed updates"
+    ],
+    "linkedin_context": "Bitcoin Core developers met on IRC for the engineering sync to review working group updates and v33 release milestone tracking. sedited presented an alternative validation architecture implemented in benchcoin pull request 201, demonstrating reindex-chainstate speeds dropping to between six and eleven minutes by removing UTXO set manipulation bottlenecks.\n\nIn networking and discovery updates, stratospher reported on addrman durability under stress using the isTerrible logic branch, while b10c prepared a documentation writeup addressing home-node IP rotation spam in new tables. fanquake highlighted seed node adjustments including the removal of 21.ninja in pull request 36818 and willcl-ark's proposal to add fish.foo in pull request 36997, alongside achow101's DNS seed suspension tracking in issue 37041.\n\nDiscussion also focused on validation mechanics and release parameters. l0rinc and fjahr opened competing pull requests 36598 and 37094 regarding AssumeUTXO removal and single-chainstate snapshot validation models. Additionally, darosior initiated discussion in issue 37095 regarding enabling -asmap by default for the v33 release, while fanquake noted downstream packager migration impacts from secp256k1 Autotools deprecation.",
+    "_text_hash": "a6438afcc1025de010349947a0f6efca"
+  },
+  {
     "date": "2026-11-26",
     "url": "https://achow101.com/ircmeetings/2026/bitcoin-core-dev.2026-11-26_16_00.log.json",
     "participant_count": 19,
