@@ -1,0 +1,1316 @@
+{
+  "start_date": "2026-11-30",
+  "end_date": "2026-12-06",
+  "stats": {
+    "total_merged": 43,
+    "subsystem_merged": {},
+    "total_reviews": 499,
+    "total_threads": 62,
+    "new_contributors": 6
+  },
+  "previous_stats": {
+    "total_merged": 26,
+    "subsystem_merged": {},
+    "total_reviews": 449,
+    "total_threads": 25,
+    "new_contributors": 1
+  },
+  "social_hook": {
+    "headline": "Bitcoin Core protocol velocity spanning network safety, RPC strictness, and concurrency hardening:",
+    "bullets": [
+      "Network & P2P Safety: Prevented redundant extrapool pollution by filtering transactions reported as TX_CONSENSUS, and hardened NAT-PMP/PCP fallback parsing.",
+      "RPC & Data Validation: Enforced strict hex-string validation for OP_RETURN data and hardened JSON-RPC 2.0 malformed request handling.",
+      "Concurrency & State Safety: Integrated advanced GUARDED_BY thread-safety annotations for critical chain state counters (`nTx`, `m_chain_tx_count`).",
+      "Ecosystem Discussions: Advanced post-quantum migration strategies, focusing on PQ signature stack handling, watch-only mitigations, and P2PK transition paths."
+    ]
+  },
+  "tldr": [
+    "Focused heavily on engineering robustness across the codebase, including thread-safety improvements via `GUARDED_BY` annotations, expanded fuzz-target safeguards, dead code removal, and comprehensive test suite additions for edge cases like transaction validation and Miniscript bounds.",
+    "Engaged in critical high-level protocol discussions regarding long-term post-quantum cryptography roadmaps\u2014specifically focusing on post-quantum signature prioritization, stack handling, stealth addresses (NAEST), and mitigation strategies for early P2PK coin lifecycles."
+  ],
+  "meeting": {
+    "date": "2026-12-03",
+    "url": "https://achow101.com/ircmeetings/2026/bitcoin-core-dev.2026-12-03_16_00.log.json",
+    "participant_count": 23,
+    "key_participants": [
+      "fanquake",
+      "fjahr",
+      "sedited",
+      "l0rinc",
+      "darosior",
+      "stratospher"
+    ],
+    "active_participants": [
+      "fanquake",
+      "fjahr",
+      "sedited",
+      "l0rinc",
+      "darosior",
+      "stratospher",
+      "marcofleon",
+      "eugenesiegel",
+      "stringintech",
+      "brunoerg"
+    ],
+    "topics_discussed": [
+      "Kernel WG Update: sedited presented an alternative validation architecture in benchcoin PR 201 and documented in a blog post, achieving reindex-chainstate in 6 to 11 minutes by removing UTXO set manipulation bottlenecks.",
+      "addr-relay WG Update: stratospher discussed addrman data analysis using the isTerrible logic branch under stress, noting resistance to recent spam waves and noting b10c's upcoming writeup on home-node IP rotation spam.",
+      "AssumeUTXO and Validation Refactoring: fanquake and l0rinc highlighted ongoing conceptual debates in PR 36598 regarding removing AssumeUTXO versus fjahr's single-chainstate alternative in PR 37094.",
+      "Seed Nodes and DNS Infrastructure: fanquake noted the removal of 21.ninja from makeseeds in PR 36818, willcl-ark's proposal to add fish.foo in PR 36997, and achow101's DNS seed suspension issue 37041.",
+      "Build Systems and Tooling: darosior raised default ASmap activation for v33 in issue 37095, while fanquake highlighted the secp256k1 Autotools to CMake deprecation and an LLVM MSan false positive workaround in PR 37047."
+    ],
+    "decisions_made": [],
+    "action_items": [
+      "Review benchcoin PR 201 and sedited's alternative validation architecture design notes.",
+      "Provide feedback on AssumeUTXO removal PR 36598 and fjahr's single-chainstate alternative PR 37094.",
+      "Review seed node PR 36997 to add fish.foo as a makeseeds source.",
+      "Review issue 37095 regarding enabling -asmap by default for the v33 release milestone."
+    ],
+    "mentioned_prs": [
+      36598,
+      37094,
+      36818,
+      36997,
+      37041,
+      37095,
+      37047
+    ],
+    "card_topics": [
+      "Kernel WG: sedited presented an alternative validation architecture in benchcoin PR 201 reducing reindex-chainstate times to 6-11 minutes.",
+      "addr-relay WG: stratospher reported on addrman resilience using the isTerrible branch, with b10c preparing a writeup on ISP dynamic IP spam.",
+      "AssumeUTXO Debate: l0rinc and fjahr opened PRs 36598 and 37094 respectively, debating whether to remove AssumeUTXO or validate snapshots via a single chainstate.",
+      "Seed Management: 21.ninja was dropped in PR 36818, willcl-ark proposed adding fish.foo in PR 36997, and achow101 reported DNS seed suspensions in issue 37041.",
+      "v33 Release Planning: darosior opened issue 37095 discussing enabling -asmap by default, while fanquake highlighted the secp256k1 CMake migration."
+    ],
+    "spotlight_debate": "Validation Architecture vs AssumeUTXO: sedited demonstrated a non-UTXO-bottleneck validation model achieving rapid IBD times, while developers debated the removal of AssumeUTXO versus single-chainstate snapshot validation.",
+    "referenced_artifacts": [
+      {
+        "label": "Milestone v33",
+        "icon": "flag"
+      },
+      {
+        "label": "benchcoin PR 201",
+        "icon": "code-branch"
+      },
+      {
+        "label": "PR 36598",
+        "icon": "git-pull-request"
+      },
+      {
+        "label": "PR 37094",
+        "icon": "git-pull-request"
+      }
+    ],
+    "narrative_summary": "Bitcoin Core developers met on IRC for the engineering sync to review working group updates and v33 release milestone tracking. sedited presented an alternative validation architecture implemented in benchcoin pull request 201, demonstrating reindex-chainstate speeds dropping to between six and eleven minutes by removing UTXO set manipulation bottlenecks.\n\nIn networking and discovery updates, stratospher reported on addrman durability under stress using the isTerrible logic branch, while b10c prepared a documentation writeup addressing home-node IP rotation spam in new tables. fanquake highlighted seed node adjustments including the removal of 21.ninja in pull request 36818 and willcl-ark's proposal to add fish.foo in pull request 36997, alongside achow101's DNS seed suspension tracking in issue 37041.\n\nDiscussion also focused on validation mechanics and release parameters. l0rinc and fjahr opened competing pull requests 36598 and 37094 regarding AssumeUTXO removal and single-chainstate snapshot validation models. Additionally, darosior initiated discussion in issue 37095 regarding enabling -asmap by default for the v33 release, while fanquake noted downstream packager migration impacts from secp256k1 Autotools deprecation.",
+    "x_priority_takeaway": "Review benchcoin PR 201 and v33 milestone issues including -asmap default.",
+    "x_bullet_points": [
+      "sedited presents benchcoin validation refactor",
+      "AssumeUTXO removal vs single-chainstate debated",
+      "v33 milestone tracks -asmap and seed updates"
+    ],
+    "linkedin_context": "Bitcoin Core developers met on IRC for the engineering sync to review working group updates and v33 release milestone tracking. sedited presented an alternative validation architecture implemented in benchcoin pull request 201, demonstrating reindex-chainstate speeds dropping to between six and eleven minutes by removing UTXO set manipulation bottlenecks.\n\nIn networking and discovery updates, stratospher reported on addrman durability under stress using the isTerrible logic branch, while b10c prepared a documentation writeup addressing home-node IP rotation spam in new tables. fanquake highlighted seed node adjustments including the removal of 21.ninja in pull request 36818 and willcl-ark's proposal to add fish.foo in pull request 36997, alongside achow101's DNS seed suspension tracking in issue 37041.\n\nDiscussion also focused on validation mechanics and release parameters. l0rinc and fjahr opened competing pull requests 36598 and 37094 regarding AssumeUTXO removal and single-chainstate snapshot validation models. Additionally, darosior initiated discussion in issue 37095 regarding enabling -asmap by default for the v33 release, while fanquake noted downstream packager migration impacts from secp256k1 Autotools deprecation.",
+    "_text_hash": "a6438afcc1025de010349947a0f6efca"
+  },
+  "categories": {
+    "merged": [
+      {
+        "name": "Security & Consensus",
+        "prs": [
+          {
+            "number": 36940,
+            "repo": "bitcoin/bitcoin",
+            "title": "mining: handle negative and NaN wait timeouts",
+            "author": {
+              "username": "enochaz",
+              "uuid": "auto_enoch_azariah"
+            },
+            "summary": "This PR improves the mining subsystem's robustness by properly handling invalid negative and NaN wait timeouts. This prevents potential edge-case failures or unexpected behaviors during block template assembly.",
+            "technical_summary": "The changes add defensive checks around timeout values passed to mining wait routines. By explicitly catching negative numbers and Not-a-Number (NaN) inputs, the code avoids undefined behavior or infinite blocking loops. This hardens the block template generation pipeline against malformed internal inputs and configuration errors.",
+            "importance": 13,
+            "review_count": 13
+          },
+          {
+            "number": 36838,
+            "repo": "bitcoin/bitcoin",
+            "title": "guix: backport oscrypto PBKDF2 timing fix",
+            "author": {
+              "username": "Sjors",
+              "uuid": "can_sjors_provoost"
+            },
+            "summary": "This pull request backports an oscrypto PBKDF2 timing attack fix into the Guix build system dependencies. It secures cryptographic operations used during the deterministic build process.",
+            "technical_summary": "The Guix build recipe is patched to incorporate upstream timing attack remediations for the PBKDF2 key derivation implementation in oscrypto. This ensures that secret-dependent execution paths are properly mitigated against side-channel analysis during reproducible builds. The update maintains strict build determinism while improving the security posture of release engineering toolchains.",
+            "importance": 10,
+            "review_count": 10
+          },
+          {
+            "number": 36734,
+            "repo": "bitcoin/bitcoin",
+            "title": "net: Do not add transaction reported as TX_CONSENSUS to the extrapool",
+            "author": {
+              "username": "polespinasa",
+              "uuid": "auto_pol_espinasa"
+            },
+            "summary": "This PR prevents transactions reported as consensus-invalid (`TX_CONSENSUS`) from being added to the orphan or extra transaction pools. It optimizes resource usage and hardens the node against spam.",
+            "technical_summary": "When a peer relays a transaction that fails strict consensus validation (`TX_CONSENSUS`), the node previously ran the risk of processing it through auxiliary tracking structures like the extrapool under certain conditions. This patch adds an explicit guard condition to drop consensus-invalid transactions immediately upon receipt, short-circuiting any further handling. This protects the node from memory exhaustion attacks via invalid transaction spam.",
+            "importance": 8,
+            "review_count": 8
+          }
+        ]
+      },
+      {
+        "name": "Network & Privacy",
+        "prs": [
+          {
+            "number": 36759,
+            "repo": "bitcoin/bitcoin",
+            "title": "torcontrol: Improve connection logging",
+            "author": {
+              "username": "ViniciusCestarii",
+              "uuid": "auto_vinicius_cestari"
+            },
+            "summary": "This PR enhances the logging for Tor control connections, making it easier to diagnose and understand connection issues. This improves the reliability and debuggability of Bitcoin Core's Tor integration.",
+            "technical_summary": "The changes introduce more granular and informative log messages within the `torcontrol` module. Specifically, it adds details about connection attempts, successes, and failures, including error codes and connection states. This allows developers and node operators to better trace the lifecycle of Tor control connections and pinpoint root causes for connectivity problems without needing deeper debugging tools.",
+            "importance": 30,
+            "review_count": 30
+          },
+          {
+            "number": 36800,
+            "repo": "bitcoin/bitcoin",
+            "title": "net: parse NAT-PMP result code as 16-bit BE in PCP fallback",
+            "author": {
+              "username": "rahadbhuiya",
+              "uuid": "auto_rahad_bhuiya"
+            },
+            "summary": "This patch fixes parsing for NAT-PMP result codes by correctly reading them as 16-bit big-endian integers during the Port Control Protocol (PCP) fallback. It ensures proper interpretation of network responses from routers.",
+            "technical_summary": "When falling back to PCP, the NAT-PMP mapping logic previously misread or improperly cast the result code bytes from the router's response payload. This commit updates the deserialization to explicitly parse the result code as a 16-bit big-endian value to align with the relevant networking specifications. Avoiding endianness mismatches prevents misinterpretation of error codes returned by gateway devices during port mapping requests. This enhances the reliability of automatic inbound port configuration behind compatible routers.",
+            "importance": 8,
+            "review_count": 8
+          },
+          {
+            "number": 37098,
+            "repo": "bitcoin/bitcoin",
+            "title": "chainparams: Replace achownodes.xyz with achownodes.org",
+            "author": {
+              "username": "achow101",
+              "uuid": "can_ava_chow"
+            },
+            "summary": "This update replaces an outdated seed node or resource domain in the chainparams configuration with an active one. It ensures proper network bootstrap connectivity.",
+            "technical_summary": "The hardcoded domain string pointing to `achownodes.xyz` within the chain parameters initialization code was updated to `achownodes.org`. This domain is utilized for DNS seed discovery or auxiliary infrastructure lookup during network initialization. Updating the domain prevents connectivity issues arising from expired or dropped domain registrations. The change touches only configuration data structures for network parameters.",
+            "importance": 8,
+            "review_count": 8
+          }
+        ]
+      },
+      {
+        "name": "Wallet & User Tools",
+        "prs": [
+          {
+            "number": 36758,
+            "repo": "bitcoin/bitcoin",
+            "title": "rpc: handle malformed jsonrpc 2.0 requests correctly",
+            "author": {
+              "username": "pinheadmz",
+              "uuid": "auto_matthew_zipkin"
+            },
+            "summary": "This update improves JSON-RPC 2.0 error handling by strictly validating and properly responding to malformed requests. It ensures compliance with RPC specification standards.",
+            "technical_summary": "The RPC server parsing logic is refactored to catch and handle malformed JSON-RPC 2.0 payloads in strict accordance with the protocol specification. Instead of returning generic or unformatted error structures, the server now maps structural syntax violations and invalid object types to precise JSON-RPC error codes (e.g., Parse Error -32700, Invalid Request -32600). This hardens the RPC interface against ill-formed inputs and improves client-side interoperability.",
+            "importance": 18,
+            "review_count": 18
+          },
+          {
+            "number": 36855,
+            "repo": "bitcoin/bitcoin",
+            "title": "rpc: Deprecate watchonly wallet no-op named options",
+            "author": {
+              "username": "maflcko",
+              "uuid": "can_marcofalke"
+            },
+            "summary": "This PR deprecates no-op named options for watch-only wallets in the RPC interface. It helps clean up the API surface by removing obsolete parameters.",
+            "technical_summary": "RPC methods interacting with watch-only wallets are updated to emit deprecation warnings when specific legacy, non-functional named options are passed. The parameter parsing logic continues to accept these inputs temporarily for backwards compatibility while signaling users to update their integrations. Ultimately, this paves the way for clean removal in a future release.",
+            "importance": 10,
+            "review_count": 10
+          },
+          {
+            "number": 37033,
+            "repo": "bitcoin/bitcoin",
+            "title": "rpc: remove duplicate `avgfeerate` key in `getblockstats`",
+            "author": {
+              "username": "fanquake",
+              "uuid": "can_michael_ford"
+            },
+            "summary": "Removes a duplicate `avgfeerate` key from the `getblockstats` RPC output. This cleans up JSON response structures to prevent consumer confusion.",
+            "technical_summary": "The `getblockstats` RPC command previously included a redundant serialization of the average fee rate under overlapping or duplicate keys in the returned JSON object. This commit removes the duplicate entry from the internal stats calculation and serialization mapping. API consumers can now parse the block statistics without encountering redundant key-value pairs, maintaining a cleaner interface.",
+            "importance": 5,
+            "review_count": 5
+          },
+          {
+            "number": 36978,
+            "repo": "bitcoin/bitcoin",
+            "title": "rpc: require a hex string for OP_RETURN data",
+            "author": {
+              "username": "l0rinc",
+              "uuid": "can_lorinc_pap"
+            },
+            "summary": "This PR updates an RPC interface to strictly require a hex-encoded string for `OP_RETURN` data inputs. It improves input validation and prevents ambiguous payload interpretations.",
+            "technical_summary": "The RPC parsing logic for script creation or transaction building previously permitted loose string interpretations for `OP_RETURN` parameters. This change enforces strict hexadecimal parsing, rejecting raw ASCII or malformed hex strings explicitly. This hardens the RPC boundary against user error and ensures consistent data encoding behavior.",
+            "importance": 4,
+            "review_count": 4
+          },
+          {
+            "number": 37020,
+            "repo": "bitcoin/bitcoin",
+            "title": "rpc: fix `getmempoolfeeratediagram` result description",
+            "author": {
+              "username": "nervana21",
+              "uuid": "auto_nervana21"
+            },
+            "summary": "This PR fixes an inaccuracy in the description of the `getmempoolfeeratediagram` RPC command's output. It improves the clarity and correctness of the documentation, making it easier for users and developers to understand the returned data.",
+            "technical_summary": "This change specifically updates the help text and result description for the `getmempoolfeeratediagram` RPC. It corrects misleading or inaccurate explanations of the fields returned by the RPC, ensuring that the documented behavior aligns precisely with the actual data structure and meaning. No functional changes to the RPC's data generation or underlying mempool logic are introduced.",
+            "importance": 2,
+            "review_count": 2
+          }
+        ]
+      },
+      {
+        "name": "Maintenance & Tech Debt",
+        "prs": [
+          {
+            "number": 36740,
+            "repo": "bitcoin/bitcoin",
+            "title": "test: SRD tie-break test",
+            "author": {
+              "username": "Zeegaths",
+              "uuid": "auto_mary_wangui"
+            },
+            "summary": "This PR adds a new test case for the SRD (Self-Referential Dependency) tie-breaking logic in the mempool. This ensures the correct behavior of transaction ordering under specific dependency scenarios, improving the robustness of the mempool.",
+            "technical_summary": "The PR introduces a unit test specifically designed to validate the tie-breaking rules for transactions exhibiting self-referential dependencies within the mempool's package evaluation. It constructs a scenario where multiple transactions could potentially satisfy the SRD condition, then asserts that the mempool's internal logic correctly resolves the tie based on predefined criteria, likely fee-rate or transaction ID, ensuring deterministic package selection.",
+            "importance": 23,
+            "review_count": 23
+          },
+          {
+            "number": 36696,
+            "repo": "bitcoin/bitcoin",
+            "title": "CTransaction: Add constructor taking inputs and outputs",
+            "author": {
+              "username": "purpleKarrot",
+              "uuid": "auto_daniel_pfeifer"
+            },
+            "summary": "This PR adds a convenient constructor to the `CTransaction` class that accepts inputs and outputs directly. It simplifies transaction instantiation across the codebase.",
+            "technical_summary": "The patch introduces an overloaded constructor for `CTransaction` taking `std::vector<CTxIn>` and `std::vector<CTxOut>` parameters (along with optional nVersion and nLockTime arguments). This eliminates the verbose boilerplate of constructing an empty mutable transaction (`CMutableTransaction`), populating its fields, and converting it via `CTransaction(tx)` everywhere raw immutable transactions need to be instantiated in tests and utilities. The implementation preserves POD characteristics and avoids any consensus or memory layout modifications.",
+            "importance": 21,
+            "review_count": 21
+          },
+          {
+            "number": 36876,
+            "repo": "bitcoin/bitcoin",
+            "title": "GUARDED_BY annotations for nTx, m_chain_tx_count",
+            "author": {
+              "username": "Crypt-iQ",
+              "uuid": "auto_eugene_siegel"
+            },
+            "summary": "This PR adds Thread Safety Analysis GUARDED_BY annotations to transaction counter fields. It helps static analysis tools catch concurrency bugs and data races.",
+            "technical_summary": "Clang Thread Safety Analysis annotations (`GUARDED_BY`) are applied to the `nTx` and `m_chain_tx_count` state variables within the validation and mempool subsystems. These annotations explicitly document which mutexes must be held prior to accessing or modifying the protected fields. This enables compile-time verification of thread synchronization rules, significantly reducing the risk of multi-threaded data races.",
+            "importance": 13,
+            "review_count": 13
+          },
+          {
+            "number": 36831,
+            "repo": "bitcoin/bitcoin",
+            "title": "test: split `test_IsStandard` into independent test cases",
+            "author": {
+              "username": "yuvicc",
+              "uuid": "auto_i_am_yuvi"
+            },
+            "summary": "This PR refactors `test_IsStandard` by breaking a monolithic test function into independent, self-contained test cases. This improves test isolation and readability.",
+            "technical_summary": "The monolithic `test_IsStandard` function previously evaluated multiple policy rules sequentially within a single scope. By splitting it, each standardness check (such as OP_RETURN limits, script types, and dust thresholds) now runs as its own distinct test case using the modern Boost test framework. This prevents cascading test failures and provides clearer diagnostics when a specific policy rule changes or breaks.",
+            "importance": 12,
+            "review_count": 12
+          },
+          {
+            "number": 36853,
+            "repo": "bitcoin/bitcoin",
+            "title": "test: Add test for CompactSize larger than MAX_SIZE value",
+            "author": {
+              "username": "maflcko",
+              "uuid": "can_marcofalke"
+            },
+            "summary": "This PR adds a unit test to verify the handling of CompactSize integers that exceed the maximum allowed size. It ensures robust error handling and prevents potential edge-case parsing vulnerabilities.",
+            "technical_summary": "The test exercises the deserialization path for `CompactSize` integers when values surpass `MAX_SIZE`. By explicitly feeding out-of-bounds integer encodings into the stream parser, it validates that the decoding logic correctly throws an exception rather than failing silently or causing undefined behavior. This improves test coverage for basic serialization primitives used throughout Bitcoin Core.",
+            "importance": 11,
+            "review_count": 11
+          },
+          {
+            "number": 36988,
+            "repo": "bitcoin/bitcoin",
+            "title": "guix: replace search-our-patches with local-file",
+            "author": {
+              "username": "Sjors",
+              "uuid": "can_sjors_provoost"
+            },
+            "summary": "This PR updates the Guix packaging configuration to replace the deprecated `search-our-patches` mechanism with `local-file`. It modernizes the build system definitions for upcoming releases.",
+            "technical_summary": "Guix definitions are updated to utilize standard `local-file` expressions instead of custom patch-searching functions. This aligns the repository with modern Guix idioms and avoids deprecation warnings during the build environment setup. The underlying patch application logic remains functionally identical for reproducible builds.",
+            "importance": 11,
+            "review_count": 11
+          },
+          {
+            "number": 37047,
+            "repo": "bitcoin/bitcoin",
+            "title": "fuzz: unpoison argc/argv in LLVMFuzzerInitialize under MSan",
+            "author": {
+              "username": "fanquake",
+              "uuid": "can_michael_ford"
+            },
+            "summary": "This PR fixes a memory sanitizer (MSan) compatibility issue in the fuzzing harness initialization code. It ensures fuzzing infrastructure compiles and runs cleanly under MSan.",
+            "technical_summary": "Under MemorySanitizer (MSan), passing uninitialized `argc` and `argv` parameters to certain initialization routines triggers false-positive diagnostic reports. This PR uses appropriate MSan unpoisoning annotations (`__msan_unpoison`) on `argc` and `argv` within `LLVMFuzzerInitialize`. This allows the fuzzing harness to execute safely without triggering sanitizer assertions during environment startup.",
+            "importance": 10,
+            "review_count": 10
+          },
+          {
+            "number": 36832,
+            "repo": "bitcoin/bitcoin",
+            "title": "test: speed up wallet unit test",
+            "author": {
+              "username": "ViniciusCestarii",
+              "uuid": "auto_vinicius_cestari"
+            },
+            "summary": "This PR optimizes the execution time of wallet unit tests to improve developer feedback loops. It reduces CI pipeline latency by streamlining redundant test operations.",
+            "technical_summary": "The optimization avoids unnecessary disk I/O, redundant database flushing, or heavy key generation steps inside specific wallet test cases. By mocking or bypassing heavy cryptographic and storage initialization sequences where they are not strictly required, the wall-clock time for executing the test binary is significantly decreased. This directly improves developer workflow efficiency without altering production wallet behavior.",
+            "importance": 9,
+            "review_count": 9
+          },
+          {
+            "number": 36931,
+            "repo": "bitcoin/bitcoin",
+            "title": "test: cover negative output after positive in CheckTransaction",
+            "author": {
+              "username": "ViniciusCestarii",
+              "uuid": "auto_vinicius_cestari"
+            },
+            "summary": "This PR adds test coverage for transaction validity checks involving negative outputs placed after positive outputs. It ensures strict adherence to transaction validation rules.",
+            "technical_summary": "The test case explicitly feeds a malformed transaction containing a positive output followed by a negative output into `CheckTransaction`. It verifies that the validation engine correctly rejects the transaction under all ordering scenarios. This prevents potential edge-case oversights where validation logic might assume malicious ordering properties.",
+            "importance": 9,
+            "review_count": 9
+          },
+          {
+            "number": 36827,
+            "repo": "bitcoin/bitcoin",
+            "title": "test: Kill validation mutants",
+            "author": {
+              "username": "Zeegaths",
+              "uuid": "auto_mary_wangui"
+            },
+            "summary": "This PR targets the mutation testing suite within the validation subsystem to ensure existing tests effectively catch code modifications. It increases overall validation test rigor and reliability.",
+            "technical_summary": "Using mutation testing tools, the author identified fragile or unasserted lines of code within validation logic and introduced stricter test assertions. These changes modify existing test cases to ensure that changing relational operators, return values, or conditional branches within validation functions causes explicit test failures. As a result, the test suite's ability to catch subtle regression bugs is enhanced.",
+            "importance": 8,
+            "review_count": 8
+          },
+          {
+            "number": 36998,
+            "repo": "bitcoin/bitcoin",
+            "title": "fuzz: DisableNextWrite in mempool targets",
+            "author": {
+              "username": "erickcestari",
+              "uuid": "auto_erick_cestari"
+            },
+            "summary": "Disables the NextWrite function within specific memory pool fuzzing targets. This prevents potential write operations during fuzz testing, increasing stability and reliability.",
+            "technical_summary": "The PR modifies the mempool fuzz targets to explicitly call DisableNextWrite, ensuring that state transitions during fuzzing do not trigger unintended disk writes or file I/O operations. This isolates the fuzz test execution environment, removing nondeterministic side effects related to storage persistence. Consequently, the fuzz harness runs faster and avoids filling test runners' disks with ephemeral fuzz data.",
+            "importance": 6,
+            "review_count": 6
+          },
+          {
+            "number": 36981,
+            "repo": "bitcoin/bitcoin",
+            "title": "depends: disable unused IPC accept filters in zeromq",
+            "author": {
+              "username": "fanquake",
+              "uuid": "can_michael_ford"
+            },
+            "summary": "Disables unused IPC accept filters in ZeroMQ dependencies during cross-compilation builds. This reduces unnecessary attack surface and build complexity.",
+            "technical_summary": "The dependency build configurations for ZeroMQ are updated to disable extraneous Inter-Process Communication (IPC) accept filters that are unneeded by Bitcoin Core's notification system. Stripping out these unused features streamlines the compiled dependency footprint and avoids potential portability issues on specialized target platforms. It reflects best practices for minimizing embedded dependency complexity in the depends system.",
+            "importance": 6,
+            "review_count": 6
+          },
+          {
+            "number": 37074,
+            "repo": "bitcoin/bitcoin",
+            "title": "doc: Clarify that scripted-diffs should be reviewed",
+            "author": {
+              "username": "maflcko",
+              "uuid": "can_marcofalke"
+            },
+            "summary": "This documentation update explicitly clarifies that scripted-diffs require thorough review. It reinforces best practices for code contribution and review standards.",
+            "technical_summary": "The documentation files governing the pull request review process and contributor guidelines were updated to highlight the necessity of carefully auditing scripted diffs. While scripted diffs automate large-scale text transformations, they can obscure subtle semantic changes if not scrutinized properly. This doc change provides clearer expectations for maintainers and reviewers evaluating such automated patches. It adds no functional code changes to Bitcoin Core binaries.",
+            "importance": 5,
+            "review_count": 5
+          },
+          {
+            "number": 37008,
+            "repo": "bitcoin/bitcoin",
+            "title": "cmake: Always disable `install_name_tool` search in macOS cross-builds",
+            "author": {
+              "username": "hebasto",
+              "uuid": "can_hennadii_stepanov"
+            },
+            "summary": "Ensures the macOS cross-build configuration always disables searches for `install_name_tool`. This prevents build system contamination from host tools during compilation.",
+            "technical_summary": "The CMake configuration files are updated to explicitly bypass looking up the macOS `install_name_tool` when cross-compiling from non-macOS host environments. Previously, improper detection could cause the build system to attempt linking against or invoking host-specific utilities, breaking determinism. This change enforces a cleaner separation of build tools, ensuring robust cross-platform compilation for macOS targets.",
+            "importance": 5,
+            "review_count": 5
+          },
+          {
+            "number": 37007,
+            "repo": "bitcoin/bitcoin",
+            "title": "refactor: Add missing explicit instantiations of function templates",
+            "author": {
+              "username": "hebasto",
+              "uuid": "can_hennadii_stepanov"
+            },
+            "summary": "This refactoring PR adds missing explicit instantiations of function templates to ensure consistent compilation across different toolchains. It prevents potential linker errors.",
+            "technical_summary": "Certain function templates lacked explicit instantiation declarations, relying instead on implicit instantiation which can occasionally lead to missing symbols depending on compiler optimization flags and translation unit combinations. By explicitly declaring these instantiations in the source files, the compiler guarantees the symbols are emitted. This improves build reliability across diverse C++ compiler environments.",
+            "importance": 5,
+            "review_count": 5
+          },
+          {
+            "number": 37103,
+            "repo": "bitcoin/bitcoin",
+            "title": "depends, qt: Add missing <stdlib.h> for `getenv`",
+            "author": {
+              "username": "hebasto",
+              "uuid": "can_hennadii_stepanov"
+            },
+            "summary": "This PR adds a missing `<stdlib.h>` include to ensure the `getenv` function is properly declared. It fixes compilation errors on specific dependency and Qt toolchain configurations.",
+            "technical_summary": "Certain build configurations and target platforms failed to compile because the `getenv` standard library function was used without an explicit inclusion of `<stdlib.h>`. This omission caused implicit function declaration warnings or hard errors depending on the strictness of the compiler toolchain. The patch explicitly injects the required header include into the affected source files within the dependency and Qt build trees. This ensures cross-platform compilation compatibility.",
+            "importance": 4,
+            "review_count": 4
+          },
+          {
+            "number": 37022,
+            "repo": "bitcoin/bitcoin",
+            "title": "test: cover batched NOTFOUND fallback in p2p_tx_download.py",
+            "author": {
+              "username": "brunoerg",
+              "uuid": "can_bruno_garcia"
+            },
+            "summary": "Adds test coverage for the batched NOTFOUND fallback mechanism in transaction downloading. This ensures nodes correctly handle peer responses when requested transactions are missing.",
+            "technical_summary": "The Python functional test `p2p_tx_download.py` is updated to include a scenario verifying the fallback behavior when a batch of transaction announcements results in a NOTFOUND response. It forces the node under test to request the missing transactions through alternative logic paths rather than stalling or disconnecting. This improves the robustness of the transaction download pipeline under adversarial or high-latency network conditions.",
+            "importance": 4,
+            "review_count": 4
+          },
+          {
+            "number": 36952,
+            "repo": "bitcoin/bitcoin",
+            "title": "doc: AssertUnreachable and NONFATAL_UNREACHABLE",
+            "author": {
+              "username": "maflcko",
+              "uuid": "can_marcofalke"
+            },
+            "summary": "Adds developer documentation regarding `AssertUnreachable` and `NONFATAL_UNREACHABLE` macros. This guides contributors on proper error handling and panic paths in the codebase.",
+            "technical_summary": "This documentation update details the intended usage semantics, safety guarantees, and runtime implications of using `AssertUnreachable` versus `NONFATAL_UNREACHABLE`. It clarifies when it is appropriate to crash the node via fatal assertions versus handling unexpected control flow gracefully in production builds. This promotes consistent codebase idioms across future pull requests.",
+            "importance": 4,
+            "review_count": 4
+          },
+          {
+            "number": 36923,
+            "repo": "bitcoin/bitcoin",
+            "title": "test: construct `miniminer_tests` inputs/outputs declaratively",
+            "author": {
+              "username": "yuvicc",
+              "uuid": "auto_i_am_yuvi"
+            },
+            "summary": "This PR refactors `miniminer_tests` to construct inputs and outputs declaratively, improving test readability and maintenance. It has no impact on production consensus or node operation.",
+            "technical_summary": "The test suite setup code for `miniminer` is restructured to use declarative data structures rather than imperative procedural initialization. This reduces boilerplate code and makes test scenarios easier to reason about and extend. By cleanly separating test case definitions from execution logic, future test additions become less error-prone.",
+            "importance": 4,
+            "review_count": 4
+          },
+          {
+            "number": 37011,
+            "repo": "bitcoin/bitcoin",
+            "title": "test: fix input check of bumped tx in wallet_spend_unconfirmed.py",
+            "author": {
+              "username": "theStack",
+              "uuid": "can_sebastian_falbesoner"
+            },
+            "summary": "This PR fixes an input validation check within a wallet test concerning transactions that have been \"bumped\" or replaced by a higher-fee version. By correcting this test, it ensures the wallet's handling of RBF transactions is accurately verified, enhancing the reliability of Bitcoin Core's wallet features.",
+            "technical_summary": "This change addresses an inaccuracy in the `wallet_spend_unconfirmed.py` functional test, specifically regarding the validation of inputs for a transaction that has undergone a fee bump (RBF). The fix involves adjusting the test's expectations or the way the bumped transaction's inputs are verified, ensuring the test correctly reflects the wallet's behavior. This prevents false test failures and guarantees the robust testing of wallet RBF logic.",
+            "importance": 4,
+            "review_count": 4
+          },
+          {
+            "number": 37110,
+            "repo": "bitcoin/bitcoin",
+            "title": "test: fix ineffective checks in rpc_psbt.py",
+            "author": {
+              "username": "theStack",
+              "uuid": "can_sebastian_falbesoner"
+            },
+            "summary": "This test fix resolves ineffective assertions within the PSBT RPC functional tests. It ensures the test suite reliably validates Partially Signed Bitcoin Transactions.",
+            "technical_summary": "The Python-based functional test `rpc_psbt.py` contained assertions or conditional checks that were inadvertently ineffective due to syntax or logic flaws, potentially masking regressions. This patch refactors the test code to properly assert expected outputs and error states during PSBT manipulation operations. Improving test assertions guarantees that future modifications to the PSBT workflow will be accurately intercepted by the test runner. It has no effect on production code behavior.",
+            "importance": 3,
+            "review_count": 3
+          },
+          {
+            "number": 36972,
+            "repo": "bitcoin/bitcoin",
+            "title": "doc: clarify that `backupwallet` requires a filename",
+            "author": {
+              "username": "l0rinc",
+              "uuid": "can_lorinc_pap"
+            },
+            "summary": "This documentation update clarifies that the `backupwallet` RPC command explicitly requires a filename argument. It helps prevent user error when executing wallet backups.",
+            "technical_summary": "The inline help documentation and reference text for the `backupwallet` JSON-RPC method were enhanced to explicitly state that the destination filename parameter is mandatory. Previously, users might have inferred optional behavior, leading to runtime errors or ambiguous execution when omitting the argument. This change updates the RPC description strings returned by `help` and general documentation pages. It introduces no logical changes to the RPC execution handler itself.",
+            "importance": 3,
+            "review_count": 3
+          },
+          {
+            "number": 37045,
+            "repo": "bitcoin/bitcoin",
+            "title": "lint: Fix check-doc.py with spaces in paths",
+            "author": {
+              "username": "hamdyaea",
+              "uuid": "auto_hamdy_abou_el_anein"
+            },
+            "summary": "This PR fixes a bug in the documentation checking script (`check-doc.py`) when paths contain spaces. It ensures CI scripts run reliably across different host environments.",
+            "technical_summary": "The Python-based lint script `check-doc.py` previously failed to properly quote or handle file paths containing whitespace characters during directory traversal and command execution. This fix updates the path handling and string formatting logic to safely parse paths with spaces. Consequently, developer environments or CI nodes operating in custom directories do not experience spurious lint failures.",
+            "importance": 3,
+            "review_count": 3
+          },
+          {
+            "number": 37051,
+            "repo": "bitcoin/bitcoin",
+            "title": "test: fix block file integrity check in feature_blocksxor.py",
+            "author": {
+              "username": "theStack",
+              "uuid": "can_sebastian_falbesoner"
+            },
+            "summary": "Fixes a block file integrity check within the `feature_blocksxor.py` functional test. This prevents flaky or false-negative test results during regression testing.",
+            "technical_summary": "The functional test verifying XOR-obfuscated block files contained an erroneous integrity check that could sporadically fail depending on file timing or layout expectations. The assertion logic has been corrected to properly validate the expected byte transformations of the block data on disk. This ensures deterministic execution of the test suite in continuous integration environments.",
+            "importance": 3,
+            "review_count": 3
+          },
+          {
+            "number": 36996,
+            "repo": "bitcoin/bitcoin",
+            "title": "fuzz: fix timelock range in miniscript_smart",
+            "author": {
+              "username": "erickcestari",
+              "uuid": "auto_erick_cestari"
+            },
+            "summary": "Fixes an invalid timelock range within the miniscript smart contract fuzzing target. This ensures fuzz inputs remain within valid consensus boundaries.",
+            "technical_summary": "The miniscript fuzz harness `miniscript_smart` was generating or validating absolute and relative timelocks using an incorrect boundary constraint. This commit updates the valid range parameters to align with Bitcoin's strict protocol limits for locktimes and sequence numbers. Preventing out-of-bounds timelocks avoids masking deeper evaluation bugs or triggering unintended assertion failures during fuzzing campaigns.",
+            "importance": 3,
+            "review_count": 3
+          },
+          {
+            "number": 37010,
+            "repo": "bitcoin/bitcoin",
+            "title": "test: fix no-immediate-response check in p2p_orphan_handling.py",
+            "author": {
+              "username": "theStack",
+              "uuid": "can_sebastian_falbesoner"
+            },
+            "summary": "This PR fixes a check within a P2P test that verifies the node's response behavior when handling orphan transactions. By correcting this test, it ensures that Bitcoin Core's P2P logic for orphan transactions is accurately validated, improving the overall robustness of the network layer.",
+            "technical_summary": "This PR addresses an issue in the `p2p_orphan_handling.py` functional test where the `no-immediate-response` check was incorrectly implemented or triggered. The fix involves refining the test's assertion logic or timing parameters to accurately reflect the expected asynchronous behavior of the node when processing orphan transactions. This ensures the test reliably verifies the P2P layer's handling of unconfirmed transactions without introducing false positives or negatives.",
+            "importance": 3,
+            "review_count": 3
+          },
+          {
+            "number": 36820,
+            "repo": "bitcoin/bitcoin",
+            "title": "refactor: remove more dead code",
+            "author": {
+              "username": "fanquake",
+              "uuid": "can_michael_ford"
+            },
+            "summary": "This PR cleans up the codebase by removing additional blocks of dead, unreferenced code. It reduces binary bloat and simplifies future maintenance.",
+            "technical_summary": "Using static analysis and internal code auditing, this patch identifies and excises unused functions, unreferenced helper structs, and orphaned constants across various source files. Removing dead code reduces the cognitive load on reviewers and prevents obsolete paths from lingering during major refactors. No active execution paths or consensus-critical logic are altered by this change. It is a routine codebase hygiene improvement.",
+            "importance": 2,
+            "review_count": 2
+          },
+          {
+            "number": 37075,
+            "repo": "bitcoin/bitcoin",
+            "title": "test: fix port collision in feature_torcontrol.py",
+            "author": {
+              "username": "ViniciusCestarii",
+              "uuid": "auto_vinicius_cestari"
+            },
+            "summary": "Resolves a port collision issue in the `feature_torcontrol.py` functional test. This eliminates intermittent test failures caused by simultaneous socket bindings.",
+            "technical_summary": "The Tor control functional test was occasionally failing due to race conditions or hardcoded port allocations conflicting with concurrent tests running on the same host. The fix dynamically allocates or better manages the local port used for the mock Tor control connection. This hardens the test suite against environmental resource contention in parallel CI pipelines.",
+            "importance": 2,
+            "review_count": 2
+          },
+          {
+            "number": 36984,
+            "repo": "bitcoin/bitcoin",
+            "title": "[32.x] Backports",
+            "author": {
+              "username": "fanquake",
+              "uuid": "can_michael_ford"
+            },
+            "summary": "This PR applies routine backports for the 32.x release branch, incorporating necessary bug fixes and maintenance patches. It keeps the release branch stable.",
+            "technical_summary": "A collection of vetted bug fixes and non-controversial maintenance commits are cherry-picked into the 32.x release branch. The changes involve standard backporting protocols to maintain stability without altering major functionality or consensus rules. CI checks validate that the branch remains clean and ready for release tagging.",
+            "importance": 2,
+            "review_count": 2
+          },
+          {
+            "number": 36961,
+            "repo": "bitcoin/bitcoin",
+            "title": "ci: enable `readability-redundant-access-specifiers`",
+            "author": {
+              "username": "fanquake",
+              "uuid": "can_michael_ford"
+            },
+            "summary": "This CI update enables the `readability-redundant-access-specifiers` clang-tidy check across the codebase. It helps maintain cleaner, more idiomatic C++ class definitions.",
+            "technical_summary": "The continuous integration pipeline is updated to enforce the `readability-redundant-access-specifiers` lint rule, catching unnecessary repeated `public:`, `private:`, or `protected:` specifiers within class declarations. This static analysis enforcement prevents style regressions and ensures uniform code formatting. The changes are purely stylistic and introduce no runtime modifications.",
+            "importance": 2,
+            "review_count": 2
+          },
+          {
+            "number": 37122,
+            "repo": "bitcoin/bitcoin",
+            "title": "doc: remove reference to deleted callback.h",
+            "author": {
+              "username": "EkoEdyP",
+              "uuid": "auto_ekoedyp"
+            },
+            "summary": "This documentation fix removes an outdated reference to a deleted header file, `callback.h`. It keeps developer documentation accurate and up-to-date.",
+            "technical_summary": "Following previous refactoring efforts that removed `callback.h`, markdown and comment references pointing to this obsolete header persisted in the documentation. This PR scrubs those remaining references to prevent confusion for developers navigating the internal APIs. It is a purely documentation-focused maintenance task.",
+            "importance": 1,
+            "review_count": 1
+          },
+          {
+            "number": 37040,
+            "repo": "bitcoin/bitcoin",
+            "title": "test: fix private key check in wallet_listdescriptors.py",
+            "author": {
+              "username": "theStack",
+              "uuid": "can_sebastian_falbesoner"
+            },
+            "summary": "Fixes an incorrect private key check within the `wallet_listdescriptors.py` functional test. This ensures wallet descriptor tests accurately validate key ownership logic.",
+            "technical_summary": "The wallet descriptor functional test contained a flawed assertion regarding private key presence or derivation paths when listing descriptors. The test logic has been corrected to properly inspect the wallet's internal structures against the expected descriptor states. This guarantees that wallet APIs maintain strict correctness guarantees regarding private key exposure and descriptor categorization.",
+            "importance": 1,
+            "review_count": 1
+          }
+        ]
+      }
+    ],
+    "hot": [
+      {
+        "name": "Strategic Initiatives",
+        "prs": [
+          {
+            "number": 36598,
+            "repo": "bitcoin/bitcoin",
+            "title": "[Demo] validation: remove AssumeUTXO",
+            "author": {
+              "username": "l0rinc",
+              "uuid": "can_lorinc_pap"
+            },
+            "event_count": 12,
+            "summary": "This demonstration PR removes the AssumeUTXO feature entirely from the validation logic. It serves as an exploratory step to evaluate codebase state without the AssumeUTXO subsystem.",
+            "technical_summary": "The pull request strips out the AssumeUTXO validation paths, configuration flags, and related state transitions from validation.cpp and associated headers. By cleanly removing these hooks, the codebase temporarily drops the background chain-sync acceleration logic dependent on pre-verified snapshots. This allows developers to test core validation mechanics in isolation or review the footprint reduction of removing the feature. It represents a targeted architectural excision for experimental or refactoring purposes."
+          }
+        ]
+      },
+      {
+        "name": "Network & Privacy",
+        "prs": [
+          {
+            "number": 37005,
+            "repo": "bitcoin/bitcoin",
+            "title": "net: Preserve HTTP and P2P socket errors before unlocking",
+            "author": {
+              "username": "natanleung",
+              "uuid": "auto_nicholas_leung"
+            },
+            "event_count": 11,
+            "summary": "This PR ensures that HTTP and P2P socket error codes are correctly preserved prior to unlocking mechanisms. It prevents error state overwrites, improving diagnostic reliability and network error handling.",
+            "technical_summary": "In the networking subsystem, socket operations sometimes cleared or overwrote underlying system error numbers (errno) during mutex unlocking sequences. This fix captures the error code immediately after the system call fails and ensures it remains intact through the lock release phase. Consequently, logging and error reporting subsystems receive the exact low-level failure reason rather than generic or misleading error states. This improves the robustness of debugging network and HTTP transport issues in Bitcoin Core."
+          }
+        ]
+      },
+      {
+        "name": "Maintenance & Tech Debt",
+        "prs": [
+          {
+            "number": 36318,
+            "repo": "bitcoin/bitcoin",
+            "title": "validation: Ensure Invalid ValidationState has result",
+            "author": {
+              "username": "optout21",
+              "uuid": "auto_optout21"
+            },
+            "event_count": 13,
+            "summary": "This PR ensures that any `ValidationState` marked as invalid always contains a specific error result. This improves the robustness and clarity of error reporting within the validation subsystem.",
+            "technical_summary": "The modification enforces that when `ValidationState::Invalid()` is called, a corresponding `ValidationResult` is explicitly set. Previously, it was possible for an invalid state to be returned without a specific error code or reason, making debugging and error handling more difficult. This guarantees that all invalid states provide actionable information, improving the reliability of error propagation through the validation logic."
+          },
+          {
+            "number": 36068,
+            "repo": "bitcoin/bitcoin",
+            "title": "fuzz: reuse one fuzzed wallet across inputs",
+            "author": {
+              "username": "brunoerg",
+              "uuid": "can_bruno_garcia"
+            },
+            "event_count": 10,
+            "summary": "This PR optimizes the fuzzer for wallet-related code by reusing a single fuzzed wallet instance across multiple test inputs. This significantly improves the efficiency and speed of wallet fuzz testing.",
+            "technical_summary": "The wallet fuzzer harness is modified to initialize a single `CWallet` object at the start of the fuzzing process. This instance is then reused for subsequent fuzzed inputs, avoiding the overhead of repeated wallet creation and destruction. This optimization allows for a greater number of fuzzing iterations within the same timeframe, enhancing test coverage."
+          },
+          {
+            "number": 37047,
+            "repo": "bitcoin/bitcoin",
+            "title": "fuzz: unpoison argc/argv in LLVMFuzzerInitialize under MSan",
+            "author": {
+              "username": "fanquake",
+              "uuid": "can_michael_ford"
+            },
+            "event_count": 10,
+            "summary": "This PR fixes a memory sanitizer (MSan) compatibility issue in the fuzzing harness initialization code. It ensures fuzzing infrastructure compiles and runs cleanly under MSan.",
+            "technical_summary": "Under MemorySanitizer (MSan), passing uninitialized `argc` and `argv` parameters to certain initialization routines triggers false-positive diagnostic reports. This PR uses appropriate MSan unpoisoning annotations (`__msan_unpoison`) on `argc` and `argv` within `LLVMFuzzerInitialize`. This allows the fuzzing harness to execute safely without triggering sanitizer assertions during environment startup."
+          }
+        ]
+      }
+    ]
+  },
+  "discussions": [
+    {
+      "source": "Delving",
+      "subject": "Introducing NAEST: Watch-Only Wallets and Stealth Addresses for Post-Quantum Bitcoin",
+      "author": {
+        "username": "nazirk",
+        "uuid": "auto_nazirk"
+      },
+      "link": "https://delvingbitcoin.org/t/introducing-naest-watch-only-wallets-and-stealth-addresses-for-post-quantum-bitcoin/3139/1",
+      "message_count": 7,
+      "summary": "Bitcoin developers are evaluating new, highly secure signature schemes to protect the network against future quantum computing threats. This proactive research ensures Bitcoin remains resilient and secure for generations to come.",
+      "technical_summary": "The discussion focuses on preparing Bitcoin for Cryptographically Relevant Quantum Computers (CRQCs) by researching cryptographically conservative signature schemes like FAEST. Recent developments address verification edge cases, specifically confirming that the verifier properly enforces the full nested relation to reject invalid plain FAEST signatures. Contributors are analyzing these cryptographic constraints to ensure seamless integration without compromising Bitcoin's strict verification standards. Next steps involve further protocol scrutiny and vetting implementation details of these quantum-resistant alternatives."
+    },
+    {
+      "source": "Delving",
+      "subject": "2009. a 5 year exit for the early P2PK coins instead of a freeze, and P2PK spend stats 2018-2026",
+      "author": {
+        "username": "Shridlock",
+        "uuid": "auto_shridlock"
+      },
+      "link": "https://delvingbitcoin.org/t/2009-a-5-year-exit-for-the-early-p2pk-coins-instead-of-a-freeze-and-p2pk-spend-stats-2018-2026/3199/1",
+      "message_count": 7,
+      "summary": "Developers are proactively planning solutions to secure early Bitcoin funds in case older cryptographic signatures ever become vulnerable. This ensures foundational coins remain protected without requiring complex new signature systems.",
+      "technical_summary": "The discussion outlines a three-part strategy focused on addressing early P2PK coins if legacy signature schemes are broken, with this first part representing the most urgent phase. Crucially, this initial mitigation requires no new signature scheme implementation. The debate bridges perspectives from both the original coin owners possessing their seeds and external observers. Real-world testing has validated the approach, confirming its viability for securing vulnerable early outputs. Architectural focus remains on practical, backward-compatible safeguards against potential cryptographic failures."
+    },
+    {
+      "source": "Delving",
+      "subject": "Exnode: a Bitcoin Full Node in Elixir/OTP",
+      "author": {
+        "username": "Bruno Garcia",
+        "uuid": "can_bruno_garcia"
+      },
+      "link": "https://delvingbitcoin.org/t/exnode-a-bitcoin-full-node-in-elixir-otp/3144/1",
+      "message_count": 7,
+      "summary": "Developers are discussing progress on exnode, an experimental Bitcoin full node built in Elixir. This alternative implementation helps explore new software architectures for the Bitcoin network.",
+      "technical_summary": "The discussion focuses on the shadow monitor integration within the experimental Elixir-based Bitcoin full node, exnode. Bruno Garcia clarifies that the shadow monitor operates as an optional, asynchronous, and post-commit oracle entirely decoupled from exnode's state transition boundary. It features its own dedicated startup catch-up and ahead-reconciliation mechanisms to ensure robust observability without impacting core node consensus performance. Further work involves refining this decoupled architecture to safely handle asynchronous state verification."
+    },
+    {
+      "source": "Delving",
+      "subject": "Joint statement on post-quantum signature prioritization",
+      "author": {
+        "username": "Pieter Wuille",
+        "uuid": "can_pieter_wuille"
+      },
+      "link": "https://delvingbitcoin.org/t/joint-statement-on-post-quantum-signature-prioritization/3166/1",
+      "message_count": 7,
+      "summary": "Bitcoin developers are making the integration of post-quantum cryptography their top priority. This upgrade path protects your digital assets against future threats from quantum computers.",
+      "technical_summary": "The discussion focuses on prioritizing post-quantum signature schemes to future-proof Bitcoin against quantum computing threats. Developers are evaluating draft BIPs that outline concrete upgrade paths for integrating these advanced cryptographic primitives. Architectural debates center on balancing signature size, verification performance, and backward compatibility during the transition. The immediate roadmap requires finalizing the draft BIPs, building consensus on the specific signature algorithms to adopt, and establishing secure migration paths for existing users."
+    },
+    {
+      "source": "Delving",
+      "subject": "Handling PQ signatures on the stack",
+      "author": {
+        "username": "conduition",
+        "uuid": "auto_conduition"
+      },
+      "link": "https://delvingbitcoin.org/t/handling-pq-signatures-on-the-stack/3128/7",
+      "message_count": 7,
+      "summary": "Bitcoin developers are discussing ways to optimize the network for handling larger data files safely. This update aims to improve overall performance without compromising the security of the blockchain.",
+      "technical_summary": "The discussion revolves around optimizing Bitcoin's script interpreter by storing stack elements as reference-counted objects to handle data larger than the traditional 520-byte limit. This has sparked architectural debates regarding opcode behavior, specifically whether opcodes like DUP, 2DUP, and PICK should fail when attempting to copy elements exceeding 520 bytes. Proposals include enforcing strict rules where oversized elements can only originate directly from the witness stack, preventing internal duplication and equality comparisons. Developers are weighing the performance gains of refactoring stack memory against the consensus and security implications of altering legacy opcode semantics for large data."
+    }
+  ],
+  "shoutouts": {
+    "new_contributors": [
+      {
+        "username": "EkoEdyP",
+        "uuid": "auto_ekoedyp"
+      },
+      {
+        "username": "Zeegaths",
+        "uuid": "auto_mary_wangui"
+      },
+      {
+        "username": "enochaz",
+        "uuid": "auto_enoch_azariah"
+      },
+      {
+        "username": "erickcestari",
+        "uuid": "auto_erick_cestari"
+      },
+      {
+        "username": "hamdyaea",
+        "uuid": "auto_hamdy_abou_el_anein"
+      },
+      {
+        "username": "rahadbhuiya",
+        "uuid": "auto_rahad_bhuiya"
+      }
+    ],
+    "top_authors": [
+      {
+        "user": {
+          "username": "fanquake",
+          "uuid": "can_michael_ford"
+        },
+        "count": 6
+      },
+      {
+        "user": {
+          "username": "theStack",
+          "uuid": "can_sebastian_falbesoner"
+        },
+        "count": 5
+      },
+      {
+        "user": {
+          "username": "maflcko",
+          "uuid": "can_marcofalke"
+        },
+        "count": 4
+      },
+      {
+        "user": {
+          "username": "ViniciusCestarii",
+          "uuid": "auto_vinicius_cestari"
+        },
+        "count": 4
+      },
+      {
+        "user": {
+          "username": "hebasto",
+          "uuid": "can_hennadii_stepanov"
+        },
+        "count": 3
+      }
+    ],
+    "top_reviewers": [
+      {
+        "user": {
+          "username": "fanquake",
+          "uuid": "can_michael_ford"
+        },
+        "count": 69
+      },
+      {
+        "user": {
+          "username": "maflcko",
+          "uuid": "can_marcofalke"
+        },
+        "count": 41
+      },
+      {
+        "user": {
+          "username": "l0rinc",
+          "uuid": "can_lorinc_pap"
+        },
+        "count": 36
+      },
+      {
+        "user": {
+          "username": "sedited",
+          "uuid": "auto_reproducibility_matters"
+        },
+        "count": 24
+      },
+      {
+        "user": {
+          "username": "optout21",
+          "uuid": "auto_optout21"
+        },
+        "count": 19
+      }
+    ],
+    "all_active": [
+      {
+        "username": "0xB10C",
+        "uuid": "can_0xb10c"
+      },
+      {
+        "username": "aaron-leeb",
+        "uuid": "auto_aaron_leeb"
+      },
+      {
+        "username": "achow101",
+        "uuid": "can_ava_chow"
+      },
+      {
+        "username": "adyshimony",
+        "uuid": "auto_adyshimony"
+      },
+      {
+        "username": "ajtowns",
+        "uuid": "can_anthony_towns"
+      },
+      {
+        "username": "alexanderwiederin",
+        "uuid": "auto_alexander_wiederin"
+      },
+      {
+        "username": "andrewtoth",
+        "uuid": "can_andrew_toth"
+      },
+      {
+        "username": "arejula27",
+        "uuid": "auto_igo_ar_jula_a_sa"
+      },
+      {
+        "username": "ariard",
+        "uuid": "can_antoine_riard"
+      },
+      {
+        "username": "auditbenchaibot",
+        "uuid": "auto_audit_bench_ai"
+      },
+      {
+        "username": "bfabricio",
+        "uuid": "auto_fabricio_bottega"
+      },
+      {
+        "username": "brunoerg",
+        "uuid": "can_bruno_garcia"
+      },
+      {
+        "username": "carloantinarella",
+        "uuid": "auto_carlo_antinarella"
+      },
+      {
+        "username": "Christewart",
+        "uuid": "can_chris_stewart"
+      },
+      {
+        "username": "Conradgabe",
+        "uuid": "auto_isuekebho_gabriel"
+      },
+      {
+        "username": "Crypt-iQ",
+        "uuid": "auto_eugene_siegel"
+      },
+      {
+        "username": "cyb3ralbert",
+        "uuid": "auto_cyb3ralbert"
+      },
+      {
+        "username": "danielabrozzoni",
+        "uuid": "auto_daniela_brozzoni"
+      },
+      {
+        "username": "darosior",
+        "uuid": "can_antoine_poinsot"
+      },
+      {
+        "username": "davidgumberg",
+        "uuid": "auto_david_gumberg"
+      },
+      {
+        "username": "edilmedeiros",
+        "uuid": "auto_jos_edil_guimar_es_de_medeiros"
+      },
+      {
+        "username": "EkoEdyP",
+        "uuid": "auto_ekoedyp"
+      },
+      {
+        "username": "enessubass",
+        "uuid": "auto_enes_subas"
+      },
+      {
+        "username": "enochaz",
+        "uuid": "auto_enoch_azariah"
+      },
+      {
+        "username": "erickcestari",
+        "uuid": "auto_erick_cestari"
+      },
+      {
+        "username": "Eunovo",
+        "uuid": "auto_oghenovo_usiwoma"
+      },
+      {
+        "username": "fanquake",
+        "uuid": "can_michael_ford"
+      },
+      {
+        "username": "fjahr",
+        "uuid": "can_fabian_jahr"
+      },
+      {
+        "username": "flack",
+        "uuid": "auto_flack"
+      },
+      {
+        "username": "furszy",
+        "uuid": "auto_matias_furszyfer"
+      },
+      {
+        "username": "hamdyaea",
+        "uuid": "auto_hamdy_abou_el_anein"
+      },
+      {
+        "username": "heathdutton",
+        "uuid": "auto_heath_dutton"
+      },
+      {
+        "username": "hebasto",
+        "uuid": "can_hennadii_stepanov"
+      },
+      {
+        "username": "hodlinator",
+        "uuid": "can_hodlinator"
+      },
+      {
+        "username": "instagibbs",
+        "uuid": "can_greg_sanders"
+      },
+      {
+        "username": "ismaelsadeeq",
+        "uuid": "can_abubakar_sadiq_ismail"
+      },
+      {
+        "username": "janb84",
+        "uuid": "auto_jan_b"
+      },
+      {
+        "username": "jaromil",
+        "uuid": "auto_jaromil"
+      },
+      {
+        "username": "jeanpablojp",
+        "uuid": "auto_jean_pablo"
+      },
+      {
+        "username": "jpk68",
+        "uuid": "auto_jpk68"
+      },
+      {
+        "username": "jrchatruc",
+        "uuid": "auto_javier_rodr_guez_chatruc"
+      },
+      {
+        "username": "kevkevinpal",
+        "uuid": "auto_kevkevinpal"
+      },
+      {
+        "username": "KY-U",
+        "uuid": "auto_ky_u"
+      },
+      {
+        "username": "l0rinc",
+        "uuid": "can_lorinc_pap"
+      },
+      {
+        "username": "LarryRuane",
+        "uuid": "can_larry_ruane"
+      },
+      {
+        "username": "laxmanacharya8",
+        "uuid": "auto_laxman_acharya"
+      },
+      {
+        "username": "LordMikkel",
+        "uuid": "auto_mikel_garrido"
+      },
+      {
+        "username": "m3dwards",
+        "uuid": "auto_max_edwards"
+      },
+      {
+        "username": "m4ycon",
+        "uuid": "auto_maycon_fabio"
+      },
+      {
+        "username": "maflcko",
+        "uuid": "can_marcofalke"
+      },
+      {
+        "username": "marcofleon",
+        "uuid": "auto_marcofleon"
+      },
+      {
+        "username": "mercie-ux",
+        "uuid": "auto_mercy_mbao"
+      },
+      {
+        "username": "musaHaruna",
+        "uuid": "auto_musa_haruna"
+      },
+      {
+        "username": "mutatrum",
+        "uuid": "auto_mutatrum"
+      },
+      {
+        "username": "mzumsande",
+        "uuid": "can_martin_zumsande"
+      },
+      {
+        "username": "natanleung",
+        "uuid": "auto_nicholas_leung"
+      },
+      {
+        "username": "nebula-21",
+        "uuid": "auto_rogersala21"
+      },
+      {
+        "username": "nervana21",
+        "uuid": "auto_nervana21"
+      },
+      {
+        "username": "nullfail",
+        "uuid": "auto_xyzconstant"
+      },
+      {
+        "username": "optout21",
+        "uuid": "auto_optout21"
+      },
+      {
+        "username": "pablomartin4btc",
+        "uuid": "auto_pablo_martin"
+      },
+      {
+        "username": "pinheadmz",
+        "uuid": "auto_matthew_zipkin"
+      },
+      {
+        "username": "PiRK",
+        "uuid": "auto_pierre_k"
+      },
+      {
+        "username": "pjgg",
+        "uuid": "auto_pablo_gonzalez_granados"
+      },
+      {
+        "username": "polespinasa",
+        "uuid": "auto_pol_espinasa"
+      },
+      {
+        "username": "Pranav-error",
+        "uuid": "auto_r_sai_pranav"
+      },
+      {
+        "username": "pseudoramdom",
+        "uuid": "auto_pseudoramdom"
+      },
+      {
+        "username": "purpleKarrot",
+        "uuid": "auto_daniel_pfeifer"
+      },
+      {
+        "username": "pzafonte",
+        "uuid": "auto_peter_zafonte"
+      },
+      {
+        "username": "rahadbhuiya",
+        "uuid": "auto_rahad_bhuiya"
+      },
+      {
+        "username": "reardencode",
+        "uuid": "can_brandon_black"
+      },
+      {
+        "username": "rkrux",
+        "uuid": "auto_rkrux"
+      },
+      {
+        "username": "rustaceanrob",
+        "uuid": "auto_robert_netzke"
+      },
+      {
+        "username": "ryanofsky",
+        "uuid": "can_russell_yanofsky"
+      },
+      {
+        "username": "sedited",
+        "uuid": "auto_reproducibility_matters"
+      },
+      {
+        "username": "seduless",
+        "uuid": "auto_seduless"
+      },
+      {
+        "username": "shuv-amp",
+        "uuid": "auto_shuvam_pandey"
+      },
+      {
+        "username": "sipa",
+        "uuid": "can_pieter_wuille"
+      },
+      {
+        "username": "Sjors",
+        "uuid": "can_sjors_provoost"
+      },
+      {
+        "username": "sr-gi",
+        "uuid": "auto_sergi_delgado_segura"
+      },
+      {
+        "username": "stickies-v",
+        "uuid": "auto_stickies_v"
+      },
+      {
+        "username": "stoplog",
+        "uuid": "auto_stoplog"
+      },
+      {
+        "username": "stringintech",
+        "uuid": "auto_stringintech"
+      },
+      {
+        "username": "theStack",
+        "uuid": "can_sebastian_falbesoner"
+      },
+      {
+        "username": "vasild",
+        "uuid": "can_vasil_dimov"
+      },
+      {
+        "username": "vicjuma",
+        "uuid": "auto_victor_oluoch"
+      },
+      {
+        "username": "ViniciusCestarii",
+        "uuid": "auto_vinicius_cestari"
+      },
+      {
+        "username": "w0xlt",
+        "uuid": "auto_w0xlt"
+      },
+      {
+        "username": "willcl-ark",
+        "uuid": "auto_will_clark"
+      },
+      {
+        "username": "winterrdog",
+        "uuid": "auto_deacon_st_george"
+      },
+      {
+        "username": "Yudis-bit",
+        "uuid": "auto_yudistira_putra"
+      },
+      {
+        "username": "yuvicc",
+        "uuid": "auto_i_am_yuvi"
+      },
+      {
+        "username": "Zeegaths",
+        "uuid": "auto_mary_wangui"
+      },
+      {
+        "username": "Zippo76",
+        "uuid": "auto_zippo76"
+      }
+    ]
+  }
+}

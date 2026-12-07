@@ -54,7 +54,7 @@
   "tier1_reviews_count": 1330.0,
   "tier2_reviews_count": 3.0,
   "p2016_reviews_count": 1012.0,
-  "modern_reviews_count": 301.0,
+  "modern_reviews_count": 300.0,
   "first_review_date": "2013-07-02T17:53:33",
   "last_review_date": "2026-11-25T16:55:05",
   "prs_authored": 407.0,
@@ -63,9 +63,9 @@
   "avg_pr_ack_velocity_days": 11.072385301644813,
   "avg_concept_lead_time_days": 5.535144624713209,
   "review_reciprocity": 3.2751842751842752,
-  "hybrid_score": 1.6958,
-  "p2016_hybrid_score": 0.6702,
-  "modern_hybrid_score": 0.5975,
+  "hybrid_score": 1.6952,
+  "p2016_hybrid_score": 0.6689,
+  "modern_hybrid_score": 0.5902,
   "impact_score": 64.0,
   "p2016_impact_score": 33.0,
   "modern_impact_score": 30.0,
@@ -87,11 +87,11 @@
     "code": {
       "Infrastructure": 0.824,
       "Network": 0.109,
-      "Mempool": 0.003,
+      "Wallet": 0.03,
       "Consensus": 0.019,
       "Script": 0.007,
-      "Wallet": 0.03,
-      "Cryptography": 0.007
+      "Cryptography": 0.007,
+      "Mempool": 0.003
     },
     "discussion": {
       "Consensus": 0.429,
@@ -100,9 +100,9 @@
   },
   "expertise_domain_scores": {
     "Infrastructure": 0.4947,
-    "Network": 0.0654,
     "Wallet": 0.018,
     "Consensus": 0.1831,
+    "Network": 0.0654,
     "Cryptography": 0.2327
   },
   "p2016_posts": 18.0,

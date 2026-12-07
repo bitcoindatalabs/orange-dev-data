@@ -51,32 +51,37 @@
   "impact_score": 5.0,
   "p2016_impact_score": 5.0,
   "modern_impact_score": 2.0,
-  "threads_started": 0.0,
-  "replies_sent": 0.0,
+  "threads_started": 1.0,
+  "replies_sent": 1.0,
   "ml_threads": 0.0,
-  "delving_threads": 0.0,
+  "delving_threads": 1.0,
   "ml_responses": 0.0,
-  "delving_responses": 0.0,
+  "delving_responses": 1.0,
   "first_active": null,
   "last_active": null,
   "dev_type": "Builder",
   "expertise_domains": [
-    "Infrastructure"
+    "Infrastructure",
+    "Mining"
   ],
   "expertise_by_source": {
     "code": {
       "Infrastructure": 1.0
+    },
+    "discussion": {
+      "Mining": 1.0
     }
   },
   "expertise_domain_scores": {
-    "Infrastructure": 1.0
+    "Infrastructure": 0.6,
+    "Mining": 0.4
   },
-  "p2016_posts": 0.0,
-  "modern_posts": 0.0,
+  "p2016_posts": 2.0,
+  "modern_posts": 2.0,
   "p2016_ml_posts": 0.0,
-  "p2016_delving_posts": 0.0,
+  "p2016_delving_posts": 2.0,
   "modern_ml_posts": 0.0,
-  "modern_delving_posts": 0.0,
+  "modern_delving_posts": 2.0,
   "is_engineer": true,
   "is_reviewer": true,
   "is_researcher": false,
@@ -95,6 +100,23 @@
   "commit_history": {
     "2022": {
       "Documentation": 1.0
+    }
+  },
+  "first_message": {
+    "source": "delving",
+    "subject": "Stratum Local: A Binary Local Mining Protocol for Home Miners and LANs",
+    "date": "2026-12-01",
+    "link": "https://delvingbitcoin.org/t/stratum-local-a-binary-local-mining-protocol-for-home-miners-and-lans/3146/1"
+  },
+  "last_message": {
+    "source": "delving",
+    "subject": "Re: Stratum Local: A Binary Local Mining Protocol for Home Miners and LANs",
+    "date": "2026-12-03",
+    "link": "https://delvingbitcoin.org/t/stratum-local-a-binary-local-mining-protocol-for-home-miners-and-lans/3146/3"
+  },
+  "social_history": {
+    "2026": {
+      "mining": 2
     }
   }
 }

@@ -62,19 +62,16 @@
   "dev_type": "Participant",
   "expertise_domains": [
     "Cryptography",
-    "Consensus",
-    "Mempool"
+    "Consensus"
   ],
   "expertise_by_source": {
     "discussion": {
-      "Mempool": 0.25,
-      "Consensus": 0.25,
+      "Consensus": 0.5,
       "Cryptography": 0.5
     }
   },
   "expertise_domain_scores": {
-    "Mempool": 0.25,
-    "Consensus": 0.25,
+    "Consensus": 0.5,
     "Cryptography": 0.5
   },
   "p2016_posts": 1.0,
@@ -114,13 +111,13 @@
     "2026": {
       "hard-fork-block-size": 1,
       "mempool-fees": 1,
-      "multisig-threshold": 1,
       "privacy": 1,
       "quantum": 1,
-      "scaling": 1,
       "segwit": 1,
+      "signatures-sighash": 1,
       "taproot": 1,
-      "other": 2
+      "testing-devtools": 1,
+      "other": 1
     }
   }
 }

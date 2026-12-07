@@ -1,6 +1,50 @@
 {
-  "generated_at": "2026-12-01T05:46:36.214304+00:00",
+  "generated_at": "2026-12-07T03:04:29.265384+00:00",
   "self_merges": [
+    {
+      "maintainer_id": "can_michael_ford",
+      "maintainer_name": "Michael Ford",
+      "repository": "bitcoin/bitcoin",
+      "pr_number": 36820,
+      "url": "https://github.com/bitcoin/bitcoin/pull/36820",
+      "title": "refactor: remove more dead code",
+      "merged_at": "2026-12-05T17:00:11+00:00",
+      "ack_count": 1,
+      "category": "Light Review"
+    },
+    {
+      "maintainer_id": "can_michael_ford",
+      "maintainer_name": "Michael Ford",
+      "repository": "bitcoin/bitcoin",
+      "pr_number": 37047,
+      "url": "https://github.com/bitcoin/bitcoin/pull/37047",
+      "title": "fuzz: unpoison argc/argv in LLVMFuzzerInitialize under MSan",
+      "merged_at": "2026-12-03T12:34:18+00:00",
+      "ack_count": 1,
+      "category": "Light Review"
+    },
+    {
+      "maintainer_id": "can_michael_ford",
+      "maintainer_name": "Michael Ford",
+      "repository": "bitcoin/bitcoin",
+      "pr_number": 37033,
+      "url": "https://github.com/bitcoin/bitcoin/pull/37033",
+      "title": "rpc: remove duplicate `avgfeerate` key in `getblockstats`",
+      "merged_at": "2026-12-03T10:42:40+00:00",
+      "ack_count": 3,
+      "category": "Administrative Merge"
+    },
+    {
+      "maintainer_id": "can_michael_ford",
+      "maintainer_name": "Michael Ford",
+      "repository": "bitcoin/bitcoin",
+      "pr_number": 36981,
+      "url": "https://github.com/bitcoin/bitcoin/pull/36981",
+      "title": "depends: disable unused IPC accept filters in zeromq",
+      "merged_at": "2026-12-02T10:31:43+00:00",
+      "ack_count": 1,
+      "category": "Light Review"
+    },
     {
       "maintainer_id": "can_michael_ford",
       "maintainer_name": "Michael Ford",
@@ -7694,23 +7738,23 @@
       "maintainer_id": "can_marcofalke",
       "maintainer_name": "MarcoFalke",
       "repository": "bitcoin/bitcoin",
-      "pr_number": 23108,
-      "url": "https://github.com/bitcoin/bitcoin/pull/23108",
-      "title": "ci: Enable extended tests on native Windows",
-      "merged_at": "2021-09-29T06:28:44+00:00",
-      "ack_count": 1,
-      "category": "Light Review"
-    },
-    {
-      "maintainer_id": "can_marcofalke",
-      "maintainer_name": "MarcoFalke",
-      "repository": "bitcoin/bitcoin",
       "pr_number": 23120,
       "url": "https://github.com/bitcoin/bitcoin/pull/23120",
       "title": " test: Remove unused and confusing main parameter from script_util ",
       "merged_at": "2021-09-29T06:28:44+00:00",
       "ack_count": 3,
       "category": "Administrative Merge"
+    },
+    {
+      "maintainer_id": "can_marcofalke",
+      "maintainer_name": "MarcoFalke",
+      "repository": "bitcoin/bitcoin",
+      "pr_number": 23108,
+      "url": "https://github.com/bitcoin/bitcoin/pull/23108",
+      "title": "ci: Enable extended tests on native Windows",
+      "merged_at": "2021-09-29T06:28:44+00:00",
+      "ack_count": 1,
+      "category": "Light Review"
     },
     {
       "maintainer_id": "can_marcofalke",

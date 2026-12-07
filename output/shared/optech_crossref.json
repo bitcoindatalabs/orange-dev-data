@@ -1,4 +1,14 @@
 {
+  "34193": {
+    "optech_url": "https://bitcoinops.org/en/newsletters/2026/12/04/",
+    "date": "2026-12-04",
+    "snippet": "fixes a bug where a failed migration of a legacy\n  wallet to a [descriptor][topic descriptors] wallet could stop the node and\n  leave a partially migrated wallet. Previously, migration deleted the original\n  Berkeley DB (BDB) wallet file before writing the new SQLite database. If a\n  write failed, it triggered an assertion that stopped Bitcoin Core. The user\n  then had to restore the wallet manually from the backup that migration creates\n  automatically. Bitcoin Core now writes the new database in a temporary\n  directory and replaces the original file only after the new database is\n  complete. If writing fails, the original file is left untouched and migration\n  returns an error instead of stopping the node. If a later step fails, Bitcoin\n  Core restores the backup automatically. An earlier migration bug could delete\n  the wallet directory when a migration failed (see [Newsletter #387][news387\n  migration])."
+  },
+  "36895": {
+    "optech_url": "https://bitcoinops.org/en/newsletters/2026/12/04/",
+    "date": "2026-12-04",
+    "snippet": "reduces the memory used by transaction\n  [witnesses][topic segwit] by storing each witness stack as a single serialized\n  allocation instead of a separate allocation for every stack element.\n  Previously, each element carried its own allocation overhead, so a transaction\n  built with many tiny witness elements could occupy far more memory than its\n  weight suggests. Ordinary transactions have only a few elements per input and\n  benefit less. The author reports that the worst-case memory used by\n  transactions kept in memory drops from roughly 28 to 1.6 bytes per weight\n  unit. This lets the mempool hold more transactions within its `-maxmempool`\n  limit. Accessing an individual element now requires parsing the witness from\n  its start, and the author reports worst-case blocks taking 50 to 70 ms longer\n  to validate."
+  },
   "36387": {
     "optech_url": "https://bitcoinops.org/en/newsletters/2026/11/27/",
     "date": "2026-11-27",

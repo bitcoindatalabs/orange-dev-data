@@ -1,6 +1,89 @@
 {
-  "generated_at": "2026-11-29",
+  "generated_at": "2026-12-06",
   "meeting_summaries": [
+    {
+      "date": "2026-12-03",
+      "url": "https://achow101.com/ircmeetings/2026/bitcoin-core-dev.2026-12-03_16_00.log.json",
+      "participant_count": 23,
+      "key_participants": [
+        "fanquake",
+        "fjahr",
+        "sedited",
+        "l0rinc",
+        "darosior",
+        "stratospher"
+      ],
+      "active_participants": [
+        "fanquake",
+        "fjahr",
+        "sedited",
+        "l0rinc",
+        "darosior",
+        "stratospher",
+        "marcofleon",
+        "eugenesiegel",
+        "stringintech",
+        "brunoerg"
+      ],
+      "topics_discussed": [
+        "Kernel WG Update: sedited presented an alternative validation architecture in benchcoin PR 201 and documented in a blog post, achieving reindex-chainstate in 6 to 11 minutes by removing UTXO set manipulation bottlenecks.",
+        "addr-relay WG Update: stratospher discussed addrman data analysis using the isTerrible logic branch under stress, noting resistance to recent spam waves and noting b10c's upcoming writeup on home-node IP rotation spam.",
+        "AssumeUTXO and Validation Refactoring: fanquake and l0rinc highlighted ongoing conceptual debates in PR 36598 regarding removing AssumeUTXO versus fjahr's single-chainstate alternative in PR 37094.",
+        "Seed Nodes and DNS Infrastructure: fanquake noted the removal of 21.ninja from makeseeds in PR 36818, willcl-ark's proposal to add fish.foo in PR 36997, and achow101's DNS seed suspension issue 37041.",
+        "Build Systems and Tooling: darosior raised default ASmap activation for v33 in issue 37095, while fanquake highlighted the secp256k1 Autotools to CMake deprecation and an LLVM MSan false positive workaround in PR 37047."
+      ],
+      "decisions_made": [],
+      "action_items": [
+        "Review benchcoin PR 201 and sedited's alternative validation architecture design notes.",
+        "Provide feedback on AssumeUTXO removal PR 36598 and fjahr's single-chainstate alternative PR 37094.",
+        "Review seed node PR 36997 to add fish.foo as a makeseeds source.",
+        "Review issue 37095 regarding enabling -asmap by default for the v33 release milestone."
+      ],
+      "mentioned_prs": [
+        36598,
+        37094,
+        36818,
+        36997,
+        37041,
+        37095,
+        37047
+      ],
+      "card_topics": [
+        "Kernel WG: sedited presented an alternative validation architecture in benchcoin PR 201 reducing reindex-chainstate times to 6-11 minutes.",
+        "addr-relay WG: stratospher reported on addrman resilience using the isTerrible branch, with b10c preparing a writeup on ISP dynamic IP spam.",
+        "AssumeUTXO Debate: l0rinc and fjahr opened PRs 36598 and 37094 respectively, debating whether to remove AssumeUTXO or validate snapshots via a single chainstate.",
+        "Seed Management: 21.ninja was dropped in PR 36818, willcl-ark proposed adding fish.foo in PR 36997, and achow101 reported DNS seed suspensions in issue 37041.",
+        "v33 Release Planning: darosior opened issue 37095 discussing enabling -asmap by default, while fanquake highlighted the secp256k1 CMake migration."
+      ],
+      "spotlight_debate": "Validation Architecture vs AssumeUTXO: sedited demonstrated a non-UTXO-bottleneck validation model achieving rapid IBD times, while developers debated the removal of AssumeUTXO versus single-chainstate snapshot validation.",
+      "referenced_artifacts": [
+        {
+          "label": "Milestone v33",
+          "icon": "flag"
+        },
+        {
+          "label": "benchcoin PR 201",
+          "icon": "code-branch"
+        },
+        {
+          "label": "PR 36598",
+          "icon": "git-pull-request"
+        },
+        {
+          "label": "PR 37094",
+          "icon": "git-pull-request"
+        }
+      ],
+      "narrative_summary": "Bitcoin Core developers met on IRC for the engineering sync to review working group updates and v33 release milestone tracking. sedited presented an alternative validation architecture implemented in benchcoin pull request 201, demonstrating reindex-chainstate speeds dropping to between six and eleven minutes by removing UTXO set manipulation bottlenecks.\n\nIn networking and discovery updates, stratospher reported on addrman durability under stress using the isTerrible logic branch, while b10c prepared a documentation writeup addressing home-node IP rotation spam in new tables. fanquake highlighted seed node adjustments including the removal of 21.ninja in pull request 36818 and willcl-ark's proposal to add fish.foo in pull request 36997, alongside achow101's DNS seed suspension tracking in issue 37041.\n\nDiscussion also focused on validation mechanics and release parameters. l0rinc and fjahr opened competing pull requests 36598 and 37094 regarding AssumeUTXO removal and single-chainstate snapshot validation models. Additionally, darosior initiated discussion in issue 37095 regarding enabling -asmap by default for the v33 release, while fanquake noted downstream packager migration impacts from secp256k1 Autotools deprecation.",
+      "x_priority_takeaway": "Review benchcoin PR 201 and v33 milestone issues including -asmap default.",
+      "x_bullet_points": [
+        "sedited presents benchcoin validation refactor",
+        "AssumeUTXO removal vs single-chainstate debated",
+        "v33 milestone tracks -asmap and seed updates"
+      ],
+      "linkedin_context": "Bitcoin Core developers met on IRC for the engineering sync to review working group updates and v33 release milestone tracking. sedited presented an alternative validation architecture implemented in benchcoin pull request 201, demonstrating reindex-chainstate speeds dropping to between six and eleven minutes by removing UTXO set manipulation bottlenecks.\n\nIn networking and discovery updates, stratospher reported on addrman durability under stress using the isTerrible logic branch, while b10c prepared a documentation writeup addressing home-node IP rotation spam in new tables. fanquake highlighted seed node adjustments including the removal of 21.ninja in pull request 36818 and willcl-ark's proposal to add fish.foo in pull request 36997, alongside achow101's DNS seed suspension tracking in issue 37041.\n\nDiscussion also focused on validation mechanics and release parameters. l0rinc and fjahr opened competing pull requests 36598 and 37094 regarding AssumeUTXO removal and single-chainstate snapshot validation models. Additionally, darosior initiated discussion in issue 37095 regarding enabling -asmap by default for the v33 release, while fanquake noted downstream packager migration impacts from secp256k1 Autotools deprecation.",
+      "_text_hash": "a6438afcc1025de010349947a0f6efca"
+    },
     {
       "date": "2026-11-26",
       "url": "https://achow101.com/ircmeetings/2026/bitcoin-core-dev.2026-11-26_16_00.log.json",
@@ -240,189 +323,592 @@
       ],
       "linkedin_context": "Benchmarking efforts by sedited demonstrated a chainstate reindex in approximately 20 minutes, leveraging an architecture inspired by sipa's negative UTXO set suggestion. This approach enables parallel block connecting, binding validation performance to CPU cores without `assumevalid`. The Kernel WG saw purpleKarrot post RFC issue #36842 on vocabulary type encapsulation; sedited encourages developer review.\n\nThe QML GUI WG received 300 findings from jarolrod's exhaustive QA with 'clankers', delaying the PR to bitcoin/bitcoin but confirming feature completeness. Project Loupe engagement is planned. brunoerg's mutation testing on `src/validation.cpp` identified over 300 surviving mutants, now on mutanthub.space, highlighting areas requiring additional test coverage.\n\nsr_gi initiated the re-activation of the Erlay WG and its Signal chat for discussions. The Erlay PR has been rebased on master, with sr_gi addressing coredev points. A technical proposal was made to adopt BIP-434 for the Erlay handshake, replacing custom negotiation to align with BIP-330 draft status.",
       "_text_hash": "6d97a44aaf4692b99b6409a40681b19a"
-    },
-    {
-      "date": "2026-11-05",
-      "url": "https://achow101.com/ircmeetings/2026/bitcoin-core-dev.2026-11-05_16_09.log.json",
-      "participant_count": 16,
-      "key_participants": [
-        "darosior",
-        "dzxzg",
-        "bitcoindev1337",
-        "sedited",
-        "jonatack",
-        "pinheadmz"
-      ],
-      "active_participants": [
-        "darosior",
-        "dzxzg",
-        "bitcoindev1337",
-        "sedited",
-        "jonatack",
-        "pinheadmz",
-        "nervana21",
-        "l0rinc_",
-        "b10c",
-        "eugenesiegel",
-        "abubakarsadiq",
-        "brunoerg",
-        "lightlike",
-        "stickies-v"
-      ],
-      "topics_discussed": [
-        "Benchmarking WG Update (l0rinc): l0rinc pushed #36778, which replaces the `loadtxoutset` RPC with a startup argument, aiming to narrow AssumeUTXO's scope and avoid corner cases when loading a UTXO set on an existing chainstate.",
-        "Kernel WG Update (sedited): sedited is seeking review for #35641, which adds a script evaluation tracer to the kernel. sedited also highlighted #36692, a tracking issue for making unit tests more declarative.",
-        "QA WG Update (brunoerg): No update was provided this week.",
-        "addr-relay WG update (stratospher): A new WG has been formed to address ongoing spam of existing addresses with fresh timestamps, which pins addresses in the new table. Discussions were held on mitigation strategies. The WG will also address longstanding Addrman issues, including service flags problems and address relay problems due to peers controlling address timestamps. lightlike provided links to bnoc.xyz/t/address-relay-under-stress/163 and bnoc.xyz/t/address-relay-under-stress-attack-characteristics-and-measuring-its-effects/164 for further details.",
-        "Disk error handling inconsistencies (bitcoindev1337): bitcoindev1337 noted that disk error handling is inconsistent, varying between being ignored in `process_messages` try/catch blocks and causing node shutdowns in RPC paths. This requires a unified plan rather than piecemeal fixes. #36101 (doc: Add an error handling strategy by purpleKarrot) and #35003 (validation: improve block data I/O error handling in P2P paths by furszy) were referenced as relevant discussions.",
-        "CVE-2026-117349 and CVE-2026-117350 followups (darosior): Patches for CVE-2026-117349 and CVE-2026-117350 were deployed last week, with binaries available within 48 hours. darosior initiated discussion on fundamental cleanups and improved testing. For CVE-2026-117349, the root cause is unbounded growth in p2p data structures, with a timer-based stopgap implemented. Proposed cleanups include: 1) changing the tx INVs token bucket manager to use a single, bounded queue; 2) moving parts of `SendMessages()` to early return on `fPauseSend`; and 3) minor cleanups for other announcements. For CVE-2026-117350, darosior is hardening tests and opened #36761 (RFC: switch from select() to poll() on all platforms) for longer-term cleanups."
-      ],
-      "decisions_made": [
-        "A new Addr-Relay Working Group has been formed, led by stratospher, to address address relay issues."
-      ],
-      "action_items": [
-        "sedited requested review for #35641 (kernel: Add script evaluation tracer).",
-        "bitcoindev1337 will review existing discussions on #36101 and #35003 regarding disk error handling.",
-        "darosior requested review commitment for potential refactorings related to CVE-2026-117349 cleanups. dzxzg, eugenesiegel, and jonatack offered to review.",
-        "stratospher invited interested developers to join the new Addr-Relay WG."
-      ],
-      "mentioned_prs": [
-        36778,
-        35641,
-        36692,
-        36101,
-        35003,
-        36761
-      ],
-      "card_topics": [
-        "AssumeUTXO: l0rinc advanced AssumeUTXO with #36778, replacing `loadtxoutset` RPC with a startup arg to narrow its scope and avoid chainstate corner cases.",
-        "Kernel WG: sedited seeks review for #35641 (script evaluation tracer) and highlighted #36692 for declarative unit test style.",
-        "Addr-Relay WG: A new WG, led by stratospher, formed to mitigate address spamming with fresh timestamps and address longstanding Addrman issues.",
-        "Disk Error Handling: bitcoindev1337 noted inconsistent disk error handling, proposing a unified plan, referencing #36101 and #35003 for discussion.",
-        "CVE Follow-ups: darosior discussed post-CVE-2026-117349/117350 cleanups, proposing refactorings for unbounded p2p data structures and hardening tests (#36761)."
-      ],
-      "spotlight_debate": "darosior proposed fundamental refactorings for CVE-2026-117349 (unbounded p2p data structures) and CVE-2026-117350 (select/poll), seeking review commitment for these architectural changes.",
-      "referenced_artifacts": [
-        {
-          "label": "bnoc.xyz",
-          "icon": "globe"
-        },
-        {
-          "label": "asmap-data",
-          "icon": "code-branch"
-        },
-        {
-          "label": "hcoop-meetbot",
-          "icon": "book"
-        }
-      ],
-      "narrative_summary": "l0rinc advanced AssumeUTXO development by pushing #36778, which replaces the `loadtxoutset` RPC with a startup argument, aiming to narrow its scope. sedited requested review for #35641, a kernel script evaluation tracer, and highlighted #36692 for declarative unit tests. A new Addr-Relay Working Group, led by stratospher, formed to address ongoing address spamming with fresh timestamps and longstanding Addrman issues, including service flags and peer-controlled timestamps.\n\nbitcoindev1337 raised concerns regarding inconsistent disk error handling across `process_messages` and RPC paths, advocating for a unified strategy over piecemeal fixes, referencing #36101 and #35003 for discussion. darosior provided an update on CVE-2026-117349 and CVE-2026-117350 patches, noting binaries were available within 48 hours of public mitigation PRs.\n\ndarosior initiated discussion on fundamental cleanups for the recent CVEs, specifically proposing refactorings for CVE-2026-117349 to bound p2p data structure growth and hardening tests for CVE-2026-117350, including a potential switch from `select()` to `poll()` via #36761. dzxzg, eugenesiegel, and jonatack offered to review these proposed architectural changes.",
-      "x_priority_takeaway": "Review needed for CVE cleanups and disk error handling strategy.",
-      "x_bullet_points": [
-        "AssumeUTXO narrowed",
-        "Addr-Relay WG formed",
-        "CVE cleanups proposed"
-      ],
-      "linkedin_context": "l0rinc advanced AssumeUTXO development by pushing #36778, which replaces the `loadtxoutset` RPC with a startup argument, aiming to narrow its scope. sedited requested review for #35641, a kernel script evaluation tracer, and highlighted #36692 for declarative unit tests. A new Addr-Relay Working Group, led by stratospher, formed to address ongoing address spamming with fresh timestamps and longstanding Addrman issues, including service flags and peer-controlled timestamps.\n\nbitcoindev1337 raised concerns regarding inconsistent disk error handling across `process_messages` and RPC paths, advocating for a unified strategy over piecemeal fixes, referencing #36101 and #35003 for discussion. darosior provided an update on CVE-2026-117349 and CVE-2026-117350 patches, noting binaries were available within 48 hours of public mitigation PRs.\n\ndarosior initiated discussion on fundamental cleanups for the recent CVEs, specifically proposing refactorings for CVE-2026-117349 to bound p2p data structure growth and hardening tests for CVE-2026-117350, including a potential switch from `select()` to `poll()` via #36761. dzxzg, eugenesiegel, and jonatack offered to review these proposed architectural changes.",
-      "_text_hash": "8b4d224b9495a648bd9f492717c51e74"
     }
   ],
   "windows": {
     "7d": {
       "window_days": 7,
-      "total_messages": 39,
-      "total_threads": 26,
-      "unique_voices": 31,
+      "total_messages": 137,
+      "total_threads": 62,
+      "unique_voices": 70,
       "themes": [
         {
           "category": "quantum",
           "label": "Quantum Resistance",
-          "msgs": 10,
-          "threads": 7,
-          "voices": 10,
-          "share": 27.0,
+          "msgs": 62,
+          "threads": 31,
+          "voices": 45,
+          "share": 48.1,
           "trend": "rising"
         },
         {
           "category": "taproot",
           "label": "Taproot",
-          "msgs": 7,
-          "threads": 2,
-          "voices": 5,
-          "share": 18.9,
-          "trend": "steady"
-        },
-        {
-          "category": "mempool-fees",
-          "label": "Mempool & Fees",
-          "msgs": 4,
-          "threads": 1,
-          "voices": 3,
-          "share": 10.8,
-          "trend": "rising"
-        },
-        {
-          "category": "bip-process",
-          "label": "BIP Process",
-          "msgs": 3,
-          "threads": 3,
-          "voices": 3,
-          "share": 8.1,
-          "trend": "new"
+          "msgs": 15,
+          "threads": 5,
+          "voices": 12,
+          "share": 11.6,
+          "trend": "fading"
         },
         {
           "category": "mining",
           "label": "Mining Protocol",
+          "msgs": 8,
+          "threads": 3,
+          "voices": 6,
+          "share": 6.2,
+          "trend": "steady"
+        },
+        {
+          "category": "security",
+          "label": "Security",
+          "msgs": 7,
+          "threads": 2,
+          "voices": 4,
+          "share": 5.4,
+          "trend": "steady"
+        },
+        {
+          "category": "privacy",
+          "label": "Privacy",
+          "msgs": 7,
+          "threads": 1,
+          "voices": 3,
+          "share": 5.4,
+          "trend": "rising"
+        },
+        {
+          "category": "wallet-keys",
+          "label": "Wallet & Keys",
+          "msgs": 7,
+          "threads": 3,
+          "voices": 7,
+          "share": 5.4,
+          "trend": "rising"
+        },
+        {
+          "category": "vaults",
+          "label": "Vaults",
+          "msgs": 7,
+          "threads": 1,
+          "voices": 5,
+          "share": 5.4,
+          "trend": "rising"
+        },
+        {
+          "category": "signatures-sighash",
+          "label": "Signatures & Sighash",
+          "msgs": 3,
+          "threads": 2,
+          "voices": 3,
+          "share": 2.3,
+          "trend": "new"
+        },
+        {
+          "category": "multisig-threshold",
+          "label": "Multisig",
+          "msgs": 3,
+          "threads": 2,
+          "voices": 3,
+          "share": 2.3,
+          "trend": "fading"
+        },
+        {
+          "category": "payment-protocol",
+          "label": "Payment Protocol",
           "msgs": 2,
           "threads": 1,
           "voices": 2,
-          "share": 5.4,
+          "share": 1.6,
+          "trend": "new"
+        }
+      ],
+      "hot_threads": [
+        {
+          "thread_id": "<3E4E6F84-74C2-49EF-9191-37E10E8B120D@jeanpablo.jp>",
+          "subject": "Re: [BIP Proposal] mr() Output Script Descriptors",
+          "category": "wallet-keys",
+          "label": "Wallet & Keys",
+          "reply_count": 3,
+          "unique_authors": 4,
+          "score": 12,
+          "last_post": "2026-12-06",
+          "source": "mailing_list",
+          "link": "https://gnusha.org/pi/bitcoindev/4b13dc80-9319-4932-af25-4f0b17b4bf48n@googlegroups.com",
+          "snippet": "BIP 360 defines P2MR, but there's no descriptor for it, so I wrote a draft for mr(), which takes a BIP 386 tree and no internal key: \u2026",
+          "insight": "Independent verification of `mr()` test vectors and multipath tuple evaluations validate the emerging descriptor design for BIP 360 P2MR integration.",
+          "summary": "Developers are designing a new wallet descriptor called `mr()` to support Pay-to-Taproot Multiroot (P2MR). This makes managing complex, multi-branch Bitcoin smart contracts easier and more standardized for wallets.",
+          "technical_summary": "The discussion centers on standardizing the `mr()` descriptor for BIP 360 P2MR outputs, which takes a BIP 386 tree without an internal key. Matt James independently verified test vectors matching all 18 expected scripts across multiple BIP specifications. Jos\u00e9 Airosa noted similar architectural convergence for regtest prototypes involving SHRINCS. Meanwhile, edge cases involving tuple structures in both leaves versus fixed paths are actively being tested on recent commits.",
+          "author": "Jean Pablo",
+          "author_uuid": "auto_jean_pablo",
+          "is_original_author": true
+        },
+        {
+          "thread_id": "topic_3128",
+          "subject": "Handling PQ signatures on the stack",
+          "category": "taproot",
+          "label": "Taproot",
+          "reply_count": 2,
+          "unique_authors": 6,
+          "score": 12,
+          "last_post": "2026-12-06",
+          "source": "delving",
+          "link": "https://delvingbitcoin.org/t/handling-pq-signatures-on-the-stack/3128/13",
+          "snippet": "A few weeks ago i opened this PR, which would be the first step towards optimizing core to handle large stack elements: script: store\u2026",
+          "insight": "The thread has shifted from mere memory optimization via reference counting to defining strict security boundaries and operational constraints for handling stack elements exceeding 520 bytes.",
+          "summary": "Bitcoin developers are discussing ways to optimize the network for handling larger data files safely. This update aims to improve overall performance without compromising the security of the blockchain.",
+          "technical_summary": "The discussion revolves around optimizing Bitcoin's script interpreter by storing stack elements as reference-counted objects to handle data larger than the traditional 520-byte limit. This has sparked architectural debates regarding opcode behavior, specifically whether opcodes like DUP, 2DUP, and PICK should fail when attempting to copy elements exceeding 520 bytes. Proposals include enforcing strict rules where oversized elements can only originate directly from the witness stack, preventing internal duplication and equality comparisons. Developers are weighing the performance gains of refactoring stack memory against the consensus and security implications of altering legacy opcode semantics for large data.",
+          "author": "conduition",
+          "author_uuid": "auto_conduition",
+          "is_original_author": true
+        },
+        {
+          "thread_id": "topic_3139",
+          "subject": "Introducing NAEST: Watch-Only Wallets and Stealth Addresses for Post-Quantum Bitcoin",
+          "category": "quantum",
+          "label": "Quantum Resistance",
+          "reply_count": 3,
+          "unique_authors": 4,
+          "score": 12,
+          "last_post": "2026-12-04",
+          "source": "delving",
+          "link": "https://delvingbitcoin.org/t/introducing-naest-watch-only-wallets-and-stealth-addresses-for-post-quantum-bitcoin/3139/7",
+          "snippet": "Background\nFor the full motivation behind this proposal, see our blog post.\nIn preparation for a CRQC, the Bitcoin community has been in\u2026",
+          "insight": "Developers are rigorously vetting quantum-resistant signature schemes like FAEST to ensure strict verifier enforcement of nested relations.",
+          "summary": "Bitcoin developers are evaluating new, highly secure signature schemes to protect the network against future quantum computing threats. This proactive research ensures Bitcoin remains resilient and secure for generations to come.",
+          "technical_summary": "The discussion focuses on preparing Bitcoin for Cryptographically Relevant Quantum Computers (CRQCs) by researching cryptographically conservative signature schemes like FAEST. Recent developments address verification edge cases, specifically confirming that the verifier properly enforces the full nested relation to reject invalid plain FAEST signatures. Contributors are analyzing these cryptographic constraints to ensure seamless integration without compromising Bitcoin's strict verification standards. Next steps involve further protocol scrutiny and vetting implementation details of these quantum-resistant alternatives.",
+          "author": "nazirk",
+          "author_uuid": "auto_nazirk",
+          "is_original_author": true
+        },
+        {
+          "thread_id": "topic_3144",
+          "subject": "Exnode: a Bitcoin Full Node in Elixir/OTP",
+          "category": "vaults",
+          "label": "Vaults",
+          "reply_count": 2,
+          "unique_authors": 5,
+          "score": 10,
+          "last_post": "2026-12-02",
+          "source": "delving",
+          "link": "https://delvingbitcoin.org/t/exnode-a-bitcoin-full-node-in-elixir-otp/3144/7",
+          "snippet": "Note: exnode is an experimental Bitcoin full node written in Elixir/OTP. It is not production-ready.\n\n\n  \n\n      github.com\n  \n\n  \n    \n\u2026",
+          "insight": "How can an asynchronous shadow monitor be safely decoupled from core node operations without shifting restart boundaries?",
+          "summary": "Developers are discussing progress on exnode, an experimental Bitcoin full node built in Elixir. This alternative implementation helps explore new software architectures for the Bitcoin network.",
+          "technical_summary": "The discussion focuses on the shadow monitor integration within the experimental Elixir-based Bitcoin full node, exnode. Bruno Garcia clarifies that the shadow monitor operates as an optional, asynchronous, and post-commit oracle entirely decoupled from exnode's state transition boundary. It features its own dedicated startup catch-up and ahead-reconciliation mechanisms to ensure robust observability without impacting core node consensus performance. Further work involves refining this decoupled architecture to safely handle asynchronous state verification.",
+          "author": "Bruno Garcia",
+          "author_uuid": "can_bruno_garcia",
+          "is_original_author": true
+        },
+        {
+          "thread_id": "topic_3199",
+          "subject": "2009. a 5 year exit for the early P2PK coins instead of a freeze, and P2PK spend stats 2018-2026",
+          "category": "privacy",
+          "label": "Privacy",
+          "reply_count": 3,
+          "unique_authors": 3,
+          "score": 9,
+          "last_post": "2026-12-06",
+          "source": "delving",
+          "link": "https://delvingbitcoin.org/t/2009-a-5-year-exit-for-the-early-p2pk-coins-instead-of-a-freeze-and-p2pk-spend-stats-2018-2026/3199/7",
+          "snippet": "this is an idea for what to do with the early P2PK coins if old signatures get broken. it is the first of three parts and the most\u2026",
+          "insight": "How can we practically secure early P2PK coins against potential signature breaks without introducing a new signature scheme?",
+          "summary": "Developers are proactively planning solutions to secure early Bitcoin funds in case older cryptographic signatures ever become vulnerable. This ensures foundational coins remain protected without requiring complex new signature systems.",
+          "technical_summary": "The discussion outlines a three-part strategy focused on addressing early P2PK coins if legacy signature schemes are broken, with this first part representing the most urgent phase. Crucially, this initial mitigation requires no new signature scheme implementation. The debate bridges perspectives from both the original coin owners possessing their seeds and external observers. Real-world testing has validated the approach, confirming its viability for securing vulnerable early outputs. Architectural focus remains on practical, backward-compatible safeguards against potential cryptographic failures.",
+          "author": "Shridlock",
+          "author_uuid": "auto_shridlock",
+          "is_original_author": true
+        },
+        {
+          "thread_id": "<fdc76ccc-e3fc-4c94-8601-602c5f95c74bn@googlegroups.com>",
+          "subject": "[RFC] Miner-Triggered Post-Quantum Activation with a\n Minimum Migration Period",
+          "category": "quantum",
+          "label": "Quantum Resistance",
+          "reply_count": 2,
+          "unique_authors": 3,
+          "score": 6,
+          "last_post": "2026-12-05",
+          "source": "mailing_list",
+          "link": "https://gnusha.org/pi/bitcoindev/CAJowKg+KTJSj4B1c23nbTJGZNGVAKVgMX0gMzi1QDWpk-Xy6Qg@mail.gmail.com",
+          "snippet": "Hello Bitcoin developers,  I would like to propose a conditional activation mechanism for restricting  vulnerable legacy signature\u2026",
+          "insight": "The debate centers on whether a 51% miner signaling threshold is too low and risky for phasing out legacy signatures post-quantum.",
+          "summary": "Developers are discussing how Bitcoin should safely retire old, vulnerable signature schemes after a future post-quantum cryptography upgrade. The goal is to protect user funds from emerging quantum computing threats without causing network disruptions.",
+          "technical_summary": "The thread evaluates a conditional activation mechanism for restricting legacy signature schemes post-quantum upgrade, leveraging miner signaling. Ali Sherief questions the reliability and risk profile of miner-driven cryptographic risk assessment. Erik Aronesty strongly objects to a 51% signaling threshold, arguing it introduces severe chain-split risks, especially without a direct verification requirement for actual cryptographic threats. Contributors must re-evaluate safe activation thresholds and objective trigger conditions to prevent consensus fractures during cryptographic transitions.",
+          "author": "ket L",
+          "author_uuid": "auto_ket_l",
+          "is_original_author": true
+        },
+        {
+          "thread_id": "<a26c3331-1555-494a-b8ac-1ca830e808fcn@googlegroups.com>",
+          "subject": "Re: A Post Quantum Migration Proposal",
+          "category": "quantum",
+          "label": "Quantum Resistance",
+          "reply_count": 2,
+          "unique_authors": 2,
+          "score": 4,
+          "last_post": "2026-12-03",
+          "source": "mailing_list",
+          "link": "https://gnusha.org/pi/bitcoindev/bwiTXD-pKaQ6yN5I8yFW-7d8skvQR466B-rN6O9o4xFqo7IqBS-SzHygETZrY6BuSNHqnyyPw231hbs9wzshWqp83xUO7-jnnbY6_srPqLw=@gcx.io",
+          "snippet": "Anything is theoretically possible, but I think the goal should be to offer ways for users to prove their ownership in a quantum\u2026",
+          "insight": "The debate highlights a division between economic mitigation strategies like miner capture and foundational quantum-resistant cryptographic ownership proofs.",
+          "summary": "Bitcoin developers are discussing how to protect users' coins from future quantum computer threats. The focus is on letting users prove ownership securely and preventing attackers from stealing funds.",
+          "technical_summary": "The debate centers on defending against quantum attackers using transaction replacement mechanisms like 'hourglass proposals' with RBF rebidding. While this channels stolen funds to miners rather than the attacker as a revenue driver, the architectural consensus leans toward enabling native quantum-resistant cryptographic ownership proofs. The community must weigh the economic trade-offs of miner-extraction models against long-term cryptographic upgrades.",
+          "author": "Jameson Lopp",
+          "author_uuid": "can_jameson_lopp",
+          "is_original_author": false
+        },
+        {
+          "thread_id": "topic_3088",
+          "subject": "How much BTC sits behind keys or scripts already on chain (block 975,019)",
+          "category": "mining",
+          "label": "Mining Protocol",
+          "reply_count": 2,
+          "unique_authors": 2,
+          "score": 4,
+          "last_post": "2026-12-05",
+          "source": "delving",
+          "link": "https://delvingbitcoin.org/t/how-much-btc-sits-behind-keys-or-scripts-already-on-chain-block-975-019/3088/4",
+          "snippet": "This follows up on Standardizing an exposure classification for existing outputs (pre-BIP) and adds the reuse counts asked for in the\u2026",
+          "insight": "Developers are reconciling node-scanned block ranges with static snapshot tallies to establish a definitive counting methodology for the BIP 362 public key exposure specification.",
+          "summary": "Developers are refining methods to classify Bitcoin public key exposure and track address reuse across historical blockchain data. This work helps improve long-term privacy analysis and wallet security standards for users.",
+          "technical_summary": "The discussion advances the BIP 362 review by iterating on output public key exposure classifications and incorporating precise reuse counts. Duncan0k cross-referenced P2PK rows by scanning specific block ranges on a local node, while Shridlock clarified snapshot-based accounting for spends of legacy P2PK outputs. The architectural debate centers on verifying block-range updates versus fixed-height snapshot tallies to ensure accurate historical tracking. Next steps require standardizing the counting methodology across all output types to finalize the BIP 362 specification.",
+          "author": "Duncan0k",
+          "author_uuid": "auto_duncan0k",
+          "is_original_author": true
+        },
+        {
+          "thread_id": "topic_3197",
+          "subject": "After the joint statement: what wallets should tell everyday users about quantum exposure right now",
+          "category": "quantum",
+          "label": "Quantum Resistance",
+          "reply_count": 1,
+          "unique_authors": 4,
+          "score": 4,
+          "last_post": "2026-12-06",
+          "source": "delving",
+          "link": "https://delvingbitcoin.org/t/after-the-joint-statement-what-wallets-should-tell-everyday-users-about-quantum-exposure-right-now/3197/6",
+          "snippet": "Disclosure: I work in support at Gem Wallet (support side, not a developer).\nSince the joint statement on post-quantum signature\u2026",
+          "insight": "How can wallets coordinate the mass migration of legacy UTXOs to quantum-resistant addresses without overloading the network or confusing end-users?",
+          "summary": "Bitcoin developers and wallet supporters are evaluating user habits to prepare the network for future quantum computing security upgrades. The goal is to help users safely transition their funds to quantum-resistant addresses without causing network congestion.",
+          "technical_summary": "The discussion analyzes data metrics following the joint statement on post-quantum signature prioritization, specifically evaluating user transaction and address reuse patterns. A key finding highlights that half of last year's P2WPKH volume presents unique migration challenges regarding UTXO consolidation and fee estimation. Participants agree that migrating funds to fresh addresses remains the primary architectural and operational hurdle. Further methodology refinement is required to accurately model wallet software updates and user behavior during a transition.",
+          "author": "Anzus",
+          "author_uuid": "auto_anzus",
+          "is_original_author": true
+        },
+        {
+          "thread_id": "topic_3225",
+          "subject": "Missing a migration deadline should not cost you your Bitcoin",
+          "category": "taproot",
+          "label": "Taproot",
+          "reply_count": 2,
+          "unique_authors": 2,
+          "score": 4,
+          "last_post": "2026-12-06",
+          "source": "delving",
+          "link": "https://delvingbitcoin.org/t/missing-a-migration-deadline-should-not-cost-you-your-bitcoin/3225/4",
+          "snippet": "Bitcoin holders speak different languages. Some will hear about a migration deadline too late. Some will never hear about it at all. A\u2026",
+          "insight": "How can the protocol securely allow the migration of legacy unseeded keys without introducing mechanisms that are indistinguishable from theft?",
+          "summary": "Developers are discussing how to help early Bitcoin owners safely recover old funds when they only have a private key instead of a modern recovery phrase. This ensures that early adopters do not permanently lose access to their coins due to missed deadlines or language barriers.",
+          "technical_summary": "The discussion focuses on handling early Pay-to-Public-Key (P2PK) outputs where funds sit on-chain without a modern seed phrase backing them. Shridlock highlights that once a key is exposed without a seed, distinguishing a legitimate owner from a thief via cryptographic proofs becomes impossible. Vincent responds by noting that requiring standard seed-based ownership proofs would unfairly freeze these legacy coins. The architectural challenge centers on designing a specialized transaction queue or recovery mechanism that allows unseeded legacy funds to migrate safely despite the lack of underlying secrets.",
+          "author": "Vincent",
+          "author_uuid": "auto_vincent",
+          "is_original_author": true
+        },
+        {
+          "thread_id": "<CAJowKgKUuPnKsS0tNgQZCgEMa8tpzFerghTZFTKBHwgMcvY9GA@mail.gmail.com>",
+          "subject": "Keeping the Hybrid Dream Alive w/ a Bigger Curve for Bitcoin",
+          "category": "quantum",
+          "label": "Quantum Resistance",
+          "reply_count": 2,
+          "unique_authors": 2,
+          "score": 4,
+          "last_post": "2026-12-06",
+          "source": "mailing_list",
+          "link": "https://gnusha.org/pi/bitcoindev/CAN7kyNjD31bCq0FTpKN_Y2-TejY6YeTxJVr5PQzwuaDQtbWbgQ@mail.gmail.com",
+          "snippet": "Hi Laolu,      Thanks for starting a public discussion on potential hybrid signature schemes (if the classical assumptions hold OR the\u2026",
+          "insight": "How can Bitcoin proactively adopt hybrid post-quantum signature schemes while evaluating underlying curve mathematics to ensure long-term cryptographic resilience?",
+          "summary": "Bitcoin developers are exploring future-proofing cryptographic methods to secure the network against potential threats from quantum computers. This research ensures Bitcoin remains safe and reliable for future generations without losing its core security foundations.",
+          "technical_summary": "The discussion initiated by Laolu explores hybrid signature schemes designed to provide security if either classical or post-quantum assumptions hold true. Yancy Ribbens acknowledged the critical timing of this public discourse for long-term protocol resilience. Meanwhile, Garlo Nicon introduced a technical tangent analyzing the n-1 factorization properties of the secp256k1 curve prime. The architectural challenge centers on evaluating how post-quantum cryptography integration or alternative algebraic properties might impact future transaction signing and verification workflows.",
+          "author": "yancy ribbens",
+          "author_uuid": "auto_yancy_ribbens",
+          "is_original_author": false
+        },
+        {
+          "thread_id": "topic_3122",
+          "subject": "A Bitcoin Quantum Roadmap: Combining BIP-361 and PACTs to Preserve Ownership Rights",
+          "category": "quantum",
+          "label": "Quantum Resistance",
+          "reply_count": 1,
+          "unique_authors": 3,
+          "score": 3,
+          "last_post": "2026-12-05",
+          "source": "delving",
+          "link": "https://delvingbitcoin.org/t/a-bitcoin-quantum-roadmap-combining-bip-361-and-pacts-to-preserve-ownership-rights/3122/4",
+          "snippet": "Hi all.\nI\u2019ve been following BIP-361 and Dan Robinson\u2019s PACT proposal and thinking about how the two could be combined to balance quantum\u2026",
+          "insight": "How should Bitcoin handle the security and recovery mechanics for Taproot holders who fail to register their keys before the enforced deadlines?",
+          "summary": "Bitcoin developers are exploring ways to protect user funds from future quantum computer threats. This approach combines advanced proposals to secure coins while safeguarding legitimate ownership rights.",
+          "technical_summary": "The discussion focuses on combining BIP-361 and Dan Robinson's PACT proposal to bridge quantum security with ownership preservation. Recent developments involve separating the spending freeze from the registration deadline to provide more breathing room for users. A key architectural edge case under debate is how to handle Taproot output keys whose owners never registered and whose public keys were exposed all along. Developers are currently analyzing the precise risk profile and fallback semantics for these negligent or unresponsive holders under the new timeline separation.",
+          "author": "SecondOrder",
+          "author_uuid": "auto_secondorder",
+          "is_original_author": true
+        },
+        {
+          "thread_id": "<TFovB6Dw5oivezJm_SNCtkVmMVA_sQTLcqg_sFgAaBTJNT4_e-i06PVcfN1FfXrK0RJSQHAbQq-MfnoqdWQ2Ax3Rf7FiTzGAaMWVrETw240=@proton.me>",
+          "subject": "Tripwire BIP draft",
+          "category": "other",
+          "label": "Other",
+          "reply_count": 1,
+          "unique_authors": 2,
+          "score": 2,
+          "last_post": "2026-12-05",
+          "source": "mailing_list",
+          "link": "https://gnusha.org/pi/bitcoindev/6D3D9B68-E125-48E5-8654-ABD6A77E5228@taoeffect.com",
+          "snippet": "Dear devs,  I was sitting on this draft of Tripwire while working on SHRINCS but given the newfound urgency, I'm posting it now to get\u2026",
+          "insight": "The core debate questions whether the timeline for quantum computing threats justifies immediate proactive protocol changes like the ECDLP Tripwire.",
+          "summary": "Developers are debating a proposal called 'Tripwire' to help protect Bitcoin against future threats from quantum computers. The discussion highlights different views on how urgently the network needs to prepare for these cryptographic advancements.",
+          "technical_summary": "The thread centers on a draft BIP for an ECDLP Tripwire mechanism, designed to mitigate potential quantum computing threats to elliptic curve cryptography. However, recent replies challenge the foundational assumption of near-term urgency surrounding post-quantum cryptography (PQC). Critics argue that the perceived timeline for a viable quantum attack is overstated, questioning the necessity of implementing preemptive defensive triggers at this stage. Consequently, the debate weighs architectural preparedness against premature protocol complexity, requiring developers to reassess risk models before moving forward with consensus-level changes.",
+          "author": "'conduition' via Bitcoin Development Mailing List",
+          "author_uuid": "auto_conduition",
+          "is_original_author": true
+        },
+        {
+          "thread_id": "<34d119a3-3867-4ed1-af7d-1d8359a273a8n@googlegroups.com>",
+          "subject": "Re: PACTs as landmines: plantable today, and an\n alternative to a freeze?",
+          "category": "quantum",
+          "label": "Quantum Resistance",
+          "reply_count": 1,
+          "unique_authors": 2,
+          "score": 2,
+          "last_post": "2026-12-05",
+          "source": "mailing_list",
+          "link": "https://gnusha.org/pi/bitcoindev/b4003159-e540-427a-8e66-1968aee3e524n@googlegroups.com",
+          "snippet": "Hi all,  Non-developer holder here, so please correct anything naive. I've read Cory Fields' \"Quantum Landmines and Vulnerable Coin\u2026",
+          "insight": "The debate is shifting from reactive quantum landmines to economically incentivized pre-migrations for vulnerable coins.",
+          "summary": "Bitcoin holders are exploring ways to protect their old coins from future quantum computer threats. The discussion focuses on creating clever security traps to safely recover and secure vulnerable funds.",
+          "technical_summary": "The thread evaluates post-quantum security mechanisms, specifically contrasting Cory Fields' 'quantum landmines' and Dan Robinson's PACTs for handling vulnerable legacy keys. Erik Aronesty introduces a novel economic variation where vulnerable coin owners pre-commit to proactive security migrations rather than relying solely on adversarial mining traps. The architectural debate centers on aligning economic incentives to ensure miners and users safely reclaim or migrate dormant UTXOs before exploitation. Developers must determine how to implement these proactive contracts without introducing consensus risks or excessive protocol complexity.",
+          "author": "Rick Ye",
+          "author_uuid": "auto_rick_ye",
+          "is_original_author": true
+        },
+        {
+          "thread_id": "<CAO3Pvs_sXvnAVzVbzUmhFggqbYe6jcc571g=YVacoKiDxAqPXQ@mail.gmail.com>",
+          "subject": "Keeping the Hybrid Dream Alive w/ a Bigger Curve for Bitcoin",
+          "category": "other",
+          "label": "Other",
+          "reply_count": 1,
+          "unique_authors": 2,
+          "score": 2,
+          "last_post": "2026-12-06",
+          "source": "mailing_list",
+          "link": "https://gnusha.org/pi/bitcoindev/CAJowKgKUuPnKsS0tNgQZCgEMa8tpzFerghTZFTKBHwgMcvY9GA@mail.gmail.com",
+          "snippet": "Like the rest of y'all, I'm pulling over-time shifts in the Rumooor Mill in an attempt to get to the bottom of wtf is going on rn as\u2026",
+          "insight": "The debate centers on how to efficiently and safely integrate larger, more secure signature schemes into Bitcoin without compromising performance or consensus rules.",
+          "summary": "Bitcoin developers are discussing ways to securely expand signature validation capabilities to support safer and more robust cryptographic standards. This ensures the network stays future-proof and resilient against emerging security threats.",
+          "technical_summary": "The discussion revolves around integrating support for slightly larger and safer signature schemes, building upon prior work involving advanced cryptographic curves like ed448. Contributors are evaluating proposals that mirror secp256k1 for performance and speed while addressing potential post-quantum and advanced cryptanalysis concerns (PQAI). The path forward requires consensus on validator overhead, opcode or script integration, and rigorous benchmarking to ensure no degradation of node performance or consensus security.",
+          "author": "Olaoluwa Osuntokun",
+          "author_uuid": "can_olaoluwa_osuntokun",
+          "is_original_author": true
+        },
+        {
+          "thread_id": "<CAPR5oBOVkQAy5aOVM-dCtJvEcw_PSqV_De3z234Yph+n7PFGWQ@mail.gmail.com>",
+          "subject": "[BIP Proposal] Canonical Form for Output Script Descriptors",
+          "category": "wallet-keys",
+          "label": "Wallet & Keys",
+          "reply_count": 1,
+          "unique_authors": 2,
+          "score": 2,
+          "last_post": "2026-12-05",
+          "source": "mailing_list",
+          "link": "https://gnusha.org/pi/bitcoindev/Mvvy0LHjzOYSfxh6DwJ2UCRuzezP_as3sihP_k2WJPPtxmEemoov8qnhzKQLIAw1fh5pOVAuoXdAbYIDYpycDKwA4p5uqenrCGmZly-Nzgw=@proton.me",
+          "snippet": "Hi all,  For any wallet that is not single-signature, the output script descriptor is an essential part of the backup. Users are\u2026",
+          "insight": "The debate centers on whether embedding a derived address within descriptors offers a simpler checksum mechanism for verifying complex wallet backups.",
+          "summary": "Developers are exploring ways to make Bitcoin wallet backups easier to verify. The goal is to let users check their backup data simply by looking at a standard Bitcoin address.",
+          "technical_summary": "The discussion focuses on improving output script descriptor verification for non-single-signature wallets, which are essential for complete backups. The core proposal suggests generating the first derived address from a descriptor to act as a built-in checksum. Alternatively, developers are considering embedding a derived address directly inside the descriptor format as a new type of verification mechanism. This architectural shift aims to replace complex manual descriptor comparisons with a familiar, address-based validation process. Further consensus is needed on whether modifying the descriptor structure itself introduces unnecessary backward-compatibility challenges.",
+          "author": "Craig Raw",
+          "author_uuid": "auto_craig_raw",
+          "is_original_author": true
+        }
+      ],
+      "top_bips": [
+        {
+          "bip_id": "360",
+          "title": "Pay-to-Merkle-Root (P2MR)",
+          "mentions": 11
+        },
+        {
+          "bip_id": "340",
+          "title": "Schnorr Signatures for secp256k1",
+          "mentions": 6
+        },
+        {
+          "bip_id": "361",
+          "title": "Post Quantum Migration and Legacy Signature Sunset",
+          "mentions": 6
+        },
+        {
+          "bip_id": "32",
+          "title": "Hierarchical Deterministic Wallets",
+          "mentions": 5
+        },
+        {
+          "bip_id": "386",
+          "title": "tr() Output Script Descriptors",
+          "mentions": 4
+        },
+        {
+          "bip_id": "362",
+          "title": "",
+          "mentions": 3
+        }
+      ],
+      "top_voices": [
+        {
+          "name": "Shridlock",
+          "uuid": "auto_shridlock",
+          "posts": 10
+        },
+        {
+          "name": "Vincent",
+          "uuid": "auto_vincent",
+          "posts": 9
+        },
+        {
+          "name": "conduition",
+          "uuid": "auto_conduition",
+          "posts": 8
+        },
+        {
+          "name": "liamjackson",
+          "uuid": "auto_liamjackson",
+          "posts": 5
+        },
+        {
+          "name": "Anzus",
+          "uuid": "auto_anzus",
+          "posts": 5
+        },
+        {
+          "name": "benjaminevans",
+          "uuid": "auto_benjaminevans",
+          "posts": 5
+        },
+        {
+          "name": "nicholaslewis",
+          "uuid": "auto_nicholaslewis",
+          "posts": 5
+        },
+        {
+          "name": "Phlebas",
+          "uuid": "auto_phlebas",
+          "posts": 4
+        }
+      ],
+      "source_pct": {
+        "delving": 67.9,
+        "mailing_list": 32.1
+      },
+      "source_counts": {
+        "delving": 93,
+        "mailing_list": 44
+      },
+      "mailing_list_stale": false,
+      "mailing_list_days_since": null
+    },
+    "30d": {
+      "window_days": 30,
+      "total_messages": 269,
+      "total_threads": 119,
+      "unique_voices": 113,
+      "themes": [
+        {
+          "category": "quantum",
+          "label": "Quantum Resistance",
+          "msgs": 89,
+          "threads": 46,
+          "voices": 59,
+          "share": 35.2,
+          "trend": "rising"
+        },
+        {
+          "category": "taproot",
+          "label": "Taproot",
+          "msgs": 40,
+          "threads": 8,
+          "voices": 18,
+          "share": 15.8,
+          "trend": "fading"
+        },
+        {
+          "category": "mining",
+          "label": "Mining Protocol",
+          "msgs": 15,
+          "threads": 7,
+          "voices": 11,
+          "share": 5.9,
+          "trend": "steady"
+        },
+        {
+          "category": "security",
+          "label": "Security",
+          "msgs": 14,
+          "threads": 6,
+          "voices": 9,
+          "share": 5.5,
           "trend": "steady"
         },
         {
           "category": "multisig-threshold",
           "label": "Multisig",
-          "msgs": 2,
-          "threads": 2,
-          "voices": 2,
-          "share": 5.4,
+          "msgs": 13,
+          "threads": 5,
+          "voices": 9,
+          "share": 5.1,
           "trend": "fading"
         },
         {
-          "category": "utxo-sync",
-          "label": "UTXO & Sync",
-          "msgs": 2,
+          "category": "covenants",
+          "label": "Covenants & Vaults",
+          "msgs": 9,
           "threads": 1,
-          "voices": 2,
-          "share": 5.4,
-          "trend": "new"
-        },
-        {
-          "category": "core-dev",
-          "label": "Core Dev",
-          "msgs": 1,
-          "threads": 1,
-          "voices": 1,
-          "share": 2.7,
-          "trend": "new"
-        },
-        {
-          "category": "consensus-cleanup",
-          "label": "Consensus Cleanup",
-          "msgs": 1,
-          "threads": 1,
-          "voices": 1,
-          "share": 2.7,
+          "voices": 5,
+          "share": 3.6,
           "trend": "fading"
+        },
+        {
+          "category": "wallet-keys",
+          "label": "Wallet & Keys",
+          "msgs": 9,
+          "threads": 4,
+          "voices": 9,
+          "share": 3.6,
+          "trend": "rising"
         },
         {
           "category": "bitvm",
           "label": "BitVM",
-          "msgs": 1,
+          "msgs": 7,
           "threads": 1,
-          "voices": 1,
-          "share": 2.7,
+          "voices": 3,
+          "share": 2.8,
           "trend": "fading"
+        },
+        {
+          "category": "privacy",
+          "label": "Privacy",
+          "msgs": 7,
+          "threads": 1,
+          "voices": 3,
+          "share": 2.8,
+          "trend": "rising"
+        },
+        {
+          "category": "vaults",
+          "label": "Vaults",
+          "msgs": 7,
+          "threads": 1,
+          "voices": 5,
+          "share": 2.8,
+          "trend": "rising"
         }
       ],
       "hot_threads": [
@@ -431,489 +917,20 @@
           "subject": "Handling PQ signatures on the stack",
           "category": "taproot",
           "label": "Taproot",
-          "reply_count": 2,
-          "unique_authors": 4,
-          "score": 8,
-          "last_post": "2026-11-28",
+          "reply_count": 4,
+          "unique_authors": 7,
+          "score": 28,
+          "last_post": "2026-12-06",
           "source": "delving",
-          "link": "https://delvingbitcoin.org/t/handling-pq-signatures-on-the-stack/3128/6",
+          "link": "https://delvingbitcoin.org/t/handling-pq-signatures-on-the-stack/3128/13",
           "snippet": "A few weeks ago i opened this PR, which would be the first step towards optimizing core to handle large stack elements: script: store\u2026",
-          "insight": "The core technical question is whether to restrict `OP_DUP` for large elements and rely on witness-level duplication, or to optimize `OP_DUP` itself to handle arbitrary sizes.",
-          "summary": "This initiative seeks to enhance Bitcoin's scripting capabilities, making it more efficient and flexible for handling larger data elements. This could unlock new possibilities for complex transactions and applications on the network.",
-          "technical_summary": "The initial PR proposes refactoring the script interpreter to store stack elements as reference-counted objects, a foundational step for optimizing large stack element handling. The latest discussion introduces a debate on opcode blacklisting, specifically for `OP_DUP`. An alternative is suggested for duplicating elements larger than 520 bytes: requiring the witness to contain the element twice, then using `OP_ROLL 1 OP_SWAP` as a workaround, rather than relying on an unrestricted `OP_DUP` for large data.",
+          "insight": "The thread has shifted from mere memory optimization via reference counting to defining strict security boundaries and operational constraints for handling stack elements exceeding 520 bytes.",
+          "summary": "Bitcoin developers are discussing ways to optimize the network for handling larger data files safely. This update aims to improve overall performance without compromising the security of the blockchain.",
+          "technical_summary": "The discussion revolves around optimizing Bitcoin's script interpreter by storing stack elements as reference-counted objects to handle data larger than the traditional 520-byte limit. This has sparked architectural debates regarding opcode behavior, specifically whether opcodes like DUP, 2DUP, and PICK should fail when attempting to copy elements exceeding 520 bytes. Proposals include enforcing strict rules where oversized elements can only originate directly from the witness stack, preventing internal duplication and equality comparisons. Developers are weighing the performance gains of refactoring stack memory against the consensus and security implications of altering legacy opcode semantics for large data.",
           "author": "conduition",
           "author_uuid": "auto_conduition",
           "is_original_author": true
         },
-        {
-          "thread_id": "<3glMOeFcpRsbKF-4O7A4RnC6mjRoqT0P7WuXIHcHd1Nij9zQsw4Q6qKYEMyzRbx-S7lHrlH7IrPSXuxbyOM7-RYHBU-r5WmaFGHnJfjibDM=@proton.me>",
-          "subject": "RFC: Two years of BIP Editing, time for some new faces?",
-          "category": "mining",
-          "label": "Mining Protocol",
-          "reply_count": 2,
-          "unique_authors": 2,
-          "score": 4,
-          "last_post": "2026-11-24",
-          "source": "mailing_list",
-          "link": "https://gnusha.org/pi/bitcoindev/CAO3Pvs9ju+eRiFt_MHStwyGfOo_0+F5K7LuEV6Rowq4t=FWnPQ@mail.gmail.com",
-          "snippet": "hi all  sending this to endorse Prof Edil's proven record on his ability to curate  written documentation.  during Vinteum Mining Deep\u2026",
-          "insight": "The current focus is on recognizing and endorsing key contributors who are enhancing the project's documentation and code review processes.",
-          "summary": "The project is seeing strong contributions in documentation and code review, with community members highlighting individuals who are enhancing the clarity and quality of Bitcoin Core's resources.",
-          "technical_summary": "The latest updates feature community endorsements for key contributors. Plebhash highlights Prof Edil's proven ability to curate technical documentation, citing successful refinement during the Vinteum Mining Deep Dive. Concurrently, Olaoluwa Osuntokun vouches for Daniela as a consistent and emerging code reviewer, based on recent activity snapshots. While no specific technical arguments or architectural debates are presented, these contributions are vital for maintaining the project's technical clarity and code quality.",
-          "author": "plebhash",
-          "author_uuid": "auto_plebhash",
-          "is_original_author": false
-        },
-        {
-          "thread_id": "<CANJiN3+f7-zVY4m_4sLhS7m9ran_nPGw4B2Bjsxuiacp9aF3Gg@mail.gmail.com>",
-          "subject": "RFC: Two years of BIP Editing, time for some new faces?",
-          "category": "quantum",
-          "label": "Quantum Resistance",
-          "reply_count": 2,
-          "unique_authors": 2,
-          "score": 4,
-          "last_post": "2026-11-24",
-          "source": "mailing_list",
-          "link": "https://gnusha.org/pi/bitcoindev/3glMOeFcpRsbKF-4O7A4RnC6mjRoqT0P7WuXIHcHd1Nij9zQsw4Q6qKYEMyzRbx-S7lHrlH7IrPSXuxbyOM7-RYHBU-r5WmaFGHnJfjibDM=@proton.me",
-          "snippet": "Hi Murch, hi all,  I'd like to volunteer as a BIP editor.  I'm the author of BIP 394, the rawtr() descriptor, merged earlier this \u2026",
-          "insight": "The core technical question is how to best staff and refresh the BIP editor team to maintain rigorous standards for Bitcoin Improvement Proposals.",
-          "summary": "The Bitcoin community is actively strengthening the team responsible for reviewing and documenting future improvements, ensuring high standards for new features. This proactive effort helps maintain the quality and reliability of Bitcoin's development process.",
-          "technical_summary": "The Bitcoin community is addressing the need for additional BIP editors to maintain the quality and consistency of Bitcoin Improvement Proposals. Jean Pablo, author of BIP 394 (rawtr() descriptor) and contributor to BIP 360, has volunteered for the role. The ongoing discussion, previously highlighted by Murch, emphasizes 'refreshing the team' rather than lowering expectations, signaling a commitment to rigorous standards for BIP documentation and review. This initiative aims to streamline the BIP process and ensure timely, high-quality updates to Bitcoin's protocol specifications.",
-          "author": "Jean Pablo",
-          "author_uuid": "auto_jean_pablo",
-          "is_original_author": false
-        },
-        {
-          "thread_id": "topic_3123",
-          "subject": "Exploiting Wallet Rebroadcast to Link Addresses to Node IPs and More",
-          "category": "mempool-fees",
-          "label": "Mempool & Fees",
-          "reply_count": 1,
-          "unique_authors": 3,
-          "score": 3,
-          "last_post": "2026-11-26",
-          "source": "delving",
-          "link": "https://delvingbitcoin.org/t/exploiting-wallet-rebroadcast-to-link-addresses-to-node-ips-and-more/3123/4",
-          "snippet": "Introduction\nDeanonymizing a transaction and learning its source is possible, though only probabilistically`. E.g  LinkingLion style.\nAn\u2026",
-          "insight": "The thread highlights a critical debate over whether incremental cost-raising patches are sufficient against adaptive deanonymization attacks or if a fundamental architectural redesign is needed.",
-          "summary": "Bitcoin Core developers are discussing ways to protect user transaction privacy from active network spying. The goal is to make it harder for malicious observers to figure out where a transaction originally came from.",
-          "technical_summary": "The discussion evaluates PR 36482 and its effectiveness against transaction source deanonymization attacks, such as those inspired by LinkingLion. Abubakar Sadiq Ismail and mzumsande analyze an adaptive variant of the attack, concluding that the current pull request only marginally increases the attacker's cost rather than preventing the exploit. The participants are weighing whether this minor cost increase is sufficient or if a more robust architectural defense is required to mitigate probabilistic source-linking.",
-          "author": "Abubakar Sadiq Ismail",
-          "author_uuid": "can_abubakar_sadiq_ismail",
-          "is_original_author": true
-        },
-        {
-          "thread_id": "<3509edd4-e522-44f0-9a6e-f6f44d66bd55n@googlegroups.com>",
-          "subject": "RFC: Two years of BIP Editing, time for some new faces?",
-          "category": "bip-process",
-          "label": "BIP Process",
-          "reply_count": 1,
-          "unique_authors": 1,
-          "score": 1,
-          "last_post": "2026-11-24",
-          "source": "mailing_list",
-          "link": "https://gnusha.org/pi/bitcoindev/LH-Tvsod_g8yJI7il42GhuJDwgcYVAG7kg2nDzibeY577l85UrqcLHfA4VTpyE3UPiKyri1eUDuSgauq9w97KIPff5Gov9k2Gh98VphR0Wc=@protonmail.com",
-          "snippet": "Hi everyone,  I think Edil and Daniela are good fits for BIP editors.  I have interacted online with both of them, sometimes on the BIPs\u2026",
-          "insight": "The core technical focus is on formalizing the editorial roles for Bitcoin Improvement Proposals (BIPs) to ensure structured and high-quality evolution of the protocol.",
-          "summary": "The Bitcoin community is actively nominating new editors for Bitcoin Improvement Proposals (BIPs) to ensure the clear and efficient development of new features and standards. This process helps maintain the high quality and smooth progression of Bitcoin's technical evolution.",
-          "technical_summary": "The Bitcoin development community is currently engaged in the critical process of selecting new Bitcoin Improvement Proposal (BIP) editors. These editors are essential for maintaining the quality, consistency, and progression of technical specifications that shape Bitcoin's architecture. Antoine Poinsot has formally nominated Edil and Daniela, highlighting their active participation in BIP discussions and contributions to the BIPs repository. The ongoing task involves evaluating candidates to ensure robust stewardship of future protocol enhancements and technical standards.",
-          "author": "'Antoine Poinsot' via Bitcoin Development Mailing List",
-          "author_uuid": "can_antoine_poinsot",
-          "is_original_author": false
-        },
-        {
-          "thread_id": "<62bb6c9b-d3a4-4b5e-97e7-60a2c8c91a2a@murch.one>",
-          "subject": "RFC: Two years of BIP Editing, time for some new faces?",
-          "category": "bip-process",
-          "label": "BIP Process",
-          "reply_count": 1,
-          "unique_authors": 1,
-          "score": 1,
-          "last_post": "2026-11-24",
-          "source": "mailing_list",
-          "link": "https://gnusha.org/pi/bitcoindev/CANJiN3+f7-zVY4m_4sLhS7m9ran_nPGw4B2Bjsxuiacp9aF3Gg@mail.gmail.com",
-          "snippet": "Hi Murch and everyone,  I'm in favor of refreshing the team rather than lowering standards, and I'd like to volunteer as a BIP editor. \u2026",
-          "insight": "The core technical question is how to scale BIP editor capacity while upholding rigorous quality standards for Bitcoin Improvement Proposals.",
-          "summary": "The Bitcoin Improvement Proposal (BIP) process, vital for Bitcoin's future development, is seeking new contributors. Volunteers are stepping forward to help maintain high standards for new proposals and ensure the process remains robust and efficient.",
-          "technical_summary": "The discussion centers on the Bitcoin Improvement Proposal (BIP) process, specifically addressing concerns about maintaining quality standards for new proposals and the capacity of the current BIP editor team. There's an ongoing debate on whether to lower standards to increase throughput or to 'refresh' the existing editor team. A new volunteer has offered to join the BIP editor team, indicating a community effort to address these concerns and ensure the process remains robust without compromising quality.",
-          "author": "=?UTF-8?Q?Edil_Guimar=C3=A3es_de_Medeiros?=",
-          "author_uuid": "auto_jos_edil_guimar_es_de_medeiros",
-          "is_original_author": false
-        },
-        {
-          "thread_id": "<ffd99327-f633-4e2e-bc54-cc1389ffebccn@googlegroups.com>",
-          "subject": "Quantum Landmines and Vulnerable Coin Auctions",
-          "category": "quantum",
-          "label": "Quantum Resistance",
-          "reply_count": 1,
-          "unique_authors": 1,
-          "score": 1,
-          "last_post": "2026-11-29",
-          "source": "mailing_list",
-          "link": "https://gnusha.org/pi/bitcoindev/50486e4b-d4c2-415a-b002-71ecb7c964can@googlegroups.com",
-          "snippet": "Op zaterdag 21 november 2026 om 22:55:43 UTC+1 schreef Cory Fields:  Potentially going further and punishing them for trying, leading to\u2026",
-          "insight": "The debate centers on balancing aggressive peer punishment for network misbehavior against the risk of creating a chilling effect on legitimate node participation.",
-          "summary": "Developers are discussing how to handle misbehaving nodes on the Bitcoin network without creating unfair penalties for regular users. The goal is to ensure the network remains robust and accessible to everyone.",
-          "technical_summary": "The architectural discussion revolves around peer-to-peer network security, specifically how protocol enforcement handles malicious or invalid node behavior. The debate weighs the benefits of aggressive peer penalization against the risk of creating adverse incentives where nodes avoid standard operations entirely. Participants are analyzing edge cases in node communication protocols to prevent unintended connectivity blockages. Ultimately, developers must refine consensus and networking rules to deter attacks while preserving fault-tolerant, decentralized network routing.",
-          "author": "Phlebas",
-          "author_uuid": "auto_phlebas",
-          "is_original_author": false
-        },
-        {
-          "thread_id": "<tGemKORoxpaqKlU6SZ9gYoMAj3VVzWB7gDGr49qxd4gq1IACbTdUhJmf7T3gbrUmREluNMVVal12sftAeaRiJIAWKOH_1caL_Fit2gdVouo=@proton.me>",
-          "subject": "Re: SHRINCS: an efficient hash-based signature\n scheme for Bitcoin (first draft)",
-          "category": "signatures-sighash",
-          "label": "Signatures & Sighash",
-          "reply_count": 1,
-          "unique_authors": 1,
-          "score": 1,
-          "last_post": "2026-11-24",
-          "source": "mailing_list",
-          "link": "https://gnusha.org/pi/bitcoindev/cf6a2879-299c-45dc-bd35-b0acff41c7f3n@googlegroups.com",
-          "snippet": "Hi everyone,  This is an update on the progress of the security analysis of SHRINCS. We have posted the first version of the security\u2026",
-          "insight": "The focus has shifted to the security vetting of SHRINCS with the release of its initial security analysis for community review.",
-          "summary": "The first security analysis of SHRINCS, a new proposal, has been released. This crucial step ensures the robustness and safety of potential improvements to Bitcoin's infrastructure.",
-          "technical_summary": "Mikhail Kudinov has announced the publication of the initial security analysis for SHRINCS, a project currently under evaluation. The first version of this critical security assessment is now available on GitHub for community review. This document details preliminary findings regarding SHRINCS's cryptographic and architectural integrity, marking a significant milestone in its vetting process. The immediate next step involves thorough community review and feedback on this analysis to identify any potential vulnerabilities or areas requiring further refinement.",
-          "author": "Mikhail Kudinov",
-          "author_uuid": "auto_mikhail_kudinov",
-          "is_original_author": false
-        },
-        {
-          "thread_id": "topic_2985",
-          "subject": "We made the bitcoin-dev mailing list readable: 15 years, 24,699 messages",
-          "category": "hard-fork-block-size",
-          "label": "Block Size Debate",
-          "reply_count": 1,
-          "unique_authors": 1,
-          "score": 1,
-          "last_post": "2026-11-26",
-          "source": "delving",
-          "link": "https://delvingbitcoin.org/t/we-made-the-bitcoin-dev-mailing-list-readable-15-years-24-699-messages/2985/7",
-          "snippet": "We have put up a readable mirror of the bitcoin-dev archive, refreshed daily.\nWhat it adds over public-inbox: one page per thread with\u2026",
-          "insight": "Improving the accessibility and archival structure of historical developer mailing lists helps preserve critical context for Bitcoin's protocol evolution.",
-          "summary": "A new readable mirror of the bitcoin-dev mailing list archive is now available, featuring single-page threads and stable permalinks. Additionally, the historical SegWit2x mailing list archive has been published online.",
-          "technical_summary": "The discussion introduces a refreshed daily mirror of the bitcoin-dev archive, enhancing public-inbox by implementing folded quotes, stable Message-ID permalinks, and three distinct indexes. Furthermore, historical documentation has expanded with the release of the SegWit2x mailing list archive from the Linux Foundation, capturing 722 messages across 75 threads from May to December 2017. These resources improve the accessibility and long-term referencing of crucial historical Bitcoin development discourse. Developers and researchers can utilize these mirrors to better trace architectural decisions and protocol evolution.",
-          "author": "LearnBitcoin.com",
-          "author_uuid": "auto_learnbitcoin_com",
-          "is_original_author": true
-        },
-        {
-          "thread_id": "topic_2369",
-          "subject": "BIP Proposal: Stateless PSBT Coordination (Blind Relay)",
-          "category": "multisig-threshold",
-          "label": "Multisig",
-          "reply_count": 1,
-          "unique_authors": 1,
-          "score": 1,
-          "last_post": "2026-11-23",
-          "source": "delving",
-          "link": "https://delvingbitcoin.org/t/bip-proposal-stateless-psbt-coordination-blind-relay/2369/5",
-          "snippet": "Hi everyone,\nI\u2019m seeking conceptual and technical feedback on a draft BIP for Stateless PSBT Coordination, designed to solve the\u2026",
-          "insight": "The discussion has shifted from theoretical BIP drafting to practical implementation and validation of end-to-end secure stateless PSBT coordination.",
-          "summary": "We're making multisig setups simpler and more secure by developing a stateless coordination method. Recent software updates introduce end-to-end privacy, significantly improving how multiple parties can safely sign transactions.",
-          "technical_summary": "The discussion centers on a draft BIP for Stateless PSBT Coordination, aiming to resolve communication challenges in multisig without relying on trusted stateful intermediaries. Recent updates include the release of coordinator v4.2.0 and signing-room/sdk v2.2.0, which implement crucial end-to-end coordination features. This development validates the stateless approach, enhancing privacy and trustlessness in multisig workflows. The ongoing work seeks to finalize the BIP, integrating practical feedback from these new implementations to establish a robust standard.",
-          "author": "Sean Carlin",
-          "author_uuid": "auto_sean_carlin",
-          "is_original_author": true
-        },
-        {
-          "thread_id": "topic_3070",
-          "subject": "A STARK proof of Bitcoin's UTXO set at block 972,500, with circuits proven in Lean",
-          "category": "bitvm",
-          "label": "BitVM",
-          "reply_count": 1,
-          "unique_authors": 1,
-          "score": 1,
-          "last_post": "2026-11-24",
-          "source": "delving",
-          "link": "https://delvingbitcoin.org/t/a-stark-proof-of-bitcoins-utxo-set-at-block-972-500-with-circuits-proven-in-lean/3070/7",
-          "snippet": "Hi everyone.\nI\u2019ve been working on a side project to see how far a STARK prover can go on Bitcoin consensus. Here is what I have so\u2026",
-          "insight": "The core technical question revolves around integrating STARK-based Bitcoin state verification without altering Bitcoin's fundamental consensus rules, specifically concerning hashing algorithms and state snapshot representation.",
-          "summary": "A new project is exploring advanced cryptographic proofs (STARKs) to make Bitcoin verification more efficient. This could allow light clients to verify Bitcoin's state faster and more securely without needing the entire blockchain.",
-          "technical_summary": "The 'Proven Bitcoin' project aims to apply STARKs for Bitcoin consensus verification. Anthony Towns advises against integrating `blake2s` into Bitcoin's core consensus due to the significant protocol change it would entail. He suggests a more practical approach: constructing a Merkle tree of Bitcoin state snapshots and publishing 'trusted Merkle hashes' for specific block heights. This enables external STARK-based verification of Bitcoin's state without requiring a hard fork or changes to Bitcoin's fundamental hashing algorithms.",
-          "author": "Henri",
-          "author_uuid": "auto_henri",
-          "is_original_author": true
-        },
-        {
-          "thread_id": "topic_3099",
-          "subject": "Post Quantum Recovery Framework",
-          "category": "quantum",
-          "label": "Quantum Resistance",
-          "reply_count": 1,
-          "unique_authors": 1,
-          "score": 1,
-          "last_post": "2026-11-24",
-          "source": "delving",
-          "link": "https://delvingbitcoin.org/t/post-quantum-recovery-framework/3099/2",
-          "snippet": "Hopefully, a Cryptographically Relevant Quantum Computer (CRQC) will never be built.  If one does get built, hopefully by that point\u2026",
-          "insight": "Developers are actively debating how to evaluate and secure output types against future quantum threats to prevent accidental exposure of user funds.",
-          "summary": "Bitcoin developers are preparing for the distant future when quantum computers might threaten current encryption methods. The goal is to ensure nobody accidentally loses their Bitcoin by leaving funds in vulnerable formats.",
-          "technical_summary": "The discussion revolves around mitigating risks associated with Cryptographically Relevant Quantum Computers (CRQCs) by transitioning toward post-quantum (PQ) output types. Duncan0k contributes to the debate by analyzing the state of various script outputs, specifically addressing whether certain formats leave behind unspent pubkeys or accidental secrets that could be exploited. The architectural challenge lies in ensuring a seamless migration path and defining precise conditions for when an output is definitively secure against quantum key-recovery attacks. Ultimately, the network must establish protocol-level upgrades and user guidelines well before quantum hardware achieves cryptographically relevant capabilities.",
-          "author": "Tadge Dryja",
-          "author_uuid": "auto_tadge_dryja",
-          "is_original_author": true
-        },
-        {
-          "thread_id": "<LH-Tvsod_g8yJI7il42GhuJDwgcYVAG7kg2nDzibeY577l85UrqcLHfA4VTpyE3UPiKyri1eUDuSgauq9w97KIPff5Gov9k2Gh98VphR0Wc=@protonmail.com>",
-          "subject": "RFC: Two years of BIP Editing, time for some new faces?",
-          "category": "bip-process",
-          "label": "BIP Process",
-          "reply_count": 1,
-          "unique_authors": 1,
-          "score": 1,
-          "last_post": "2026-11-24",
-          "source": "mailing_list",
-          "link": "https://gnusha.org/pi/bitcoindev/CAPe2c=DxUD9SL6iyc-uSbKuObqaCDwD_BjCgY4Gjb+x_JUkD6w@mail.gmail.com",
-          "snippet": "I too would like to manifest my support for Edil Medeiros as a solid candidate for BIP editor. I'm familiar with his work and commitment\u2026",
-          "insight": "The community is actively rallying around qualified candidates to fill critical administrative BIP editor roles and maintain the standard proposal pipeline.",
-          "summary": "Community members are voicing their strong support for Edil Medeiros as a new Bitcoin Improvement Proposal (BIP) editor. This role is crucial for managing and reviewing proposed changes to Bitcoin's technical standards.",
-          "technical_summary": "The discussion centers on community governance and administrative roles within the Bitcoin ecosystem, specifically the appointment process for BIP editors. Renato Schiavinato Lopez and others have publicly endorsed Edil Medeiros, highlighting his proven commitment and relevant background. To move forward, the community must formally evaluate and transition administrative responsibilities to ensure smooth maintenance of the BIP repository. Establishing trusted contributors in these gatekeeping roles helps maintain the rigorous quality and security standards required for Bitcoin standards.",
-          "author": "'Renato Schiavinato Lopez' via Bitcoin Development Mailing List",
-          "author_uuid": "auto_renato_schiavinato_lopez",
-          "is_original_author": false
-        },
-        {
-          "thread_id": "<CAPe2c=DxUD9SL6iyc-uSbKuObqaCDwD_BjCgY4Gjb+x_JUkD6w@mail.gmail.com>",
-          "subject": "RFC: Two years of BIP Editing, time for some new faces?",
-          "category": "other",
-          "label": "Other",
-          "reply_count": 1,
-          "unique_authors": 1,
-          "score": 1,
-          "last_post": "2026-11-25",
-          "source": "mailing_list",
-          "link": "https://gnusha.org/pi/bitcoindev/626ab62d-39cc-427d-8009-82ab3f10eaecn@googlegroups.com",
-          "snippet": "Sounds good to me.  Thanks Murch for reviving the discussion, and Edil & Daniela for stepping up.  On Wednesday, 25 November 2026 at\u2026",
-          "insight": "New contributors stepping up to revive dormant technical discussions has successfully restored momentum to stalled development items.",
-          "summary": "Bitcoin Core contributors are organizing efforts to revive and advance stalled protocol discussions. This collaboration helps ensure continuous improvements to the network's software and security.",
-          "technical_summary": "The thread centers on reigniting past protocol discussions with new contributors, specifically Edil and Daniela, stepping up to take ownership of open items. Michael 'Murch' Erdmann successfully revived the stalled architectural debate, gaining positive alignment from core maintainers like fanquake and Renato Schiavinato Lopez. Moving forward, the participants need to translate this renewed consensus into concrete PR reviews, specifications, and implementation steps. This ensures that dormant technical improvements regain momentum within the development pipeline.",
-          "author": "fanquake",
-          "author_uuid": "can_michael_ford",
-          "is_original_author": false
-        },
-        {
-          "thread_id": "topic_2790",
-          "subject": "Reducing Bitcoin Full Node Storage Without Consensus Changes",
-          "category": "utxo-sync",
-          "label": "UTXO & Sync",
-          "reply_count": 0,
-          "unique_authors": 2,
-          "score": 0,
-          "last_post": "2026-11-26",
-          "source": "delving",
-          "link": "https://delvingbitcoin.org/t/reducing-bitcoin-full-node-storage-without-consensus-changes/2790/12",
-          "snippet": "I\u2019ve been mulling over the blockchain size \u201cproblem\u201d for a while now, particularly with an eye toward being able to continue running a\u2026",
-          "insight": "The core technical question is how to sustain comfortable full node operation and decentralization amidst continuous blockchain growth.",
-          "summary": "Developers are exploring strategies to manage Bitcoin's blockchain growth, ensuring that running a full node remains easy and accessible for everyone long into the future, thereby strengthening decentralization.",
-          "technical_summary": "The discussion initiates by framing the increasing blockchain size as a significant long-term 'problem' for full node operators, potentially impacting future comfort and accessibility. The concern centers on maintaining decentralization as hardware requirements for running a full node escalate. The thread's early stage involves 'mulling over' potential solutions, indicating an exploratory phase before specific technical proposals. Future architectural debates are anticipated to focus on methods to optimize storage, state management, or alternative data structures to keep resource demands sustainable for future full node deployments.",
-          "author": "BrokenMachine",
-          "author_uuid": "auto_brokenmachine",
-          "is_original_author": true
-        },
-        {
-          "thread_id": "topic_2158",
-          "subject": "SHRINCS: 324-byte stateful post-quantum signatures with static backups",
-          "category": "quantum",
-          "label": "Quantum Resistance",
-          "reply_count": 0,
-          "unique_authors": 2,
-          "score": 0,
-          "last_post": "2026-11-25",
-          "source": "delving",
-          "link": "https://delvingbitcoin.org/t/shrincs-324-byte-stateful-post-quantum-signatures-with-static-backups/2158/24",
-          "snippet": "Abstract: Stateful hash-based signature schemes can be very efficient when the number of signatures generated by a public key is small.\u2026",
-          "insight": "How can stateful hash-based signatures be safely integrated without risking catastrophic key reuse from state synchronization failures?",
-          "summary": "Developers are exploring stateful hash-based signature schemes to make certain types of cryptographic signatures much more efficient. This could improve overall wallet and transaction efficiency for specific use cases.",
-          "technical_summary": "The discussion focuses on integrating stateful hash-based signature schemes, which offer high efficiency when public key signature volume remains restricted. The primary architectural challenge centers on safe state management to prevent catastrophic key reuse vulnerabilities. Developers are analyzing how to safely track and persist state across restarts without introducing consensus risks or severe user friction. The path forward requires establishing robust state synchronization and update mechanisms tailored to Bitcoin's trustless environment.",
-          "author": "jonasnick",
-          "author_uuid": "can_jonas_nick",
-          "is_original_author": true
-        }
-      ],
-      "top_bips": [
-        {
-          "bip_id": "360",
-          "title": "Pay-to-Merkle-Root (P2MR)",
-          "mentions": 5
-        },
-        {
-          "bip_id": "361",
-          "title": "Post Quantum Migration and Legacy Signature Sunset",
-          "mentions": 3
-        },
-        {
-          "bip_id": "32",
-          "title": "Hierarchical Deterministic Wallets",
-          "mentions": 2
-        },
-        {
-          "bip_id": "394",
-          "title": "rawtr() Output Script Descriptors",
-          "mentions": 2
-        },
-        {
-          "bip_id": "3",
-          "title": "Updated BIP Process",
-          "mentions": 1
-        },
-        {
-          "bip_id": "327",
-          "title": "MuSig2 for BIP340-compatible Multi-Signatures",
-          "mentions": 1
-        }
-      ],
-      "top_voices": [
-        {
-          "name": "conduition",
-          "uuid": "auto_conduition",
-          "posts": 4
-        },
-        {
-          "name": "epoch",
-          "uuid": "auto_epoch",
-          "posts": 2
-        },
-        {
-          "name": "Mikhail Kudinov",
-          "uuid": "auto_mikhail_kudinov",
-          "posts": 2
-        },
-        {
-          "name": "Anthony Towns",
-          "uuid": "can_anthony_towns",
-          "posts": 2
-        },
-        {
-          "name": "fanquake",
-          "uuid": "can_michael_ford",
-          "posts": 2
-        },
-        {
-          "name": "Abubakar Sadiq Ismail",
-          "uuid": "can_abubakar_sadiq_ismail",
-          "posts": 2
-        },
-        {
-          "name": "bitryonix",
-          "uuid": "auto_bitryonix",
-          "posts": 1
-        },
-        {
-          "name": "Duncan0k",
-          "uuid": "auto_duncan0k",
-          "posts": 1
-        }
-      ],
-      "source_pct": {
-        "delving": 74.4,
-        "mailing_list": 25.6
-      },
-      "source_counts": {
-        "delving": 29,
-        "mailing_list": 10
-      },
-      "mailing_list_stale": false,
-      "mailing_list_days_since": null
-    },
-    "30d": {
-      "window_days": 30,
-      "total_messages": 175,
-      "total_threads": 98,
-      "unique_voices": 91,
-      "themes": [
-        {
-          "category": "taproot",
-          "label": "Taproot",
-          "msgs": 31,
-          "threads": 8,
-          "voices": 15,
-          "share": 19.1,
-          "trend": "steady"
-        },
-        {
-          "category": "quantum",
-          "label": "Quantum Resistance",
-          "msgs": 30,
-          "threads": 20,
-          "voices": 22,
-          "share": 18.5,
-          "trend": "rising"
-        },
-        {
-          "category": "multisig-threshold",
-          "label": "Multisig",
-          "msgs": 13,
-          "threads": 5,
-          "voices": 7,
-          "share": 8.0,
-          "trend": "fading"
-        },
-        {
-          "category": "security",
-          "label": "Security",
-          "msgs": 11,
-          "threads": 8,
-          "voices": 10,
-          "share": 6.8,
-          "trend": "fading"
-        },
-        {
-          "category": "covenants",
-          "label": "Covenants & Vaults",
-          "msgs": 10,
-          "threads": 2,
-          "voices": 6,
-          "share": 6.2,
-          "trend": "fading"
-        },
-        {
-          "category": "mining",
-          "label": "Mining Protocol",
-          "msgs": 10,
-          "threads": 7,
-          "voices": 9,
-          "share": 6.2,
-          "trend": "steady"
-        },
-        {
-          "category": "bitvm",
-          "label": "BitVM",
-          "msgs": 8,
-          "threads": 2,
-          "voices": 4,
-          "share": 4.9,
-          "trend": "fading"
-        },
-        {
-          "category": "mempool-fees",
-          "label": "Mempool & Fees",
-          "msgs": 6,
-          "threads": 3,
-          "voices": 5,
-          "share": 3.7,
-          "trend": "rising"
-        },
-        {
-          "category": "consensus-cleanup",
-          "label": "Consensus Cleanup",
-          "msgs": 6,
-          "threads": 4,
-          "voices": 5,
-          "share": 3.7,
-          "trend": "fading"
-        },
-        {
-          "category": "p2p-network",
-          "label": "P2P Network",
-          "msgs": 6,
-          "threads": 3,
-          "voices": 4,
-          "share": 3.7,
-          "trend": "fading"
-        }
-      ],
-      "hot_threads": [
         {
           "thread_id": "topic_3060",
           "subject": "Decentralized Coinbase Payout Protocols (DCPP): A Framework for Discussion",
@@ -934,22 +951,41 @@
           "is_original_author": true
         },
         {
-          "thread_id": "topic_2395",
-          "subject": "Towards A K-of-N Lightning Network Node",
-          "category": "multisig-threshold",
-          "label": "Multisig",
-          "reply_count": 4,
-          "unique_authors": 3,
+          "thread_id": "<3E4E6F84-74C2-49EF-9191-37E10E8B120D@jeanpablo.jp>",
+          "subject": "Re: [BIP Proposal] mr() Output Script Descriptors",
+          "category": "wallet-keys",
+          "label": "Wallet & Keys",
+          "reply_count": 3,
+          "unique_authors": 4,
           "score": 12,
-          "last_post": "2026-11-13",
+          "last_post": "2026-12-06",
+          "source": "mailing_list",
+          "link": "https://gnusha.org/pi/bitcoindev/4b13dc80-9319-4932-af25-4f0b17b4bf48n@googlegroups.com",
+          "snippet": "BIP 360 defines P2MR, but there's no descriptor for it, so I wrote a draft for mr(), which takes a BIP 386 tree and no internal key: \u2026",
+          "insight": "Independent verification of `mr()` test vectors and multipath tuple evaluations validate the emerging descriptor design for BIP 360 P2MR integration.",
+          "summary": "Developers are designing a new wallet descriptor called `mr()` to support Pay-to-Taproot Multiroot (P2MR). This makes managing complex, multi-branch Bitcoin smart contracts easier and more standardized for wallets.",
+          "technical_summary": "The discussion centers on standardizing the `mr()` descriptor for BIP 360 P2MR outputs, which takes a BIP 386 tree without an internal key. Matt James independently verified test vectors matching all 18 expected scripts across multiple BIP specifications. Jos\u00e9 Airosa noted similar architectural convergence for regtest prototypes involving SHRINCS. Meanwhile, edge cases involving tuple structures in both leaves versus fixed paths are actively being tested on recent commits.",
+          "author": "Jean Pablo",
+          "author_uuid": "auto_jean_pablo",
+          "is_original_author": true
+        },
+        {
+          "thread_id": "topic_3139",
+          "subject": "Introducing NAEST: Watch-Only Wallets and Stealth Addresses for Post-Quantum Bitcoin",
+          "category": "quantum",
+          "label": "Quantum Resistance",
+          "reply_count": 3,
+          "unique_authors": 4,
+          "score": 12,
+          "last_post": "2026-12-04",
           "source": "delving",
-          "link": "https://delvingbitcoin.org/t/towards-a-k-of-n-lightning-network-node/2395/18",
-          "snippet": "Subject: Towards A K-of-N Lightning Network Node\nZ. jxPCSnmZ\nIntroduction\nWith the Nested MuSig2 Paper\nrecently released, we want to\u2026",
-          "insight": "The immediate technical focus is on locating JPosner's foundational proposal to understand the practical implementation of K-of-N multisig within Lightning Network nodes.",
-          "summary": "Developers are exploring ways to make Lightning Network nodes more secure and self-custodial, allowing users to better protect their funds through advanced multisignature technology.",
-          "technical_summary": "The discussion revolves around architecting a K-of-N multisignature self-custodial wallet for Lightning Network nodes, potentially utilizing the recently released Nested MuSig2 paper to enhance security and decentralization. A critical next step involves locating JPosner's original suggestion and promised explanation, which is considered foundational for understanding the proposed implementation details and architectural approach to integrating advanced multisig within Lightning.",
-          "author": "ZmnSCPxj jxPCSnmZ",
-          "author_uuid": "auto_zmnscpxj_jxpcsnmz",
+          "link": "https://delvingbitcoin.org/t/introducing-naest-watch-only-wallets-and-stealth-addresses-for-post-quantum-bitcoin/3139/7",
+          "snippet": "Background\nFor the full motivation behind this proposal, see our blog post.\nIn preparation for a CRQC, the Bitcoin community has been in\u2026",
+          "insight": "Developers are rigorously vetting quantum-resistant signature schemes like FAEST to ensure strict verifier enforcement of nested relations.",
+          "summary": "Bitcoin developers are evaluating new, highly secure signature schemes to protect the network against future quantum computing threats. This proactive research ensures Bitcoin remains resilient and secure for generations to come.",
+          "technical_summary": "The discussion focuses on preparing Bitcoin for Cryptographically Relevant Quantum Computers (CRQCs) by researching cryptographically conservative signature schemes like FAEST. Recent developments address verification edge cases, specifically confirming that the verifier properly enforces the full nested relation to reject invalid plain FAEST signatures. Contributors are analyzing these cryptographic constraints to ensure seamless integration without compromising Bitcoin's strict verification standards. Next steps involve further protocol scrutiny and vetting implementation details of these quantum-resistant alternatives.",
+          "author": "nazirk",
+          "author_uuid": "auto_nazirk",
           "is_original_author": true
         },
         {
@@ -972,22 +1008,22 @@
           "is_original_author": true
         },
         {
-          "thread_id": "topic_2603",
-          "subject": "Public key recovery for EC leaves in P2MR (BIP-360)",
-          "category": "taproot",
-          "label": "Taproot",
-          "reply_count": 3,
-          "unique_authors": 3,
-          "score": 9,
-          "last_post": "2026-11-04",
+          "thread_id": "topic_3144",
+          "subject": "Exnode: a Bitcoin Full Node in Elixir/OTP",
+          "category": "vaults",
+          "label": "Vaults",
+          "reply_count": 2,
+          "unique_authors": 5,
+          "score": 10,
+          "last_post": "2026-12-02",
           "source": "delving",
-          "link": "https://delvingbitcoin.org/t/public-key-recovery-for-ec-leaves-in-p2mr-bip-360/2603/38",
-          "snippet": "Public key recovery for EC leaves in P2MR\nThis note describes a possible BIP-360 optimization using EC public key recovery.\nThe idea is\u2026",
-          "insight": "The technical discussion on P2MR optimization is now critically dependent on verifying the legitimacy of the original proposal, which has been flagged as potential AI spam.",
-          "summary": "A proposal to optimize future Bitcoin transactions for efficiency and cost using public key recovery is being discussed, though its origin has been questioned.",
-          "technical_summary": "The discussion centers on a BIP-360 optimization for P2MR outputs, suggesting EC public key recovery for 'cheap' leaves alongside post-quantum leaves. Boris Nagaev is evaluating the cost model, referencing BIP342's accounting with a 50-unit charge per recovery, and comparing it to Schnorr verification. However, Pieter Wuille's comment that the original post is from an AI spam bot introduces significant doubt about the proposal's legitimacy. The architectural debate involves integrating new cryptographic primitives and their cost models into Bitcoin's script system. The immediate next step is to verify the proposal's authenticity before further technical analysis.",
-          "author": "Boris Nagaev",
-          "author_uuid": "can_boris_nagaev",
+          "link": "https://delvingbitcoin.org/t/exnode-a-bitcoin-full-node-in-elixir-otp/3144/7",
+          "snippet": "Note: exnode is an experimental Bitcoin full node written in Elixir/OTP. It is not production-ready.\n\n\n  \n\n      github.com\n  \n\n  \n    \n\u2026",
+          "insight": "How can an asynchronous shadow monitor be safely decoupled from core node operations without shifting restart boundaries?",
+          "summary": "Developers are discussing progress on exnode, an experimental Bitcoin full node built in Elixir. This alternative implementation helps explore new software architectures for the Bitcoin network.",
+          "technical_summary": "The discussion focuses on the shadow monitor integration within the experimental Elixir-based Bitcoin full node, exnode. Bruno Garcia clarifies that the shadow monitor operates as an optional, asynchronous, and post-commit oracle entirely decoupled from exnode's state transition boundary. It features its own dedicated startup catch-up and ahead-reconciliation mechanisms to ensure robust observability without impacting core node consensus performance. Further work involves refining this decoupled architecture to safely handle asynchronous state verification.",
+          "author": "Bruno Garcia",
+          "author_uuid": "can_bruno_garcia",
           "is_original_author": true
         },
         {
@@ -1010,22 +1046,41 @@
           "is_original_author": true
         },
         {
-          "thread_id": "topic_3128",
-          "subject": "Handling PQ signatures on the stack",
-          "category": "taproot",
-          "label": "Taproot",
-          "reply_count": 2,
-          "unique_authors": 4,
-          "score": 8,
-          "last_post": "2026-11-28",
+          "thread_id": "topic_3199",
+          "subject": "2009. a 5 year exit for the early P2PK coins instead of a freeze, and P2PK spend stats 2018-2026",
+          "category": "privacy",
+          "label": "Privacy",
+          "reply_count": 3,
+          "unique_authors": 3,
+          "score": 9,
+          "last_post": "2026-12-06",
           "source": "delving",
-          "link": "https://delvingbitcoin.org/t/handling-pq-signatures-on-the-stack/3128/6",
-          "snippet": "A few weeks ago i opened this PR, which would be the first step towards optimizing core to handle large stack elements: script: store\u2026",
-          "insight": "The core technical question is whether to restrict `OP_DUP` for large elements and rely on witness-level duplication, or to optimize `OP_DUP` itself to handle arbitrary sizes.",
-          "summary": "This initiative seeks to enhance Bitcoin's scripting capabilities, making it more efficient and flexible for handling larger data elements. This could unlock new possibilities for complex transactions and applications on the network.",
-          "technical_summary": "The initial PR proposes refactoring the script interpreter to store stack elements as reference-counted objects, a foundational step for optimizing large stack element handling. The latest discussion introduces a debate on opcode blacklisting, specifically for `OP_DUP`. An alternative is suggested for duplicating elements larger than 520 bytes: requiring the witness to contain the element twice, then using `OP_ROLL 1 OP_SWAP` as a workaround, rather than relying on an unrestricted `OP_DUP` for large data.",
-          "author": "conduition",
-          "author_uuid": "auto_conduition",
+          "link": "https://delvingbitcoin.org/t/2009-a-5-year-exit-for-the-early-p2pk-coins-instead-of-a-freeze-and-p2pk-spend-stats-2018-2026/3199/7",
+          "snippet": "this is an idea for what to do with the early P2PK coins if old signatures get broken. it is the first of three parts and the most\u2026",
+          "insight": "How can we practically secure early P2PK coins against potential signature breaks without introducing a new signature scheme?",
+          "summary": "Developers are proactively planning solutions to secure early Bitcoin funds in case older cryptographic signatures ever become vulnerable. This ensures foundational coins remain protected without requiring complex new signature systems.",
+          "technical_summary": "The discussion outlines a three-part strategy focused on addressing early P2PK coins if legacy signature schemes are broken, with this first part representing the most urgent phase. Crucially, this initial mitigation requires no new signature scheme implementation. The debate bridges perspectives from both the original coin owners possessing their seeds and external observers. Real-world testing has validated the approach, confirming its viability for securing vulnerable early outputs. Architectural focus remains on practical, backward-compatible safeguards against potential cryptographic failures.",
+          "author": "Shridlock",
+          "author_uuid": "auto_shridlock",
+          "is_original_author": true
+        },
+        {
+          "thread_id": "topic_2395",
+          "subject": "Towards A K-of-N Lightning Network Node",
+          "category": "multisig-threshold",
+          "label": "Multisig",
+          "reply_count": 2,
+          "unique_authors": 3,
+          "score": 6,
+          "last_post": "2026-11-13",
+          "source": "delving",
+          "link": "https://delvingbitcoin.org/t/towards-a-k-of-n-lightning-network-node/2395/18",
+          "snippet": "Subject: Towards A K-of-N Lightning Network Node\nZ. jxPCSnmZ\nIntroduction\nWith the Nested MuSig2 Paper\nrecently released, we want to\u2026",
+          "insight": "The immediate technical focus is on locating JPosner's foundational proposal to understand the practical implementation of K-of-N multisig within Lightning Network nodes.",
+          "summary": "Developers are exploring ways to make Lightning Network nodes more secure and self-custodial, allowing users to better protect their funds through advanced multisignature technology.",
+          "technical_summary": "The discussion revolves around architecting a K-of-N multisignature self-custodial wallet for Lightning Network nodes, potentially utilizing the recently released Nested MuSig2 paper to enhance security and decentralization. A critical next step involves locating JPosner's original suggestion and promised explanation, which is considered foundational for understanding the proposed implementation details and architectural approach to integrating advanced multisig within Lightning.",
+          "author": "ZmnSCPxj jxPCSnmZ",
+          "author_uuid": "auto_zmnscpxj_jxpcsnmz",
           "is_original_author": true
         },
         {
@@ -1048,60 +1103,41 @@
           "is_original_author": true
         },
         {
-          "thread_id": "topic_1052",
-          "subject": "Stats on compact block reconstructions",
-          "category": "p2p-network",
-          "label": "P2P Network",
+          "thread_id": "<fdc76ccc-e3fc-4c94-8601-602c5f95c74bn@googlegroups.com>",
+          "subject": "[RFC] Miner-Triggered Post-Quantum Activation with a\n Minimum Migration Period",
+          "category": "quantum",
+          "label": "Quantum Resistance",
           "reply_count": 2,
-          "unique_authors": 2,
-          "score": 4,
-          "last_post": "2026-11-05",
-          "source": "delving",
-          "link": "https://delvingbitcoin.org/t/stats-on-compact-block-reconstructions/1052/64",
-          "snippet": "I\u2019ve recently looked at compact block reconstruction statistics from the debug.log\u2019s of my monitoring nodes. Particularly, at how many\u2026",
-          "insight": "Can observed peer transaction push behavior be leveraged to predictably prefill compact block announcements and reduce `getblocktxn` requests?",
-          "summary": "Efforts are underway to speed up how new blocks are shared across the Bitcoin network. By intelligently pre-filling block announcements with expected transactions, we aim to reduce delays and make block propagation more efficient.",
-          "technical_summary": "The core issue is reducing `getblocktxn` round-trips during compact block reconstruction to improve propagation. Recent investigation into `/Satoshi:31.0.0/` peers, which pushed protocol 70015 transactions before stopping, is seen as promising. This peer behavior could inform more predictable strategies for prefilling compact block announcements with transactions that would otherwise require explicit requests, thereby enhancing block relay efficiency.",
-          "author": "0xB10C",
-          "author_uuid": "can_0xb10c",
+          "unique_authors": 3,
+          "score": 6,
+          "last_post": "2026-12-05",
+          "source": "mailing_list",
+          "link": "https://gnusha.org/pi/bitcoindev/CAJowKg+KTJSj4B1c23nbTJGZNGVAKVgMX0gMzi1QDWpk-Xy6Qg@mail.gmail.com",
+          "snippet": "Hello Bitcoin developers,  I would like to propose a conditional activation mechanism for restricting  vulnerable legacy signature\u2026",
+          "insight": "The debate centers on whether a 51% miner signaling threshold is too low and risky for phasing out legacy signatures post-quantum.",
+          "summary": "Developers are discussing how Bitcoin should safely retire old, vulnerable signature schemes after a future post-quantum cryptography upgrade. The goal is to protect user funds from emerging quantum computing threats without causing network disruptions.",
+          "technical_summary": "The thread evaluates a conditional activation mechanism for restricting legacy signature schemes post-quantum upgrade, leveraging miner signaling. Ali Sherief questions the reliability and risk profile of miner-driven cryptographic risk assessment. Erik Aronesty strongly objects to a 51% signaling threshold, arguing it introduces severe chain-split risks, especially without a direct verification requirement for actual cryptographic threats. Contributors must re-evaluate safe activation thresholds and objective trigger conditions to prevent consensus fractures during cryptographic transitions.",
+          "author": "ket L",
+          "author_uuid": "auto_ket_l",
           "is_original_author": true
         },
         {
-          "thread_id": "topic_2985",
-          "subject": "We made the bitcoin-dev mailing list readable: 15 years, 24,699 messages",
-          "category": "hard-fork-block-size",
-          "label": "Block Size Debate",
-          "reply_count": 2,
-          "unique_authors": 2,
-          "score": 4,
-          "last_post": "2026-11-26",
-          "source": "delving",
-          "link": "https://delvingbitcoin.org/t/we-made-the-bitcoin-dev-mailing-list-readable-15-years-24-699-messages/2985/7",
-          "snippet": "We have put up a readable mirror of the bitcoin-dev archive, refreshed daily.\nWhat it adds over public-inbox: one page per thread with\u2026",
-          "insight": "Improving the accessibility and archival structure of historical developer mailing lists helps preserve critical context for Bitcoin's protocol evolution.",
-          "summary": "A new readable mirror of the bitcoin-dev mailing list archive is now available, featuring single-page threads and stable permalinks. Additionally, the historical SegWit2x mailing list archive has been published online.",
-          "technical_summary": "The discussion introduces a refreshed daily mirror of the bitcoin-dev archive, enhancing public-inbox by implementing folded quotes, stable Message-ID permalinks, and three distinct indexes. Furthermore, historical documentation has expanded with the release of the SegWit2x mailing list archive from the Linux Foundation, capturing 722 messages across 75 threads from May to December 2017. These resources improve the accessibility and long-term referencing of crucial historical Bitcoin development discourse. Developers and researchers can utilize these mirrors to better trace architectural decisions and protocol evolution.",
-          "author": "LearnBitcoin.com",
-          "author_uuid": "auto_learnbitcoin_com",
-          "is_original_author": true
-        },
-        {
-          "thread_id": "<CANJiN3+f7-zVY4m_4sLhS7m9ran_nPGw4B2Bjsxuiacp9aF3Gg@mail.gmail.com>",
-          "subject": "RFC: Two years of BIP Editing, time for some new faces?",
+          "thread_id": "<a26c3331-1555-494a-b8ac-1ca830e808fcn@googlegroups.com>",
+          "subject": "Re: A Post Quantum Migration Proposal",
           "category": "quantum",
           "label": "Quantum Resistance",
           "reply_count": 2,
           "unique_authors": 2,
           "score": 4,
-          "last_post": "2026-11-24",
+          "last_post": "2026-12-03",
           "source": "mailing_list",
-          "link": "https://gnusha.org/pi/bitcoindev/3glMOeFcpRsbKF-4O7A4RnC6mjRoqT0P7WuXIHcHd1Nij9zQsw4Q6qKYEMyzRbx-S7lHrlH7IrPSXuxbyOM7-RYHBU-r5WmaFGHnJfjibDM=@proton.me",
-          "snippet": "Hi Murch, hi all,  I'd like to volunteer as a BIP editor.  I'm the author of BIP 394, the rawtr() descriptor, merged earlier this \u2026",
-          "insight": "The core technical question is how to best staff and refresh the BIP editor team to maintain rigorous standards for Bitcoin Improvement Proposals.",
-          "summary": "The Bitcoin community is actively strengthening the team responsible for reviewing and documenting future improvements, ensuring high standards for new features. This proactive effort helps maintain the quality and reliability of Bitcoin's development process.",
-          "technical_summary": "The Bitcoin community is addressing the need for additional BIP editors to maintain the quality and consistency of Bitcoin Improvement Proposals. Jean Pablo, author of BIP 394 (rawtr() descriptor) and contributor to BIP 360, has volunteered for the role. The ongoing discussion, previously highlighted by Murch, emphasizes 'refreshing the team' rather than lowering expectations, signaling a commitment to rigorous standards for BIP documentation and review. This initiative aims to streamline the BIP process and ensure timely, high-quality updates to Bitcoin's protocol specifications.",
-          "author": "Jean Pablo",
-          "author_uuid": "auto_jean_pablo",
+          "link": "https://gnusha.org/pi/bitcoindev/bwiTXD-pKaQ6yN5I8yFW-7d8skvQR466B-rN6O9o4xFqo7IqBS-SzHygETZrY6BuSNHqnyyPw231hbs9wzshWqp83xUO7-jnnbY6_srPqLw=@gcx.io",
+          "snippet": "Anything is theoretically possible, but I think the goal should be to offer ways for users to prove their ownership in a quantum\u2026",
+          "insight": "The debate highlights a division between economic mitigation strategies like miner capture and foundational quantum-resistant cryptographic ownership proofs.",
+          "summary": "Bitcoin developers are discussing how to protect users' coins from future quantum computer threats. The focus is on letting users prove ownership securely and preventing attackers from stealing funds.",
+          "technical_summary": "The debate centers on defending against quantum attackers using transaction replacement mechanisms like 'hourglass proposals' with RBF rebidding. While this channels stolen funds to miners rather than the attacker as a revenue driver, the architectural consensus leans toward enabling native quantum-resistant cryptographic ownership proofs. The community must weigh the economic trade-offs of miner-extraction models against long-term cryptographic upgrades.",
+          "author": "Jameson Lopp",
+          "author_uuid": "can_jameson_lopp",
           "is_original_author": false
         },
         {
@@ -1124,148 +1160,120 @@
           "is_original_author": false
         },
         {
-          "thread_id": "<12a1a76d-0e27-4035-9fe8-a47524729c47n@googlegroups.com>",
-          "subject": "Re: BIP Proposal: ML-KEM Key Establishment",
+          "thread_id": "<CAJowKgKUuPnKsS0tNgQZCgEMa8tpzFerghTZFTKBHwgMcvY9GA@mail.gmail.com>",
+          "subject": "Keeping the Hybrid Dream Alive w/ a Bigger Curve for Bitcoin",
           "category": "quantum",
           "label": "Quantum Resistance",
-          "reply_count": 1,
+          "reply_count": 2,
           "unique_authors": 2,
-          "score": 2,
-          "last_post": "2026-11-16",
+          "score": 4,
+          "last_post": "2026-12-06",
           "source": "mailing_list",
-          "link": "https://gnusha.org/pi/bitcoindev/9386e438-b305-46cd-b64f-5337be9f5961n@googlegroups.com",
-          "snippet": "Hi everyone,  Based on discussions started by Laolu about post-quantum key establishment  in the P2P protocol [1], I earlier proposed a\u2026",
-          "insight": "The core technical question now shifts to evaluating the commonalities and potential for collaboration between Bitcoin Core's post-quantum key establishment BIP and Elements Project's similar HKE design.",
-          "summary": "Bitcoin developers are proactively working to upgrade the network's security, ensuring all transactions and communications remain private and secure against future quantum computer attacks.",
-          "technical_summary": "The discussion centers on a proposed BIP to introduce a mechanism for negotiating post-quantum secure transport layer key establishment within Bitcoin's P2P protocol, aiming to future-proof network communications. A recent development highlights a 'very similar' Hybrid Key Encapsulation (HKE) design proposed for the Elements Project, suggesting potential architectural alignment or shared development paths. The next steps involve evaluating the commonalities and differences between these proposals to determine the optimal approach for integration into Bitcoin Core, potentially leveraging existing work.",
-          "author": "Liam Gilligan",
-          "author_uuid": "auto_liam_gilligan",
-          "is_original_author": true
+          "link": "https://gnusha.org/pi/bitcoindev/CAN7kyNjD31bCq0FTpKN_Y2-TejY6YeTxJVr5PQzwuaDQtbWbgQ@mail.gmail.com",
+          "snippet": "Hi Laolu,      Thanks for starting a public discussion on potential hybrid signature schemes (if the classical assumptions hold OR the\u2026",
+          "insight": "How can Bitcoin proactively adopt hybrid post-quantum signature schemes while evaluating underlying curve mathematics to ensure long-term cryptographic resilience?",
+          "summary": "Bitcoin developers are exploring future-proofing cryptographic methods to secure the network against potential threats from quantum computers. This research ensures Bitcoin remains safe and reliable for future generations without losing its core security foundations.",
+          "technical_summary": "The discussion initiated by Laolu explores hybrid signature schemes designed to provide security if either classical or post-quantum assumptions hold true. Yancy Ribbens acknowledged the critical timing of this public discourse for long-term protocol resilience. Meanwhile, Garlo Nicon introduced a technical tangent analyzing the n-1 factorization properties of the secp256k1 curve prime. The architectural challenge centers on evaluating how post-quantum cryptography integration or alternative algebraic properties might impact future transaction signing and verification workflows.",
+          "author": "yancy ribbens",
+          "author_uuid": "auto_yancy_ribbens",
+          "is_original_author": false
         },
         {
-          "thread_id": "<40a9f73d-481f-47e6-a64b-acfb2c7f4fa8n@googlegroups.com>",
-          "subject": "Quantum Landmines and Vulnerable Coin Auctions",
-          "category": "quantum",
-          "label": "Quantum Resistance",
-          "reply_count": 1,
-          "unique_authors": 2,
-          "score": 2,
-          "last_post": "2026-11-17",
-          "source": "mailing_list",
-          "link": "https://gnusha.org/pi/bitcoindev/eOU8hptEwRmWqXhtvW0jh5hf3jDya8G-Uw2t2SPPWS8FLDuCx4K56XczgyVhUzj3_fAUG2hrhnAFz7pLiQJhRURHr93f_-AyPWHzoGVI95I=@proton.me",
-          "snippet": "I've had fun discussing these rough ideas regarding post-quantum migration  to a few people in the last week. Rather than describing\u2026",
-          "insight": "The core technical question is whether post-quantum migration strategies must rely on users taking proactive, pre-quantum-threat actions to secure their funds.",
-          "summary": "Bitcoin developers are actively discussing strategies to protect your funds from future quantum computer threats. The goal is to ensure your bitcoins remain secure even against advanced computing capabilities that could emerge.",
-          "technical_summary": "The ongoing discussion on post-quantum migration explores different approaches, with a recent focus on user-initiated actions. One proposed idea involves users proactively creating 'quantum-safe outputs' with embedded 'proofs-of-knowledge' *before* a quantum threat ('q-day') materializes. This raises critical questions about the feasibility and requirements for user awareness, online presence, and proactive engagement for such pre-emptive measures. The architectural debate centers on whether a robust migration strategy should rely on these user-driven pre-qday actions or aim for more automatic, less user-dependent solutions.",
-          "author": "Cory Fields",
-          "author_uuid": "can_cory_fields",
-          "is_original_author": true
-        },
-        {
-          "thread_id": "<LH-Tvsod_g8yJI7il42GhuJDwgcYVAG7kg2nDzibeY577l85UrqcLHfA4VTpyE3UPiKyri1eUDuSgauq9w97KIPff5Gov9k2Gh98VphR0Wc=@protonmail.com>",
+          "thread_id": "<CANJiN3+f7-zVY4m_4sLhS7m9ran_nPGw4B2Bjsxuiacp9aF3Gg@mail.gmail.com>",
           "subject": "RFC: Two years of BIP Editing, time for some new faces?",
-          "category": "bip-process",
-          "label": "BIP Process",
-          "reply_count": 1,
-          "unique_authors": 1,
-          "score": 1,
+          "category": "quantum",
+          "label": "Quantum Resistance",
+          "reply_count": 2,
+          "unique_authors": 2,
+          "score": 4,
           "last_post": "2026-11-24",
           "source": "mailing_list",
-          "link": "https://gnusha.org/pi/bitcoindev/CAPe2c=DxUD9SL6iyc-uSbKuObqaCDwD_BjCgY4Gjb+x_JUkD6w@mail.gmail.com",
-          "snippet": "I too would like to manifest my support for Edil Medeiros as a solid candidate for BIP editor. I'm familiar with his work and commitment\u2026",
-          "insight": "The community is actively rallying around qualified candidates to fill critical administrative BIP editor roles and maintain the standard proposal pipeline.",
-          "summary": "Community members are voicing their strong support for Edil Medeiros as a new Bitcoin Improvement Proposal (BIP) editor. This role is crucial for managing and reviewing proposed changes to Bitcoin's technical standards.",
-          "technical_summary": "The discussion centers on community governance and administrative roles within the Bitcoin ecosystem, specifically the appointment process for BIP editors. Renato Schiavinato Lopez and others have publicly endorsed Edil Medeiros, highlighting his proven commitment and relevant background. To move forward, the community must formally evaluate and transition administrative responsibilities to ensure smooth maintenance of the BIP repository. Establishing trusted contributors in these gatekeeping roles helps maintain the rigorous quality and security standards required for Bitcoin standards.",
-          "author": "'Renato Schiavinato Lopez' via Bitcoin Development Mailing List",
-          "author_uuid": "auto_renato_schiavinato_lopez",
+          "link": "https://gnusha.org/pi/bitcoindev/3glMOeFcpRsbKF-4O7A4RnC6mjRoqT0P7WuXIHcHd1Nij9zQsw4Q6qKYEMyzRbx-S7lHrlH7IrPSXuxbyOM7-RYHBU-r5WmaFGHnJfjibDM=@proton.me",
+          "snippet": "Hi Murch, hi all,  I'd like to volunteer as a BIP editor.  I'm the author of BIP 394, the rawtr() descriptor, merged earlier this \u2026",
+          "insight": "The core technical question is how to best staff and refresh the BIP editor team to maintain rigorous standards for Bitcoin Improvement Proposals.",
+          "summary": "The Bitcoin community is actively strengthening the team responsible for reviewing and documenting future improvements, ensuring high standards for new features. This proactive effort helps maintain the quality and reliability of Bitcoin's development process.",
+          "technical_summary": "The Bitcoin community is addressing the need for additional BIP editors to maintain the quality and consistency of Bitcoin Improvement Proposals. Jean Pablo, author of BIP 394 (rawtr() descriptor) and contributor to BIP 360, has volunteered for the role. The ongoing discussion, previously highlighted by Murch, emphasizes 'refreshing the team' rather than lowering expectations, signaling a commitment to rigorous standards for BIP documentation and review. This initiative aims to streamline the BIP process and ensure timely, high-quality updates to Bitcoin's protocol specifications.",
+          "author": "Jean Pablo",
+          "author_uuid": "auto_jean_pablo",
           "is_original_author": false
         },
         {
-          "thread_id": "<CAEmKuUEw6YFcrDoVRz4fwjta3sREErSvx9S4UHQ+1S5B=AfbAg@mail.gmail.com>",
-          "subject": "Re: Subject: Eltoo / LN-Symmetry on Inquisition\n Signet: BIP 118 + 3-Round State Chain (APO+CTV)",
-          "category": "covenants",
-          "label": "Covenants & Vaults",
+          "thread_id": "<CAPR5oBOVkQAy5aOVM-dCtJvEcw_PSqV_De3z234Yph+n7PFGWQ@mail.gmail.com>",
+          "subject": "[BIP Proposal] Canonical Form for Output Script Descriptors",
+          "category": "wallet-keys",
+          "label": "Wallet & Keys",
           "reply_count": 1,
-          "unique_authors": 1,
-          "score": 1,
-          "last_post": "2026-10-31",
+          "unique_authors": 2,
+          "score": 2,
+          "last_post": "2026-12-05",
           "source": "mailing_list",
-          "link": "https://gnusha.org/pi/bitcoindev/CAEmKuUHpybu_RZt-S4A09ev2T==i+HLgSqf=nVf9wX=8JLZMZg@mail.gmail.com",
-          "snippet": "Hi list,  In April, Greg mentioned he had vibed a CSFS+TH+IK variant that couldn't be tested on signet until OP_TEMPLATEHASH was active,\u2026",
-          "insight": "The immediate technical focus is enabling and testing a specific CSFS+TH+IK covenant variant, contingent on OP_TEMPLATEHASH activation on Signet.",
-          "summary": "Developers are discussing a new way to build advanced applications on Bitcoin, potentially enabling more secure vaults and complex financial tools. This requires testing a specific technical upgrade on a test network.",
-          "technical_summary": "A specific covenant variant, combining CSFS, OP_TEMPLATEHASH (TH), and another component (IK), is being revisited for implementation. This construction, previously conceptualized by Greg, is dependent on OP_TEMPLATEHASH being active on Signet for comprehensive testing. The recent 'Inquisition 29.4' development is highlighted as a potential enabler or related soft fork proposal, prompting the community to adapt and test this variant to evaluate its architectural implications and readiness.",
-          "author": "aaron.recompile",
-          "author_uuid": "auto_aaron_recompile",
-          "is_original_author": false
-        },
-        {
-          "thread_id": "<00eb7789-999b-4087-a0fa-5623fcf9fd5b@murch.one>",
-          "subject": "RFC: Two years of BIP Editing, time for some new faces?",
-          "category": "bip-process",
-          "label": "BIP Process",
-          "reply_count": 1,
-          "unique_authors": 1,
-          "score": 1,
-          "last_post": "2026-11-18",
-          "source": "mailing_list",
-          "link": "https://gnusha.org/pi/bitcoindev/62bb6c9b-d3a4-4b5e-97e7-60a2c8c91a2a@murch.one",
-          "snippet": "Hey everyone,  I would like to resurface the discussion whether we should make  additions to the BIP Editor team. I\u2019m afraid that in the\u2026",
-          "insight": "The core technical question is whether the BIP Editor team's current capacity is sufficient to maintain efficient processing of improvement proposals, prompting a discussion for potential expansion.",
-          "summary": "To ensure Bitcoin's development proposals are reviewed and published promptly, there's a discussion about expanding the team responsible for managing these important documents. This helps accelerate innovation and clarity for everyone building on Bitcoin.",
-          "technical_summary": "Murch has resurfaced the discussion regarding the expansion of the BIP Editor team, citing challenges in keeping up with the volume and pace of Bitcoin Improvement Proposals. The technical implication is a potential bottleneck in the standardization process, affecting the timely progression of protocol enhancements and documentation. The debate centers on assessing the current workload, identifying specific areas of strain, and determining the optimal number and qualifications for new editors to maintain efficiency and quality in BIP management.",
-          "author": "Murch",
-          "author_uuid": "can_mark_erhardt",
-          "is_original_author": false
+          "link": "https://gnusha.org/pi/bitcoindev/Mvvy0LHjzOYSfxh6DwJ2UCRuzezP_as3sihP_k2WJPPtxmEemoov8qnhzKQLIAw1fh5pOVAuoXdAbYIDYpycDKwA4p5uqenrCGmZly-Nzgw=@proton.me",
+          "snippet": "Hi all,  For any wallet that is not single-signature, the output script descriptor is an essential part of the backup. Users are\u2026",
+          "insight": "The debate centers on whether embedding a derived address within descriptors offers a simpler checksum mechanism for verifying complex wallet backups.",
+          "summary": "Developers are exploring ways to make Bitcoin wallet backups easier to verify. The goal is to let users check their backup data simply by looking at a standard Bitcoin address.",
+          "technical_summary": "The discussion focuses on improving output script descriptor verification for non-single-signature wallets, which are essential for complete backups. The core proposal suggests generating the first derived address from a descriptor to act as a built-in checksum. Alternatively, developers are considering embedding a derived address directly inside the descriptor format as a new type of verification mechanism. This architectural shift aims to replace complex manual descriptor comparisons with a familiar, address-based validation process. Further consensus is needed on whether modifying the descriptor structure itself introduces unnecessary backward-compatibility challenges.",
+          "author": "Craig Raw",
+          "author_uuid": "auto_craig_raw",
+          "is_original_author": true
         }
       ],
       "top_bips": [
+        {
+          "bip_id": "360",
+          "title": "Pay-to-Merkle-Root (P2MR)",
+          "mentions": 16
+        },
         {
           "bip_id": "340",
           "title": "Schnorr Signatures for secp256k1",
           "mentions": 14
         },
         {
-          "bip_id": "360",
-          "title": "Pay-to-Merkle-Root (P2MR)",
-          "mentions": 10
-        },
-        {
-          "bip_id": "54",
-          "title": "Consensus Cleanup",
+          "bip_id": "361",
+          "title": "Post Quantum Migration and Legacy Signature Sunset",
           "mentions": 9
         },
         {
           "bip_id": "32",
           "title": "Hierarchical Deterministic Wallets",
-          "mentions": 6
+          "mentions": 7
         },
         {
-          "bip_id": "39",
-          "title": "Mnemonic code for generating deterministic keys",
-          "mentions": 5
+          "bip_id": "54",
+          "title": "Consensus Cleanup",
+          "mentions": 7
         },
         {
-          "bip_id": "341",
-          "title": "Taproot: SegWit version 1 spending rules",
+          "bip_id": "386",
+          "title": "tr() Output Script Descriptors",
           "mentions": 4
         }
       ],
       "top_voices": [
         {
+          "name": "conduition",
+          "uuid": "auto_conduition",
+          "posts": 14
+        },
+        {
+          "name": "Shridlock",
+          "uuid": "auto_shridlock",
+          "posts": 10
+        },
+        {
+          "name": "Anzus",
+          "uuid": "auto_anzus",
+          "posts": 9
+        },
+        {
+          "name": "Vincent",
+          "uuid": "auto_vincent",
+          "posts": 9
+        },
+        {
           "name": "Anthony Towns",
           "uuid": "can_anthony_towns",
           "posts": 8
-        },
-        {
-          "name": "Antoine Poinsot",
-          "uuid": "can_antoine_poinsot",
-          "posts": 8
-        },
-        {
-          "name": "LearnBitcoin.com",
-          "uuid": "auto_learnbitcoin_com",
-          "posts": 7
         },
         {
           "name": "nonAnon",
@@ -1273,87 +1281,75 @@
           "posts": 7
         },
         {
-          "name": "conduition",
-          "uuid": "auto_conduition",
+          "name": "LearnBitcoin.com",
+          "uuid": "auto_learnbitcoin_com",
+          "posts": 7
+        },
+        {
+          "name": "Antoine Poinsot",
+          "uuid": "can_antoine_poinsot",
           "posts": 6
-        },
-        {
-          "name": "ZmnSCPxj jxPCSnmZ",
-          "uuid": "auto_zmnscpxj_jxpcsnmz",
-          "posts": 5
-        },
-        {
-          "name": "Murch",
-          "uuid": "can_mark_erhardt",
-          "posts": 5
-        },
-        {
-          "name": "Hans Stringuer",
-          "uuid": "auto_hans_stringuer",
-          "posts": 4
         }
       ],
       "source_pct": {
-        "delving": 72.6,
-        "mailing_list": 27.4
+        "delving": 68.4,
+        "mailing_list": 31.6
       },
       "source_counts": {
-        "delving": 127,
-        "mailing_list": 48
+        "delving": 184,
+        "mailing_list": 85
       },
       "mailing_list_stale": false,
       "mailing_list_days_since": null,
       "pulse_editorial": {
-        "summary": "The past month saw a notable increase in discussions around Taproot, indicating a growing focus on its adoption and potential applications. Concurrently, attention has also risen for general security considerations and advanced scripting features like covenants and vaults.",
+        "summary": "Attention has organically shifted toward quantum resistance, rising 8.3 percentage points over the 90-day baseline as discussions focus heavily on post-quantum address formats and stack optimizations. Meanwhile, Taproot adoption and descriptor standardization continue to draw steady technical engagement.",
         "insights": [
-          "Discussions surrounding **Taproot** have seen the most significant surge, with an 8.5 percentage point increase over the 90-day baseline. This suggests developers are spending more time exploring its implications and pushing for broader integration.",
-          "A concrete proposal gaining traction is **BIP-360**, \"Public key recovery for EC leaves in P2MR,\" which describes an optimization for P2MR constructions. The proposal is actively being reviewed, with contributors discussing potential malleability concerns and the implications for key hardening.",
-          "An open question the community is grappling with revolves around **Taproot adoption strategy**: should wallets default to `bc1p` receive addresses when some services still reject them? This highlights a tension between pushing forward with new technology and ensuring broad compatibility for users.",
-          "Beyond Taproot, there's been an organic shift towards **security** and **covenants & vaults**, both showing rising engagement. This suggests a broader interest in foundational robustness and more expressive scripting capabilities.",
-          "While still a significant theme, discussions around **quantum resistance** have remained steady, with a notable mailing list draft for a `bc1z` address format using ML-DSA-65 sparking conversation about the timing and necessity of such a standard."
+          "Quantum Resistance saw the largest upward movement over the past 30 days, climbing to 35.2% (+8.3pp), driven by active debates around ML-DSA-65 safe-btc drafts (`bc1z`), stealth addresses like NAEST, and handling large stack elements via reference-counted objects.",
+          "A concrete proposal gained traction for P2MR output script descriptors: Jean Pablo shared a draft for `mr()`, which maps a BIP 386 Taproot-style tree without an internal key, and independent test vectors have already been successfully verified.",
+          "The community remains split on an open question regarding wallet UX defaults: whether wallets should default to Taproot (`bc1p`) today while some centralized exchanges and legacy services still reject or mishandle the address format."
         ]
       }
     },
     "90d": {
       "window_days": 90,
-      "total_messages": 512,
-      "total_threads": 198,
-      "unique_voices": 177,
+      "total_messages": 620,
+      "total_threads": 232,
+      "unique_voices": 210,
       "themes": [
         {
           "category": "quantum",
           "label": "Quantum Resistance",
-          "msgs": 96,
-          "threads": 30,
-          "voices": 43,
-          "share": 20.0,
-          "trend": "steady"
+          "msgs": 157,
+          "threads": 56,
+          "voices": 79,
+          "share": 26.9,
+          "trend": "rising"
         },
         {
           "category": "taproot",
           "label": "Taproot",
-          "msgs": 51,
-          "threads": 15,
-          "voices": 26,
-          "share": 10.6,
+          "msgs": 66,
+          "threads": 17,
+          "voices": 33,
+          "share": 11.3,
           "trend": "rising"
         },
         {
           "category": "mining",
           "label": "Mining Protocol",
-          "msgs": 39,
-          "threads": 16,
-          "voices": 29,
-          "share": 8.1,
+          "msgs": 44,
+          "threads": 17,
+          "voices": 30,
+          "share": 7.5,
           "trend": "steady"
         },
         {
           "category": "consensus-cleanup",
           "label": "Consensus Cleanup",
-          "msgs": 36,
-          "threads": 5,
+          "msgs": 37,
+          "threads": 6,
           "voices": 6,
-          "share": 7.5,
+          "share": 6.3,
           "trend": "fading"
         },
         {
@@ -1362,53 +1358,53 @@
           "msgs": 35,
           "threads": 5,
           "voices": 10,
-          "share": 7.3,
+          "share": 6.0,
           "trend": "fading"
         },
         {
           "category": "multisig-threshold",
           "label": "Multisig",
-          "msgs": 33,
+          "msgs": 30,
           "threads": 8,
           "voices": 15,
-          "share": 6.9,
+          "share": 5.1,
           "trend": "steady"
         },
         {
           "category": "wallet-keys",
           "label": "Wallet & Keys",
-          "msgs": 22,
-          "threads": 7,
-          "voices": 15,
-          "share": 4.6,
+          "msgs": 29,
+          "threads": 9,
+          "voices": 21,
+          "share": 5.0,
           "trend": "fading"
+        },
+        {
+          "category": "security",
+          "label": "Security",
+          "msgs": 26,
+          "threads": 13,
+          "voices": 17,
+          "share": 4.5,
+          "trend": "steady"
         },
         {
           "category": "lightning",
           "label": "Lightning / L2",
-          "msgs": 21,
+          "msgs": 22,
           "threads": 7,
-          "voices": 13,
-          "share": 4.4,
+          "voices": 14,
+          "share": 3.8,
           "trend": "fading"
         },
         {
           "category": "covenants",
           "label": "Covenants & Vaults",
-          "msgs": 21,
-          "threads": 7,
-          "voices": 17,
-          "share": 4.4,
-          "trend": "rising"
-        },
-        {
-          "category": "security",
-          "label": "Security",
           "msgs": 19,
-          "threads": 12,
+          "threads": 6,
           "voices": 15,
-          "share": 4.0,
-          "trend": "rising"
+          "share": 3.3,
+          "trend": "steady"
         }
       ],
       "hot_threads": [
@@ -1417,16 +1413,16 @@
           "subject": "PQC output type discussion",
           "category": "quantum",
           "label": "Quantum Resistance",
-          "reply_count": 14,
-          "unique_authors": 10,
-          "score": 140,
-          "last_post": "2026-11-03",
+          "reply_count": 15,
+          "unique_authors": 12,
+          "score": 180,
+          "last_post": "2026-12-06",
           "source": "delving",
-          "link": "https://delvingbitcoin.org/t/pqc-output-type-discussion/2749/42",
+          "link": "https://delvingbitcoin.org/t/pqc-output-type-discussion/2749/47",
           "snippet": "This topic of PQC transaction output types in Bitcoin has been discussed in many different places, but often in somewhat unrelated\u2026",
-          "insight": "The core technical question is how to design and integrate Post-Quantum Cryptography (PQC) transaction output types into Bitcoin, with the current focus on consolidating existing discussions into a unified thread.",
-          "summary": "Developers are beginning to consolidate discussions on how to future-proof Bitcoin against potential quantum computer attacks, ensuring its security for generations to come.",
-          "technical_summary": "The discussion centers on integrating Post-Quantum Cryptography (PQC) into Bitcoin's transaction output types. This involves defining new script types and evaluating suitable PQC schemes to protect against future quantum attacks. Key architectural debates will likely revolve around the best soft-forking mechanism, balancing security with transaction size and efficiency, and ensuring a smooth transition path for users. The goal is to consolidate disparate discussions to establish a clear roadmap for PQC integration.",
+          "insight": "Developers are shifting from theoretical PQC proposals to empirical benchmarking of verification times and weight accounting to prepare Bitcoin for the quantum era.",
+          "summary": "Bitcoin developers are exploring new transaction types to protect the network against future quantum computing threats. This proactive work ensures users' funds will remain secure even as computing technology advances.",
+          "technical_summary": "The discussion focuses on benchmarking Post-Quantum Cryptography (PQC) transaction output types within Bitcoin. Contributors are evaluating performance trade-offs, specifically contrasting byte-for-byte verification comparisons against actual weight accounting metrics. Initial benchmarks on single-machine setups highlight the computational overhead introduced by these cryptographic primitives. Next steps require scaling these tests to multi-threaded environments and finalizing standardized weight discount formulas for PQC witness data.",
           "author": "Pieter Wuille",
           "author_uuid": "can_pieter_wuille",
           "is_original_author": true
@@ -1527,6 +1523,25 @@
           "is_original_author": true
         },
         {
+          "thread_id": "topic_3128",
+          "subject": "Handling PQ signatures on the stack",
+          "category": "taproot",
+          "label": "Taproot",
+          "reply_count": 4,
+          "unique_authors": 7,
+          "score": 28,
+          "last_post": "2026-12-06",
+          "source": "delving",
+          "link": "https://delvingbitcoin.org/t/handling-pq-signatures-on-the-stack/3128/13",
+          "snippet": "A few weeks ago i opened this PR, which would be the first step towards optimizing core to handle large stack elements: script: store\u2026",
+          "insight": "The thread has shifted from mere memory optimization via reference counting to defining strict security boundaries and operational constraints for handling stack elements exceeding 520 bytes.",
+          "summary": "Bitcoin developers are discussing ways to optimize the network for handling larger data files safely. This update aims to improve overall performance without compromising the security of the blockchain.",
+          "technical_summary": "The discussion revolves around optimizing Bitcoin's script interpreter by storing stack elements as reference-counted objects to handle data larger than the traditional 520-byte limit. This has sparked architectural debates regarding opcode behavior, specifically whether opcodes like DUP, 2DUP, and PICK should fail when attempting to copy elements exceeding 520 bytes. Proposals include enforcing strict rules where oversized elements can only originate directly from the witness stack, preventing internal duplication and equality comparisons. Developers are weighing the performance gains of refactoring stack memory against the consensus and security implications of altering legacy opcode semantics for large data.",
+          "author": "conduition",
+          "author_uuid": "auto_conduition",
+          "is_original_author": true
+        },
+        {
           "thread_id": "topic_2892",
           "subject": "Depots: Theft-Proof, Self-Custodial Bitcoin For Billions Of Users",
           "category": "wallet-keys",
@@ -1546,22 +1561,22 @@
           "is_original_author": true
         },
         {
-          "thread_id": "topic_2875",
-          "subject": "Block-wide Signature Aggregation via SNARKs",
-          "category": "bitvm",
-          "label": "BitVM",
-          "reply_count": 5,
-          "unique_authors": 5,
-          "score": 25,
-          "last_post": "2026-09-16",
-          "source": "delving",
-          "link": "https://delvingbitcoin.org/t/block-wide-signature-aggregation-via-snarks/2875/10",
-          "snippet": "The core idea is simple: PQ sigs are big but cheap to verify. The huge size slows down block propagation and puts bigger\u2026",
-          "insight": "The core technical question has shifted to whether the post-quantum signature prover should be integrated into Bitcoin Core itself, rather than just the verifier, for better review and security.",
-          "summary": "Developers are discussing how to integrate quantum-resistant signatures into Bitcoin efficiently. The focus is on minimizing the impact of larger signature sizes on network performance and storage, ensuring Bitcoin remains secure and accessible in the quantum era.",
-          "technical_summary": "The central technical challenge revolves around mitigating the large size of post-quantum (PQ) signatures to prevent adverse effects on block propagation and archival node resource requirements. A significant architectural debate has arisen concerning whether the PQ signature *prover* should be integrated directly into Bitcoin Core, alongside the verifier, to benefit from Core's rigorous review process. Initial performance benchmarks for provers are being considered, with preliminary data from the Flock paper indicating CPU-based proving capabilities. Further work is required to establish concrete CPU/GPU requirements and finalize the integration strategy for prover logic.",
-          "author": "conduition",
-          "author_uuid": "auto_conduition",
+          "thread_id": "<3E4E6F84-74C2-49EF-9191-37E10E8B120D@jeanpablo.jp>",
+          "subject": "Re: [BIP Proposal] mr() Output Script Descriptors",
+          "category": "wallet-keys",
+          "label": "Wallet & Keys",
+          "reply_count": 3,
+          "unique_authors": 4,
+          "score": 12,
+          "last_post": "2026-12-06",
+          "source": "mailing_list",
+          "link": "https://gnusha.org/pi/bitcoindev/4b13dc80-9319-4932-af25-4f0b17b4bf48n@googlegroups.com",
+          "snippet": "BIP 360 defines P2MR, but there's no descriptor for it, so I wrote a draft for mr(), which takes a BIP 386 tree and no internal key: \u2026",
+          "insight": "Independent verification of `mr()` test vectors and multipath tuple evaluations validate the emerging descriptor design for BIP 360 P2MR integration.",
+          "summary": "Developers are designing a new wallet descriptor called `mr()` to support Pay-to-Taproot Multiroot (P2MR). This makes managing complex, multi-branch Bitcoin smart contracts easier and more standardized for wallets.",
+          "technical_summary": "The discussion centers on standardizing the `mr()` descriptor for BIP 360 P2MR outputs, which takes a BIP 386 tree without an internal key. Matt James independently verified test vectors matching all 18 expected scripts across multiple BIP specifications. Jos\u00e9 Airosa noted similar architectural convergence for regtest prototypes involving SHRINCS. Meanwhile, edge cases involving tuple structures in both leaves versus fixed paths are actively being tested on recent commits.",
+          "author": "Jean Pablo",
+          "author_uuid": "auto_jean_pablo",
           "is_original_author": true
         },
         {
@@ -1584,41 +1599,41 @@
           "is_original_author": true
         },
         {
-          "thread_id": "<010001a06dd4cdd9-b8082042-8750-4e9a-917e-2053c919e4c4-000000@email.amazonses.com>",
-          "subject": "Standardizing public key exposure classification for\n existing outputs",
-          "category": "core-dev",
-          "label": "Core Dev",
-          "reply_count": 3,
-          "unique_authors": 2,
+          "thread_id": "<fdc76ccc-e3fc-4c94-8601-602c5f95c74bn@googlegroups.com>",
+          "subject": "[RFC] Miner-Triggered Post-Quantum Activation with a\n Minimum Migration Period",
+          "category": "quantum",
+          "label": "Quantum Resistance",
+          "reply_count": 2,
+          "unique_authors": 3,
           "score": 6,
-          "last_post": "2026-09-18",
+          "last_post": "2026-12-05",
           "source": "mailing_list",
-          "link": "https://gnusha.org/pi/bitcoindev/010001a0b418f0f2-92c7e013-aea0-4707-ab25-06beafce173a-000000@email.amazonses.com",
-          "snippet": "Hi all,  I would like to gauge interest in a specification that defines how to classify an existing Bitcoin output by whether the public\u2026",
-          "insight": "The discussion has shifted from gauging interest in a public key classification method to the formal submission of an Informational BIP for community review.",
-          "summary": "A new proposal is advancing to help classify Bitcoin transactions by identifying if the public key needed to spend funds has already been revealed on-chain. This could improve how wallets manage funds and enhance privacy analysis tools.",
-          "technical_summary": "A specification defining how to classify existing Bitcoin outputs by whether their spending public key has been published on-chain has reached v0.5.1. This draft has now been formally submitted as an Informational BIP (BIP #2294) to the BIPs repository. The proposal aims to standardize a method for this classification, with recent revisions incorporating feedback, notably from murch, to refine the technical criteria and ensure robust implementation. The community is now invited to review the formal proposal.",
-          "author": "'duncan0k' via Bitcoin Development Mailing List",
-          "author_uuid": "auto_duncan0k",
+          "link": "https://gnusha.org/pi/bitcoindev/CAJowKg+KTJSj4B1c23nbTJGZNGVAKVgMX0gMzi1QDWpk-Xy6Qg@mail.gmail.com",
+          "snippet": "Hello Bitcoin developers,  I would like to propose a conditional activation mechanism for restricting  vulnerable legacy signature\u2026",
+          "insight": "The debate centers on whether a 51% miner signaling threshold is too low and risky for phasing out legacy signatures post-quantum.",
+          "summary": "Developers are discussing how Bitcoin should safely retire old, vulnerable signature schemes after a future post-quantum cryptography upgrade. The goal is to protect user funds from emerging quantum computing threats without causing network disruptions.",
+          "technical_summary": "The thread evaluates a conditional activation mechanism for restricting legacy signature schemes post-quantum upgrade, leveraging miner signaling. Ali Sherief questions the reliability and risk profile of miner-driven cryptographic risk assessment. Erik Aronesty strongly objects to a 51% signaling threshold, arguing it introduces severe chain-split risks, especially without a direct verification requirement for actual cryptographic threats. Contributors must re-evaluate safe activation thresholds and objective trigger conditions to prevent consensus fractures during cryptographic transitions.",
+          "author": "ket L",
+          "author_uuid": "auto_ket_l",
           "is_original_author": true
         },
         {
-          "thread_id": "<3glMOeFcpRsbKF-4O7A4RnC6mjRoqT0P7WuXIHcHd1Nij9zQsw4Q6qKYEMyzRbx-S7lHrlH7IrPSXuxbyOM7-RYHBU-r5WmaFGHnJfjibDM=@proton.me>",
-          "subject": "RFC: Two years of BIP Editing, time for some new faces?",
-          "category": "mining",
-          "label": "Mining Protocol",
+          "thread_id": "<CAJowKgKUuPnKsS0tNgQZCgEMa8tpzFerghTZFTKBHwgMcvY9GA@mail.gmail.com>",
+          "subject": "Keeping the Hybrid Dream Alive w/ a Bigger Curve for Bitcoin",
+          "category": "quantum",
+          "label": "Quantum Resistance",
           "reply_count": 2,
           "unique_authors": 2,
           "score": 4,
-          "last_post": "2026-11-24",
+          "last_post": "2026-12-06",
           "source": "mailing_list",
-          "link": "https://gnusha.org/pi/bitcoindev/CAO3Pvs9ju+eRiFt_MHStwyGfOo_0+F5K7LuEV6Rowq4t=FWnPQ@mail.gmail.com",
-          "snippet": "hi all  sending this to endorse Prof Edil's proven record on his ability to curate  written documentation.  during Vinteum Mining Deep\u2026",
-          "insight": "The current focus is on recognizing and endorsing key contributors who are enhancing the project's documentation and code review processes.",
-          "summary": "The project is seeing strong contributions in documentation and code review, with community members highlighting individuals who are enhancing the clarity and quality of Bitcoin Core's resources.",
-          "technical_summary": "The latest updates feature community endorsements for key contributors. Plebhash highlights Prof Edil's proven ability to curate technical documentation, citing successful refinement during the Vinteum Mining Deep Dive. Concurrently, Olaoluwa Osuntokun vouches for Daniela as a consistent and emerging code reviewer, based on recent activity snapshots. While no specific technical arguments or architectural debates are presented, these contributions are vital for maintaining the project's technical clarity and code quality.",
-          "author": "plebhash",
-          "author_uuid": "auto_plebhash",
+          "link": "https://gnusha.org/pi/bitcoindev/CAN7kyNjD31bCq0FTpKN_Y2-TejY6YeTxJVr5PQzwuaDQtbWbgQ@mail.gmail.com",
+          "snippet": "Hi Laolu,      Thanks for starting a public discussion on potential hybrid signature schemes (if the classical assumptions hold OR the\u2026",
+          "insight": "How can Bitcoin proactively adopt hybrid post-quantum signature schemes while evaluating underlying curve mathematics to ensure long-term cryptographic resilience?",
+          "summary": "Bitcoin developers are exploring future-proofing cryptographic methods to secure the network against potential threats from quantum computers. This research ensures Bitcoin remains safe and reliable for future generations without losing its core security foundations.",
+          "technical_summary": "The discussion initiated by Laolu explores hybrid signature schemes designed to provide security if either classical or post-quantum assumptions hold true. Yancy Ribbens acknowledged the critical timing of this public discourse for long-term protocol resilience. Meanwhile, Garlo Nicon introduced a technical tangent analyzing the n-1 factorization properties of the secp256k1 curve prime. The architectural challenge centers on evaluating how post-quantum cryptography integration or alternative algebraic properties might impact future transaction signing and verification workflows.",
+          "author": "yancy ribbens",
+          "author_uuid": "auto_yancy_ribbens",
           "is_original_author": false
         },
         {
@@ -1641,61 +1656,42 @@
           "is_original_author": false
         },
         {
-          "thread_id": "<ToQA7AIlDQoaVhHUgpy0MjUEy5FYvYQL1d1Lr_xgmIpEcjYBhuT2JkEDNddmPa-qgIziEzHcGS9bHreVXUHLaSqDTjQtREHXkchtjphDbxQ=@proton.me>",
-          "subject": "[BIP draft] Unspendable Internal Keys for Wallet Policies",
-          "category": "taproot",
-          "label": "Taproot",
-          "reply_count": 1,
+          "thread_id": "<3glMOeFcpRsbKF-4O7A4RnC6mjRoqT0P7WuXIHcHd1Nij9zQsw4Q6qKYEMyzRbx-S7lHrlH7IrPSXuxbyOM7-RYHBU-r5WmaFGHnJfjibDM=@proton.me>",
+          "subject": "RFC: Two years of BIP Editing, time for some new faces?",
+          "category": "mining",
+          "label": "Mining Protocol",
+          "reply_count": 2,
           "unique_authors": 2,
-          "score": 2,
-          "last_post": "2026-09-10",
+          "score": 4,
+          "last_post": "2026-11-24",
           "source": "mailing_list",
-          "link": "https://gnusha.org/pi/bitcoindev/010001a08eaeac21-65cd8340-8efe-45da-9a59-9bf2af00f538-000000@email.amazonses.com",
-          "snippet": "Hi all,  Resending with the correct subject; the proposal is unchanged. Apologies for the duplicate.  Pursuant to the discussions about\u2026",
-          "insight": "The core technical question revolves around standardizing a NUMS key to enforce script-path-only Taproot outputs and the implications of their provable nature.",
-          "summary": "Developers are discussing a proposal to standardize a special key for Taproot transactions, ensuring certain funds can only be spent through predefined rules. This makes it provably clear that these funds are locked to specific conditions, enhancing transparency and auditability.",
-          "technical_summary": "The discussion centers on standardizing an unspendable NUMS (Nothing Up My Sleeve) key for Taproot outputs. The proposal aims to enforce that these specific Taproot outputs are *only* spendable via their script path, effectively disabling the key path. A key benefit highlighted is that this construction makes it provably verifiable, post-factum, that an output was indeed intended to be script-path-only, adding a layer of auditability to Taproot's flexibility and potentially simplifying certain smart contract designs.",
-          "author": "'2099999997690000' via Bitcoin Development Mailing List",
-          "author_uuid": "auto_2099999997690000",
-          "is_original_author": true
+          "link": "https://gnusha.org/pi/bitcoindev/CAO3Pvs9ju+eRiFt_MHStwyGfOo_0+F5K7LuEV6Rowq4t=FWnPQ@mail.gmail.com",
+          "snippet": "hi all  sending this to endorse Prof Edil's proven record on his ability to curate  written documentation.  during Vinteum Mining Deep\u2026",
+          "insight": "The current focus is on recognizing and endorsing key contributors who are enhancing the project's documentation and code review processes.",
+          "summary": "The project is seeing strong contributions in documentation and code review, with community members highlighting individuals who are enhancing the clarity and quality of Bitcoin Core's resources.",
+          "technical_summary": "The latest updates feature community endorsements for key contributors. Plebhash highlights Prof Edil's proven ability to curate technical documentation, citing successful refinement during the Vinteum Mining Deep Dive. Concurrently, Olaoluwa Osuntokun vouches for Daniela as a consistent and emerging code reviewer, based on recent activity snapshots. While no specific technical arguments or architectural debates are presented, these contributions are vital for maintaining the project's technical clarity and code quality.",
+          "author": "plebhash",
+          "author_uuid": "auto_plebhash",
+          "is_original_author": false
         },
         {
-          "thread_id": "<dxapm4DOcrDL6_oCYSqBAdFP0fAQA9IHInRzzTuCeWVYD2Xd0ynPsTa8hYEcRFOYQPnvoQK15TtK6oAZBfa-4b5DbIuFemSFGVifxGTLOlc=@protonmail.com>",
-          "subject": "Convention for tagged hash tags in BIPs",
-          "category": "other",
-          "label": "Other",
-          "reply_count": 1,
+          "thread_id": "<a26c3331-1555-494a-b8ac-1ca830e808fcn@googlegroups.com>",
+          "subject": "Re: A Post Quantum Migration Proposal",
+          "category": "quantum",
+          "label": "Quantum Resistance",
+          "reply_count": 2,
           "unique_authors": 2,
-          "score": 2,
-          "last_post": "2026-09-29",
+          "score": 4,
+          "last_post": "2026-12-03",
           "source": "mailing_list",
-          "link": "https://gnusha.org/pi/bitcoindev/6F40C103-063B-46F1-9D7F-3C9D0B778879@sprovoost.nl",
-          "snippet": "Hi all,  while reviewing BIP 459 (DahLIAS) theStack pointed out to me that most recent cryptography BIPs put the BIP number into their\u2026",
-          "insight": "The core technical question is whether cryptographic BIPs should use their BIP number or a descriptive name in their tagged hash prefixes for consistency.",
-          "summary": "Developers are discussing how to best name internal identifiers for new cryptographic features to ensure consistency and clarity across all Bitcoin improvement proposals. This helps make new features easier to understand and implement for everyone.",
-          "technical_summary": "The discussion revolves around standardizing the format of 'tagged hash tags' within cryptography-related BIPs, specifically whether to use the BIP number (e.g., 'BIP459/...') or a descriptive name (e.g., 'DahLIAS/...') as the tag prefix. This aims to establish a consistent convention for cryptographic proposals, ensuring clarity and preventing potential ambiguity in future BIPs. The debate balances descriptive clarity with numerical consistency, impacting how future cryptographic primitives are identified and integrated. A decision is needed to guide future BIP authors on the preferred tagging scheme for cryptographic constructions.",
-          "author": "'Fabian' via Bitcoin Development Mailing List",
-          "author_uuid": "can_fabian_jahr",
-          "is_original_author": true
-        },
-        {
-          "thread_id": "<aq9ADn7GscMHWc19@erisian.com.au>",
-          "subject": "[BIP Proposal] BIP324 One-Byte Message Type ID Alias Assignment",
-          "category": "p2p-network",
-          "label": "P2P Network",
-          "reply_count": 1,
-          "unique_authors": 2,
-          "score": 2,
-          "last_post": "2026-09-20",
-          "source": "mailing_list",
-          "link": "https://gnusha.org/pi/bitcoindev/aq-Za9yiCcwQKhPu@petertodd.org",
-          "snippet": "Hello world,  I'd like to propose adding a `set324alias` p2p message for dynamic assignment of BIP324 one-byte message type IDs for P2P\u2026",
-          "insight": "The core technical question is whether to adopt dynamic P2P message type ID assignment for BIP324, balancing flexibility against potential complexity and security considerations.",
-          "summary": "A new proposal aims to make Bitcoin's peer-to-peer communication more flexible and efficient by allowing message types to be assigned dynamically. This could streamline future network upgrades and improve overall network adaptability.",
-          "technical_summary": "Anthony Towns proposes a `set324alias` P2P message to enable dynamic assignment of one-byte message type IDs within BIP324 encrypted transport. This would shift from the current static ID allocation, aiming for greater flexibility in P2P message evolution. The discussion, initiated by Peter Todd's reply, likely revolves around the architectural implications, potential security concerns, and the complexity of managing dynamic IDs versus the benefits of easier future protocol extensions.",
-          "author": "Anthony Towns",
-          "author_uuid": "can_anthony_towns",
-          "is_original_author": true
+          "link": "https://gnusha.org/pi/bitcoindev/bwiTXD-pKaQ6yN5I8yFW-7d8skvQR466B-rN6O9o4xFqo7IqBS-SzHygETZrY6BuSNHqnyyPw231hbs9wzshWqp83xUO7-jnnbY6_srPqLw=@gcx.io",
+          "snippet": "Anything is theoretically possible, but I think the goal should be to offer ways for users to prove their ownership in a quantum\u2026",
+          "insight": "The debate highlights a division between economic mitigation strategies like miner capture and foundational quantum-resistant cryptographic ownership proofs.",
+          "summary": "Bitcoin developers are discussing how to protect users' coins from future quantum computer threats. The focus is on letting users prove ownership securely and preventing attackers from stealing funds.",
+          "technical_summary": "The debate centers on defending against quantum attackers using transaction replacement mechanisms like 'hourglass proposals' with RBF rebidding. While this channels stolen funds to miners rather than the attacker as a revenue driver, the architectural consensus leans toward enabling native quantum-resistant cryptographic ownership proofs. The community must weigh the economic trade-offs of miner-extraction models against long-term cryptographic upgrades.",
+          "author": "Jameson Lopp",
+          "author_uuid": "can_jameson_lopp",
+          "is_original_author": false
         },
         {
           "thread_id": "<CALeFGL04_h6212x9D0u7-uJSyDDAyie-cohBazYS3Yo9P36NVA@mail.gmail.com>",
@@ -1721,44 +1717,49 @@
         {
           "bip_id": "360",
           "title": "Pay-to-Merkle-Root (P2MR)",
-          "mentions": 51
-        },
-        {
-          "bip_id": "54",
-          "title": "Consensus Cleanup",
-          "mentions": 39
+          "mentions": 58
         },
         {
           "bip_id": "340",
           "title": "Schnorr Signatures for secp256k1",
-          "mentions": 20
+          "mentions": 50
+        },
+        {
+          "bip_id": "54",
+          "title": "Consensus Cleanup",
+          "mentions": 41
         },
         {
           "bip_id": "361",
           "title": "Post Quantum Migration and Legacy Signature Sunset",
-          "mentions": 17
+          "mentions": 21
+        },
+        {
+          "bip_id": "32",
+          "title": "Hierarchical Deterministic Wallets",
+          "mentions": 12
         },
         {
           "bip_id": "152",
           "title": "Compact Block Relay",
           "mentions": 12
-        },
-        {
-          "bip_id": "352",
-          "title": "Silent Payments",
-          "mentions": 9
         }
       ],
       "top_voices": [
         {
           "name": "conduition",
           "uuid": "auto_conduition",
-          "posts": 24
+          "posts": 26
         },
         {
           "name": "Anzus",
           "uuid": "auto_anzus",
-          "posts": 23
+          "posts": 25
+        },
+        {
+          "name": "Anthony Towns",
+          "uuid": "can_anthony_towns",
+          "posts": 24
         },
         {
           "name": "ZmnSCPxj jxPCSnmZ",
@@ -1766,14 +1767,9 @@
           "posts": 23
         },
         {
-          "name": "Anthony Towns",
-          "uuid": "can_anthony_towns",
-          "posts": 23
-        },
-        {
           "name": "Pieter Wuille",
           "uuid": "can_pieter_wuille",
-          "posts": 20
+          "posts": 23
         },
         {
           "name": "Zawy",
@@ -1783,7 +1779,7 @@
         {
           "name": "Duncan0k",
           "uuid": "auto_duncan0k",
-          "posts": 16
+          "posts": 14
         },
         {
           "name": "Antoine Poinsot",
@@ -1792,12 +1788,12 @@
         }
       ],
       "source_pct": {
-        "delving": 80.3,
-        "mailing_list": 19.7
+        "delving": 77.9,
+        "mailing_list": 22.1
       },
       "source_counts": {
-        "delving": 411,
-        "mailing_list": 101
+        "delving": 483,
+        "mailing_list": 137
       },
       "mailing_list_stale": false,
       "mailing_list_days_since": null

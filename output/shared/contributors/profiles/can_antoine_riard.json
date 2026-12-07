@@ -44,7 +44,7 @@
   "tier1_reviews_count": 277.0,
   "tier2_reviews_count": 14.0,
   "p2016_reviews_count": 291.0,
-  "modern_reviews_count": 40.0,
+  "modern_reviews_count": 39.0,
   "first_review_date": "2019-04-18T14:26:57",
   "last_review_date": "2026-12-01T00:46:28",
   "prs_authored": 46.0,
@@ -53,17 +53,17 @@
   "avg_pr_ack_velocity_days": 6.189934640522876,
   "avg_concept_lead_time_days": 12.159468981481481,
   "review_reciprocity": 6.326086956521739,
-  "hybrid_score": 0.6802,
+  "hybrid_score": 0.6794,
   "p2016_hybrid_score": 0.7844,
-  "modern_hybrid_score": 0.5,
-  "impact_score": 34.0,
+  "modern_hybrid_score": 0.4994,
+  "impact_score": 33.0,
   "p2016_impact_score": 38.0,
   "modern_impact_score": 26.0,
-  "threads_started": 121.0,
-  "replies_sent": 310.0,
-  "ml_threads": 57.0,
-  "delving_threads": 64.0,
-  "ml_responses": 304.0,
+  "threads_started": 124.0,
+  "replies_sent": 311.0,
+  "ml_threads": 58.0,
+  "delving_threads": 66.0,
+  "ml_responses": 305.0,
   "delving_responses": 6.0,
   "first_active": "2020-02-09T16:32:41",
   "last_active": null,
@@ -77,31 +77,31 @@
     "code": {
       "Infrastructure": 0.451,
       "Network": 0.067,
-      "Mempool": 0.004,
+      "Wallet": 0.426,
       "Consensus": 0.053,
-      "Wallet": 0.426
+      "Mempool": 0.004
     },
     "discussion": {
-      "Mempool": 0.436,
-      "L2": 0.256,
-      "Script": 0.308
+      "Mempool": 0.447,
+      "Script": 0.289,
+      "L2": 0.263
     }
   },
   "expertise_domain_scores": {
-    "Infrastructure": 0.2704,
-    "Mempool": 0.1767,
-    "Network": 0.0402,
-    "Wallet": 0.2554,
+    "Infrastructure": 0.2705,
+    "Wallet": 0.2555,
     "Consensus": 0.0318,
-    "L2": 0.1023,
-    "Script": 0.1231
+    "Network": 0.0402,
+    "Mempool": 0.1812,
+    "Script": 0.1156,
+    "L2": 0.1052
   },
-  "p2016_posts": 431.0,
-  "modern_posts": 223.0,
-  "p2016_ml_posts": 361.0,
-  "p2016_delving_posts": 70.0,
-  "modern_ml_posts": 154.0,
-  "modern_delving_posts": 69.0,
+  "p2016_posts": 435.0,
+  "modern_posts": 227.0,
+  "p2016_ml_posts": 363.0,
+  "p2016_delving_posts": 72.0,
+  "modern_ml_posts": 156.0,
+  "modern_delving_posts": 71.0,
   "is_engineer": true,
   "is_reviewer": true,
   "is_researcher": true,
@@ -157,9 +157,9 @@
   },
   "last_message": {
     "source": "delving",
-    "subject": "Open Question on a hypothetical minor \"slow-sliding MTP\" attack introduced by BIP 54",
-    "date": "2026-11-21",
-    "link": "https://delvingbitcoin.org/t/open-question-on-a-hypothetical-minor-slow-sliding-mtp-attack-introduced-by-bip-54/3101/1"
+    "subject": "Re: On muscling the crypto-agility IQ of the community",
+    "date": "2026-12-06",
+    "link": "https://delvingbitcoin.org/t/on-muscling-the-crypto-agility-iq-of-the-community/3186/5"
   },
   "social_history": {
     "2020": {
@@ -225,14 +225,14 @@
       "taproot": 9
     },
     "2026": {
-      "other": 55,
-      "consensus-cleanup": 13,
+      "other": 58,
+      "consensus-cleanup": 15,
       "covenants": 2,
       "lightning": 6,
-      "mempool-fees": 7,
+      "mempool-fees": 9,
       "mining": 9,
       "script-opcodes": 3,
-      "security": 3,
+      "security": 5,
       "taproot": 6
     }
   }

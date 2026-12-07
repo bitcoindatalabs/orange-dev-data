@@ -36,7 +36,7 @@
   "first_commit": "2016-05-08T17:53:01",
   "last_commit": "2026-06-29T07:06:10",
   "p2016_authored_commits": 189.0,
-  "modern_authored_commits": 40.0,
+  "modern_authored_commits": 39.0,
   "co_authored_commits": 9.0,
   "bips_authored": 5.0,
   "p2016_bips_authored": 5.0,
@@ -50,7 +50,7 @@
   "tier1_reviews_count": 337.0,
   "tier2_reviews_count": 63.0,
   "p2016_reviews_count": 385.0,
-  "modern_reviews_count": 83.0,
+  "modern_reviews_count": 80.0,
   "first_review_date": "2015-03-11T23:42:40",
   "last_review_date": "2026-11-13T11:09:47",
   "prs_authored": 113.0,
@@ -59,20 +59,20 @@
   "avg_pr_ack_velocity_days": 8.94121495627572,
   "avg_concept_lead_time_days": 11.727422839506172,
   "review_reciprocity": 3.415929203539823,
-  "hybrid_score": 1.5,
-  "p2016_hybrid_score": 1.5486,
-  "modern_hybrid_score": 1.0082,
+  "hybrid_score": 1.4997,
+  "p2016_hybrid_score": 1.5477,
+  "modern_hybrid_score": 1.0022,
   "impact_score": 59.0,
-  "p2016_impact_score": 61.0,
+  "p2016_impact_score": 60.0,
   "modern_impact_score": 45.0,
-  "threads_started": 18.0,
-  "replies_sent": 51.0,
+  "threads_started": 19.0,
+  "replies_sent": 53.0,
   "ml_threads": 7.0,
-  "delving_threads": 11.0,
-  "ml_responses": 48.0,
+  "delving_threads": 12.0,
+  "ml_responses": 50.0,
   "delving_responses": 3.0,
   "first_active": "2015-06-14T12:45:48",
-  "last_active": null,
+  "last_active": "2026-12-06T10:20:34",
   "dev_type": "Protocol Designer",
   "expertise_domains": [
     "Infrastructure",
@@ -90,8 +90,8 @@
       "Cryptography": 0.396
     },
     "bips": {
-      "Infrastructure": 0.6,
-      "Consensus": 0.4
+      "Consensus": 0.4,
+      "Infrastructure": 0.6
     }
   },
   "expertise_domain_scores": {
@@ -100,18 +100,18 @@
     "Consensus": 0.249,
     "Cryptography": 0.0792
   },
-  "p2016_posts": 68.0,
-  "modern_posts": 39.0,
-  "p2016_ml_posts": 54.0,
-  "p2016_delving_posts": 14.0,
-  "modern_ml_posts": 25.0,
-  "modern_delving_posts": 14.0,
+  "p2016_posts": 71.0,
+  "modern_posts": 42.0,
+  "p2016_ml_posts": 56.0,
+  "p2016_delving_posts": 15.0,
+  "modern_ml_posts": 27.0,
+  "modern_delving_posts": 15.0,
   "is_engineer": true,
   "is_reviewer": true,
   "is_researcher": true,
   "is_bip_author": true,
   "global_first_active": "2015-03-11T23:42:40",
-  "global_last_active": "2026-11-13T11:09:47",
+  "global_last_active": "2026-12-06T10:20:34",
   "github_location": null,
   "github_company": null,
   "github_bio": "GPG 36C7 1A37 C9D9 88BD E825  08D9 B1A7 0E4F 8DCD 0366",
@@ -220,10 +220,10 @@
     "link": "https://gnusha.org/pi/bitcoindev/557DBDCC.5040106@student.ethz.ch"
   },
   "last_message": {
-    "source": "delving",
-    "subject": "Re: Block-wide Signature Aggregation via SNARKs",
-    "date": "2026-09-15",
-    "link": "https://delvingbitcoin.org/t/block-wide-signature-aggregation-via-snarks/2875/8"
+    "source": "mailing_list",
+    "subject": "Re: [bitcoindev] 2854 byte stateless hash-based signature",
+    "date": "2026-12-06",
+    "link": "https://gnusha.org/pi/bitcoindev/9704c4eb-15be-43d6-b1b9-fb61d991a83f@gmail.com"
   },
   "social_history": {
     "2015": {
@@ -274,11 +274,12 @@
       "taproot": 3
     },
     "2026": {
-      "other": 7,
+      "other": 8,
       "covenants": 4,
-      "mining": 1,
-      "quantum": 11,
+      "mining": 2,
+      "quantum": 13,
       "script-opcodes": 4,
+      "signatures-sighash": 1,
       "taproot": 4
     }
   }

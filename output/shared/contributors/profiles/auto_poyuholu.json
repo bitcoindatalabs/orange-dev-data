@@ -62,20 +62,20 @@
   "dev_type": "Participant",
   "expertise_domains": [
     "Wallet",
-    "Mining",
+    "Cryptography",
     "Privacy"
   ],
   "expertise_by_source": {
     "discussion": {
-      "Mining": 0.4,
-      "Wallet": 0.4,
-      "Privacy": 0.2
+      "Wallet": 0.398,
+      "Cryptography": 0.398,
+      "Privacy": 0.205
     }
   },
   "expertise_domain_scores": {
-    "Mining": 0.4,
-    "Wallet": 0.4,
-    "Privacy": 0.2
+    "Wallet": 0.3976,
+    "Cryptography": 0.3976,
+    "Privacy": 0.2048
   },
   "p2016_posts": 2.0,
   "modern_posts": 2.0,
@@ -114,6 +114,7 @@
     "2026": {
       "mining": 1,
       "multisig-threshold": 1,
+      "quantum": 1,
       "silent-payments": 1
     }
   }

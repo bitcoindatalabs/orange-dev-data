@@ -45,8 +45,8 @@
   "avg_pr_ack_velocity_days": 418.2457523148148,
   "avg_concept_lead_time_days": 418.2457523148148,
   "review_reciprocity": 2.0,
-  "hybrid_score": 0.2003,
-  "p2016_hybrid_score": 0.2914,
+  "hybrid_score": 0.2002,
+  "p2016_hybrid_score": 0.2907,
   "modern_hybrid_score": 0.4115,
   "impact_score": 11.0,
   "p2016_impact_score": 16.0,
@@ -126,10 +126,11 @@
     },
     "2022": {
       "bitvm": 1,
-      "other": 15,
+      "other": 14,
       "mempool-fees": 4,
       "multisig-threshold": 5,
       "privacy": 2,
+      "signatures-sighash": 1,
       "taproot": 2
     },
     "2023": {
@@ -142,28 +143,28 @@
       "other": 40,
       "mempool-fees": 1,
       "privacy": 11,
-      "taproot": 10,
-      "utxo-sync": 4
+      "signatures-sighash": 4,
+      "taproot": 10
     },
     "2025": {
-      "other": 83,
+      "other": 85,
       "bitvm": 7,
       "mempool-fees": 9,
       "multisig-threshold": 9,
       "privacy": 7,
       "quantum": 7,
-      "taproot": 20,
-      "utxo-sync": 13
+      "signatures-sighash": 11,
+      "taproot": 20
     },
     "2026": {
-      "other": 127,
+      "other": 126,
       "bitvm": 13,
       "mempool-fees": 19,
-      "multisig-threshold": 11,
+      "multisig-threshold": 8,
       "privacy": 21,
       "quantum": 21,
-      "taproot": 19,
-      "utxo-sync": 8
+      "signatures-sighash": 9,
+      "taproot": 19
     }
   }
 }

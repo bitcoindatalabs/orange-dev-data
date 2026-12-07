@@ -1,39 +1,39 @@
 {
-  "generated_at": "2026-11-29",
+  "generated_at": "2026-12-06",
   "groups": {
-    "committers": 1301,
-    "reviewers": 5397,
-    "research": 1771,
+    "committers": 1305,
+    "reviewers": 5437,
+    "research": 1802,
     "standards": 165,
-    "total_active": 6710,
-    "total_registry": 7434
+    "total_active": 6778,
+    "total_registry": 7504
   },
   "venn_4": {
-    "0001": 9,
-    "0010": 1163,
-    "0011": 21,
-    "0100": 3927,
+    "0001": 8,
+    "0010": 1191,
+    "0011": 22,
+    "0100": 3962,
     "0101": 9,
-    "0110": 237,
+    "0110": 238,
     "0111": 43,
     "1000": 107,
     "1001": 1,
     "1010": 11,
     "1011": 1,
-    "1100": 885,
+    "1100": 888,
     "1101": 1,
-    "1110": 215,
+    "1110": 216,
     "1111": 80
   },
   "venn_summary": {
     "code_only": 107,
-    "review_only": 3927,
-    "research_only": 1163,
-    "standards_only": 9,
+    "review_only": 3962,
+    "research_only": 1191,
+    "standards_only": 8,
     "all_four": 80,
-    "code_review": 885,
-    "review_research": 237,
-    "research_standards": 21
+    "code_review": 888,
+    "review_research": 238,
+    "research_standards": 22
   },
   "rd_focus": {},
   "hotspot": {
@@ -41,31 +41,31 @@
     "value": "BIP 70"
   },
   "spotlight": {
-    "name": "Jorge Espada",
-    "uuid": "auto_jorge_espada",
-    "github_login": "jespada",
-    "description": "First-time core contributor recently merged PR #36709 (guix: compute --build triplet when lowering, not at load time)."
+    "name": "Rahad Bhuiya",
+    "uuid": "auto_rahad_bhuiya",
+    "github_login": "rahadbhuiya",
+    "description": "First-time core contributor recently merged PR #36800 (net: parse NAT-PMP result code as 16-bit BE in PCP fallback)."
   },
   "onboarding": {
-    "new_coders_90d": 26,
-    "new_coders_30d": 6,
-    "new_coders_7d": 1,
-    "new_discussants_90d": 86,
-    "new_discussants_7d": 7,
+    "new_coders_90d": 30,
+    "new_coders_30d": 8,
+    "new_coders_7d": 6,
+    "new_discussants_90d": 116,
+    "new_discussants_7d": 35,
     "window_days": 90
   },
   "prs": {
-    "total_merged": 17320,
-    "merged_30d": 155,
-    "merged_prev_30d": 143,
-    "merged_7d": 26,
-    "merged_prev_7d": 32
+    "total_merged": 17363,
+    "merged_30d": 123,
+    "merged_prev_30d": 178,
+    "merged_7d": 43,
+    "merged_prev_7d": 26
   },
   "commits": {
-    "commits_30d": 370,
-    "commits_prev_30d": 556,
-    "commits_7d": 58,
-    "commits_prev_7d": 108
+    "commits_30d": 334,
+    "commits_prev_30d": 587,
+    "commits_7d": 60,
+    "commits_prev_7d": 70
   },
   "bips": {
     "total": 219,
@@ -76,20 +76,20 @@
       {
         "category": "quantum",
         "label": "Quantum",
-        "count": 96,
-        "share": 20.0
+        "count": 157,
+        "share": 26.9
       },
       {
         "category": "taproot",
         "label": "Taproot",
-        "count": 51,
-        "share": 10.6
+        "count": 66,
+        "share": 11.3
       },
       {
         "category": "mining",
         "label": "Mining",
-        "count": 39,
-        "share": 8.1
+        "count": 44,
+        "share": 7.5
       }
     ],
     "top_bips": [
