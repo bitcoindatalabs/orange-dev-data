@@ -1,5 +1,89 @@
 [
   {
+    "date": "2026-12-10",
+    "url": "https://achow101.com/ircmeetings/2026/bitcoin-core-dev.2026-12-10_16_00.log.json",
+    "participant_count": 22,
+    "key_participants": [
+      "fjahr",
+      "fanquake",
+      "marcofleon",
+      "stickies-v",
+      "johnny9dev",
+      "pinheadmz"
+    ],
+    "active_participants": [
+      "fjahr",
+      "fanquake",
+      "marcofleon",
+      "stickies-v",
+      "johnny9dev",
+      "pinheadmz",
+      "sedited",
+      "eugenesiegel",
+      "brunoerg",
+      "kanzure_",
+      "l0rinc",
+      "maxedw",
+      "lightlike"
+    ],
+    "topics_discussed": [
+      "Fuzzing WG Update: eugenesiegel reported experimenting with feeding fuzzamoto traces into TLA+ models. marcofleon is building a P2P workload for Antithesis under the oss-garage organization and exploring TLA+",
+      "Kernel WG Update: sedited shared a tool (tlac) designed for faster TLA+ model checking to assist formal methods exploration in Bitcoin Core",
+      "QML GUI WG Update: johnny9dev reported ongoing work integrating QML GUI changes into the staging branch",
+      "Point Releases: fanquake proposed and initiated point releases for v32.2rc1 (PR 37187), v31.4rc1 (PR 37181), and v30.6rc1 (PR 37183) following ongoing backporting",
+      "Automation and Contribution Policy: Discussion on DrahtBot (PR 94) aggressively closing PRs from first-time contributors and the resulting burden on maintainers to review contested claims"
+    ],
+    "decisions_made": [],
+    "action_items": [
+      "Review point release candidates PR 37187 (v32.2rc1), PR 37181 (v31.4rc1), and PR 37183 (v30.6rc1) coordinated by fanquake",
+      "Review ASMap PRs 37004 and 36994 opened by l0rinc",
+      "Consider moving dormant work to draft status and address stale issue tracking to mitigate auto-close friction from DrahtBot"
+    ],
+    "mentioned_prs": [
+      37187,
+      37181,
+      37183,
+      37004,
+      36994,
+      94
+    ],
+    "card_topics": [
+      "Fuzzing WG: eugenesiegel experimented with TLA+ model checking via fuzzamoto traces; marcofleon developed P2P Antithesis workloads under oss-garage.",
+      "Kernel WG: sedited highlighted tlac, a custom tool intended to accelerate TLA+ model checking for Bitcoin Core formal verification tasks.",
+      "QML GUI WG: johnny9dev reported progress on staging branch integration for QML GUI components, noting it requires additional time.",
+      "Point Releases: fanquake opened release candidates for v32.2 (PR 37187), v31.4 (PR 37181), and v30.6 (PR 37183) after a month of backports.",
+      "Repository Management: DrahtBot (PR 94) now aggressively auto-closes first-time contributor PRs, prompting discussion on stale issue cleanup."
+    ],
+    "spotlight_debate": "Feature Freeze and Soft Fork Readiness: Discussion on whether to freeze feature development in light of potential near-term soft fork deployments, deferred to the next sync.",
+    "referenced_artifacts": [
+      {
+        "label": "oss-garage/bitcoin-antithesis",
+        "icon": "code"
+      },
+      {
+        "label": "sedited/tlac",
+        "icon": "cpu"
+      },
+      {
+        "label": "corecheck.dev",
+        "icon": "globe"
+      },
+      {
+        "label": "DrahtBot PR 94",
+        "icon": "git-pull-request"
+      }
+    ],
+    "narrative_summary": "Fuzzing and Kernel working groups detailed ongoing formal verification efforts, with eugenesiegel and marcofleon exploring TLA+ integration for fuzzamoto traces and P2P workloads under oss-garage/bitcoin-antithesis. sedited introduced tlac, a specialized tool for accelerating TLA+ model checks. Meanwhile, QML GUI development continued toward staging branch integration as reported by johnny9dev.\n\nfanquake initiated a new round of point releases, opening release candidates for v32.2 (PR 37187), v31.4 (PR 37181), and v30.6 (PR 37183) following backporting efforts. Maxedw noted that corecheck.dev now displays daily fuzzing code coverage reports generated from qa assets. Additionally, l0rinc requested review on ASMap PRs 37004 and 36994 regarding group collisions and lookup costs.\n\nProject maintenance policies were discussed following DrahtBot updates (PR 94) that aggressively close first-time contributor PRs. Participants debated handling stale issues that attract dead-end contributions and touched upon a proposal to freeze feature development pending soft fork clarity, with further discussion deferred to the subsequent sync.",
+    "x_priority_takeaway": "Review Bitcoin Core v32.2rc1 (PR 37187) and ASMap PRs 37004/36994.",
+    "x_bullet_points": [
+      "Fuzzing/Kernel WGs test TLA+ tools",
+      "New release candidates for v32, v31, v30",
+      "DrahtBot PR auto-close policy debated"
+    ],
+    "linkedin_context": "Fuzzing and Kernel working groups detailed ongoing formal verification efforts, with eugenesiegel and marcofleon exploring TLA+ integration for fuzzamoto traces and P2P workloads under oss-garage/bitcoin-antithesis. sedited introduced tlac, a specialized tool for accelerating TLA+ model checks. Meanwhile, QML GUI development continued toward staging branch integration as reported by johnny9dev.\n\nfanquake initiated a new round of point releases, opening release candidates for v32.2 (PR 37187), v31.4 (PR 37181), and v30.6 (PR 37183) following backporting efforts. Maxedw noted that corecheck.dev now displays daily fuzzing code coverage reports generated from qa assets. Additionally, l0rinc requested review on ASMap PRs 37004 and 36994 regarding group collisions and lookup costs.\n\nProject maintenance policies were discussed following DrahtBot updates (PR 94) that aggressively close first-time contributor PRs. Participants debated handling stale issues that attract dead-end contributions and touched upon a proposal to freeze feature development pending soft fork clarity, with further discussion deferred to the subsequent sync.",
+    "_text_hash": "c131577ec43d38432ad80012e9aa3a19"
+  },
+  {
     "date": "2026-12-03",
     "url": "https://achow101.com/ircmeetings/2026/bitcoin-core-dev.2026-12-03_16_00.log.json",
     "participant_count": 23,
