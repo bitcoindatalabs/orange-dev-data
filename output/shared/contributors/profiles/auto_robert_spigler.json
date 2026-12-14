@@ -57,8 +57,8 @@
   "avg_pr_ack_velocity_days": 14.64950810185185,
   "avg_concept_lead_time_days": 4.179293981481481,
   "review_reciprocity": 14.25,
-  "hybrid_score": 0.5737,
-  "p2016_hybrid_score": 0.5805,
+  "hybrid_score": 0.5735,
+  "p2016_hybrid_score": 0.58,
   "modern_hybrid_score": 0.058,
   "impact_score": 29.0,
   "p2016_impact_score": 29.0,
@@ -78,12 +78,12 @@
     "Consensus"
   ],
   "expertise_by_source": {
+    "discussion": {
+      "Consensus": 0.233,
+      "Wallet": 0.767
+    },
     "code": {
       "Infrastructure": 1.0
-    },
-    "discussion": {
-      "Wallet": 0.767,
-      "Consensus": 0.233
     },
     "bips": {
       "Wallet": 1.0
@@ -91,8 +91,8 @@
   },
   "expertise_domain_scores": {
     "Infrastructure": 0.3,
-    "Wallet": 0.6534,
-    "Consensus": 0.0466
+    "Consensus": 0.0466,
+    "Wallet": 0.6534
   },
   "p2016_posts": 11.0,
   "modern_posts": 0.0,

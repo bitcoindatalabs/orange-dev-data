@@ -61,18 +61,21 @@
   "last_active": null,
   "dev_type": "Participant",
   "expertise_domains": [
+    "Cryptography",
     "Consensus",
     "Wallet"
   ],
   "expertise_by_source": {
     "discussion": {
-      "Wallet": 0.286,
-      "Consensus": 0.714
+      "Consensus": 0.375,
+      "Wallet": 0.25,
+      "Cryptography": 0.375
     }
   },
   "expertise_domain_scores": {
-    "Wallet": 0.286,
-    "Consensus": 0.714
+    "Consensus": 0.375,
+    "Wallet": 0.25,
+    "Cryptography": 0.375
   },
   "p2016_posts": 4.0,
   "modern_posts": 4.0,
@@ -114,14 +117,13 @@
       "taproot": 1
     },
     "2025": {
-      "other": 1
+      "wallet-keys": 1
     },
     "2026": {
       "hard-fork-block-size": 1,
-      "quantum": 1,
+      "quantum": 2,
       "script-opcodes": 1,
       "security": 1,
-      "segwit": 1,
       "taproot": 1
     }
   }

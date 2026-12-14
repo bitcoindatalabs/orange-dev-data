@@ -51,10 +51,10 @@
   "impact_score": 0.0,
   "p2016_impact_score": 0.0,
   "modern_impact_score": 0.0,
-  "threads_started": 2.0,
+  "threads_started": 3.0,
   "replies_sent": 1.0,
   "ml_threads": 0.0,
-  "delving_threads": 2.0,
+  "delving_threads": 3.0,
   "ml_responses": 0.0,
   "delving_responses": 1.0,
   "first_active": null,
@@ -62,24 +62,27 @@
   "dev_type": "Participant",
   "expertise_domains": [
     "Cryptography",
-    "Wallet"
+    "Wallet",
+    "Consensus"
   ],
   "expertise_by_source": {
     "discussion": {
-      "Wallet": 0.425,
-      "Cryptography": 0.575
+      "Consensus": 0.197,
+      "Wallet": 0.303,
+      "Cryptography": 0.5
     }
   },
   "expertise_domain_scores": {
-    "Wallet": 0.425,
-    "Cryptography": 0.575
+    "Consensus": 0.197,
+    "Wallet": 0.303,
+    "Cryptography": 0.5
   },
-  "p2016_posts": 3.0,
-  "modern_posts": 3.0,
+  "p2016_posts": 4.0,
+  "modern_posts": 4.0,
   "p2016_ml_posts": 0.0,
-  "p2016_delving_posts": 3.0,
+  "p2016_delving_posts": 4.0,
   "modern_ml_posts": 0.0,
-  "modern_delving_posts": 3.0,
+  "modern_delving_posts": 4.0,
   "is_engineer": false,
   "is_reviewer": false,
   "is_researcher": false,
@@ -103,15 +106,23 @@
   },
   "last_message": {
     "source": "delving",
-    "subject": "Re: State minimization in MuSig2 signing sessions",
-    "date": "2024-03-02",
-    "link": "https://delvingbitcoin.org/t/state-minimization-in-musig2-signing-sessions/626/2"
+    "subject": "Re: Design for a Bitcoin cryptography upgrade",
+    "date": "2026-12-08",
+    "link": "https://delvingbitcoin.org/t/design-for-a-bitcoin-cryptography-upgrade/3338/11"
   },
   "social_history": {
     "2024": {
       "multisig-threshold": 1,
       "signatures-sighash": 2,
       "transaction-format": 1,
+      "wallet-keys": 1
+    },
+    "2026": {
+      "covenants": 1,
+      "multisig-threshold": 1,
+      "quantum": 1,
+      "signatures-sighash": 1,
+      "taproot": 1,
       "wallet-keys": 1
     }
   }

@@ -45,20 +45,20 @@
   "avg_pr_ack_velocity_days": 0.38570023148148147,
   "avg_concept_lead_time_days": null,
   "review_reciprocity": 0.0,
-  "hybrid_score": 0.1267,
-  "p2016_hybrid_score": 0.0876,
-  "modern_hybrid_score": 0.2332,
+  "hybrid_score": 0.1297,
+  "p2016_hybrid_score": 0.0916,
+  "modern_hybrid_score": 0.2411,
   "impact_score": 7.0,
   "p2016_impact_score": 5.0,
   "modern_impact_score": 13.0,
   "threads_started": 1.0,
-  "replies_sent": 19.0,
+  "replies_sent": 21.0,
   "ml_threads": 1.0,
   "delving_threads": 0.0,
-  "ml_responses": 18.0,
+  "ml_responses": 20.0,
   "delving_responses": 1.0,
   "first_active": null,
-  "last_active": "2026-12-06T05:12:33",
+  "last_active": "2026-12-08T17:25:52",
   "dev_type": "Builder",
   "expertise_domains": [
     "Infrastructure",
@@ -66,31 +66,31 @@
     "Consensus"
   ],
   "expertise_by_source": {
+    "discussion": {
+      "Consensus": 0.208,
+      "Cryptography": 0.792
+    },
     "code": {
       "Infrastructure": 1.0
-    },
-    "discussion": {
-      "Consensus": 0.236,
-      "Cryptography": 0.764
     }
   },
   "expertise_domain_scores": {
     "Infrastructure": 0.6,
-    "Consensus": 0.0944,
-    "Cryptography": 0.3056
+    "Consensus": 0.0832,
+    "Cryptography": 0.3168
   },
-  "p2016_posts": 20.0,
-  "modern_posts": 20.0,
-  "p2016_ml_posts": 19.0,
+  "p2016_posts": 22.0,
+  "modern_posts": 22.0,
+  "p2016_ml_posts": 21.0,
   "p2016_delving_posts": 1.0,
-  "modern_ml_posts": 19.0,
+  "modern_ml_posts": 21.0,
   "modern_delving_posts": 1.0,
   "is_engineer": true,
   "is_reviewer": true,
   "is_researcher": true,
   "is_bip_author": false,
   "global_first_active": "2012-10-24T09:15:55",
-  "global_last_active": "2026-12-06T05:12:33",
+  "global_last_active": "2026-12-08T17:25:52",
   "github_location": "New Hampshire, USA",
   "github_company": null,
   "github_bio": null,
@@ -115,9 +115,9 @@
   },
   "last_message": {
     "source": "mailing_list",
-    "subject": "[bitcoindev] 2854 byte stateless hash-based signature",
-    "date": "2026-12-06",
-    "link": "https://gnusha.org/pi/bitcoindev/f80a0b19-ad82-4c13-acc0-e2b46ef83f56n@googlegroups.com"
+    "subject": "Re: [bitcoindev] Another look at isogeny cryptography",
+    "date": "2026-12-08",
+    "link": "https://gnusha.org/pi/bitcoindev/CAHPaHkpPG5x7hB-QwJAZ-PEyCUjQWabGWOxK8Dv-0zmu-b+7xg@mail.gmail.com"
   },
   "social_history": {
     "2025": {
@@ -129,8 +129,8 @@
       "lightning": 1,
       "mempool-fees": 1,
       "mining": 1,
-      "other": 2,
-      "quantum": 13,
+      "other": 3,
+      "quantum": 15,
       "signatures-sighash": 4,
       "taproot": 6,
       "wallet-keys": 2

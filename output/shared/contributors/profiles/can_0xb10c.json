@@ -32,7 +32,7 @@
   "first_commit": "2020-02-21T18:26:42",
   "last_commit": "2026-11-27T14:55:43",
   "p2016_authored_commits": 137.0,
-  "modern_authored_commits": 89.0,
+  "modern_authored_commits": 88.0,
   "co_authored_commits": 8.0,
   "bips_authored": 0.0,
   "p2016_bips_authored": 0.0,
@@ -46,7 +46,7 @@
   "tier1_reviews_count": 263.0,
   "tier2_reviews_count": 6.0,
   "p2016_reviews_count": 269.0,
-  "modern_reviews_count": 118.0,
+  "modern_reviews_count": 117.0,
   "first_review_date": "2019-05-15T18:34:57",
   "last_review_date": "2026-12-04T20:44:15",
   "prs_authored": 39.0,
@@ -55,9 +55,9 @@
   "avg_pr_ack_velocity_days": 2.2138997615039284,
   "avg_concept_lead_time_days": 15.037459490740739,
   "review_reciprocity": 6.897435897435898,
-  "hybrid_score": 0.5113,
-  "p2016_hybrid_score": 0.5256,
-  "modern_hybrid_score": 0.4997,
+  "hybrid_score": 0.5114,
+  "p2016_hybrid_score": 0.5255,
+  "modern_hybrid_score": 0.4959,
   "impact_score": 26.0,
   "p2016_impact_score": 27.0,
   "modern_impact_score": 26.0,
@@ -76,23 +76,23 @@
     "Mempool"
   ],
   "expertise_by_source": {
+    "discussion": {
+      "Mining": 0.261,
+      "Network": 0.478,
+      "Mempool": 0.261
+    },
     "code": {
       "Infrastructure": 0.947,
-      "Network": 0.037,
       "Wallet": 0.002,
+      "Network": 0.037,
       "Consensus": 0.011,
       "Mempool": 0.002
-    },
-    "discussion": {
-      "Network": 0.478,
-      "Mining": 0.261,
-      "Mempool": 0.261
     }
   },
   "expertise_domain_scores": {
     "Infrastructure": 0.5685,
-    "Network": 0.2135,
     "Mining": 0.1045,
+    "Network": 0.2135,
     "Mempool": 0.1057
   },
   "p2016_posts": 85.0,

@@ -1,7 +1,7 @@
 {
   "display_name": "Ori Newman",
   "github_login_final": null,
-  "delving_username_final": null,
+  "delving_username_final": "someone235",
   "uuid": "auto_ori_newman",
   "badges": null,
   "roles": null,
@@ -51,41 +51,41 @@
   "impact_score": 0.0,
   "p2016_impact_score": 0.0,
   "modern_impact_score": 0.0,
-  "threads_started": 1.0,
+  "threads_started": 2.0,
   "replies_sent": 0.0,
   "ml_threads": 1.0,
-  "delving_threads": 0.0,
+  "delving_threads": 1.0,
   "ml_responses": 0.0,
   "delving_responses": 0.0,
   "first_active": "2026-10-06T16:05:36",
-  "last_active": "2026-10-06T16:05:36",
+  "last_active": null,
   "dev_type": "Participant",
   "expertise_domains": [
-    "L2",
-    "Mempool"
+    "Cryptography",
+    "L2"
   ],
   "expertise_by_source": {
     "discussion": {
-      "Mempool": 0.33,
-      "L2": 0.67
+      "L2": 0.5,
+      "Cryptography": 0.5
     }
   },
   "expertise_domain_scores": {
-    "Mempool": 0.33,
-    "L2": 0.67
+    "L2": 0.5,
+    "Cryptography": 0.5
   },
-  "p2016_posts": 1.0,
-  "modern_posts": 1.0,
+  "p2016_posts": 2.0,
+  "modern_posts": 2.0,
   "p2016_ml_posts": 1.0,
-  "p2016_delving_posts": 0.0,
+  "p2016_delving_posts": 1.0,
   "modern_ml_posts": 1.0,
-  "modern_delving_posts": 0.0,
+  "modern_delving_posts": 1.0,
   "is_engineer": false,
   "is_reviewer": false,
   "is_researcher": false,
   "is_bip_author": false,
   "global_first_active": "2026-10-06T16:05:36",
-  "global_last_active": "2026-10-06T16:05:36",
+  "global_last_active": null,
   "github_location": null,
   "github_company": null,
   "github_bio": null,
@@ -94,6 +94,7 @@
   "github_followers": null,
   "activity_status": "",
   "is_top_50": false,
+  "delving_url": "https://delvingbitcoin.org/u/someone235",
   "first_message": {
     "source": "mailing_list",
     "subject": "[bitcoindev] RE BIP 300: 26% censoring attack",
@@ -101,15 +102,17 @@
     "link": "https://gnusha.org/pi/bitcoindev/2e554c89-a2a1-4bcf-941c-32f6a8ba9567n@googlegroups.com"
   },
   "last_message": {
-    "source": "mailing_list",
-    "subject": "[bitcoindev] RE BIP 300: 26% censoring attack",
-    "date": "2026-10-06",
-    "link": "https://gnusha.org/pi/bitcoindev/2e554c89-a2a1-4bcf-941c-32f6a8ba9567n@googlegroups.com"
+    "source": "delving",
+    "subject": "QuHash: An efficient hash-based UTXO commitment",
+    "date": "2026-12-11",
+    "link": "https://delvingbitcoin.org/t/quhash-an-efficient-hash-based-utxo-commitment/3544/1"
   },
   "social_history": {
     "2026": {
+      "quantum": 1,
       "sidechains-drivechain": 1,
-      "spam-filtering": 1
+      "spam-filtering": 1,
+      "utxo-sync": 1
     }
   }
 }

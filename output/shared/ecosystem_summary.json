@@ -1,38 +1,38 @@
 {
-  "generated_at": "2026-12-06",
+  "generated_at": "2026-12-13",
   "groups": {
-    "committers": 1305,
-    "reviewers": 5437,
-    "research": 1802,
+    "committers": 1306,
+    "reviewers": 5488,
+    "research": 1887,
     "standards": 165,
-    "total_active": 6778,
-    "total_registry": 7504
+    "total_active": 6905,
+    "total_registry": 7634
   },
   "venn_4": {
     "0001": 8,
-    "0010": 1191,
+    "0010": 1267,
     "0011": 22,
-    "0100": 3962,
+    "0100": 4009,
     "0101": 9,
-    "0110": 238,
+    "0110": 241,
     "0111": 43,
     "1000": 107,
     "1001": 1,
     "1010": 11,
     "1011": 1,
-    "1100": 888,
+    "1100": 883,
     "1101": 1,
-    "1110": 216,
+    "1110": 222,
     "1111": 80
   },
   "venn_summary": {
     "code_only": 107,
-    "review_only": 3962,
-    "research_only": 1191,
+    "review_only": 4009,
+    "research_only": 1267,
     "standards_only": 8,
     "all_four": 80,
-    "code_review": 888,
-    "review_research": 238,
+    "code_review": 883,
+    "review_research": 241,
     "research_standards": 22
   },
   "rd_focus": {},
@@ -41,55 +41,55 @@
     "value": "BIP 70"
   },
   "spotlight": {
-    "name": "Rahad Bhuiya",
-    "uuid": "auto_rahad_bhuiya",
-    "github_login": "rahadbhuiya",
-    "description": "First-time core contributor recently merged PR #36800 (net: parse NAT-PMP result code as 16-bit BE in PCP fallback)."
+    "name": "Sangyeon Woo",
+    "uuid": "auto_sangyeon_woo",
+    "github_login": "naturalflavo",
+    "description": "First-time core contributor recently merged PR #37172 (test: fix unloaded wallet check in -getinfo test)."
   },
   "onboarding": {
-    "new_coders_90d": 30,
-    "new_coders_30d": 8,
-    "new_coders_7d": 6,
-    "new_discussants_90d": 116,
-    "new_discussants_7d": 35,
+    "new_coders_90d": 28,
+    "new_coders_30d": 10,
+    "new_coders_7d": 2,
+    "new_discussants_90d": 207,
+    "new_discussants_7d": 86,
     "window_days": 90
   },
   "prs": {
-    "total_merged": 17363,
-    "merged_30d": 123,
+    "total_merged": 17400,
+    "merged_30d": 138,
     "merged_prev_30d": 178,
-    "merged_7d": 43,
-    "merged_prev_7d": 26
+    "merged_7d": 37,
+    "merged_prev_7d": 43
   },
   "commits": {
-    "commits_30d": 334,
-    "commits_prev_30d": 587,
-    "commits_7d": 60,
-    "commits_prev_7d": 70
+    "commits_30d": 376,
+    "commits_prev_30d": 577,
+    "commits_7d": 99,
+    "commits_prev_7d": 72
   },
   "bips": {
-    "total": 219,
+    "total": 220,
     "active_recently": 101
   },
   "discussion_pulse": {
     "topics": [
       {
-        "category": "quantum",
-        "label": "Quantum",
-        "count": 157,
-        "share": 26.9
-      },
-      {
         "category": "taproot",
         "label": "Taproot",
-        "count": 66,
-        "share": 11.3
+        "count": 484,
+        "share": 41.3
+      },
+      {
+        "category": "quantum",
+        "label": "Quantum",
+        "count": 298,
+        "share": 25.4
       },
       {
         "category": "mining",
         "label": "Mining",
-        "count": 44,
-        "share": 7.5
+        "count": 48,
+        "share": 4.1
       }
     ],
     "top_bips": [
@@ -102,13 +102,13 @@
       {
         "bip_id": "32",
         "title": "Hierarchical Deterministic Wallets",
-        "mentions": 277,
+        "mentions": 278,
         "theme": "Wallet & Keys"
       },
       {
         "bip_id": "39",
         "title": "Mnemonic code for generating deterministic keys",
-        "mentions": 226,
+        "mentions": 227,
         "theme": "Wallet & Keys"
       }
     ],

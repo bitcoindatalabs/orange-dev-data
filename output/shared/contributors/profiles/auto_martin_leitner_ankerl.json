@@ -1,7 +1,7 @@
 {
   "display_name": "Martin Leitner-Ankerl",
   "github_login_final": "martinus",
-  "delving_username_final": null,
+  "delving_username_final": "martinus",
   "uuid": "auto_martin_leitner_ankerl",
   "badges": null,
   "roles": null,
@@ -22,7 +22,7 @@
   "first_commit": "2017-12-23T13:53:40",
   "last_commit": "2024-09-04T19:05:02",
   "p2016_authored_commits": 53.0,
-  "modern_authored_commits": 1.0,
+  "modern_authored_commits": 0.0,
   "co_authored_commits": 20.0,
   "bips_authored": 0.0,
   "p2016_bips_authored": 0.0,
@@ -36,7 +36,7 @@
   "tier1_reviews_count": 52.0,
   "tier2_reviews_count": 0.0,
   "p2016_reviews_count": 52.0,
-  "modern_reviews_count": 4.0,
+  "modern_reviews_count": 3.0,
   "first_review_date": "2017-10-27T07:28:14",
   "last_review_date": "2024-03-20T09:32:38",
   "prs_authored": 40.0,
@@ -47,14 +47,14 @@
   "review_reciprocity": 1.3,
   "hybrid_score": 0.3849,
   "p2016_hybrid_score": 0.3849,
-  "modern_hybrid_score": 0.2945,
+  "modern_hybrid_score": 0.293,
   "impact_score": 21.0,
   "p2016_impact_score": 21.0,
   "modern_impact_score": 16.0,
-  "threads_started": 0.0,
+  "threads_started": 1.0,
   "replies_sent": 0.0,
   "ml_threads": 0.0,
-  "delving_threads": 0.0,
+  "delving_threads": 1.0,
   "ml_responses": 0.0,
   "delving_responses": 0.0,
   "first_active": null,
@@ -63,9 +63,14 @@
   "expertise_domains": [
     "Infrastructure",
     "Consensus",
-    "Script"
+    "Wallet"
   ],
   "expertise_by_source": {
+    "discussion": {
+      "Consensus": 0.509,
+      "Wallet": 0.246,
+      "Cryptography": 0.246
+    },
     "code": {
       "Infrastructure": 0.918,
       "Wallet": 0.009,
@@ -74,15 +79,17 @@
     }
   },
   "expertise_domain_scores": {
-    "Infrastructure": 0.9189,
-    "Consensus": 0.0631
+    "Infrastructure": 0.5509,
+    "Consensus": 0.2414,
+    "Wallet": 0.1038,
+    "Cryptography": 0.0984
   },
-  "p2016_posts": 0.0,
-  "modern_posts": 0.0,
+  "p2016_posts": 1.0,
+  "modern_posts": 1.0,
   "p2016_ml_posts": 0.0,
-  "p2016_delving_posts": 0.0,
+  "p2016_delving_posts": 1.0,
   "modern_ml_posts": 0.0,
-  "modern_delving_posts": 0.0,
+  "modern_delving_posts": 1.0,
   "is_engineer": true,
   "is_reviewer": true,
   "is_researcher": false,
@@ -98,6 +105,7 @@
   "activity_status": "Retired",
   "is_top_50": false,
   "github_url": "https://github.com/martinus",
+  "delving_url": "https://delvingbitcoin.org/u/martinus",
   "commit_history": {
     "2017": {
       "Tests": 2.0
@@ -134,6 +142,28 @@
     },
     "2024": {
       "Tests": 1.0
+    }
+  },
+  "first_message": {
+    "source": "delving",
+    "subject": "Re: Design for a Bitcoin cryptography upgrade",
+    "date": "2026-12-10",
+    "link": "https://delvingbitcoin.org/t/design-for-a-bitcoin-cryptography-upgrade/3338/171"
+  },
+  "last_message": {
+    "source": "delving",
+    "subject": "Re: Design for a Bitcoin cryptography upgrade",
+    "date": "2026-12-10",
+    "link": "https://delvingbitcoin.org/t/design-for-a-bitcoin-cryptography-upgrade/3338/171"
+  },
+  "social_history": {
+    "2026": {
+      "covenants": 1,
+      "multisig-threshold": 1,
+      "quantum": 1,
+      "signatures-sighash": 1,
+      "taproot": 1,
+      "wallet-keys": 1
     }
   }
 }

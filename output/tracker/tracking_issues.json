@@ -1,22 +1,5 @@
 [
   {
-    "issue_id": 27587,
-    "project_name": "Bitcoin Kernel Library",
-    "description": "Extracting consensus validation logic into a standalone libbitcoinkernel C++ library with zero external state dependencies.",
-    "category": "Consensus Kernel",
-    "champion": "Reproducibility Matters",
-    "champion_login": "sedited",
-    "bip": null,
-    "title": "Bitcoin Kernel Library Project Tracking",
-    "url": "https://github.com/bitcoin/bitcoin/issues/27587",
-    "created_at": "2023-05-06T08:27:17Z",
-    "updated_at": "2026-12-02T21:57:32Z",
-    "total_tasks": 0,
-    "completed_tasks": 0,
-    "completion_percentage": 0,
-    "tasks": []
-  },
-  {
     "issue_id": 28722,
     "project_name": "Multiprocess",
     "description": "Decouples Bitcoin Core into separate process binaries (gui, node, wallet) communicating over IPC for enhanced security and process isolation.",
@@ -27,9 +10,9 @@
     "title": "Multiprocess tracking issue",
     "url": "https://github.com/bitcoin/bitcoin/issues/28722",
     "created_at": "2023-10-24T18:22:37Z",
-    "updated_at": "2026-11-20T22:11:47Z",
-    "total_tasks": 293,
-    "completed_tasks": 240,
+    "updated_at": "2026-12-11T18:37:41Z",
+    "total_tasks": 314,
+    "completed_tasks": 256,
     "completion_percentage": 82,
     "tasks": [
       {
@@ -44,13 +27,6 @@
         "is_completed": false,
         "linked_prs": [
           35454
-        ]
-      },
-      {
-        "text": "#36556",
-        "is_completed": false,
-        "linked_prs": [
-          36556
         ]
       },
       {
@@ -91,6 +67,27 @@
         "is_completed": false,
         "linked_prs": [
           36795
+        ]
+      },
+      {
+        "text": "#36985",
+        "is_completed": false,
+        "linked_prs": [
+          36985
+        ]
+      },
+      {
+        "text": "#37009",
+        "is_completed": false,
+        "linked_prs": [
+          37009
+        ]
+      },
+      {
+        "text": "#37036",
+        "is_completed": false,
+        "linked_prs": [
+          37036
         ]
       },
       {
@@ -178,10 +175,17 @@
         ]
       },
       {
-        "text": "#36791",
+        "text": "#37171",
         "is_completed": false,
         "linked_prs": [
-          36791
+          37171
+        ]
+      },
+      {
+        "text": "#37182",
+        "is_completed": false,
+        "linked_prs": [
+          37182
         ]
       },
       {
@@ -241,13 +245,6 @@
         ]
       },
       {
-        "text": "#36105",
-        "is_completed": false,
-        "linked_prs": [
-          36105
-        ]
-      },
-      {
         "text": "#36106",
         "is_completed": false,
         "linked_prs": [
@@ -259,13 +256,6 @@
         "is_completed": false,
         "linked_prs": [
           36190
-        ]
-      },
-      {
-        "text": "#23015",
-        "is_completed": false,
-        "linked_prs": [
-          23015
         ]
       },
       {
@@ -374,13 +364,6 @@
         ]
       },
       {
-        "text": "#36502",
-        "is_completed": false,
-        "linked_prs": [
-          36502
-        ]
-      },
-      {
         "text": "#36515",
         "is_completed": false,
         "linked_prs": [
@@ -388,17 +371,45 @@
         ]
       },
       {
-        "text": "#36585",
-        "is_completed": true,
-        "linked_prs": [
-          36585
-        ]
-      },
-      {
         "text": "#36657",
         "is_completed": false,
         "linked_prs": [
           36657
+        ]
+      },
+      {
+        "text": "#36983",
+        "is_completed": false,
+        "linked_prs": [
+          36983
+        ]
+      },
+      {
+        "text": "#37012",
+        "is_completed": false,
+        "linked_prs": [
+          37012
+        ]
+      },
+      {
+        "text": "#37013",
+        "is_completed": false,
+        "linked_prs": [
+          37013
+        ]
+      },
+      {
+        "text": "#37014",
+        "is_completed": false,
+        "linked_prs": [
+          37014
+        ]
+      },
+      {
+        "text": "#37058",
+        "is_completed": false,
+        "linked_prs": [
+          37058
         ]
       },
       {
@@ -2076,8 +2087,144 @@
         "linked_prs": [
           36817
         ]
+      },
+      {
+        "text": "~#36556~ <!-- merged 2026-11-10 -->",
+        "is_completed": true,
+        "linked_prs": [
+          36556
+        ]
+      },
+      {
+        "text": "~#36105~ <!-- merged 2026-11-12 -->",
+        "is_completed": true,
+        "linked_prs": [
+          36105
+        ]
+      },
+      {
+        "text": "~#36791~ <!-- merged 2026-11-13 -->",
+        "is_completed": true,
+        "linked_prs": [
+          36791
+        ]
+      },
+      {
+        "text": "~#36862~ <!-- merged 2026-11-16 -->",
+        "is_completed": true,
+        "linked_prs": [
+          36862
+        ]
+      },
+      {
+        "text": "~#36585~ <!-- closed 2026-11-20 -->",
+        "is_completed": true,
+        "linked_prs": [
+          36585
+        ]
+      },
+      {
+        "text": "~#36924~ <!-- merged 2026-11-21 -->",
+        "is_completed": true,
+        "linked_prs": [
+          36924
+        ]
+      },
+      {
+        "text": "~#36908~ <!-- merged 2026-11-23 -->",
+        "is_completed": true,
+        "linked_prs": [
+          36908
+        ]
+      },
+      {
+        "text": "~#36940~ <!-- merged 2026-12-02 -->",
+        "is_completed": true,
+        "linked_prs": [
+          36940
+        ]
+      },
+      {
+        "text": "~#36834~ <!-- closed 2026-12-04 -->",
+        "is_completed": true,
+        "linked_prs": [
+          36834
+        ]
+      },
+      {
+        "text": "~#36870~ <!-- merged 2026-12-07 -->",
+        "is_completed": true,
+        "linked_prs": [
+          36870
+        ]
+      },
+      {
+        "text": "~#37168~ <!-- merged 2026-12-09 -->",
+        "is_completed": true,
+        "linked_prs": [
+          37168
+        ]
+      },
+      {
+        "text": "~#37179~ <!-- closed 2026-12-09 -->",
+        "is_completed": true,
+        "linked_prs": [
+          37179
+        ]
+      },
+      {
+        "text": "~#36502~ <!-- closed 2026-12-09 -->",
+        "is_completed": true,
+        "linked_prs": [
+          36502
+        ]
+      },
+      {
+        "text": "~#37063~ <!-- closed 2026-12-09 -->",
+        "is_completed": true,
+        "linked_prs": [
+          37063
+        ]
+      },
+      {
+        "text": "~#37100~ <!-- merged 2026-12-09 -->",
+        "is_completed": true,
+        "linked_prs": [
+          37100
+        ]
+      },
+      {
+        "text": "~#37178~ <!-- merged 2026-12-10 -->",
+        "is_completed": true,
+        "linked_prs": [
+          37178
+        ]
+      },
+      {
+        "text": "~#23015~ <!-- closed 2026-12-10 -->",
+        "is_completed": true,
+        "linked_prs": [
+          23015
+        ]
       }
     ]
+  },
+  {
+    "issue_id": 27587,
+    "project_name": "Bitcoin Kernel Library",
+    "description": "Extracting consensus validation logic into a standalone libbitcoinkernel C++ library with zero external state dependencies.",
+    "category": "Consensus Kernel",
+    "champion": "Reproducibility Matters",
+    "champion_login": "sedited",
+    "bip": null,
+    "title": "Bitcoin Kernel Library Project Tracking",
+    "url": "https://github.com/bitcoin/bitcoin/issues/27587",
+    "created_at": "2023-05-06T08:27:17Z",
+    "updated_at": "2026-12-02T21:57:32Z",
+    "total_tasks": 0,
+    "completed_tasks": 0,
+    "completion_percentage": 0,
+    "tasks": []
   },
   {
     "issue_id": 33691,

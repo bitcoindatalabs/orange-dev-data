@@ -1,7 +1,7 @@
 {
   "display_name": "Bryan Bishop",
   "github_login_final": "kanzure",
-  "delving_username_final": null,
+  "delving_username_final": "kanzure",
   "uuid": "can_bryan_bishop",
   "badges": null,
   "roles": null,
@@ -45,20 +45,20 @@
   "avg_pr_ack_velocity_days": 0.9909548611111111,
   "avg_concept_lead_time_days": null,
   "review_reciprocity": 6.1,
-  "hybrid_score": 0.3717,
-  "p2016_hybrid_score": 0.3374,
-  "modern_hybrid_score": 0.2495,
+  "hybrid_score": 0.3711,
+  "p2016_hybrid_score": 0.3357,
+  "modern_hybrid_score": 0.2438,
   "impact_score": 20.0,
   "p2016_impact_score": 18.0,
   "modern_impact_score": 14.0,
   "threads_started": 24.0,
-  "replies_sent": 94.0,
+  "replies_sent": 95.0,
   "ml_threads": 24.0,
   "delving_threads": 0.0,
   "ml_responses": 94.0,
-  "delving_responses": 0.0,
+  "delving_responses": 1.0,
   "first_active": "2014-08-19T10:44:55",
-  "last_active": "2026-08-10T15:51:29",
+  "last_active": null,
   "dev_type": "Builder",
   "expertise_domains": [
     "Infrastructure",
@@ -66,12 +66,12 @@
     "Mining"
   ],
   "expertise_by_source": {
-    "code": {
-      "Infrastructure": 1.0
-    },
     "discussion": {
       "Consensus": 0.591,
       "Mining": 0.409
+    },
+    "code": {
+      "Infrastructure": 1.0
     }
   },
   "expertise_domain_scores": {
@@ -79,12 +79,12 @@
     "Consensus": 0.2364,
     "Mining": 0.1636
   },
-  "p2016_posts": 76.0,
-  "modern_posts": 9.0,
+  "p2016_posts": 77.0,
+  "modern_posts": 10.0,
   "p2016_ml_posts": 76.0,
-  "p2016_delving_posts": 0.0,
+  "p2016_delving_posts": 1.0,
   "modern_ml_posts": 9.0,
-  "modern_delving_posts": 0.0,
+  "modern_delving_posts": 1.0,
   "is_engineer": true,
   "is_reviewer": true,
   "is_researcher": true,
@@ -100,6 +100,7 @@
   "activity_status": "Rising",
   "is_top_50": false,
   "github_url": "https://github.com/kanzure",
+  "delving_url": "https://delvingbitcoin.org/u/kanzure",
   "commit_history": {
     "2014": {
       "Utilities": 2.0
@@ -112,10 +113,10 @@
     "link": "https://gnusha.org/pi/bitcoindev/CABaSBayBsHsVO=Wan3C-H4s9b=xJixRMk+O=+id0CH_0B_Nbmw@mail.gmail.com"
   },
   "last_message": {
-    "source": "mailing_list",
-    "subject": "Re: [bitcoindev] Motion to remove Luke Dashjr from BIP Editors",
-    "date": "2026-08-10",
-    "link": "https://gnusha.org/pi/bitcoindev/CABaSBaxXsU6rB98aYh8p+T3_Gsuj=VU7MoKuDFWrqoBE-Oqp1w@mail.gmail.com"
+    "source": "delving",
+    "subject": "Re: Design for a Bitcoin cryptography upgrade",
+    "date": "2026-12-09",
+    "link": "https://delvingbitcoin.org/t/design-for-a-bitcoin-cryptography-upgrade/3338/97"
   },
   "social_history": {
     "2014": {
@@ -185,7 +186,9 @@
       "other": 6
     },
     "2026": {
-      "bip-process": 2
+      "bip-process": 2,
+      "other": 5,
+      "taproot": 1
     }
   }
 }

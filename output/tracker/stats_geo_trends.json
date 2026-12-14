@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06",
+  "generated_at": "2026-12-13",
   "taxonomy_version": "2026.10.1",
   "years": [
     "2009",
@@ -23,7 +23,7 @@
   ],
   "partial_year": {
     "year": "2026",
-    "through": "2026-12-06"
+    "through": "2026-12-13"
   },
   "definitions": {
     "scope": "Core repositories: bitcoin/bitcoin, bitcoin-core/gui, bitcoin-core/secp256k1",
@@ -51,7 +51,7 @@
         82,
         64,
         88,
-        76
+        81
       ],
       "authored_commits": [
         null,
@@ -71,7 +71,7 @@
         658,
         815,
         846,
-        552
+        574
       ],
       "reviews": [
         null,
@@ -91,7 +91,7 @@
         4461,
         4677,
         5547,
-        4894
+        4949
       ],
       "prs_opened": [
         null,
@@ -111,7 +111,7 @@
         363,
         313,
         394,
-        440
+        450
       ]
     },
     "Europe": {
@@ -133,7 +133,7 @@
         96,
         79,
         102,
-        110
+        113
       ],
       "authored_commits": [
         null,
@@ -153,7 +153,7 @@
         1629,
         1691,
         1336,
-        1386
+        1413
       ],
       "reviews": [
         null,
@@ -173,7 +173,7 @@
         10964,
         11631,
         10784,
-        12116
+        12398
       ],
       "prs_opened": [
         null,
@@ -193,7 +193,7 @@
         1090,
         1066,
         956,
-        1014
+        1034
       ]
     },
     "Asia Pacific": {
@@ -215,7 +215,7 @@
         22,
         37,
         64,
-        61
+        63
       ],
       "authored_commits": [
         null,
@@ -235,7 +235,7 @@
         100,
         33,
         106,
-        487
+        523
       ],
       "reviews": [
         null,
@@ -255,7 +255,7 @@
         553,
         387,
         1235,
-        2661
+        2722
       ],
       "prs_opened": [
         null,
@@ -275,7 +275,7 @@
         49,
         37,
         136,
-        422
+        435
       ]
     },
     "Latin America": {
@@ -297,7 +297,7 @@
         9,
         20,
         17,
-        22
+        24
       ],
       "authored_commits": [
         null,
@@ -317,7 +317,7 @@
         187,
         122,
         54,
-        130
+        134
       ],
       "reviews": [
         null,
@@ -337,7 +337,7 @@
         1207,
         1102,
         569,
-        944
+        964
       ],
       "prs_opened": [
         null,
@@ -357,7 +357,7 @@
         110,
         108,
         47,
-        124
+        126
       ]
     },
     "Africa": {
@@ -379,7 +379,7 @@
         4,
         3,
         8,
-        10
+        11
       ],
       "authored_commits": [
         null,
@@ -399,7 +399,7 @@
         null,
         null,
         3,
-        6
+        21
       ],
       "reviews": [
         null,
@@ -419,7 +419,7 @@
         null,
         null,
         93,
-        86
+        216
       ],
       "prs_opened": [
         null,
@@ -439,7 +439,7 @@
         null,
         null,
         12,
-        25
+        36
       ]
     },
     "Undisclosed": {
@@ -461,7 +461,7 @@
         318,
         330,
         444,
-        373
+        397
       ],
       "authored_commits": [
         null,
@@ -481,7 +481,7 @@
         68,
         94,
         279,
-        391
+        369
       ],
       "reviews": [
         null,
@@ -501,7 +501,7 @@
         1414,
         1471,
         2995,
-        3444
+        3321
       ],
       "prs_opened": [
         null,
@@ -521,7 +521,7 @@
         226,
         248,
         483,
-        654
+        669
       ]
     }
   },
@@ -2138,20 +2138,30 @@
           "name": "USA",
           "flag": "🇺🇸",
           "macro_region": "North America",
-          "active_devs": 65,
-          "authored_commits": 213,
-          "reviews": 2022,
-          "prs_opened": 229
+          "active_devs": 70,
+          "authored_commits": 229,
+          "reviews": 2046,
+          "prs_opened": 237
         },
         {
           "iso2": "IN",
           "name": "India",
           "flag": "🇮🇳",
           "macro_region": "Asia Pacific",
-          "active_devs": 21,
+          "active_devs": 22,
           "authored_commits": 6,
-          "reviews": 67,
+          "reviews": 69,
           "prs_opened": 39
+        },
+        {
+          "iso2": "DE",
+          "name": "Germany",
+          "flag": "🇩🇪",
+          "macro_region": "Europe",
+          "active_devs": 14,
+          "authored_commits": 80,
+          "reviews": 936,
+          "prs_opened": 72
         },
         {
           "iso2": "BR",
@@ -2159,29 +2169,19 @@
           "flag": "🇧🇷",
           "macro_region": "Latin America",
           "active_devs": 13,
-          "authored_commits": 103,
-          "reviews": 514,
-          "prs_opened": 83
-        },
-        {
-          "iso2": "DE",
-          "name": "Germany",
-          "flag": "🇩🇪",
-          "macro_region": "Europe",
-          "active_devs": 13,
-          "authored_commits": 78,
-          "reviews": 926,
-          "prs_opened": 71
+          "authored_commits": 107,
+          "reviews": 525,
+          "prs_opened": 84
         },
         {
           "iso2": "ES",
           "name": "Spain",
           "flag": "🇪🇸",
           "macro_region": "Europe",
-          "active_devs": 10,
+          "active_devs": 11,
           "authored_commits": 55,
-          "reviews": 570,
-          "prs_opened": 52
+          "reviews": 581,
+          "prs_opened": 53
         },
         {
           "iso2": "CH",
@@ -2189,8 +2189,8 @@
           "flag": "🇨🇭",
           "macro_region": "Europe",
           "active_devs": 9,
-          "authored_commits": 29,
-          "reviews": 1815,
+          "authored_commits": 30,
+          "reviews": 1821,
           "prs_opened": 39
         },
         {
@@ -2200,7 +2200,7 @@
           "macro_region": "Europe",
           "active_devs": 9,
           "authored_commits": 96,
-          "reviews": 1129,
+          "reviews": 1136,
           "prs_opened": 67
         },
         {
@@ -2219,8 +2219,8 @@
           "flag": "🇬🇧",
           "macro_region": "Europe",
           "active_devs": 7,
-          "authored_commits": 43,
-          "reviews": 522,
+          "authored_commits": 44,
+          "reviews": 532,
           "prs_opened": 27
         },
         {
@@ -2230,8 +2230,8 @@
           "macro_region": "Europe",
           "active_devs": 7,
           "authored_commits": 21,
-          "reviews": 290,
-          "prs_opened": 66
+          "reviews": 293,
+          "prs_opened": 67
         },
         {
           "iso2": "AT",
@@ -2239,9 +2239,19 @@
           "flag": "🇦🇹",
           "macro_region": "Europe",
           "active_devs": 5,
-          "authored_commits": 82,
+          "authored_commits": 83,
           "reviews": 352,
-          "prs_opened": 74
+          "prs_opened": 75
+        },
+        {
+          "iso2": "AU",
+          "name": "Australia",
+          "flag": "🇦🇺",
+          "macro_region": "Asia Pacific",
+          "active_devs": 5,
+          "authored_commits": 410,
+          "reviews": 2139,
+          "prs_opened": 270
         },
         {
           "iso2": "JP",
@@ -2256,10 +2266,10 @@
       ],
       "other_small_countries": {
         "countries": 43,
-        "active_devs": 80,
-        "authored_commits": 1202,
-        "reviews": 6746,
-        "prs_opened": 798
+        "active_devs": 78,
+        "authored_commits": 824,
+        "reviews": 4738,
+        "prs_opened": 545
       }
     }
   },
@@ -2283,7 +2293,7 @@
         7.17,
         8.84,
         11.23,
-        11.14
+        10.66
       ],
       "nakamoto": [
         1,
@@ -2325,7 +2335,7 @@
         5.91,
         6.03,
         5.23,
-        7.83
+        7.76
       ],
       "nakamoto": [
         1,
@@ -2368,7 +2378,7 @@
       531,
       533,
       723,
-      652
+      689
     ],
     "devs_known_region": [
       1,
@@ -2388,7 +2398,7 @@
       213,
       203,
       279,
-      279
+      292
     ],
     "devs_known_country": [
       1,
@@ -2408,7 +2418,7 @@
       186,
       175,
       249,
-      251
+      262
     ],
     "commit_share_known_region": [
       0.3,
@@ -2428,7 +2438,7 @@
       0.9746,
       0.9663,
       0.8937,
-      0.8675
+      0.8784
     ],
     "review_share_known_region": [
       0.0,
@@ -2448,7 +2458,7 @@
       0.9247,
       0.9251,
       0.8589,
-      0.8574
+      0.8648
     ],
     "basis_share": {
       "current": [
@@ -2469,7 +2479,7 @@
         0.0,
         0.0,
         0.0,
-        0.411
+        0.4049
       ],
       "observed_profile": [
         0.0,
@@ -2569,7 +2579,7 @@
         0.0151,
         0.0206,
         0.0221,
-        0.0169
+        0.0189
       ],
       "none": [
         0.5,
@@ -2589,7 +2599,7 @@
         0.5989,
         0.6191,
         0.6141,
-        0.5721
+        0.5762
       ]
     }
   }

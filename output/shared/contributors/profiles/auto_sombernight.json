@@ -1,7 +1,7 @@
 {
   "display_name": "SomberNight",
   "github_login_final": "SomberNight",
-  "delving_username_final": null,
+  "delving_username_final": "sombernight",
   "uuid": "auto_sombernight",
   "badges": {
     "ecosystem_contributor": true,
@@ -48,49 +48,49 @@
   "avg_pr_ack_velocity_days": 0.47248263888888886,
   "avg_concept_lead_time_days": null,
   "review_reciprocity": 2.8,
-  "hybrid_score": 0.2187,
-  "p2016_hybrid_score": 0.2301,
-  "modern_hybrid_score": 0.2201,
+  "hybrid_score": 0.2183,
+  "p2016_hybrid_score": 0.2294,
+  "modern_hybrid_score": 0.2165,
   "impact_score": 12.0,
   "p2016_impact_score": 13.0,
   "modern_impact_score": 12.0,
-  "threads_started": 4.0,
-  "replies_sent": 3.0,
+  "threads_started": 6.0,
+  "replies_sent": 8.0,
   "ml_threads": 4.0,
-  "delving_threads": 0.0,
+  "delving_threads": 2.0,
   "ml_responses": 3.0,
-  "delving_responses": 0.0,
+  "delving_responses": 5.0,
   "first_active": "2018-11-08T04:37:50",
-  "last_active": "2026-06-16T05:46:33",
+  "last_active": null,
   "dev_type": "Builder",
   "expertise_domains": [
     "Wallet",
     "Script",
-    "Mempool"
+    "Consensus"
   ],
   "expertise_by_source": {
+    "discussion": {
+      "Consensus": 0.346,
+      "Wallet": 0.346,
+      "Cryptography": 0.308
+    },
     "code": {
       "Wallet": 0.75,
       "Script": 0.25
-    },
-    "discussion": {
-      "Wallet": 0.408,
-      "Mempool": 0.338,
-      "Privacy": 0.254
     }
   },
   "expertise_domain_scores": {
-    "Wallet": 0.6132,
-    "Mempool": 0.1352,
-    "Script": 0.15,
-    "Privacy": 0.1016
+    "Consensus": 0.1384,
+    "Wallet": 0.5884,
+    "Cryptography": 0.1232,
+    "Script": 0.15
   },
-  "p2016_posts": 7.0,
-  "modern_posts": 2.0,
+  "p2016_posts": 14.0,
+  "modern_posts": 9.0,
   "p2016_ml_posts": 7.0,
-  "p2016_delving_posts": 0.0,
+  "p2016_delving_posts": 7.0,
   "modern_ml_posts": 2.0,
-  "modern_delving_posts": 0.0,
+  "modern_delving_posts": 7.0,
   "is_engineer": true,
   "is_reviewer": true,
   "is_researcher": true,
@@ -106,6 +106,7 @@
   "activity_status": "Rising",
   "is_top_50": false,
   "github_url": "https://github.com/SomberNight",
+  "delving_url": "https://delvingbitcoin.org/u/sombernight",
   "commit_history": {
     "2023": {
       "Script": 1.0,
@@ -125,14 +126,14 @@
     "link": "https://gnusha.org/pi/bitcoindev/bANNM0nNJ1cJdrNjvBZfx6O-zwAQ_bg4qPgoYCQGGNQxc0I4AHF0nQCqPYGqYQzLMP07URApaPCOBBPC4whZ77M8amvUdfIo3TFhQjpzNpY=@protonmail.com"
   },
   "last_message": {
-    "source": "mailing_list",
-    "subject": "Re: [bitcoindev] [BIP Proposal] Removal of BIP 125 RBF signalling in\n wallet transactions",
-    "date": "2026-06-16",
-    "link": "https://gnusha.org/pi/bitcoindev/NDkJg0T-NF7_W2e1dDsNmmfET-rDUbmRXhiiEQngqTNNnf2EyM4s4eM01O9--90LN985wXDHJgbiGyVthNdji9Zd3sB6OJgn5v03PFuEM-I=@protonmail.com"
+    "source": "delving",
+    "subject": "Re: Design for a Bitcoin cryptography upgrade",
+    "date": "2026-12-11",
+    "link": "https://delvingbitcoin.org/t/design-for-a-bitcoin-cryptography-upgrade/3338/191"
   },
   "social_history": {
     "2018": {
-      "bip-process": 1,
+      "other": 1,
       "privacy": 1,
       "wallet-keys": 1
     },
@@ -146,7 +147,13 @@
       "wallet-keys": 1
     },
     "2026": {
-      "mempool-fees": 2
+      "covenants": 5,
+      "mempool-fees": 2,
+      "multisig-threshold": 5,
+      "quantum": 7,
+      "signatures-sighash": 5,
+      "taproot": 5,
+      "wallet-keys": 5
     }
   }
 }

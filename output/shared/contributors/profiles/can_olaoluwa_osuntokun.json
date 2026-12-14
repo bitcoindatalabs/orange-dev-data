@@ -57,20 +57,20 @@
   "avg_pr_ack_velocity_days": 0.07163194444444444,
   "avg_concept_lead_time_days": null,
   "review_reciprocity": 4.0,
-  "hybrid_score": 0.7892,
-  "p2016_hybrid_score": 0.8622,
-  "modern_hybrid_score": 0.2929,
+  "hybrid_score": 0.7989,
+  "p2016_hybrid_score": 0.876,
+  "modern_hybrid_score": 0.3314,
   "impact_score": 38.0,
-  "p2016_impact_score": 40.0,
-  "modern_impact_score": 16.0,
-  "threads_started": 23.0,
-  "replies_sent": 87.0,
+  "p2016_impact_score": 41.0,
+  "modern_impact_score": 18.0,
+  "threads_started": 29.0,
+  "replies_sent": 88.0,
   "ml_threads": 9.0,
-  "delving_threads": 14.0,
+  "delving_threads": 20.0,
   "ml_responses": 73.0,
-  "delving_responses": 14.0,
+  "delving_responses": 15.0,
   "first_active": "2015-08-06T12:33:49",
-  "last_active": "2026-12-05T19:05:18",
+  "last_active": null,
   "dev_type": "Reviewer",
   "expertise_domains": [
     "L2",
@@ -79,9 +79,9 @@
   ],
   "expertise_by_source": {
     "discussion": {
-      "Network": 0.4,
-      "Cryptography": 0.257,
-      "L2": 0.343
+      "L2": 0.314,
+      "Cryptography": 0.314,
+      "Network": 0.371
     },
     "bips": {
       "Infrastructure": 0.5,
@@ -89,23 +89,23 @@
     }
   },
   "expertise_domain_scores": {
-    "Infrastructure": 0.3571,
-    "Network": 0.1143,
-    "Cryptography": 0.0734,
-    "L2": 0.4551
+    "L2": 0.447,
+    "Infrastructure": 0.3572,
+    "Cryptography": 0.0897,
+    "Network": 0.106
   },
-  "p2016_posts": 109.0,
-  "modern_posts": 45.0,
+  "p2016_posts": 116.0,
+  "modern_posts": 52.0,
   "p2016_ml_posts": 81.0,
-  "p2016_delving_posts": 28.0,
+  "p2016_delving_posts": 35.0,
   "modern_ml_posts": 22.0,
-  "modern_delving_posts": 23.0,
+  "modern_delving_posts": 30.0,
   "is_engineer": false,
   "is_reviewer": true,
   "is_researcher": true,
   "is_bip_author": true,
   "global_first_active": "2015-08-06T12:33:49",
-  "global_last_active": "2026-12-05T19:05:18",
+  "global_last_active": "2026-05-23T02:14:00",
   "github_location": "San Francisco",
   "github_company": null,
   "github_bio": "half-man, half-beef",
@@ -139,10 +139,10 @@
     "link": "https://gnusha.org/pi/bitcoindev/CAO3Pvs-knJ5DyJou2YuB1nAQH+UXV4mcwn42KKh0Wb-YpeOm_w@mail.gmail.com"
   },
   "last_message": {
-    "source": "mailing_list",
-    "subject": "[bitcoindev] Keeping the Hybrid Dream Alive w/ a Bigger Curve for Bitcoin",
-    "date": "2026-12-05",
-    "link": "https://gnusha.org/pi/bitcoindev/CAO3Pvs_sXvnAVzVbzUmhFggqbYe6jcc571g=YVacoKiDxAqPXQ@mail.gmail.com"
+    "source": "delving",
+    "subject": "Hybrid Post Quantum Lightning Channels",
+    "date": "2026-12-12",
+    "link": "https://delvingbitcoin.org/t/hybrid-post-quantum-lightning-channels/3575/1"
   },
   "social_history": {
     "2015": {
@@ -156,10 +156,11 @@
       "taproot": 2
     },
     "2018": {
-      "other": 11,
+      "other": 9,
       "lightning": 2,
       "mempool-fees": 4,
       "p2p-network": 14,
+      "signatures-sighash": 2,
       "taproot": 1
     },
     "2019": {
@@ -168,8 +169,9 @@
     "2020": {
       "lightning": 5,
       "mempool-fees": 6,
-      "other": 5,
+      "other": 4,
       "p2p-network": 1,
+      "signatures-sighash": 1,
       "tokens-runes": 1
     },
     "2021": {
@@ -180,16 +182,16 @@
     },
     "2022": {
       "lightning": 1,
-      "other": 3,
+      "other": 2,
       "quantum": 1,
+      "signatures-sighash": 1,
       "taproot": 10,
       "tokens-runes": 8
     },
     "2023": {
-      "other": 6,
+      "other": 9,
       "lightning": 4,
       "mempool-fees": 5,
-      "spam-filtering": 3,
       "taproot": 2,
       "tokens-runes": 3
     },
@@ -199,22 +201,23 @@
       "taproot": 1
     },
     "2025": {
-      "other": 14,
+      "other": 19,
       "lightning": 7,
       "mempool-fees": 1,
       "p2p-network": 5,
       "quantum": 2,
-      "spam-filtering": 6,
+      "signatures-sighash": 1,
       "taproot": 2
     },
     "2026": {
-      "other": 27,
-      "lightning": 3,
+      "other": 31,
+      "lightning": 4,
       "p2p-network": 4,
-      "quantum": 13,
-      "spam-filtering": 1,
-      "taproot": 4,
-      "tokens-runes": 1
+      "quantum": 20,
+      "signatures-sighash": 7,
+      "taproot": 9,
+      "tokens-runes": 1,
+      "wallet-keys": 12
     }
   }
 }

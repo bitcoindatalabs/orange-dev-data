@@ -51,38 +51,35 @@
   "impact_score": 0.0,
   "p2016_impact_score": 0.0,
   "modern_impact_score": 0.0,
-  "threads_started": 1.0,
-  "replies_sent": 0.0,
+  "threads_started": 2.0,
+  "replies_sent": 1.0,
   "ml_threads": 0.0,
-  "delving_threads": 1.0,
+  "delving_threads": 2.0,
   "ml_responses": 0.0,
-  "delving_responses": 0.0,
+  "delving_responses": 1.0,
   "first_active": null,
   "last_active": null,
   "dev_type": "Participant",
   "expertise_domains": [
     "Privacy",
-    "Wallet",
-    "L2"
+    "Wallet"
   ],
   "expertise_by_source": {
     "discussion": {
-      "Wallet": 0.25,
-      "L2": 0.25,
-      "Privacy": 0.5
+      "Privacy": 0.667,
+      "Wallet": 0.333
     }
   },
   "expertise_domain_scores": {
-    "Wallet": 0.25,
-    "L2": 0.25,
-    "Privacy": 0.5
+    "Privacy": 0.667,
+    "Wallet": 0.333
   },
-  "p2016_posts": 1.0,
-  "modern_posts": 1.0,
+  "p2016_posts": 3.0,
+  "modern_posts": 3.0,
   "p2016_ml_posts": 0.0,
-  "p2016_delving_posts": 1.0,
+  "p2016_delving_posts": 3.0,
   "modern_ml_posts": 0.0,
-  "modern_delving_posts": 1.0,
+  "modern_delving_posts": 3.0,
   "is_engineer": false,
   "is_reviewer": false,
   "is_researcher": false,
@@ -106,9 +103,9 @@
   },
   "last_message": {
     "source": "delving",
-    "subject": "Re: BIP352: PSBT support",
-    "date": "2024-05-19",
-    "link": "https://delvingbitcoin.org/t/bip352-psbt-support/877/2"
+    "subject": "Re: A two phases approach to the potential cryptography upgrade",
+    "date": "2026-12-11",
+    "link": "https://delvingbitcoin.org/t/a-two-phases-approach-to-the-potential-cryptography-upgrade/3495/9"
   },
   "social_history": {
     "2024": {
@@ -116,6 +113,9 @@
       "multisig-threshold": 1,
       "silent-payments": 1,
       "wallet-keys": 1
+    },
+    "2026": {
+      "other": 2
     }
   }
 }

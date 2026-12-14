@@ -45,49 +45,49 @@
   "avg_pr_ack_velocity_days": null,
   "avg_concept_lead_time_days": null,
   "review_reciprocity": null,
-  "hybrid_score": 0.0051,
-  "p2016_hybrid_score": 0.0075,
-  "modern_hybrid_score": 0.021,
+  "hybrid_score": 0.005,
+  "p2016_hybrid_score": 0.0073,
+  "modern_hybrid_score": 0.0195,
   "impact_score": 0.0,
   "p2016_impact_score": 0.0,
   "modern_impact_score": 1.0,
   "threads_started": 0.0,
-  "replies_sent": 1.0,
+  "replies_sent": 2.0,
   "ml_threads": 0.0,
   "delving_threads": 0.0,
-  "ml_responses": 1.0,
+  "ml_responses": 2.0,
   "delving_responses": 0.0,
-  "first_active": "2026-12-04T18:53:43",
+  "first_active": "2026-12-04T18:53:05",
   "last_active": "2026-12-04T18:53:43",
   "dev_type": "Participant",
   "expertise_domains": [
-    "Wallet",
     "Cryptography",
+    "Wallet",
     "Consensus"
   ],
   "expertise_by_source": {
     "discussion": {
-      "Wallet": 0.5,
-      "Consensus": 0.25,
-      "Cryptography": 0.25
+      "Consensus": 0.163,
+      "Wallet": 0.337,
+      "Cryptography": 0.5
     }
   },
   "expertise_domain_scores": {
-    "Wallet": 0.5,
-    "Consensus": 0.25,
-    "Cryptography": 0.25
+    "Consensus": 0.163,
+    "Wallet": 0.337,
+    "Cryptography": 0.5
   },
-  "p2016_posts": 1.0,
-  "modern_posts": 1.0,
-  "p2016_ml_posts": 1.0,
+  "p2016_posts": 2.0,
+  "modern_posts": 2.0,
+  "p2016_ml_posts": 2.0,
   "p2016_delving_posts": 0.0,
-  "modern_ml_posts": 1.0,
+  "modern_ml_posts": 2.0,
   "modern_delving_posts": 0.0,
   "is_engineer": false,
   "is_reviewer": false,
   "is_researcher": true,
   "is_bip_author": false,
-  "global_first_active": "2026-12-04T18:53:43",
+  "global_first_active": "2026-12-04T18:53:05",
   "global_last_active": "2026-12-04T18:53:43",
   "github_location": null,
   "github_company": null,
@@ -99,9 +99,9 @@
   "is_top_50": false,
   "first_message": {
     "source": "mailing_list",
-    "subject": "[bitcoindev] Re: [BIP Proposal] mr() Output Script Descriptors",
+    "subject": "[bitcoindev] Re: Unaudited regtest prototype: P2MR + post-quantum\n signature opcodes (ML-DSA-44, SLH-DSA-SHA2-128s, Falcon-512)",
     "date": "2026-12-04",
-    "link": "https://gnusha.org/pi/bitcoindev/636be6a6-469a-44a3-9d24-fd2a2a150028n@googlegroups.com"
+    "link": "https://gnusha.org/pi/bitcoindev/0d82ec34-face-41a0-8edc-4faf725f48fen@googlegroups.com"
   },
   "last_message": {
     "source": "mailing_list",
@@ -111,7 +111,7 @@
   },
   "social_history": {
     "2026": {
-      "quantum": 1,
+      "quantum": 2,
       "taproot": 1,
       "testing-devtools": 1,
       "wallet-keys": 1

@@ -19,66 +19,66 @@
     "maintainer_appointed": "2021-12-20",
     "maintainer_stepped_down": null,
     "ecosystem_contributor": true,
-    "tier2_commits": 1125
+    "tier2_commits": 1131
   },
   "roles": [
     "Wallet Maintainer",
     "BIP Author"
   ],
-  "total_commits": 4121.0,
-  "authored_commits": 2521.0,
-  "tier1_authored_commits": 1396.0,
-  "tier2_authored_commits": 1125.0,
-  "merge_commits": 1600.0,
-  "tier1_merge_commits": 1191.0,
+  "total_commits": 4135.0,
+  "authored_commits": 2530.0,
+  "tier1_authored_commits": 1399.0,
+  "tier2_authored_commits": 1131.0,
+  "merge_commits": 1605.0,
+  "tier1_merge_commits": 1196.0,
   "tier2_merge_commits": 409.0,
   "self_merges": 9.0,
-  "total_additions": 144460.0,
-  "total_deletions": 80983.0,
+  "total_additions": 144750.0,
+  "total_deletions": 80999.0,
   "first_core_commit": "2011-07-13T02:18:21+00:00",
-  "last_core_commit": "2026-12-05T15:06:23+00:00",
+  "last_core_commit": "2026-12-11T23:41:57+00:00",
   "first_ecosystem_commit": "2017-08-11T20:00:10+00:00",
-  "last_ecosystem_commit": "2026-11-18T20:18:10+00:00",
+  "last_ecosystem_commit": "2026-12-11T20:29:59+00:00",
   "first_commit": "2011-07-13T02:18:21",
-  "last_commit": "2026-12-05T15:06:23",
-  "p2016_authored_commits": 2521.0,
-  "modern_authored_commits": 659.0,
+  "last_commit": "2026-12-11T23:41:57",
+  "p2016_authored_commits": 2530.0,
+  "modern_authored_commits": 666.0,
   "co_authored_commits": 60.0,
   "bips_authored": 18.0,
   "p2016_bips_authored": 18.0,
   "modern_bips_authored": 6.0,
   "first_bip_date": "2017-07-12T14:11:09",
   "last_bip_date": "2024-10-19T10:28:39",
-  "avg_review_latency_days": 330.5350227973427,
-  "reviews_count": 2709.0,
-  "avg_approval_latency_days": 229.52489034015076,
-  "approvals_count": 2044.0,
-  "tier1_reviews_count": 2554.0,
+  "avg_review_latency_days": 330.0288194094321,
+  "reviews_count": 2714.0,
+  "avg_approval_latency_days": 229.21570375854816,
+  "approvals_count": 2049.0,
+  "tier1_reviews_count": 2559.0,
   "tier2_reviews_count": 156.0,
-  "p2016_reviews_count": 2709.0,
-  "modern_reviews_count": 1327.0,
+  "p2016_reviews_count": 2714.0,
+  "modern_reviews_count": 1329.0,
   "first_review_date": "2016-01-22T02:42:34",
-  "last_review_date": "2026-11-25T20:31:44",
-  "prs_authored": 584.0,
-  "tier1_prs_authored": 527.0,
+  "last_review_date": "2026-12-12T00:16:45",
+  "prs_authored": 586.0,
+  "tier1_prs_authored": 529.0,
   "tier2_prs_authored": 59.0,
-  "avg_pr_ack_velocity_days": 17.31897956416012,
-  "avg_concept_lead_time_days": 37.10507180904022,
-  "review_reciprocity": 4.638698630136986,
-  "hybrid_score": 3.4746,
+  "avg_pr_ack_velocity_days": 17.249920821223636,
+  "avg_concept_lead_time_days": 36.84210248616054,
+  "review_reciprocity": 4.631399317406143,
+  "hybrid_score": 3.4743,
   "p2016_hybrid_score": 2.6058,
   "modern_hybrid_score": 2.0379,
   "impact_score": 88.0,
   "p2016_impact_score": 79.0,
   "modern_impact_score": 71.0,
-  "threads_started": 43.0,
+  "threads_started": 44.0,
   "replies_sent": 106.0,
   "ml_threads": 42.0,
-  "delving_threads": 1.0,
+  "delving_threads": 2.0,
   "ml_responses": 105.0,
   "delving_responses": 1.0,
   "first_active": "2015-05-07T06:15:57",
-  "last_active": "2026-04-21T13:17:58",
+  "last_active": null,
   "dev_type": "Protocol Designer",
   "expertise_domains": [
     "Wallet",
@@ -86,44 +86,44 @@
     "Infrastructure"
   ],
   "expertise_by_source": {
+    "discussion": {
+      "Ecosystem": 0.235,
+      "Wallet": 0.765
+    },
     "code": {
       "Infrastructure": 0.379,
       "Wallet": 0.576,
       "Consensus": 0.008,
-      "Script": 0.036,
-      "Mempool": 0.001
-    },
-    "discussion": {
-      "Wallet": 0.765,
-      "Ecosystem": 0.235
+      "Mempool": 0.001,
+      "Script": 0.036
     },
     "bips": {
-      "Consensus": 0.167,
       "Infrastructure": 0.278,
-      "Privacy": 0.056,
-      "Script": 0.5
+      "Consensus": 0.167,
+      "Script": 0.5,
+      "Privacy": 0.056
     }
   },
   "expertise_domain_scores": {
-    "Infrastructure": 0.2526,
-    "Wallet": 0.3256,
+    "Privacy": 0.028,
     "Ecosystem": 0.047,
+    "Infrastructure": 0.2526,
     "Consensus": 0.0859,
-    "Script": 0.2607,
-    "Privacy": 0.028
+    "Wallet": 0.3256,
+    "Script": 0.2607
   },
-  "p2016_posts": 130.0,
-  "modern_posts": 39.0,
+  "p2016_posts": 131.0,
+  "modern_posts": 40.0,
   "p2016_ml_posts": 128.0,
-  "p2016_delving_posts": 2.0,
+  "p2016_delving_posts": 3.0,
   "modern_ml_posts": 37.0,
-  "modern_delving_posts": 2.0,
+  "modern_delving_posts": 3.0,
   "is_engineer": true,
   "is_reviewer": true,
   "is_researcher": true,
   "is_bip_author": true,
   "global_first_active": "2011-07-13T02:18:21",
-  "global_last_active": "2026-12-05T15:06:23",
+  "global_last_active": "2026-12-12T00:16:45",
   "github_location": null,
   "github_company": null,
   "github_bio": null,
@@ -261,13 +261,13 @@
       "Build & CI": 55.5,
       "Consensus": 10.25,
       "Documentation": 7.0,
-      "GUI": 5.73,
+      "GUI": 6.23,
       "Merge": 259.0,
       "Node & RPC": 6.32,
       "Script": 9.0,
-      "Tests": 48.82,
+      "Tests": 49.32,
       "Utilities": 19.9,
-      "Wallet": 89.48
+      "Wallet": 91.48
     }
   },
   "bip_list": [
@@ -405,10 +405,10 @@
     "link": "https://gnusha.org/pi/bitcoindev/CAL8tG==YbM8Lv4+iW3PVO34Dcs_kJ7CMbw9koOSr7GpOYmbE=Q@mail.gmail.com"
   },
   "last_message": {
-    "source": "mailing_list",
-    "subject": "[bitcoindev] Bitcoin Core v31.0 Released",
-    "date": "2026-04-21",
-    "link": "https://gnusha.org/pi/bitcoindev/27c7294e-a958-4255-b0dc-3ef541811458@achow101.com"
+    "source": "delving",
+    "subject": "Re: Design for a Bitcoin cryptography upgrade",
+    "date": "2026-12-09",
+    "link": "https://delvingbitcoin.org/t/design-for-a-bitcoin-cryptography-upgrade/3338/113"
   },
   "social_history": {
     "2015": {
@@ -480,7 +480,9 @@
     },
     "2026": {
       "core-dev": 2,
-      "other": 1
+      "other": 5,
+      "multisig-threshold": 1,
+      "wallet-keys": 1
     }
   }
 }

@@ -43,36 +43,36 @@
   "modern_bips_authored": 1.0,
   "first_bip_date": "2026-08-14T15:06:46",
   "last_bip_date": "2026-08-14T15:06:46",
-  "avg_review_latency_days": 339.68289474491047,
-  "reviews_count": 113.0,
+  "avg_review_latency_days": 430.7254434223184,
+  "reviews_count": 114.0,
   "avg_approval_latency_days": 43.003715176250815,
   "approvals_count": 104.0,
   "tier1_reviews_count": 107.0,
-  "tier2_reviews_count": 6.0,
-  "p2016_reviews_count": 113.0,
-  "modern_reviews_count": 113.0,
+  "tier2_reviews_count": 7.0,
+  "p2016_reviews_count": 114.0,
+  "modern_reviews_count": 114.0,
   "first_review_date": "2026-08-03T23:45:59",
-  "last_review_date": "2026-12-05T23:16:24",
+  "last_review_date": "2026-12-12T16:42:43",
   "prs_authored": 19.0,
   "tier1_prs_authored": 10.0,
   "tier2_prs_authored": 9.0,
   "avg_pr_ack_velocity_days": 29.729085648148146,
   "avg_concept_lead_time_days": 62.6801774691358,
-  "review_reciprocity": 5.947368421052632,
-  "hybrid_score": 0.6897,
-  "p2016_hybrid_score": 0.6983,
-  "modern_hybrid_score": 0.7462,
+  "review_reciprocity": 6.0,
+  "hybrid_score": 0.6951,
+  "p2016_hybrid_score": 0.7061,
+  "modern_hybrid_score": 0.7651,
   "impact_score": 34.0,
-  "p2016_impact_score": 34.0,
-  "modern_impact_score": 36.0,
+  "p2016_impact_score": 35.0,
+  "modern_impact_score": 37.0,
   "threads_started": 7.0,
-  "replies_sent": 2.0,
+  "replies_sent": 3.0,
   "ml_threads": 3.0,
   "delving_threads": 4.0,
-  "ml_responses": 1.0,
+  "ml_responses": 2.0,
   "delving_responses": 1.0,
   "first_active": null,
-  "last_active": "2026-12-04T10:39:20",
+  "last_active": "2026-12-12T07:25:39",
   "dev_type": "Protocol Designer",
   "expertise_domains": [
     "Script",
@@ -80,14 +80,14 @@
     "Infrastructure"
   ],
   "expertise_by_source": {
+    "discussion": {
+      "Consensus": 0.238,
+      "Wallet": 0.238,
+      "Cryptography": 0.524
+    },
     "code": {
       "Infrastructure": 0.5,
       "Wallet": 0.5
-    },
-    "discussion": {
-      "Wallet": 0.233,
-      "Consensus": 0.267,
-      "Cryptography": 0.5
     },
     "bips": {
       "Script": 1.0
@@ -95,23 +95,23 @@
   },
   "expertise_domain_scores": {
     "Infrastructure": 0.15,
-    "Wallet": 0.1966,
-    "Consensus": 0.0534,
-    "Cryptography": 0.1,
+    "Consensus": 0.0476,
+    "Wallet": 0.1976,
+    "Cryptography": 0.1048,
     "Script": 0.5
   },
-  "p2016_posts": 9.0,
-  "modern_posts": 9.0,
-  "p2016_ml_posts": 4.0,
+  "p2016_posts": 10.0,
+  "modern_posts": 10.0,
+  "p2016_ml_posts": 5.0,
   "p2016_delving_posts": 5.0,
-  "modern_ml_posts": 4.0,
+  "modern_ml_posts": 5.0,
   "modern_delving_posts": 5.0,
   "is_engineer": true,
   "is_reviewer": true,
   "is_researcher": true,
   "is_bip_author": true,
   "global_first_active": "2026-08-03T23:45:59",
-  "global_last_active": "2026-12-05T23:16:24",
+  "global_last_active": "2026-12-12T16:42:43",
   "github_location": "Portugal",
   "github_company": null,
   "github_bio": "👨🏻‍💻 Build · Break · Learn · Repeat\r\n🤖 AI · ⛓️ Blockchain · ₿ Bitcoin ❤️",
@@ -146,9 +146,9 @@
   },
   "last_message": {
     "source": "mailing_list",
-    "subject": "[bitcoindev] [BIP Proposal] mr() Output Script Descriptors",
-    "date": "2026-12-04",
-    "link": "https://gnusha.org/pi/bitcoindev/3E4E6F84-74C2-49EF-9191-37E10E8B120D@jeanpablo.jp"
+    "subject": "[bitcoindev] Re: [BIP Proposal] mr() Output Script Descriptors",
+    "date": "2026-12-12",
+    "link": "https://gnusha.org/pi/bitcoindev/000a57e7-eba4-446a-bfec-6e21a3c3bad6n@googlegroups.com"
   },
   "social_history": {
     "2026": {
@@ -156,11 +156,11 @@
       "hard-fork-block-size": 1,
       "mempool-fees": 3,
       "privacy": 1,
-      "quantum": 7,
+      "quantum": 8,
       "other": 4,
       "taproot": 4,
       "testing-devtools": 4,
-      "wallet-keys": 3
+      "wallet-keys": 4
     }
   }
 }

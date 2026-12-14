@@ -66,21 +66,21 @@
     "Consensus"
   ],
   "expertise_by_source": {
+    "discussion": {
+      "Consensus": 0.333,
+      "Cryptography": 0.262,
+      "Script": 0.405
+    },
     "code": {
       "Infrastructure": 0.929,
       "Script": 0.071
-    },
-    "discussion": {
-      "Consensus": 0.34,
-      "Cryptography": 0.255,
-      "Script": 0.404
     }
   },
   "expertise_domain_scores": {
-    "Infrastructure": 0.5576,
-    "Consensus": 0.1361,
-    "Cryptography": 0.102,
-    "Script": 0.2043
+    "Infrastructure": 0.5574,
+    "Consensus": 0.1332,
+    "Cryptography": 0.1048,
+    "Script": 0.2046
   },
   "p2016_posts": 11.0,
   "modern_posts": 11.0,
@@ -127,6 +127,7 @@
   },
   "social_history": {
     "2025": {
+      "bitvm": 5,
       "covenants": 5,
       "hard-fork-block-size": 5,
       "other": 3,
@@ -137,6 +138,7 @@
       "taproot": 5
     },
     "2026": {
+      "bitvm": 1,
       "covenants": 1,
       "hard-fork-block-size": 1,
       "privacy": 1,

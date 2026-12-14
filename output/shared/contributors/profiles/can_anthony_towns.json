@@ -34,7 +34,7 @@
   "first_commit": "2016-09-09T06:59:00",
   "last_commit": "2026-10-29T14:17:13",
   "p2016_authored_commits": 388.0,
-  "modern_authored_commits": 98.0,
+  "modern_authored_commits": 90.0,
   "co_authored_commits": 104.0,
   "bips_authored": 7.0,
   "p2016_bips_authored": 7.0,
@@ -48,7 +48,7 @@
   "tier1_reviews_count": 702.0,
   "tier2_reviews_count": 73.0,
   "p2016_reviews_count": 773.0,
-  "modern_reviews_count": 266.0,
+  "modern_reviews_count": 262.0,
   "first_review_date": "2015-10-05T09:24:46",
   "last_review_date": "2026-12-04T08:47:24",
   "prs_authored": 168.0,
@@ -57,18 +57,18 @@
   "avg_pr_ack_velocity_days": 10.619613991376873,
   "avg_concept_lead_time_days": 22.13344881969882,
   "review_reciprocity": 4.613095238095238,
-  "hybrid_score": 1.9824,
+  "hybrid_score": 1.9878,
   "p2016_hybrid_score": 1.9878,
-  "modern_hybrid_score": 1.556,
+  "modern_hybrid_score": 1.5556,
   "impact_score": 70.0,
   "p2016_impact_score": 70.0,
   "modern_impact_score": 61.0,
-  "threads_started": 145.0,
-  "replies_sent": 549.0,
+  "threads_started": 147.0,
+  "replies_sent": 552.0,
   "ml_threads": 29.0,
-  "delving_threads": 116.0,
+  "delving_threads": 118.0,
   "ml_responses": 309.0,
-  "delving_responses": 240.0,
+  "delving_responses": 243.0,
   "first_active": "2015-08-02T17:35:45",
   "last_active": null,
   "dev_type": "Protocol Designer",
@@ -78,39 +78,39 @@
     "Network"
   ],
   "expertise_by_source": {
-    "code": {
-      "Infrastructure": 0.652,
-      "Network": 0.182,
-      "Wallet": 0.026,
-      "Consensus": 0.102,
-      "Script": 0.016,
-      "Mempool": 0.023
-    },
     "discussion": {
       "Mining": 0.303,
       "Mempool": 0.364,
       "Script": 0.333
     },
+    "code": {
+      "Infrastructure": 0.652,
+      "Wallet": 0.026,
+      "Network": 0.182,
+      "Consensus": 0.102,
+      "Mempool": 0.023,
+      "Script": 0.016
+    },
     "bips": {
-      "Consensus": 0.429,
       "Infrastructure": 0.429,
+      "Consensus": 0.429,
       "Network": 0.143
     }
   },
   "expertise_domain_scores": {
     "Infrastructure": 0.4098,
     "Consensus": 0.2449,
-    "Network": 0.126,
     "Mining": 0.0606,
+    "Network": 0.126,
     "Mempool": 0.0796,
     "Script": 0.0713
   },
-  "p2016_posts": 666.0,
-  "modern_posts": 364.0,
+  "p2016_posts": 671.0,
+  "modern_posts": 367.0,
   "p2016_ml_posts": 310.0,
-  "p2016_delving_posts": 356.0,
+  "p2016_delving_posts": 361.0,
   "modern_ml_posts": 71.0,
-  "modern_delving_posts": 293.0,
+  "modern_delving_posts": 296.0,
   "is_engineer": true,
   "is_reviewer": true,
   "is_researcher": true,
@@ -294,9 +294,9 @@
   },
   "last_message": {
     "source": "delving",
-    "subject": "Re: Handling PQ signatures on the stack",
-    "date": "2026-12-06",
-    "link": "https://delvingbitcoin.org/t/handling-pq-signatures-on-the-stack/3128/13"
+    "subject": "Patent disclosure/license policy discussion",
+    "date": "2026-12-12",
+    "link": "https://delvingbitcoin.org/t/patent-disclosure-license-policy-discussion/3600/1"
   },
   "social_history": {
     "2015": {
@@ -385,7 +385,7 @@
       "mining": 51,
       "script-opcodes": 43,
       "soft-fork-activation": 23,
-      "taproot": 21,
+      "taproot": 23,
       "testing-devtools": 34
     },
     "2025": {
@@ -400,14 +400,14 @@
       "testing-devtools": 17
     },
     "2026": {
-      "other": 177,
-      "covenants": 11,
+      "other": 188,
+      "covenants": 13,
       "lightning": 4,
       "mempool-fees": 24,
       "mining": 44,
-      "script-opcodes": 12,
+      "script-opcodes": 13,
       "soft-fork-activation": 6,
-      "taproot": 24,
+      "taproot": 27,
       "testing-devtools": 22
     }
   }

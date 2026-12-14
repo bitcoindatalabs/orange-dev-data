@@ -51,38 +51,38 @@
   "impact_score": 0.0,
   "p2016_impact_score": 0.0,
   "modern_impact_score": 0.0,
-  "threads_started": 2.0,
+  "threads_started": 4.0,
   "replies_sent": 0.0,
   "ml_threads": 0.0,
-  "delving_threads": 2.0,
+  "delving_threads": 4.0,
   "ml_responses": 0.0,
   "delving_responses": 0.0,
   "first_active": null,
   "last_active": null,
   "dev_type": "Participant",
   "expertise_domains": [
+    "Cryptography",
     "Ecosystem",
-    "Script",
-    "Mempool"
+    "Script"
   ],
   "expertise_by_source": {
     "discussion": {
-      "Ecosystem": 0.398,
-      "Mempool": 0.205,
-      "Script": 0.398
+      "Ecosystem": 0.25,
+      "Cryptography": 0.5,
+      "Script": 0.25
     }
   },
   "expertise_domain_scores": {
-    "Ecosystem": 0.3976,
-    "Mempool": 0.2048,
-    "Script": 0.3976
+    "Ecosystem": 0.25,
+    "Cryptography": 0.5,
+    "Script": 0.25
   },
-  "p2016_posts": 2.0,
-  "modern_posts": 2.0,
+  "p2016_posts": 4.0,
+  "modern_posts": 4.0,
   "p2016_ml_posts": 0.0,
-  "p2016_delving_posts": 2.0,
+  "p2016_delving_posts": 4.0,
   "modern_ml_posts": 0.0,
-  "modern_delving_posts": 2.0,
+  "modern_delving_posts": 4.0,
   "is_engineer": false,
   "is_reviewer": false,
   "is_researcher": false,
@@ -106,9 +106,9 @@
   },
   "last_message": {
     "source": "delving",
-    "subject": "TULIP: Permissionless Decentralized Identity",
-    "date": "2026-11-05",
-    "link": "https://delvingbitcoin.org/t/tulip-permissionless-decentralized-identity/3050/1"
+    "subject": "Re: Separate leaf types for ECC and PQC scripts",
+    "date": "2026-12-07",
+    "link": "https://delvingbitcoin.org/t/separate-leaf-types-for-ecc-and-pqc-scripts/3288/7"
   },
   "social_history": {
     "2025": {
@@ -117,7 +117,8 @@
       "spam-filtering": 1
     },
     "2026": {
-      "nostr": 1
+      "nostr": 1,
+      "quantum": 2
     }
   }
 }

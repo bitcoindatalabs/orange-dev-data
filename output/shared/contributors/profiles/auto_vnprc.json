@@ -51,10 +51,10 @@
   "impact_score": 2.0,
   "p2016_impact_score": 2.0,
   "modern_impact_score": 0.0,
-  "threads_started": 5.0,
+  "threads_started": 7.0,
   "replies_sent": 7.0,
   "ml_threads": 0.0,
-  "delving_threads": 5.0,
+  "delving_threads": 7.0,
   "ml_responses": 0.0,
   "delving_responses": 7.0,
   "first_active": null,
@@ -62,27 +62,27 @@
   "dev_type": "Participant",
   "expertise_domains": [
     "Mining",
-    "Mempool",
-    "Script"
+    "Script",
+    "Mempool"
   ],
   "expertise_by_source": {
     "discussion": {
-      "Mining": 0.548,
-      "Mempool": 0.226,
-      "Script": 0.226
+      "Mining": 0.525,
+      "Mempool": 0.203,
+      "Script": 0.271
     }
   },
   "expertise_domain_scores": {
-    "Mining": 0.548,
-    "Mempool": 0.226,
-    "Script": 0.226
+    "Mining": 0.5255,
+    "Mempool": 0.2032,
+    "Script": 0.2713
   },
-  "p2016_posts": 12.0,
-  "modern_posts": 12.0,
+  "p2016_posts": 14.0,
+  "modern_posts": 14.0,
   "p2016_ml_posts": 0.0,
-  "p2016_delving_posts": 12.0,
+  "p2016_delving_posts": 14.0,
   "modern_ml_posts": 0.0,
-  "modern_delving_posts": 12.0,
+  "modern_delving_posts": 14.0,
   "is_engineer": false,
   "is_reviewer": true,
   "is_researcher": false,
@@ -107,9 +107,9 @@
   },
   "last_message": {
     "source": "delving",
-    "subject": "Re: Fee Selection for CTV-Based Mining Pool Fanouts",
-    "date": "2026-07-09",
-    "link": "https://delvingbitcoin.org/t/fee-selection-for-ctv-based-mining-pool-fanouts/2698/6"
+    "subject": "Re: Design for a Bitcoin cryptography upgrade",
+    "date": "2026-12-10",
+    "link": "https://delvingbitcoin.org/t/design-for-a-bitcoin-cryptography-upgrade/3338/183"
   },
   "social_history": {
     "2025": {
@@ -120,11 +120,12 @@
       "mining": 8
     },
     "2026": {
-      "covenants": 4,
+      "covenants": 6,
       "ecash": 4,
       "mempool-fees": 4,
-      "mining": 4,
-      "quantum": 4,
+      "mining": 5,
+      "other": 4,
+      "quantum": 5,
       "scaling": 4,
       "spam-filtering": 4
     }

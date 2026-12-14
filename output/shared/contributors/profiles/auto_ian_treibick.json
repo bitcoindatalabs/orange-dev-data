@@ -45,47 +45,51 @@
   "avg_pr_ack_velocity_days": null,
   "avg_concept_lead_time_days": null,
   "review_reciprocity": null,
-  "hybrid_score": 0.0059,
-  "p2016_hybrid_score": 0.0,
-  "modern_hybrid_score": 0.0,
+  "hybrid_score": 0.0058,
+  "p2016_hybrid_score": 0.0073,
+  "modern_hybrid_score": 0.0195,
   "impact_score": 0.0,
   "p2016_impact_score": 0.0,
-  "modern_impact_score": 0.0,
+  "modern_impact_score": 1.0,
   "threads_started": 1.0,
-  "replies_sent": 1.0,
+  "replies_sent": 3.0,
   "ml_threads": 1.0,
   "delving_threads": 0.0,
-  "ml_responses": 1.0,
+  "ml_responses": 3.0,
   "delving_responses": 0.0,
   "first_active": "2015-07-30T15:43:05",
-  "last_active": "2026-10-26T11:54:16",
+  "last_active": "2026-12-11T11:29:32",
   "dev_type": "Participant",
   "expertise_domains": [
-    "Infrastructure"
+    "Cryptography"
   ],
-  "expertise_by_source": {},
-  "expertise_domain_scores": {
-    "Infrastructure": 1.0
+  "expertise_by_source": {
+    "discussion": {
+      "Cryptography": 1.0
+    }
   },
-  "p2016_posts": 1.0,
-  "modern_posts": 1.0,
-  "p2016_ml_posts": 1.0,
+  "expertise_domain_scores": {
+    "Cryptography": 1.0
+  },
+  "p2016_posts": 3.0,
+  "modern_posts": 3.0,
+  "p2016_ml_posts": 3.0,
   "p2016_delving_posts": 0.0,
-  "modern_ml_posts": 1.0,
+  "modern_ml_posts": 3.0,
   "modern_delving_posts": 0.0,
   "is_engineer": false,
   "is_reviewer": false,
   "is_researcher": true,
   "is_bip_author": false,
   "global_first_active": "2015-07-30T15:43:05",
-  "global_last_active": "2026-10-26T11:54:16",
+  "global_last_active": "2026-12-11T11:29:32",
   "github_location": null,
   "github_company": null,
   "github_bio": null,
   "github_twitter": null,
   "github_blog": null,
   "github_followers": null,
-  "activity_status": "",
+  "activity_status": "Active",
   "is_top_50": false,
   "first_message": {
     "source": "mailing_list",
@@ -95,16 +99,17 @@
   },
   "last_message": {
     "source": "mailing_list",
-    "subject": "=?UTF-8?Q?=5Bbitcoindev=5D_A_readable_public_mirror_of_this_list?=\n\t=?UTF-8?Q?=E2=80=99s_archive?=",
-    "date": "2026-10-26",
-    "link": "https://gnusha.org/pi/bitcoindev/2IPCHQvGWv3XuD7gnPGSO4pTh9ctw4wXLXNnls-JvqR7FpxdCAykE4JKQ2IM7nokXYyq-s9Bt25emIU84kEJnryx0llUijjRTwkttplWAyc=@learnbitcoin.com"
+    "subject": "Re: [bitcoindev] Post-quantum spend paths for physical bitcoins\n (Casascius minikeys)",
+    "date": "2026-12-11",
+    "link": "https://gnusha.org/pi/bitcoindev/aa45cfa2-1a4a-4eea-afc2-51b572dfe52en@googlegroups.com"
   },
   "social_history": {
     "2015": {
       "transaction-format": 1
     },
     "2026": {
-      "other": 1
+      "other": 1,
+      "quantum": 2
     }
   }
 }

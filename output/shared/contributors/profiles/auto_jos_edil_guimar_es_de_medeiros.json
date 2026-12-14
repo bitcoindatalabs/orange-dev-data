@@ -29,65 +29,68 @@
   "modern_bips_authored": 0.0,
   "first_bip_date": null,
   "last_bip_date": null,
-  "avg_review_latency_days": 1169.896977657005,
-  "reviews_count": 56.0,
+  "avg_review_latency_days": 1188.9995558035714,
+  "reviews_count": 57.0,
   "avg_approval_latency_days": 462.8333255334138,
   "approvals_count": 34.0,
   "tier1_reviews_count": 37.0,
-  "tier2_reviews_count": 19.0,
-  "p2016_reviews_count": 56.0,
-  "modern_reviews_count": 56.0,
+  "tier2_reviews_count": 20.0,
+  "p2016_reviews_count": 57.0,
+  "modern_reviews_count": 57.0,
   "first_review_date": "2024-01-23T01:12:03",
-  "last_review_date": "2026-12-06T19:36:53",
+  "last_review_date": "2026-12-13T00:24:50",
   "prs_authored": 6.0,
   "tier1_prs_authored": 4.0,
   "tier2_prs_authored": 2.0,
   "avg_pr_ack_velocity_days": 1.2065239197530864,
   "avg_concept_lead_time_days": 1.2271527777777778,
-  "review_reciprocity": 9.333333333333334,
-  "hybrid_score": 0.2303,
-  "p2016_hybrid_score": 0.2528,
-  "modern_hybrid_score": 0.3766,
-  "impact_score": 13.0,
-  "p2016_impact_score": 14.0,
-  "modern_impact_score": 20.0,
+  "review_reciprocity": 9.5,
+  "hybrid_score": 0.2195,
+  "p2016_hybrid_score": 0.2359,
+  "modern_hybrid_score": 0.3219,
+  "impact_score": 12.0,
+  "p2016_impact_score": 13.0,
+  "modern_impact_score": 18.0,
   "threads_started": 1.0,
-  "replies_sent": 10.0,
+  "replies_sent": 12.0,
   "ml_threads": 0.0,
   "delving_threads": 1.0,
-  "ml_responses": 8.0,
+  "ml_responses": 10.0,
   "delving_responses": 2.0,
   "first_active": "2024-04-30T07:48:09",
-  "last_active": "2026-11-24T08:59:55",
+  "last_active": "2026-12-13T14:25:20",
   "dev_type": "Builder",
   "expertise_domains": [
     "Infrastructure",
-    "Consensus"
+    "Consensus",
+    "Mempool"
   ],
   "expertise_by_source": {
+    "discussion": {
+      "Consensus": 0.714,
+      "Mempool": 0.286
+    },
     "code": {
       "Infrastructure": 1.0
-    },
-    "discussion": {
-      "Consensus": 1.0
     }
   },
   "expertise_domain_scores": {
     "Infrastructure": 0.6,
-    "Consensus": 0.4
+    "Consensus": 0.2856,
+    "Mempool": 0.1144
   },
-  "p2016_posts": 11.0,
-  "modern_posts": 11.0,
-  "p2016_ml_posts": 8.0,
+  "p2016_posts": 13.0,
+  "modern_posts": 13.0,
+  "p2016_ml_posts": 10.0,
   "p2016_delving_posts": 3.0,
-  "modern_ml_posts": 8.0,
+  "modern_ml_posts": 10.0,
   "modern_delving_posts": 3.0,
   "is_engineer": true,
   "is_reviewer": true,
   "is_researcher": true,
   "is_bip_author": false,
   "global_first_active": "2024-01-23T01:12:03",
-  "global_last_active": "2026-12-06T19:36:53",
+  "global_last_active": "2026-12-13T14:25:20",
   "github_location": "Brasília, DF, Brazil",
   "github_company": "University of Brasília",
   "github_bio": "Assoc. Professor at the Univ. of Brasília. Bitcoin, Functional Programming, Embedded Systems.\r\n\r\nPGP 2113 A2F4 1043 17C6 30DF  8A58 8E31 D077 EAEC F0B2",
@@ -111,9 +114,9 @@
   },
   "last_message": {
     "source": "mailing_list",
-    "subject": "Re: [bitcoindev] RFC: Two years of BIP Editing, time for some new faces?",
-    "date": "2026-11-24",
-    "link": "https://gnusha.org/pi/bitcoindev/CANJiN3+f7-zVY4m_4sLhS7m9ran_nPGw4B2Bjsxuiacp9aF3Gg@mail.gmail.com"
+    "subject": "Re: [bitcoindev] [BIP Draft] Pay-to-script tree (P2ST) outputs:\n consensus layer",
+    "date": "2026-12-13",
+    "link": "https://gnusha.org/pi/bitcoindev/CANJiN3K0WiJ8sQ_E_YseJwefJTCpmU9OG-s1EqCd8RrNAYdCiA@mail.gmail.com"
   },
   "social_history": {
     "2024": {
@@ -130,12 +133,12 @@
     "2026": {
       "bip-process": 1,
       "other": 5,
-      "mempool-fees": 1,
+      "mempool-fees": 3,
       "mining": 1,
       "payment-protocol": 2,
-      "segwit": 2,
+      "segwit": 3,
       "soft-fork-activation": 1,
-      "taproot": 3,
+      "taproot": 4,
       "testing-devtools": 2
     }
   }

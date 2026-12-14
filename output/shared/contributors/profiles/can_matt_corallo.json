@@ -63,14 +63,14 @@
   "impact_score": 72.0,
   "p2016_impact_score": 65.0,
   "modern_impact_score": 54.0,
-  "threads_started": 52.0,
-  "replies_sent": 453.0,
+  "threads_started": 53.0,
+  "replies_sent": 454.0,
   "ml_threads": 33.0,
-  "delving_threads": 19.0,
+  "delving_threads": 20.0,
   "ml_responses": 430.0,
-  "delving_responses": 23.0,
+  "delving_responses": 24.0,
   "first_active": "2011-06-26T20:20:23",
-  "last_active": "2026-10-23T19:30:48",
+  "last_active": null,
   "dev_type": "Protocol Designer",
   "expertise_domains": [
     "Infrastructure",
@@ -78,44 +78,44 @@
     "Mining"
   ],
   "expertise_by_source": {
-    "code": {
-      "Infrastructure": 0.684,
-      "Network": 0.138,
-      "Wallet": 0.048,
-      "Consensus": 0.104,
-      "Script": 0.002,
-      "Mempool": 0.026
-    },
     "discussion": {
       "Consensus": 0.467,
       "Mining": 0.533
     },
+    "code": {
+      "Infrastructure": 0.684,
+      "Wallet": 0.048,
+      "Network": 0.138,
+      "Consensus": 0.104,
+      "Mempool": 0.026,
+      "Script": 0.002
+    },
     "bips": {
-      "Consensus": 0.125,
       "Infrastructure": 0.75,
+      "Consensus": 0.125,
       "L2": 0.125
     }
   },
   "expertise_domain_scores": {
+    "L2": 0.0625,
     "Infrastructure": 0.5799,
-    "Wallet": 0.0144,
     "Consensus": 0.187,
-    "Network": 0.0414,
     "Mining": 0.1065,
-    "L2": 0.0625
+    "Wallet": 0.0144,
+    "Network": 0.0414
   },
-  "p2016_posts": 311.0,
-  "modern_posts": 114.0,
+  "p2016_posts": 313.0,
+  "modern_posts": 116.0,
   "p2016_ml_posts": 269.0,
-  "p2016_delving_posts": 42.0,
+  "p2016_delving_posts": 44.0,
   "modern_ml_posts": 75.0,
-  "modern_delving_posts": 39.0,
+  "modern_delving_posts": 41.0,
   "is_engineer": true,
   "is_reviewer": true,
   "is_researcher": true,
   "is_bip_author": true,
   "global_first_active": "2011-03-05T14:32:32",
-  "global_last_active": "2026-10-23T19:30:48",
+  "global_last_active": "2026-09-03T16:10:03",
   "github_location": null,
   "github_company": null,
   "github_bio": "Many repos moved, see https://git.bitcoin.ninja.",
@@ -303,10 +303,10 @@
     "link": "https://gnusha.org/pi/bitcoindev/1309137623.3689.4.camel@Desktop666"
   },
   "last_message": {
-    "source": "mailing_list",
-    "subject": "Re: [bitcoindev] btc-verified October Update: Connecting Map to Territory",
-    "date": "2026-10-23",
-    "link": "https://gnusha.org/pi/bitcoindev/8bfb3bbc-0682-49c8-b461-676aa619688e@mattcorallo.com"
+    "source": "delving",
+    "subject": "Re: Design for a Bitcoin cryptography upgrade",
+    "date": "2026-12-09",
+    "link": "https://delvingbitcoin.org/t/design-for-a-bitcoin-cryptography-upgrade/3338/95"
   },
   "social_history": {
     "2011": {
@@ -432,10 +432,10 @@
       "taproot": 5
     },
     "2026": {
-      "other": 41,
+      "other": 51,
       "mining": 5,
       "soft-fork-activation": 2,
-      "taproot": 5
+      "taproot": 7
     }
   }
 }

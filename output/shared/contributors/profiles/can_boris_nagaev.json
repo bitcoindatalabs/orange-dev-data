@@ -45,20 +45,20 @@
   "avg_pr_ack_velocity_days": 0.19991898148148146,
   "avg_concept_lead_time_days": 0.1012037037037037,
   "review_reciprocity": 1.3333333333333333,
-  "hybrid_score": 0.1987,
-  "p2016_hybrid_score": 0.2658,
+  "hybrid_score": 0.1994,
+  "p2016_hybrid_score": 0.2651,
   "modern_hybrid_score": 0.4575,
   "impact_score": 11.0,
   "p2016_impact_score": 15.0,
   "modern_impact_score": 24.0,
   "threads_started": 4.0,
-  "replies_sent": 56.0,
+  "replies_sent": 57.0,
   "ml_threads": 1.0,
   "delving_threads": 3.0,
-  "ml_responses": 52.0,
+  "ml_responses": 53.0,
   "delving_responses": 4.0,
   "first_active": "2023-10-21T09:21:48",
-  "last_active": null,
+  "last_active": "2026-12-07T00:06:56",
   "dev_type": "Builder",
   "expertise_domains": [
     "Mempool",
@@ -66,32 +66,32 @@
     "Consensus"
   ],
   "expertise_by_source": {
+    "discussion": {
+      "Consensus": 0.18,
+      "Cryptography": 0.58,
+      "Mempool": 0.24
+    },
     "code": {
       "Mempool": 1.0
-    },
-    "discussion": {
-      "Consensus": 0.184,
-      "Cryptography": 0.571,
-      "Mempool": 0.245
     }
   },
   "expertise_domain_scores": {
-    "Consensus": 0.0736,
-    "Cryptography": 0.2284,
-    "Mempool": 0.698
+    "Consensus": 0.072,
+    "Cryptography": 0.232,
+    "Mempool": 0.696
   },
-  "p2016_posts": 60.0,
-  "modern_posts": 59.0,
-  "p2016_ml_posts": 53.0,
+  "p2016_posts": 61.0,
+  "modern_posts": 60.0,
+  "p2016_ml_posts": 54.0,
   "p2016_delving_posts": 7.0,
-  "modern_ml_posts": 52.0,
+  "modern_ml_posts": 53.0,
   "modern_delving_posts": 7.0,
   "is_engineer": true,
   "is_reviewer": true,
   "is_researcher": true,
   "is_bip_author": false,
   "global_first_active": "2023-10-21T09:21:48",
-  "global_last_active": "2026-06-27T04:45:19",
+  "global_last_active": "2026-12-07T00:06:56",
   "github_location": "Earth",
   "github_company": null,
   "github_bio": "Developer",
@@ -114,10 +114,10 @@
     "link": "https://gnusha.org/pi/bitcoindev/CAFC_Vt4-DXkEPZEfXzZQET7P9KSyOrgojGqr8w-xvTECeRn7Zw@mail.gmail.com"
   },
   "last_message": {
-    "source": "delving",
-    "subject": "Re: Public key recovery for EC leaves in P2MR (BIP-360)",
-    "date": "2026-11-04",
-    "link": "https://delvingbitcoin.org/t/public-key-recovery-for-ec-leaves-in-p2mr-bip-360/2603/38"
+    "source": "mailing_list",
+    "subject": "[bitcoindev] Re: Keeping the Hybrid Dream Alive w/ a Bigger Curve for Bitcoin",
+    "date": "2026-12-07",
+    "link": "https://gnusha.org/pi/bitcoindev/d660b70b-9dd3-47d9-bddd-d6a427c8f220n@googlegroups.com"
   },
   "social_history": {
     "2023": {
@@ -148,8 +148,8 @@
       "other": 9,
       "mempool-fees": 7,
       "mining": 1,
-      "quantum": 10,
-      "signatures-sighash": 6,
+      "quantum": 11,
+      "signatures-sighash": 7,
       "taproot": 7,
       "wallet-keys": 7
     }

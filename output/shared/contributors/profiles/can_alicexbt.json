@@ -36,7 +36,7 @@
   "tier1_reviews_count": 64.0,
   "tier2_reviews_count": 2.0,
   "p2016_reviews_count": 66.0,
-  "modern_reviews_count": 66.0,
+  "modern_reviews_count": 65.0,
   "first_review_date": "2023-10-24T01:54:24",
   "last_review_date": "2025-07-31T11:10:00",
   "prs_authored": 5.0,
@@ -45,11 +45,11 @@
   "avg_pr_ack_velocity_days": 0.3529513888888889,
   "avg_concept_lead_time_days": 2.553310185185185,
   "review_reciprocity": 13.2,
-  "hybrid_score": 0.3797,
-  "p2016_hybrid_score": 0.4918,
-  "modern_hybrid_score": 0.503,
+  "hybrid_score": 0.3763,
+  "p2016_hybrid_score": 0.4844,
+  "modern_hybrid_score": 0.5025,
   "impact_score": 20.0,
-  "p2016_impact_score": 26.0,
+  "p2016_impact_score": 25.0,
   "modern_impact_score": 26.0,
   "threads_started": 107.0,
   "replies_sent": 200.0,
@@ -66,20 +66,20 @@
     "Privacy"
   ],
   "expertise_by_source": {
+    "discussion": {
+      "Privacy": 0.343,
+      "Mempool": 0.229,
+      "Script": 0.429
+    },
     "code": {
       "Infrastructure": 1.0
-    },
-    "discussion": {
-      "Mempool": 0.229,
-      "Script": 0.429,
-      "Privacy": 0.343
     }
   },
   "expertise_domain_scores": {
+    "Privacy": 0.1371,
     "Infrastructure": 0.5998,
     "Mempool": 0.0916,
-    "Script": 0.1715,
-    "Privacy": 0.1371
+    "Script": 0.1715
   },
   "p2016_posts": 307.0,
   "modern_posts": 210.0,
@@ -166,7 +166,7 @@
       "soft-fork-activation": 12
     },
     "2026": {
-      "other": 20,
+      "other": 21,
       "covenants": 4,
       "lightning": 1,
       "mempool-fees": 6,

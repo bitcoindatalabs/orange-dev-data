@@ -39,32 +39,32 @@
   "modern_bips_authored": 0.0,
   "first_bip_date": null,
   "last_bip_date": null,
-  "avg_review_latency_days": 74.88985365873968,
-  "reviews_count": 112.0,
-  "avg_approval_latency_days": 53.09866705246914,
-  "approvals_count": 80.0,
-  "tier1_reviews_count": 111.0,
+  "avg_review_latency_days": 74.62937462664277,
+  "reviews_count": 113.0,
+  "avg_approval_latency_days": 52.63185546211349,
+  "approvals_count": 81.0,
+  "tier1_reviews_count": 112.0,
   "tier2_reviews_count": 1.0,
-  "p2016_reviews_count": 112.0,
-  "modern_reviews_count": 68.0,
+  "p2016_reviews_count": 113.0,
+  "modern_reviews_count": 69.0,
   "first_review_date": "2019-01-02T21:25:30",
-  "last_review_date": "2026-12-02T18:37:25",
+  "last_review_date": "2026-12-09T20:48:48",
   "prs_authored": 38.0,
   "tier1_prs_authored": 36.0,
   "tier2_prs_authored": 2.0,
   "avg_pr_ack_velocity_days": 6.853411351165981,
   "avg_concept_lead_time_days": 9.126688368055556,
-  "review_reciprocity": 2.9473684210526314,
-  "hybrid_score": 0.3931,
-  "p2016_hybrid_score": 0.3931,
-  "modern_hybrid_score": 0.3666,
+  "review_reciprocity": 2.973684210526316,
+  "hybrid_score": 0.3947,
+  "p2016_hybrid_score": 0.3947,
+  "modern_hybrid_score": 0.3687,
   "impact_score": 21.0,
   "p2016_impact_score": 21.0,
   "modern_impact_score": 20.0,
-  "threads_started": 14.0,
+  "threads_started": 15.0,
   "replies_sent": 5.0,
   "ml_threads": 0.0,
-  "delving_threads": 14.0,
+  "delving_threads": 15.0,
   "ml_responses": 0.0,
   "delving_responses": 5.0,
   "first_active": null,
@@ -76,36 +76,35 @@
     "Mempool"
   ],
   "expertise_by_source": {
-    "code": {
-      "Infrastructure": 0.815,
-      "Network": 0.155,
-      "Consensus": 0.03
-    },
     "discussion": {
-      "Network": 0.4,
-      "Mempool": 0.34,
-      "L2": 0.26
+      "Consensus": 0.277,
+      "Network": 0.383,
+      "Mempool": 0.34
+    },
+    "code": {
+      "Infrastructure": 0.812,
+      "Network": 0.151,
+      "Consensus": 0.037
     }
   },
   "expertise_domain_scores": {
-    "Infrastructure": 0.489,
-    "Consensus": 0.018,
-    "Network": 0.253,
-    "Mempool": 0.136,
-    "L2": 0.104
+    "Infrastructure": 0.4872,
+    "Consensus": 0.133,
+    "Network": 0.2438,
+    "Mempool": 0.136
   },
-  "p2016_posts": 19.0,
-  "modern_posts": 19.0,
+  "p2016_posts": 20.0,
+  "modern_posts": 20.0,
   "p2016_ml_posts": 0.0,
-  "p2016_delving_posts": 19.0,
+  "p2016_delving_posts": 20.0,
   "modern_ml_posts": 0.0,
-  "modern_delving_posts": 19.0,
+  "modern_delving_posts": 20.0,
   "is_engineer": true,
   "is_reviewer": true,
   "is_researcher": false,
   "is_bip_author": false,
   "global_first_active": "2019-01-02T21:25:30",
-  "global_last_active": "2026-12-02T18:37:25",
+  "global_last_active": "2026-12-09T20:48:48",
   "github_location": null,
   "github_company": null,
   "github_bio": null,
@@ -154,9 +153,9 @@
   },
   "last_message": {
     "source": "delving",
-    "subject": "Re: Disclosure: DoS vulnerability fixed in Core Lightning v26.06.8",
-    "date": "2026-11-15",
-    "link": "https://delvingbitcoin.org/t/disclosure-dos-vulnerability-fixed-in-core-lightning-v26-06-8/3072/2"
+    "subject": "Re: Design for a Bitcoin cryptography upgrade",
+    "date": "2026-12-12",
+    "link": "https://delvingbitcoin.org/t/design-for-a-bitcoin-cryptography-upgrade/3338/214"
   },
   "social_history": {
     "2024": {
@@ -182,11 +181,12 @@
       "taproot": 3
     },
     "2026": {
-      "other": 2,
+      "other": 7,
       "lightning": 1,
       "mining": 1,
       "p2p-network": 1,
-      "security": 2
+      "security": 2,
+      "taproot": 1
     }
   }
 }

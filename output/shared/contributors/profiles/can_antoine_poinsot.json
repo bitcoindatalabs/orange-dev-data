@@ -50,29 +50,29 @@
   "tier1_reviews_count": 380.0,
   "tier2_reviews_count": 35.0,
   "p2016_reviews_count": 415.0,
-  "modern_reviews_count": 225.0,
+  "modern_reviews_count": 224.0,
   "first_review_date": "2019-02-27T10:46:16",
   "last_review_date": "2026-12-03T15:10:49",
   "prs_authored": 149.0,
   "tier1_prs_authored": 131.0,
   "tier2_prs_authored": 18.0,
-  "avg_pr_ack_velocity_days": 13.047201871141974,
+  "avg_pr_ack_velocity_days": 13.003870523415976,
   "avg_concept_lead_time_days": 16.393017319775133,
   "review_reciprocity": 2.785234899328859,
-  "hybrid_score": 1.5492,
-  "p2016_hybrid_score": 1.6799,
-  "modern_hybrid_score": 1.6716,
+  "hybrid_score": 1.5531,
+  "p2016_hybrid_score": 1.6832,
+  "modern_hybrid_score": 1.6714,
   "impact_score": 61.0,
   "p2016_impact_score": 64.0,
   "modern_impact_score": 63.0,
-  "threads_started": 112.0,
-  "replies_sent": 173.0,
+  "threads_started": 114.0,
+  "replies_sent": 178.0,
   "ml_threads": 29.0,
-  "delving_threads": 83.0,
-  "ml_responses": 106.0,
-  "delving_responses": 67.0,
+  "delving_threads": 85.0,
+  "ml_responses": 107.0,
+  "delving_responses": 71.0,
   "first_active": "2020-04-24T10:00:16",
-  "last_active": "2026-11-24T13:08:46",
+  "last_active": null,
   "dev_type": "Protocol Designer",
   "expertise_domains": [
     "Consensus",
@@ -80,17 +80,17 @@
     "Script"
   ],
   "expertise_by_source": {
+    "discussion": {
+      "Consensus": 0.417,
+      "Mining": 0.583
+    },
     "code": {
       "Infrastructure": 0.749,
-      "Network": 0.017,
       "Wallet": 0.03,
+      "Network": 0.017,
       "Consensus": 0.037,
-      "Script": 0.144,
-      "Mempool": 0.024
-    },
-    "discussion": {
-      "Consensus": 0.423,
-      "Mining": 0.577
+      "Mempool": 0.024,
+      "Script": 0.144
     },
     "bips": {
       "Consensus": 0.75,
@@ -99,16 +99,16 @@
   },
   "expertise_domain_scores": {
     "Infrastructure": 0.2246,
-    "Consensus": 0.4706,
-    "Mining": 0.1154,
+    "Consensus": 0.4694,
+    "Mining": 0.1166,
     "Script": 0.1681
   },
-  "p2016_posts": 285.0,
-  "modern_posts": 246.0,
-  "p2016_ml_posts": 135.0,
-  "p2016_delving_posts": 150.0,
-  "modern_ml_posts": 98.0,
-  "modern_delving_posts": 148.0,
+  "p2016_posts": 292.0,
+  "modern_posts": 253.0,
+  "p2016_ml_posts": 136.0,
+  "p2016_delving_posts": 156.0,
+  "modern_ml_posts": 99.0,
+  "modern_delving_posts": 154.0,
   "is_engineer": true,
   "is_reviewer": true,
   "is_researcher": true,
@@ -240,10 +240,10 @@
     "link": "https://gnusha.org/pi/bitcoindev/Dc8XgZU3_W8pUwgCBfL4uo9wLWlZOWBG9Q8iBUTcq9V4DRzItDzlEB5nNq8a6U64k2wVD4gPWrsYmnv3I2DEB7pXydGToN32UHUnrL5faa0=@protonmail.com"
   },
   "last_message": {
-    "source": "mailing_list",
-    "subject": "Re: [bitcoindev] RFC: Two years of BIP Editing, time for some new faces?",
-    "date": "2026-11-24",
-    "link": "https://gnusha.org/pi/bitcoindev/LH-Tvsod_g8yJI7il42GhuJDwgcYVAG7kg2nDzibeY577l85UrqcLHfA4VTpyE3UPiKyri1eUDuSgauq9w97KIPff5Gov9k2Gh98VphR0Wc=@protonmail.com"
+    "source": "delving",
+    "subject": "Re: Design for a Bitcoin cryptography upgrade",
+    "date": "2026-12-11",
+    "link": "https://delvingbitcoin.org/t/design-for-a-bitcoin-cryptography-upgrade/3338/201"
   },
   "social_history": {
     "2020": {
@@ -291,15 +291,15 @@
       "utxo-sync": 18
     },
     "2026": {
-      "other": 84,
-      "consensus-cleanup": 28,
-      "mempool-fees": 20,
-      "mining": 24,
+      "other": 121,
+      "consensus-cleanup": 29,
+      "mempool-fees": 21,
+      "mining": 25,
       "script-opcodes": 12,
       "security": 9,
-      "soft-fork-activation": 10,
-      "testing-devtools": 26,
-      "utxo-sync": 24
+      "soft-fork-activation": 11,
+      "testing-devtools": 27,
+      "utxo-sync": 25
     }
   }
 }

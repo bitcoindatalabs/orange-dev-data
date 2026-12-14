@@ -1,7 +1,7 @@
 {
   "display_name": "Weikeng Chen",
   "github_login_final": "weikengchen",
-  "delving_username_final": null,
+  "delving_username_final": "weikengchen",
   "uuid": "auto_weikeng_chen",
   "badges": null,
   "roles": null,
@@ -45,47 +45,47 @@
   "avg_pr_ack_velocity_days": null,
   "avg_concept_lead_time_days": null,
   "review_reciprocity": null,
-  "hybrid_score": 0.06,
-  "p2016_hybrid_score": 0.0733,
-  "modern_hybrid_score": 0.1894,
+  "hybrid_score": 0.0595,
+  "p2016_hybrid_score": 0.0722,
+  "modern_hybrid_score": 0.179,
   "impact_score": 4.0,
   "p2016_impact_score": 4.0,
-  "modern_impact_score": 11.0,
-  "threads_started": 3.0,
+  "modern_impact_score": 10.0,
+  "threads_started": 6.0,
   "replies_sent": 7.0,
   "ml_threads": 3.0,
-  "delving_threads": 0.0,
+  "delving_threads": 3.0,
   "ml_responses": 7.0,
   "delving_responses": 0.0,
   "first_active": "2024-07-22T13:45:50",
-  "last_active": "2025-05-03T08:53:25",
+  "last_active": null,
   "dev_type": "Participant",
   "expertise_domains": [
     "Script",
-    "L2"
+    "Consensus"
   ],
   "expertise_by_source": {
     "discussion": {
-      "Script": 0.746,
-      "L2": 0.254
+      "Consensus": 0.353,
+      "Script": 0.647
     }
   },
   "expertise_domain_scores": {
-    "Script": 0.746,
-    "L2": 0.254
+    "Consensus": 0.353,
+    "Script": 0.647
   },
-  "p2016_posts": 10.0,
-  "modern_posts": 10.0,
+  "p2016_posts": 13.0,
+  "modern_posts": 13.0,
   "p2016_ml_posts": 10.0,
-  "p2016_delving_posts": 0.0,
+  "p2016_delving_posts": 3.0,
   "modern_ml_posts": 10.0,
-  "modern_delving_posts": 0.0,
+  "modern_delving_posts": 3.0,
   "is_engineer": false,
   "is_reviewer": true,
   "is_researcher": true,
   "is_bip_author": false,
   "global_first_active": "2024-04-03T19:20:53",
-  "global_last_active": "2025-05-03T08:53:25",
+  "global_last_active": "2024-10-22T01:58:14",
   "github_location": null,
   "github_company": null,
   "github_bio": "AI and Cryptographic engineering",
@@ -95,6 +95,7 @@
   "activity_status": "Rising",
   "is_top_50": false,
   "github_url": "https://github.com/weikengchen",
+  "delving_url": "https://delvingbitcoin.org/u/weikengchen",
   "first_message": {
     "source": "mailing_list",
     "subject": "[bitcoindev] Re: OP_ZKP updates",
@@ -102,10 +103,10 @@
     "link": "https://gnusha.org/pi/bitcoindev/22162f02-9362-4d1c-b0ce-3cf8dd01bd93n@googlegroups.com"
   },
   "last_message": {
-    "source": "mailing_list",
-    "subject": "Re: [bitcoindev] Re: SwiftSync - smarter synchronization with hints",
-    "date": "2025-05-03",
-    "link": "https://gnusha.org/pi/bitcoindev/9f9f0b4d-98b0-4e41-a1c3-903ee05da462n@googlegroups.com"
+    "source": "delving",
+    "subject": "Re: Design for a Bitcoin cryptography upgrade",
+    "date": "2026-12-08",
+    "link": "https://delvingbitcoin.org/t/design-for-a-bitcoin-cryptography-upgrade/3338/34"
   },
   "social_history": {
     "2024": {
@@ -117,8 +118,15 @@
     },
     "2025": {
       "covenants": 2,
-      "testing-devtools": 2,
-      "utxo-sync": 1
+      "other": 3
+    },
+    "2026": {
+      "covenants": 3,
+      "multisig-threshold": 3,
+      "quantum": 3,
+      "signatures-sighash": 3,
+      "taproot": 3,
+      "wallet-keys": 3
     }
   }
 }

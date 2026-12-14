@@ -1,8 +1,8 @@
 {
-  "display_name": "Anonymous_6454",
+  "display_name": "kant",
   "github_login_final": null,
-  "delving_username_final": "willcl-ark",
-  "uuid": "auto_6454",
+  "delving_username_final": "kant",
+  "uuid": "auto_kant",
   "badges": null,
   "roles": null,
   "total_commits": 0.0,
@@ -45,44 +45,47 @@
   "avg_pr_ack_velocity_days": null,
   "avg_concept_lead_time_days": null,
   "review_reciprocity": null,
-  "hybrid_score": 0.0,
-  "p2016_hybrid_score": 0.0,
-  "modern_hybrid_score": 0.0,
+  "hybrid_score": 0.005,
+  "p2016_hybrid_score": 0.0073,
+  "modern_hybrid_score": 0.0195,
   "impact_score": 0.0,
   "p2016_impact_score": 0.0,
-  "modern_impact_score": 0.0,
-  "threads_started": 5.0,
-  "replies_sent": 1.0,
+  "modern_impact_score": 1.0,
+  "threads_started": 0.0,
+  "replies_sent": 3.0,
   "ml_threads": 0.0,
-  "delving_threads": 5.0,
+  "delving_threads": 0.0,
   "ml_responses": 0.0,
-  "delving_responses": 1.0,
+  "delving_responses": 3.0,
   "first_active": null,
   "last_active": null,
   "dev_type": "Participant",
   "expertise_domains": [
-    "Mining",
-    "Network"
+    "Consensus",
+    "Wallet",
+    "Cryptography"
   ],
   "expertise_by_source": {
     "discussion": {
-      "Network": 0.439,
-      "Mining": 0.561
+      "Consensus": 0.509,
+      "Wallet": 0.246,
+      "Cryptography": 0.246
     }
   },
   "expertise_domain_scores": {
-    "Network": 0.439,
-    "Mining": 0.561
+    "Consensus": 0.5085,
+    "Wallet": 0.2458,
+    "Cryptography": 0.2458
   },
-  "p2016_posts": 6.0,
-  "modern_posts": 6.0,
+  "p2016_posts": 3.0,
+  "modern_posts": 3.0,
   "p2016_ml_posts": 0.0,
-  "p2016_delving_posts": 6.0,
+  "p2016_delving_posts": 3.0,
   "modern_ml_posts": 0.0,
-  "modern_delving_posts": 6.0,
+  "modern_delving_posts": 3.0,
   "is_engineer": false,
   "is_reviewer": false,
-  "is_researcher": false,
+  "is_researcher": true,
   "is_bip_author": false,
   "global_first_active": null,
   "global_last_active": null,
@@ -92,33 +95,29 @@
   "github_twitter": null,
   "github_blog": null,
   "github_followers": null,
-  "activity_status": "",
+  "activity_status": "Active",
   "is_top_50": false,
-  "delving_url": "https://delvingbitcoin.org/u/willcl-ark",
+  "delving_url": "https://delvingbitcoin.org/u/kant",
   "first_message": {
     "source": "delving",
-    "subject": "Re: Bitcointap: an strace-like tool for bitcoin ebpf USDT tracepoints",
-    "date": "2025-05-15",
-    "link": "https://delvingbitcoin.org/t/bitcointap-an-strace-like-tool-for-bitcoin-ebpf-usdt-tracepoints/1694/2"
+    "subject": "Re: Design for a Bitcoin cryptography upgrade",
+    "date": "2026-12-10",
+    "link": "https://delvingbitcoin.org/t/design-for-a-bitcoin-cryptography-upgrade/3338/139"
   },
   "last_message": {
     "source": "delving",
-    "subject": "Re: TCP hole punching for Bitcoin nodes behind home NATs?",
-    "date": "2026-05-18",
-    "link": "https://delvingbitcoin.org/t/tcp-hole-punching-for-bitcoin-nodes-behind-home-nats/2497/17"
+    "subject": "Re: Design for a Bitcoin cryptography upgrade",
+    "date": "2026-12-10",
+    "link": "https://delvingbitcoin.org/t/design-for-a-bitcoin-cryptography-upgrade/3338/143"
   },
   "social_history": {
-    "2025": {
-      "mining": 1
-    },
     "2026": {
-      "core-dev": 2,
-      "lightning": 1,
-      "mempool-fees": 2,
-      "mining": 3,
-      "p2p-network": 2,
-      "payment-protocol": 2,
-      "security": 3
+      "covenants": 3,
+      "multisig-threshold": 3,
+      "quantum": 3,
+      "signatures-sighash": 3,
+      "taproot": 3,
+      "wallet-keys": 3
     }
   }
 }

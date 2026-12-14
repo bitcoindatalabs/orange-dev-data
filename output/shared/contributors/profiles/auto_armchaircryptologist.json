@@ -45,16 +45,16 @@
   "avg_pr_ack_velocity_days": null,
   "avg_concept_lead_time_days": null,
   "review_reciprocity": null,
-  "hybrid_score": 0.0881,
-  "p2016_hybrid_score": 0.1062,
-  "modern_hybrid_score": 0.2095,
+  "hybrid_score": 0.0877,
+  "p2016_hybrid_score": 0.1052,
+  "modern_hybrid_score": 0.2005,
   "impact_score": 5.0,
   "p2016_impact_score": 6.0,
-  "modern_impact_score": 12.0,
-  "threads_started": 7.0,
+  "modern_impact_score": 11.0,
+  "threads_started": 8.0,
   "replies_sent": 17.0,
   "ml_threads": 2.0,
-  "delving_threads": 5.0,
+  "delving_threads": 6.0,
   "ml_responses": 8.0,
   "delving_responses": 9.0,
   "first_active": "2020-09-22T01:24:40",
@@ -62,27 +62,27 @@
   "dev_type": "Participant",
   "expertise_domains": [
     "Mempool",
-    "Privacy",
-    "Cryptography"
+    "Cryptography",
+    "Privacy"
   ],
   "expertise_by_source": {
     "discussion": {
-      "Cryptography": 0.283,
-      "Mempool": 0.413,
-      "Privacy": 0.304
+      "Privacy": 0.295,
+      "Cryptography": 0.295,
+      "Mempool": 0.409
     }
   },
   "expertise_domain_scores": {
-    "Cryptography": 0.283,
-    "Mempool": 0.413,
-    "Privacy": 0.304
+    "Privacy": 0.2953,
+    "Cryptography": 0.2953,
+    "Mempool": 0.4094
   },
-  "p2016_posts": 24.0,
-  "modern_posts": 21.0,
+  "p2016_posts": 25.0,
+  "modern_posts": 22.0,
   "p2016_ml_posts": 10.0,
-  "p2016_delving_posts": 14.0,
+  "p2016_delving_posts": 15.0,
   "modern_ml_posts": 7.0,
-  "modern_delving_posts": 14.0,
+  "modern_delving_posts": 15.0,
   "is_engineer": false,
   "is_reviewer": true,
   "is_researcher": true,
@@ -107,9 +107,9 @@
   },
   "last_message": {
     "source": "delving",
-    "subject": "Re: PQC output type discussion",
-    "date": "2026-09-17",
-    "link": "https://delvingbitcoin.org/t/pqc-output-type-discussion/2749/33"
+    "subject": "Re: The need for an expectation of ECC disabling in new output types",
+    "date": "2026-12-10",
+    "link": "https://delvingbitcoin.org/t/the-need-for-an-expectation-of-ecc-disabling-in-new-output-types/3485/49"
   },
   "social_history": {
     "2020": {
@@ -135,15 +135,15 @@
       "other": 1
     },
     "2026": {
-      "other": 19,
+      "other": 23,
       "hard-fork-block-size": 2,
       "mempool-fees": 6,
-      "mining": 2,
+      "mining": 3,
       "privacy": 7,
-      "quantum": 3,
+      "quantum": 4,
       "script-opcodes": 4,
-      "signatures-sighash": 4,
-      "taproot": 3
+      "signatures-sighash": 5,
+      "taproot": 4
     }
   }
 }

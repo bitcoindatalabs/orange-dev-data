@@ -57,18 +57,18 @@
   "avg_pr_ack_velocity_days": 64.7154615162037,
   "avg_concept_lead_time_days": 0.7398755787037037,
   "review_reciprocity": 1.9090909090909092,
-  "hybrid_score": 0.9785,
-  "p2016_hybrid_score": 1.0092,
-  "modern_hybrid_score": 0.9861,
+  "hybrid_score": 0.9802,
+  "p2016_hybrid_score": 1.0111,
+  "modern_hybrid_score": 0.9865,
   "impact_score": 44.0,
   "p2016_impact_score": 45.0,
   "modern_impact_score": 45.0,
-  "threads_started": 32.0,
-  "replies_sent": 53.0,
+  "threads_started": 35.0,
+  "replies_sent": 59.0,
   "ml_threads": 6.0,
-  "delving_threads": 26.0,
+  "delving_threads": 29.0,
   "ml_responses": 32.0,
-  "delving_responses": 21.0,
+  "delving_responses": 27.0,
   "first_active": "2018-09-06T15:32:44",
   "last_active": null,
   "dev_type": "Reviewer",
@@ -78,23 +78,23 @@
   ],
   "expertise_by_source": {
     "discussion": {
-      "Consensus": 0.196,
-      "Script": 0.804
+      "Consensus": 0.275,
+      "Script": 0.725
     },
     "bips": {
       "Consensus": 1.0
     }
   },
   "expertise_domain_scores": {
-    "Consensus": 0.7703,
-    "Script": 0.2297
+    "Consensus": 0.7929,
+    "Script": 0.2071
   },
-  "p2016_posts": 85.0,
-  "modern_posts": 59.0,
+  "p2016_posts": 94.0,
+  "modern_posts": 66.0,
   "p2016_ml_posts": 38.0,
-  "p2016_delving_posts": 47.0,
+  "p2016_delving_posts": 56.0,
   "modern_ml_posts": 24.0,
-  "modern_delving_posts": 35.0,
+  "modern_delving_posts": 42.0,
   "is_engineer": false,
   "is_reviewer": true,
   "is_researcher": true,
@@ -149,9 +149,9 @@
   },
   "last_message": {
     "source": "delving",
-    "subject": "Re: Reducing Bitcoin Full Node Storage Without Consensus Changes",
-    "date": "2026-08-11",
-    "link": "https://delvingbitcoin.org/t/reducing-bitcoin-full-node-storage-without-consensus-changes/2790/2"
+    "subject": "Re: Hashcover: safeguard ECC break with mimimal change",
+    "date": "2026-12-12",
+    "link": "https://delvingbitcoin.org/t/hashcover-safeguard-ecc-break-with-mimimal-change/3559/26"
   },
   "social_history": {
     "2018": {
@@ -177,30 +177,32 @@
     },
     "2024": {
       "bip-process": 7,
-      "other": 28,
+      "other": 34,
       "covenants": 21,
-      "hard-fork-block-size": 6,
       "mining": 11,
       "script-opcodes": 13,
       "signatures-sighash": 5,
       "soft-fork-activation": 8,
-      "taproot": 16
+      "taproot": 18
     },
     "2025": {
       "bip-process": 1,
       "other": 37,
       "covenants": 10,
-      "hard-fork-block-size": 2,
       "mining": 1,
+      "quantum": 4,
       "script-opcodes": 5,
       "soft-fork-activation": 2,
       "taproot": 9
     },
     "2026": {
       "bip-process": 1,
-      "other": 10,
-      "covenants": 2,
-      "taproot": 1
+      "other": 21,
+      "covenants": 7,
+      "quantum": 11,
+      "script-opcodes": 3,
+      "signatures-sighash": 5,
+      "taproot": 9
     }
   }
 }

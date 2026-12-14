@@ -43,36 +43,36 @@
   "modern_bips_authored": 1.0,
   "first_bip_date": "2018-07-05T20:45:34",
   "last_bip_date": "2026-06-28T14:20:16",
-  "avg_review_latency_days": 1327.5303613941828,
-  "reviews_count": 386.0,
+  "avg_review_latency_days": 1328.777674914801,
+  "reviews_count": 387.0,
   "avg_approval_latency_days": 1162.2044997727055,
   "approvals_count": 259.0,
   "tier1_reviews_count": 337.0,
-  "tier2_reviews_count": 63.0,
-  "p2016_reviews_count": 385.0,
-  "modern_reviews_count": 80.0,
+  "tier2_reviews_count": 64.0,
+  "p2016_reviews_count": 386.0,
+  "modern_reviews_count": 81.0,
   "first_review_date": "2015-03-11T23:42:40",
-  "last_review_date": "2026-11-13T11:09:47",
+  "last_review_date": "2026-12-12T19:19:20",
   "prs_authored": 113.0,
   "tier1_prs_authored": 101.0,
   "tier2_prs_authored": 13.0,
   "avg_pr_ack_velocity_days": 8.94121495627572,
   "avg_concept_lead_time_days": 11.727422839506172,
-  "review_reciprocity": 3.415929203539823,
-  "hybrid_score": 1.4997,
-  "p2016_hybrid_score": 1.5477,
-  "modern_hybrid_score": 1.0022,
+  "review_reciprocity": 3.424778761061947,
+  "hybrid_score": 1.5056,
+  "p2016_hybrid_score": 1.5557,
+  "modern_hybrid_score": 1.0449,
   "impact_score": 59.0,
-  "p2016_impact_score": 60.0,
-  "modern_impact_score": 45.0,
+  "p2016_impact_score": 61.0,
+  "modern_impact_score": 47.0,
   "threads_started": 19.0,
-  "replies_sent": 53.0,
+  "replies_sent": 56.0,
   "ml_threads": 7.0,
   "delving_threads": 12.0,
   "ml_responses": 50.0,
-  "delving_responses": 3.0,
+  "delving_responses": 6.0,
   "first_active": "2015-06-14T12:45:48",
-  "last_active": "2026-12-06T10:20:34",
+  "last_active": null,
   "dev_type": "Protocol Designer",
   "expertise_domains": [
     "Infrastructure",
@@ -80,38 +80,38 @@
     "Cryptography"
   ],
   "expertise_by_source": {
+    "discussion": {
+      "Consensus": 0.245,
+      "Wallet": 0.34,
+      "Cryptography": 0.415
+    },
     "code": {
       "Infrastructure": 0.984,
       "Wallet": 0.016
     },
-    "discussion": {
-      "Wallet": 0.358,
-      "Consensus": 0.245,
-      "Cryptography": 0.396
-    },
     "bips": {
-      "Consensus": 0.4,
-      "Infrastructure": 0.6
+      "Infrastructure": 0.6,
+      "Consensus": 0.4
     }
   },
   "expertise_domain_scores": {
-    "Infrastructure": 0.5953,
-    "Wallet": 0.0764,
+    "Infrastructure": 0.5952,
     "Consensus": 0.249,
-    "Cryptography": 0.0792
+    "Wallet": 0.0728,
+    "Cryptography": 0.083
   },
-  "p2016_posts": 71.0,
-  "modern_posts": 42.0,
+  "p2016_posts": 74.0,
+  "modern_posts": 45.0,
   "p2016_ml_posts": 56.0,
-  "p2016_delving_posts": 15.0,
+  "p2016_delving_posts": 18.0,
   "modern_ml_posts": 27.0,
-  "modern_delving_posts": 15.0,
+  "modern_delving_posts": 18.0,
   "is_engineer": true,
   "is_reviewer": true,
   "is_researcher": true,
   "is_bip_author": true,
   "global_first_active": "2015-03-11T23:42:40",
-  "global_last_active": "2026-12-06T10:20:34",
+  "global_last_active": "2026-12-12T19:19:20",
   "github_location": null,
   "github_company": null,
   "github_bio": "GPG 36C7 1A37 C9D9 88BD E825  08D9 B1A7 0E4F 8DCD 0366",
@@ -220,10 +220,10 @@
     "link": "https://gnusha.org/pi/bitcoindev/557DBDCC.5040106@student.ethz.ch"
   },
   "last_message": {
-    "source": "mailing_list",
-    "subject": "Re: [bitcoindev] 2854 byte stateless hash-based signature",
-    "date": "2026-12-06",
-    "link": "https://gnusha.org/pi/bitcoindev/9704c4eb-15be-43d6-b1b9-fb61d991a83f@gmail.com"
+    "source": "delving",
+    "subject": "Re: SHRINCS: 324-byte stateful post-quantum signatures with static backups",
+    "date": "2026-12-12",
+    "link": "https://delvingbitcoin.org/t/shrincs-324-byte-stateful-post-quantum-signatures-with-static-backups/2158/31"
   },
   "social_history": {
     "2015": {
@@ -274,13 +274,14 @@
       "taproot": 3
     },
     "2026": {
-      "other": 8,
-      "covenants": 4,
+      "other": 9,
+      "covenants": 6,
       "mining": 2,
-      "quantum": 13,
-      "script-opcodes": 4,
-      "signatures-sighash": 1,
-      "taproot": 4
+      "multisig-threshold": 1,
+      "quantum": 16,
+      "script-opcodes": 5,
+      "signatures-sighash": 2,
+      "taproot": 6
     }
   }
 }

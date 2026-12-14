@@ -1,7 +1,7 @@
 {
   "display_name": "Jeffrey Czyz",
   "github_login_final": "jkczyz",
-  "delving_username_final": null,
+  "delving_username_final": "jkczyz",
   "uuid": "auto_jeffrey_czyz",
   "badges": null,
   "roles": null,
@@ -51,10 +51,10 @@
   "impact_score": 15.0,
   "p2016_impact_score": 15.0,
   "modern_impact_score": 3.0,
-  "threads_started": 0.0,
+  "threads_started": 1.0,
   "replies_sent": 0.0,
   "ml_threads": 0.0,
-  "delving_threads": 0.0,
+  "delving_threads": 1.0,
   "ml_responses": 0.0,
   "delving_responses": 0.0,
   "first_active": null,
@@ -63,28 +63,33 @@
   "expertise_domains": [
     "Infrastructure",
     "Consensus",
-    "Network"
+    "Wallet"
   ],
   "expertise_by_source": {
+    "discussion": {
+      "Consensus": 0.509,
+      "Wallet": 0.246,
+      "Cryptography": 0.246
+    },
     "code": {
       "Infrastructure": 0.814,
-      "Network": 0.011,
       "Wallet": 0.011,
+      "Network": 0.011,
       "Consensus": 0.165
     }
   },
   "expertise_domain_scores": {
-    "Infrastructure": 0.8132,
-    "Wallet": 0.011,
-    "Consensus": 0.1648,
-    "Network": 0.011
+    "Infrastructure": 0.4879,
+    "Consensus": 0.3023,
+    "Wallet": 0.1049,
+    "Cryptography": 0.0983
   },
-  "p2016_posts": 0.0,
-  "modern_posts": 0.0,
+  "p2016_posts": 1.0,
+  "modern_posts": 1.0,
   "p2016_ml_posts": 0.0,
-  "p2016_delving_posts": 0.0,
+  "p2016_delving_posts": 1.0,
   "modern_ml_posts": 0.0,
-  "modern_delving_posts": 0.0,
+  "modern_delving_posts": 1.0,
   "is_engineer": true,
   "is_reviewer": true,
   "is_researcher": false,
@@ -100,6 +105,7 @@
   "activity_status": "Retired",
   "is_top_50": false,
   "github_url": "https://github.com/jkczyz",
+  "delving_url": "https://delvingbitcoin.org/u/jkczyz",
   "commit_history": {
     "2019": {
       "Tests": 1.0,
@@ -113,6 +119,28 @@
       "Tests": 1.14,
       "Utilities": 4.14,
       "Wallet": 0.14
+    }
+  },
+  "first_message": {
+    "source": "delving",
+    "subject": "Re: Design for a Bitcoin cryptography upgrade",
+    "date": "2026-12-11",
+    "link": "https://delvingbitcoin.org/t/design-for-a-bitcoin-cryptography-upgrade/3338/204"
+  },
+  "last_message": {
+    "source": "delving",
+    "subject": "Re: Design for a Bitcoin cryptography upgrade",
+    "date": "2026-12-11",
+    "link": "https://delvingbitcoin.org/t/design-for-a-bitcoin-cryptography-upgrade/3338/204"
+  },
+  "social_history": {
+    "2026": {
+      "covenants": 1,
+      "multisig-threshold": 1,
+      "quantum": 1,
+      "signatures-sighash": 1,
+      "taproot": 1,
+      "wallet-keys": 1
     }
   }
 }
