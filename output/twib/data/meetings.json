@@ -1,5 +1,82 @@
 [
   {
+    "date": "2026-12-17",
+    "url": "https://achow101.com/ircmeetings/2026/bitcoin-core-dev.2026-12-17_16_00.log.json",
+    "participant_count": 25,
+    "key_participants": [
+      "abubakarsadiq",
+      "sedited",
+      "b10c",
+      "yancy_",
+      "eugenesiegel",
+      "sr_gi"
+    ],
+    "active_participants": [
+      "abubakarsadiq",
+      "sedited",
+      "b10c",
+      "yancy_",
+      "eugenesiegel",
+      "sr_gi",
+      "svanstaa",
+      "marcofleon",
+      "johnny9dev",
+      "brunoerg",
+      "l0rinc",
+      "cfields"
+    ],
+    "topics_discussed": [
+      "Fuzzing WG Update: eugenesiegel reported reviewing and running the IPC fuzzing PR and handling bedrock PRs from LN developers.",
+      "Erlay WG Update: sr_gi announced an upcoming updated rework pushed to GitHub, providing a simpler version without extensions.",
+      "Addr-Relay WG Update: b10c identified a root cause for waves of unreachable address gossiping occurring when blocks take longer than 30 minutes to find due to outbound connection self-announcements.",
+      "Formal Methods / AI Review: sedited presented experiments running automated PR reviews using throw-away patches and models via RalphBot, with l0rinc querying false-positive rates and token costs."
+    ],
+    "decisions_made": [],
+    "action_items": [
+      "sr_gi to push updated Erlay rework to GitHub and break down the large PR in the working group.",
+      "b10c to document the addr-relay self-announcement investigation on bnoc.xyz."
+    ],
+    "mentioned_prs": [
+      37245,
+      35302
+    ],
+    "card_topics": [
+      "Fuzzing WG: eugenesiegel reviewed the IPC fuzzing PR and bedrock PRs from Lightning Network developers.",
+      "Erlay WG: sr_gi is pushing a simpler updated rework of Erlay without extensions matching CoreDev discussions.",
+      "Addr-Relay WG: b10c identified that outbound connections triggered during block gaps (>30m) cause network-wide waves of unreachable self-announcements.",
+      "Formal Methods: sedited demonstrated automated PR model generation via RalphBot (PR 37245) to catch state and logic bugs.",
+      "Silent Payments: yancy_ and abubakarsadiq discussed ongoing review progress (PR 35302) and experimental P2MR implementations on p-521."
+    ],
+    "spotlight_debate": "Formal Methods and AI Review: sedited demonstrated RalphBot generating throw-away formal models for PRs, prompting l0rinc to question false-positive rates and token/execution costs.",
+    "referenced_artifacts": [
+      {
+        "label": "RalphBot Review Engine",
+        "icon": "robot"
+      },
+      {
+        "label": "Erlay Rework Branch",
+        "icon": "code-branch"
+      },
+      {
+        "label": "IPC Fuzzing PR",
+        "icon": "bug"
+      },
+      {
+        "label": "Silent Payments P2MR P-521",
+        "icon": "file-code"
+      }
+    ],
+    "narrative_summary": "Bitcoin Core engineering synchronization on December 17, 2026, opened with WG updates spanning fuzzing, network relay, and formal verification tooling. eugenesiegel reported active review progress on IPC fuzzing and Lightning bedrock PRs, while sr_gi announced a simplified, extension-free Erlay rework ready for GitHub publication and incremental review breakdown. b10c detailed an addr-relay investigation tracing recurring network waves of unreachable addresses to 30-minute block-gap outbound connection self-announcements.\n\nTechnical discussion centered on sedited's demonstration of automated PR analysis using RalphBot to generate throw-away formal models and patch validations. l0rinc queried false-positive rates, execution overhead, and token costs relative to static analysis and LLM workflows, prompting sedited to note that filtering aligns with existing Ralph reporting thresholds.\n\nThe session closed with yancy_ querying the status of silent payments and PQ-resistant output types, while abubakarsadiq pointed to ongoing review activity on PR 35302 and experimental P2MR implementations using p-521 curves before wishing participants happy holidays.",
+    "x_priority_takeaway": "Review Erlay rework and RalphBot formal method PRs.",
+    "x_bullet_points": [
+      "sr_gi pushes updated Erlay rework",
+      "b10c traces addr-relay wave root cause",
+      "sedited tests RalphBot formal models"
+    ],
+    "linkedin_context": "Bitcoin Core engineering synchronization on December 17, 2026, opened with WG updates spanning fuzzing, network relay, and formal verification tooling. eugenesiegel reported active review progress on IPC fuzzing and Lightning bedrock PRs, while sr_gi announced a simplified, extension-free Erlay rework ready for GitHub publication and incremental review breakdown. b10c detailed an addr-relay investigation tracing recurring network waves of unreachable addresses to 30-minute block-gap outbound connection self-announcements.\n\nTechnical discussion centered on sedited's demonstration of automated PR analysis using RalphBot to generate throw-away formal models and patch validations. l0rinc queried false-positive rates, execution overhead, and token costs relative to static analysis and LLM workflows, prompting sedited to note that filtering aligns with existing Ralph reporting thresholds.\n\nThe session closed with yancy_ querying the status of silent payments and PQ-resistant output types, while abubakarsadiq pointed to ongoing review activity on PR 35302 and experimental P2MR implementations using p-521 curves before wishing participants happy holidays.",
+    "_text_hash": "dfb808b6d42765f0c98411b721dcf38c"
+  },
+  {
     "date": "2026-12-10",
     "url": "https://achow101.com/ircmeetings/2026/bitcoin-core-dev.2026-12-10_16_00.log.json",
     "participant_count": 22,
