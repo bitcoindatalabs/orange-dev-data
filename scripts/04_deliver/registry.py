@@ -90,6 +90,8 @@ def main():
         
         if platforms.get("delving"):
              entry["delving"] = {"username": platforms.get("delving")}
+        if platforms.get("bnoc"):
+             entry["bnoc"] = {"username": platforms.get("bnoc")}
 
     # 5. Syncing Logic (Overlaying build-time activity)
     print(f"  Syncing {len(discovered_people)} active core contributors...")

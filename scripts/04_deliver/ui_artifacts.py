@@ -133,9 +133,10 @@ def deliver():
         impact_score = rec.get('impact_score')
         has_github = bool(rec.get('github_login_final') or (rec.get('github') or {}).get('login'))
         has_delving = bool(rec.get('delving_username_final') or rec.get('delving_username'))
+        has_bnoc = bool(rec.get('bnoc_username_final'))
         has_real_email = bool(identity_email_presence.get(rec.get('uuid')))
 
-        if (impact_score is None or impact_score == 0) and not has_github and not has_delving and not has_real_email:
+        if (impact_score is None or impact_score == 0) and not has_github and not has_delving and not has_bnoc and not has_real_email:
             filtered_count += 1
             continue
 
@@ -237,6 +238,10 @@ def deliver():
         if delving_user:
             rec['delving_url'] = f"https://delvingbitcoin.org/u/{delving_user}"
 
+        bnoc_user = rec.get('bnoc_username_final')
+        if bnoc_user:
+            rec['bnoc_url'] = f"https://bnoc.xyz/u/{bnoc_user}"
+
         # Attach enriched profile data (keyed by canonical_id / uuid)
         cid = rec.get('uuid') or ''
         if cid and cid in commit_history:
@@ -303,8 +308,8 @@ def deliver():
         'expertise_domains', 'expertise_by_source', 'expertise_domain_scores',
         'modern_hybrid_score', 'p2016_hybrid_score', 'activity_status',
         'avg_approval_latency_days',
-        'ml_threads', 'delving_threads', 'ml_responses', 'delving_responses', 'threads_started', 'replies_sent',
-        'p2016_posts', 'modern_posts', 'p2016_ml_posts', 'p2016_delving_posts', 'modern_ml_posts', 'modern_delving_posts'
+        'ml_threads', 'delving_threads', 'bnoc_threads', 'ml_responses', 'delving_responses', 'bnoc_responses', 'threads_started', 'replies_sent',
+        'p2016_posts', 'modern_posts', 'p2016_ml_posts', 'p2016_delving_posts', 'p2016_bnoc_posts', 'modern_ml_posts', 'modern_delving_posts', 'modern_bnoc_posts'
     ]
     
     registry_list = []
@@ -328,6 +333,10 @@ def deliver():
         delving_user = rec.get('delving_username_final')
         if delving_user:
             entry['delving_url'] = f"https://delvingbitcoin.org/u/{delving_user}"
+
+        bnoc_user = rec.get('bnoc_username_final')
+        if bnoc_user:
+            entry['bnoc_url'] = f"https://bnoc.xyz/u/{bnoc_user}"
             
         # Add profile filename if it exists
         if 'uuid' in rec and rec['uuid'] in id_to_filename:

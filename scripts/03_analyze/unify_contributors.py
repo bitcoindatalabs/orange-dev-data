@@ -41,7 +41,8 @@ def unify():
             'display_name': identity['display_name'],
             'github_login_final': github_final(identity.get('platforms', {}).get('github')),
             'github_id_final': identity.get('platforms', {}).get('github_id'),
-            'delving_username_final': identity.get('platforms', {}).get('delving')
+            'delving_username_final': identity.get('platforms', {}).get('delving'),
+            'bnoc_username_final': identity.get('platforms', {}).get('bnoc')
         })
     df_id = pd.DataFrame(base_rows)
     
@@ -189,7 +190,8 @@ def unify():
                 'uuid': uid,
                 'display_name': uid,
                 'github_login_final': None,
-                'delving_username_final': None
+                'delving_username_final': None,
+                'bnoc_username_final': None
             })
     df_unified = pd.DataFrame(final_base)
 
@@ -284,7 +286,7 @@ def unify():
     
     # Join Social
     if not df_soc.empty and 'canonical_id' in df_soc.columns:
-        soc_cols = [c for c in ['canonical_id', 'hybrid_score', 'p2016_hybrid_score', 'modern_hybrid_score', 'impact_score', 'p2016_impact_score', 'modern_impact_score', 'pagerank', 'threads_started', 'replies_sent', 'ml_threads', 'delving_threads', 'ml_responses', 'delving_responses', 'first_active', 'last_active', 'dev_type', 'expertise_domains', 'expertise_by_source', 'expertise_domain_scores', 'p2016_posts', 'modern_posts', 'p2016_ml_posts', 'p2016_delving_posts', 'modern_ml_posts', 'modern_delving_posts', 'is_engineer', 'is_reviewer', 'is_researcher', 'is_bip_author'] if c in df_soc.columns]
+        soc_cols = [c for c in ['canonical_id', 'hybrid_score', 'p2016_hybrid_score', 'modern_hybrid_score', 'impact_score', 'p2016_impact_score', 'modern_impact_score', 'pagerank', 'threads_started', 'replies_sent', 'ml_threads', 'delving_threads', 'bnoc_threads', 'ml_responses', 'delving_responses', 'bnoc_responses', 'first_active', 'last_active', 'dev_type', 'expertise_domains', 'expertise_by_source', 'expertise_domain_scores', 'p2016_posts', 'modern_posts', 'p2016_ml_posts', 'p2016_delving_posts', 'p2016_bnoc_posts', 'modern_ml_posts', 'modern_delving_posts', 'modern_bnoc_posts', 'is_engineer', 'is_reviewer', 'is_researcher', 'is_bip_author'] if c in df_soc.columns]
         df_soc_filtered = df_soc[soc_cols]
         df_unified = df_unified.merge(df_soc_filtered, left_on='uuid', right_on='canonical_id', how='left', suffixes=('', '_soc')).drop(columns=['canonical_id'])
     
@@ -294,11 +296,11 @@ def unify():
         'self_merges': 0, 'co_authored_commits': 0,
         'p2016_authored_commits': 0, 'modern_authored_commits': 0,
         'bips_authored': 0, 'p2016_bips_authored': 0, 'modern_bips_authored': 0, 'hybrid_score': 0, 'threads_started': 0,
-        'replies_sent': 0, 'ml_threads': 0, 'delving_threads': 0,
-        'ml_responses': 0, 'delving_responses': 0,
+        'replies_sent': 0, 'ml_threads': 0, 'delving_threads': 0, 'bnoc_threads': 0,
+        'ml_responses': 0, 'delving_responses': 0, 'bnoc_responses': 0,
         'p2016_posts': 0, 'modern_posts': 0,
-        'p2016_ml_posts': 0, 'p2016_delving_posts': 0,
-        'modern_ml_posts': 0, 'modern_delving_posts': 0,
+        'p2016_ml_posts': 0, 'p2016_delving_posts': 0, 'p2016_bnoc_posts': 0,
+        'modern_ml_posts': 0, 'modern_delving_posts': 0, 'modern_bnoc_posts': 0,
         'reviews_count': 0, 'tier1_reviews_count': 0, 'tier2_reviews_count': 0,
         'prs_authored': 0, 'tier1_prs_authored': 0, 'tier2_prs_authored': 0,
         'is_engineer': False, 'is_reviewer': False, 'is_researcher': False, 'is_bip_author': False

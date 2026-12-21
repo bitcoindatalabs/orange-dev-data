@@ -47,6 +47,8 @@ class IdentityResolver:
                     self._uuid_map[f"github:{login.lower()}"] = uuid
             if "delving" in platforms and platforms["delving"]:
                 self._uuid_map[f"delving:{platforms['delving'].lower()}"] = uuid
+            if "bnoc" in platforms and platforms["bnoc"]:
+                self._uuid_map[f"bnoc:{platforms['bnoc'].lower()}"] = uuid
             for ml in platforms.get("mailing_list", []):
                 self._uuid_map[f"ml:{ml.lower()}"] = uuid
                 
@@ -103,6 +105,13 @@ class IdentityResolver:
     def resolve_delving(self, username):
         if not username: return None
         lookup = f"delving:{username.lower()}"
+        if lookup in self._uuid_map:
+            return self._uuid_map[lookup]
+        return self._mint_stateless_uuid(username)
+
+    def resolve_bnoc(self, username):
+        if not username: return None
+        lookup = f"bnoc:{username.lower()}"
         if lookup in self._uuid_map:
             return self._uuid_map[lookup]
         return self._mint_stateless_uuid(username)

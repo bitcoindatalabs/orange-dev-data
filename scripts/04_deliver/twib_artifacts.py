@@ -429,8 +429,10 @@ def main():
         
         public_summary = summary_obj.get("public_summary", "") if isinstance(summary_obj, dict) else summary_obj
         technical_summary = summary_obj.get("technical_summary", "") if isinstance(summary_obj, dict) else ""
+        _SOURCE_DISPLAY = {"delving": "Delving", "mailing_list": "Mailing List", "bnoc": "b-NoC"}
+        _raw_src = str(thread.get('source') or '')
         newsletter_data["discussions"].append({
-            "source": thread['source'].title().replace('_', ' '),
+            "source": _SOURCE_DISPLAY.get(_raw_src.lower(), _raw_src.title().replace('_', ' ')),
             "subject": thread['subject'],
             "author": thread.get('author_obj') or thread.get('author'),
             "link": thread['link'],

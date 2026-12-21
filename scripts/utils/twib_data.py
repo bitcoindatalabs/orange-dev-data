@@ -230,8 +230,15 @@ def get_weekly_activity(root_dir, days_back=7, end_date=None):
             link=('link', 'first')
         ).reset_index()
 
-        thread_agg = thread_agg.sort_values(by='message_count', ascending=False).head(5)
-        social_data = thread_agg.to_dict(orient='records')
+        from scripts.utils.source_weights import compute_source_weights
+        w90_start = end_date - timedelta(days=90)
+        trailing_90d = social_df[(social_df['date'] >= w90_start) & (social_df['date'] <= end_date)]
+        src_weights = compute_source_weights(trailing_90d)
+        thread_agg['weighted_messages'] = (
+            thread_agg['message_count'] * thread_agg['source'].map(lambda s: src_weights.get(s, 1.0))
+        )
+        thread_agg = thread_agg.sort_values(by=['weighted_messages', 'message_count'], ascending=False).head(5)
+        social_data = thread_agg.drop(columns=['weighted_messages']).to_dict(orient='records')
 
         for thread in social_data:
             tid = thread.get('thread_id')

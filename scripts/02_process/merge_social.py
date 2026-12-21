@@ -4,6 +4,7 @@ import json
 
 # --- Configuration ---
 DELVING_PATH = "data/raw/social_delving.parquet"
+BNOC_PATH = "data/raw/social_bnoc.parquet"
 MAILING_LIST_PATH = "data/raw/social_mailing_list.parquet"
 OUTPUT_PARQUET = "data/raw/social_combined.parquet"
 IDENTITY_CURATED_PATH = "metadata/identity_curated.json"
@@ -35,7 +36,20 @@ def main():
         if df_delving['date'].dt.tz is not None:
             df_delving['date'] = df_delving['date'].dt.tz_localize(None)
         dfs.append(df_delving)
-        
+
+    if os.path.exists(BNOC_PATH):
+        print(f"Loading b-NoC data from {BNOC_PATH}...")
+        df_bnoc = pd.read_parquet(BNOC_PATH)
+        if 'author_username' in df_bnoc.columns and BOTS:
+            before = len(df_bnoc)
+            df_bnoc = df_bnoc[~df_bnoc['author_username'].str.lower().isin(BOTS)]
+            dropped = before - len(df_bnoc)
+            if dropped:
+                print(f"  Dropped {dropped} row(s) from bot accounts.")
+        if df_bnoc['date'].dt.tz is not None:
+            df_bnoc['date'] = df_bnoc['date'].dt.tz_localize(None)
+        dfs.append(df_bnoc)
+
     if os.path.exists(MAILING_LIST_PATH):
         print(f"Loading Mailing List data from {MAILING_LIST_PATH}...")
         df_ml = pd.read_parquet(MAILING_LIST_PATH)

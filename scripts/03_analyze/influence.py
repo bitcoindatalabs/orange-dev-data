@@ -154,6 +154,9 @@ def extract_network():
         if src == 'delving':
             username = str(row.get('author_username') or row.get('author_name') or '')
             return resolver.resolve_delving(username)
+        if src == 'bnoc':
+            username = str(row.get('author_username') or row.get('author_name') or '')
+            return resolver.resolve_bnoc(username)
         return resolver.resolve_git(
             str(row.get('author_name') or ''),
             str(row.get('author_email') or ''),
@@ -181,6 +184,14 @@ def extract_network():
     df['msg_id_clean'] = df['message_id'].str.strip('<>')
     msg_to_author = df.dropna(subset=['msg_id_clean']).set_index('msg_id_clean')['canonical_id'].to_dict()
     
+    # Dynamic audience-breadth weights per era (smaller emerging venues scale by
+    # unique_users(venue) / unique_users('delving'), capped at 1.0; established venues = 1.0)
+    from scripts.utils.source_weights import compute_source_weights
+    weights_all = compute_source_weights(df)
+    weights_p2016 = compute_source_weights(df[df['date'] >= post_2016_start])
+    weights_modern = compute_source_weights(df[df['date'] >= modern_start])
+    print(f"  Source breadth weights — all: {weights_all} | p2016: {weights_p2016} | modern: {weights_modern}")
+
     # Initialize Graphs for different eras
     G_all = nx.DiGraph()
     G_post2016 = nx.DiGraph()
@@ -211,14 +222,18 @@ def extract_network():
                 "replies_sent": 0,
                 "ml_threads": 0,
                 "delving_threads": 0,
+                "bnoc_threads": 0,
                 "ml_responses": 0,
                 "delving_responses": 0,
+                "bnoc_responses": 0,
                 "p2016_posts": 0,
                 "modern_posts": 0,
                 "p2016_ml_posts": 0,
                 "p2016_delving_posts": 0,
+                "p2016_bnoc_posts": 0,
                 "modern_ml_posts": 0,
-                "modern_delving_posts": 0
+                "modern_delving_posts": 0,
+                "modern_bnoc_posts": 0
             }
         
         node_metadata[author]["sources"][source] += 1
@@ -232,10 +247,12 @@ def extract_network():
             node_metadata[author]["replies_sent"] += 1
             if source == "mailing_list": node_metadata[author]["ml_responses"] += 1
             elif source == "delving": node_metadata[author]["delving_responses"] += 1
+            elif source == "bnoc": node_metadata[author]["bnoc_responses"] += 1
         else:
             node_metadata[author]["threads_started"] += 1
             if source == "mailing_list": node_metadata[author]["ml_threads"] += 1
             elif source == "delving": node_metadata[author]["delving_threads"] += 1
+            elif source == "bnoc": node_metadata[author]["bnoc_threads"] += 1
             
         node_metadata[author]["categories"][primary_cat] += 1
         for c in all_cats:
@@ -253,12 +270,16 @@ def extract_network():
                 node_metadata[author]["p2016_ml_posts"] += 1
             elif source == "delving":
                 node_metadata[author]["p2016_delving_posts"] += 1
+            elif source == "bnoc":
+                node_metadata[author]["p2016_bnoc_posts"] += 1
         if date >= modern_start:
             node_metadata[author]["modern_posts"] += 1
             if source == "mailing_list":
                 node_metadata[author]["modern_ml_posts"] += 1
             elif source == "delving":
                 node_metadata[author]["modern_delving_posts"] += 1
+            elif source == "bnoc":
+                node_metadata[author]["modern_bnoc_posts"] += 1
         
         if pd.isna(reply_to) or not author or author.lower() in ['system', 'unknown', 'admin']:
             continue
@@ -274,35 +295,60 @@ def extract_network():
             _years_ago = max(0.0, (now - date).total_seconds() / (365.25 * 24 * 3600))
             _decay = math.exp(-0.15 * _years_ago)
 
+            _w_all = weights_all.get(source, 1.0)
+            _decay_weighted = _decay * _w_all
+
             # 1. All-time graph
             if G_all.has_edge(author, recipient):
                 G_all[author][recipient]['weight'] += 1
+                G_all[author][recipient]['src_counts'][source] = (
+                    G_all[author][recipient]['src_counts'].get(source, 0) + 1
+                )
                 G_all[author][recipient]['decay_weight'] = (
-                    G_all[author][recipient].get('decay_weight', 0.0) + _decay
+                    G_all[author][recipient].get('decay_weight', 0.0) + _decay_weighted
                 )
             else:
-                G_all.add_edge(author, recipient, weight=1, decay_weight=_decay, category=primary_cat, source=source)
+                G_all.add_edge(
+                    author, recipient,
+                    weight=1, src_counts={source: 1},
+                    decay_weight=_decay_weighted, category=primary_cat, source=source,
+                )
             
             # 2. Post-2016 graph
             if date >= post_2016_start:
                 if G_post2016.has_edge(author, recipient):
                     G_post2016[author][recipient]['weight'] += 1
+                    G_post2016[author][recipient]['src_counts'][source] = (
+                        G_post2016[author][recipient]['src_counts'].get(source, 0) + 1
+                    )
                 else:
-                    G_post2016.add_edge(author, recipient, weight=1)
+                    G_post2016.add_edge(author, recipient, weight=1, src_counts={source: 1})
 
             # 3. Modern graph (Last 3 years)
             if date >= modern_start:
                 if G_modern.has_edge(author, recipient):
                     G_modern[author][recipient]['weight'] += 1
+                    G_modern[author][recipient]['src_counts'][source] = (
+                        G_modern[author][recipient]['src_counts'].get(source, 0) + 1
+                    )
                 else:
-                    G_modern.add_edge(author, recipient, weight=1)
+                    G_modern.add_edge(author, recipient, weight=1, src_counts={source: 1})
 
-    print("Dampening message counts for PageRank (Logarithmic scaling)...")
-    for G in [G_all, G_post2016, G_modern]:
+    print("Dampening message counts for PageRank (Logarithmic + audience-breadth scaling)...")
+    for G, era_w in [(G_all, weights_all), (G_post2016, weights_p2016), (G_modern, weights_modern)]:
         for u, v, d in G.edges(data=True):
-            # Dampen weight so message volume != linear influence
-            # weight 1 -> 1.0, 10 -> 4.3, 100 -> 7.6
-            d['weight'] = 1.0 + math.log(d['weight'], 2)
+            # Dampen per source then scale by era audience breadth:
+            # established venues (w=1.0) stay identical to 1 + log2(count);
+            # emerging venues stay strictly positive and scale with unique-user breadth.
+            src_counts = d.pop('src_counts', {})
+            if src_counts:
+                d['weight'] = sum(
+                    era_w.get(src, 1.0) * (1.0 + math.log(cnt, 2))
+                    for src, cnt in src_counts.items()
+                    if cnt > 0
+                )
+            else:
+                d['weight'] = 1.0 + math.log(d['weight'], 2)
 
     print("Calculating era-based PageRank centralities...")
     pagerank_all = nx.pagerank(G_all, weight='weight')
@@ -352,8 +398,11 @@ def extract_network():
         
         src_counts = node_metadata[node]["sources"]
         dominant_source = "Mixed"
-        if src_counts["delving"] > src_counts.get("mailing_list", 0) * 2: dominant_source = "delving"
-        elif src_counts.get("mailing_list", 0) > src_counts["delving"] * 2: dominant_source = "mailing_list"
+        total_src_msgs = sum(src_counts.values())
+        if total_src_msgs > 0:
+            top_src, top_cnt = src_counts.most_common(1)[0]
+            if top_cnt > (total_src_msgs - top_cnt) * 2:
+                dominant_source = top_src
         
         nodes_data.append({
             "id": node,
@@ -378,15 +427,19 @@ def extract_network():
             "replies_sent": node_metadata[node]["replies_sent"],
             "ml_threads": node_metadata[node]["ml_threads"],
             "delving_threads": node_metadata[node]["delving_threads"],
+            "bnoc_threads": node_metadata[node]["bnoc_threads"],
             "ml_responses": node_metadata[node]["ml_responses"],
             "delving_responses": node_metadata[node]["delving_responses"],
+            "bnoc_responses": node_metadata[node]["bnoc_responses"],
             "replies_received": int(G_all.in_degree(node, weight='weight')) if node in G_all else 0,
             "p2016_posts": node_metadata[node]["p2016_posts"],
             "modern_posts": node_metadata[node]["modern_posts"],
             "p2016_ml_posts": node_metadata[node]["p2016_ml_posts"],
             "p2016_delving_posts": node_metadata[node]["p2016_delving_posts"],
+            "p2016_bnoc_posts": node_metadata[node]["p2016_bnoc_posts"],
             "modern_ml_posts": node_metadata[node]["modern_ml_posts"],
             "modern_delving_posts": node_metadata[node]["modern_delving_posts"],
+            "modern_bnoc_posts": node_metadata[node]["modern_bnoc_posts"],
             "first_active": node_metadata[node]["first_active"].isoformat(),
             "last_active": node_metadata[node]["last_active"].isoformat()
         })
@@ -657,11 +710,19 @@ def extract_network():
             "replies_sent": 0,
             "ml_threads": 0,
             "delving_threads": 0,
+            "bnoc_threads": 0,
             "ml_responses": 0,
             "delving_responses": 0,
+            "bnoc_responses": 0,
             "replies_received": 0,
             "p2016_posts": 0,
             "modern_posts": 0,
+            "p2016_ml_posts": 0,
+            "p2016_delving_posts": 0,
+            "p2016_bnoc_posts": 0,
+            "modern_ml_posts": 0,
+            "modern_delving_posts": 0,
+            "modern_bnoc_posts": 0,
             "first_active": None,  # Code-only: no social activity date
             "last_active": None    # Will be derived from last_commit in unify step
         }
@@ -1006,7 +1067,7 @@ def extract_network():
             links_data.append({
                 "source": u,
                 "target": v,
-                "weight": int(data['weight']),
+                "weight": max(1, int(round(data['weight']))),
                 "source_plat": data.get('source', 'unknown'),
                 "category": data.get('category', 'other')
             })

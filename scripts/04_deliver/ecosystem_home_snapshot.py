@@ -554,7 +554,7 @@ def generate_snapshot():
                 'previous_30d': research_messages_previous_30d,
                 'delta_30d': research_messages_30d - research_messages_previous_30d,
                 'momentum': momentum,
-                'definition': 'Combined Delving Bitcoin and mailing list discussion volume in current 30 days versus previous 30 days.',
+                'definition': 'Combined Delving Bitcoin, mailing list, and b-NoC discussion volume in current 30 days versus previous 30 days.',
             },
             'discussion_voices_30d': {
                 'value': voices_30d,
@@ -594,7 +594,7 @@ def generate_snapshot():
                 'previous_7d': research_messages_previous_7d,
                 'delta_7d': research_messages_7d - research_messages_previous_7d,
                 'momentum': momentum_7d,
-                'definition': 'Combined Delving Bitcoin and mailing list discussion volume in current 7 days versus previous 7 days.',
+                'definition': 'Combined Delving Bitcoin, mailing list, and b-NoC discussion volume in current 7 days versus previous 7 days.',
             },
             'discussion_voices_7d': {
                 'value': voices_7d,
@@ -619,11 +619,11 @@ def generate_snapshot():
             'active_review_event_types': sorted(list(ACTIVE_REVIEW_TYPES)),
         },
         'sources': {
-            'registry_index': REGISTRY_PATH,
-            'review_events': REVIEW_EVENTS_PATHS,
-            'social_combined': SOCIAL_COMBINED_PATH,
-            'social_threads': SOCIAL_THREADS_PATH,
-            'bips_ui': BIPS_UI_PATH,
+            'registry_index': os.path.relpath(REGISTRY_PATH, ROOT_DIR),
+            'review_events': [os.path.relpath(p, ROOT_DIR) for p in REVIEW_EVENTS_PATHS],
+            'social_combined': os.path.relpath(SOCIAL_COMBINED_PATH, ROOT_DIR),
+            'social_threads': os.path.relpath(SOCIAL_THREADS_PATH, ROOT_DIR),
+            'bips_ui': os.path.relpath(BIPS_UI_PATH, ROOT_DIR),
         },
     }
 

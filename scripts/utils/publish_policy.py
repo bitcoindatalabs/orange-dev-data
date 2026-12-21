@@ -17,7 +17,7 @@ from typing import Iterable, List
 
 PUBLIC_PROFILE_COLUMNS = frozenset({
     # identity and public handles
-    "uuid", "display_name", "github_login_final", "delving_username_final", "badges", "roles",
+    "uuid", "display_name", "github_login_final", "delving_username_final", "bnoc_username_final", "badges", "roles",
     # commits
     "total_commits", "authored_commits", "tier1_authored_commits", "tier2_authored_commits",
     "merge_commits", "tier1_merge_commits", "tier2_merge_commits", "self_merges",
@@ -36,8 +36,11 @@ PUBLIC_PROFILE_COLUMNS = frozenset({
     "hybrid_score", "p2016_hybrid_score", "modern_hybrid_score",
     "impact_score", "p2016_impact_score", "modern_impact_score",
     # discussions
-    "threads_started", "replies_sent", "ml_threads", "delving_threads", "ml_responses", "delving_responses",
-    "p2016_posts", "modern_posts", "p2016_ml_posts", "p2016_delving_posts", "modern_ml_posts", "modern_delving_posts",
+    "threads_started", "replies_sent", "ml_threads", "delving_threads", "bnoc_threads",
+    "ml_responses", "delving_responses", "bnoc_responses",
+    "p2016_posts", "modern_posts",
+    "p2016_ml_posts", "p2016_delving_posts", "p2016_bnoc_posts",
+    "modern_ml_posts", "modern_delving_posts", "modern_bnoc_posts",
     # activity and classification
     "first_active", "last_active", "global_first_active", "global_last_active", "activity_status",
     "dev_type", "is_engineer", "is_reviewer", "is_researcher", "is_bip_author",

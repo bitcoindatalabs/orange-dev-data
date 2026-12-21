@@ -85,24 +85,29 @@ def _compute_window(df, window_days):
     if len(w) == 0:
         return {}
 
+    from scripts.utils.source_weights import compute_source_weights
+    source_weights = compute_source_weights(w)
+    w['source_weight'] = w['source'].map(lambda s: source_weights.get(s, 1.0))
+
     total_messages = len(w)
     total_threads = int(w['thread_id'].nunique())
     unique_voices = int(w['canonical_id'].nunique())
 
-    # --- Themes (exclude noisy categories) ---
+    # --- Themes (weighted share by venue breadth; raw counts preserved) ---
     _SKIP = {'other', 'Other', None}
     w_cats = w[~w['category'].isin(_SKIP)].copy()
     cat_stats = w_cats.groupby('category').agg(
         msgs=('message_id', 'count'),
+        weighted_msgs=('source_weight', 'sum'),
         voices=('author_name', 'nunique'),
         threads=('thread_id', 'nunique')
-    ).sort_values('msgs', ascending=False)
+    ).sort_values('weighted_msgs', ascending=False)
 
-    total_cat_msgs = int(cat_stats['msgs'].sum())
+    total_cat_weighted = float(cat_stats['weighted_msgs'].sum())
     themes = []
     cat_shares = {}
     for cat, row in cat_stats.head(10).iterrows():
-        share = round(row['msgs'] / total_cat_msgs * 100, 1) if total_cat_msgs > 0 else 0
+        share = round(float(row['weighted_msgs']) / total_cat_weighted * 100, 1) if total_cat_weighted > 0 else 0
         cat_shares[cat] = share
         themes.append({
             "category": cat,
@@ -132,15 +137,19 @@ def _compute_window(df, window_days):
         last_post=('date', 'max'),
     ).reset_index()
 
-    thread_stats['score'] = thread_stats['reply_count'] * thread_stats['unique_authors']
+    thread_stats['raw_score'] = thread_stats['reply_count'] * thread_stats['unique_authors']
+    thread_stats['score'] = (
+        thread_stats['raw_score'] * thread_stats['source'].map(lambda s: source_weights.get(s, 1.0))
+    ).round(2)
     thread_stats = thread_stats.sort_values('score', ascending=False)
     thread_stats = thread_stats.merge(openers, on='thread_id', how='left')
 
     top_overall = thread_stats.head(8)
     top_delving = thread_stats[thread_stats['source'] == 'delving'].head(8)
     top_ml = thread_stats[thread_stats['source'] == 'mailing_list'].head(8)
+    top_bnoc = thread_stats[thread_stats['source'] == 'bnoc'].head(8)
     
-    combined = pd.concat([top_overall, top_delving, top_ml]).drop_duplicates(subset=['thread_id'])
+    combined = pd.concat([top_overall, top_delving, top_ml, top_bnoc]).drop_duplicates(subset=['thread_id'])
     combined = combined.sort_values('score', ascending=False)
 
     hot_threads = []
@@ -177,7 +186,8 @@ def _compute_window(df, window_days):
             "label": CATEGORY_LABELS.get(cat, cat.replace('-', ' ').title()),
             "reply_count": int(row['reply_count']),
             "unique_authors": int(row['unique_authors']),
-            "score": int(row['score']),
+            "raw_score": int(row['raw_score']),
+            "score": round(float(row['score']), 2),
             "last_post": row['last_post'].strftime('%Y-%m-%d') if pd.notna(row['last_post']) else '',
             "source": row.get('source', ''),
             "link": row.get('link', '') or '',
@@ -223,14 +233,33 @@ def _compute_window(df, window_days):
         return m.group(1).strip() if m else str(raw).strip()
 
     name_map = {cid: _best_name(grp) for cid, grp in w.groupby('canonical_id')}
-    voice_counts = w.groupby('canonical_id').size().sort_values(ascending=False)
-    top_voices = [
-        {"name": IDENTITY_MAP.get(str(cid), name_map.get(cid, cid)), "uuid": str(cid), "posts": int(count)}
-        for cid, count in voice_counts.head(8).items()
-    ]
+    voice_agg = (
+        w.groupby('canonical_id')
+        .agg(posts=('message_id', 'count'), weighted_posts=('source_weight', 'sum'))
+        .sort_values(['weighted_posts', 'posts'], ascending=False)
+    )
+    src_by_voice = (
+        w.groupby(['canonical_id', 'source']).size().unstack(fill_value=0).to_dict(orient='index')
+    )
+    top_voices = []
+    for cid, vrow in voice_agg.head(8).iterrows():
+        sp = {k: int(v) for k, v in (src_by_voice.get(cid) or {}).items() if int(v) > 0}
+        top_voices.append({
+            "name": IDENTITY_MAP.get(str(cid), name_map.get(cid, cid)),
+            "uuid": str(cid),
+            "posts": int(vrow['posts']),
+            "weighted_posts": round(float(vrow['weighted_posts']), 1),
+            "source_posts": sp,
+        })
 
     # --- Source Split ---
     source_counts = w['source'].value_counts().to_dict()
+    source_thread_counts = {
+        k: int(v) for k, v in w.groupby('source')['thread_id'].nunique().to_dict().items()
+    }
+    source_voice_counts = {
+        k: int(v) for k, v in w.groupby('source')['canonical_id'].nunique().to_dict().items()
+    }
     total_src = sum(source_counts.values())
     source_pct = {
         k: round(v / total_src * 100, 1)
@@ -260,6 +289,9 @@ def _compute_window(df, window_days):
         "top_voices": top_voices,
         "source_pct": source_pct,
         "source_counts": {k: int(v) for k, v in source_counts.items()},
+        "source_thread_counts": source_thread_counts,
+        "source_voice_counts": source_voice_counts,
+        "source_weights": {k: round(float(v), 3) for k, v in source_weights.items()},
         "mailing_list_stale": mailing_list_stale,
         "mailing_list_days_since": mailing_list_days_since,
     }
@@ -305,7 +337,8 @@ def generate_discussions_pulse():
         except Exception as e:
             print(f"  Warning: Could not load BIP titles: {e}")
 
-    # Load canonical identity map
+    # Load canonical identity map into module global used by _compute_window()
+    global IDENTITY_MAP
     IDENTITY_MAP = {}
     if os.path.exists("data/enriched/contributors_unified.parquet"):
         try:

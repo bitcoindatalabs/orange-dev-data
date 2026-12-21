@@ -90,6 +90,7 @@ def count_step(label, root_dir):
         "bips_review_events.parquet":  ("github_id",      "BIPs reviewers (unique IDs)"),
         "social_mailing_list.parquet": ("author_email",   "Mailing list (unique emails)"),
         "social_delving.parquet":      ("author_username","Delving (unique usernames)"),
+        "social_bnoc.parquet":         ("author_username","b-NoC (unique usernames)"),
     }
     any_raw = False
     for fname, (col, desc) in raw_files.items():
@@ -158,11 +159,13 @@ def count_step(label, root_dir):
         with open(soc_path) as f:
             soc = json.load(f)
         contribs = soc.get("contributors", [])
-        n_ml  = sum(1 for c in contribs if (c.get("ml_threads") or 0) > 0)
-        n_dlv = sum(1 for c in contribs if (c.get("delving_threads") or 0) > 0)
+        n_ml   = sum(1 for c in contribs if (c.get("ml_threads") or 0) > 0)
+        n_dlv  = sum(1 for c in contribs if (c.get("delving_threads") or 0) > 0)
+        n_bnoc = sum(1 for c in contribs if ((c.get("bnoc_threads") or 0) + (c.get("bnoc_responses") or 0)) > 0)
         print(f"    {'social_stats — unique UUIDs':<45} {len(contribs):>7,}")
         print(f"    {'  with mailing list activity':<45} {n_ml:>7,}")
         print(f"    {'  with Delving activity':<45} {n_dlv:>7,}")
+        print(f"    {'  with b-NoC activity':<45} {n_bnoc:>7,}")
         print()
 
     # ── contributors_unified.parquet ──────────────────────────────────────────
@@ -172,9 +175,9 @@ def count_step(label, root_dir):
         n_total   = len(df_uni)
         n_commits = int((df_uni.get("total_commits", 0) > 0).sum()) if "total_commits" in df_uni.columns else 0
         n_review  = int(((df_uni.get("reviews_count", 0) > 0) | (df_uni.get("prs_authored", 0) > 0)).sum()) if "reviews_count" in df_uni.columns else 0
-        n_social  = int(((df_uni.get("ml_threads", 0) > 0) | (df_uni.get("delving_threads", 0) > 0)).sum()) if "ml_threads" in df_uni.columns else 0
+        n_social  = int(((df_uni.get("ml_threads", 0) > 0) | (df_uni.get("delving_threads", 0) > 0) | ((df_uni.get("bnoc_threads", 0) + df_uni.get("bnoc_responses", 0)) > 0)).sum()) if "ml_threads" in df_uni.columns else 0
         n_bips    = int((df_uni.get("bips_authored", 0) > 0).sum()) if "bips_authored" in df_uni.columns else 0
-        # multi-source: has at least 2 of the 4 signal types
+        # multi-source: has at least 2 of the signal types
         signals = (
             ((df_uni.get("total_commits", pd.Series(0)) > 0).astype(int)
              if "total_commits" in df_uni.columns else pd.Series(0, index=df_uni.index))
@@ -184,12 +187,14 @@ def count_step(label, root_dir):
                if "ml_threads" in df_uni.columns else pd.Series(0, index=df_uni.index))
             + ((df_uni.get("delving_threads", pd.Series(0)) > 0).astype(int)
                if "delving_threads" in df_uni.columns else pd.Series(0, index=df_uni.index))
+            + (((df_uni.get("bnoc_threads", pd.Series(0)) + df_uni.get("bnoc_responses", pd.Series(0))) > 0).astype(int)
+               if "bnoc_threads" in df_uni.columns else pd.Series(0, index=df_uni.index))
         )
         n_cross = int((signals >= 2).sum())
         print(f"    {'contributors_unified — ONE ROW PER DEV':<45} {n_total:>7,}")
         print(f"    {'  commit activity (total_commits > 0)':<45} {n_commits:>7,}")
         print(f"    {'  review activity (reviews > 0)':<45} {n_review:>7,}")
-        print(f"    {'  social activity (ML or Delving > 0)':<45} {n_social:>7,}")
+        print(f"    {'  social activity (ML, Delving, or b-NoC > 0)':<45} {n_social:>7,}")
         print(f"    {'  BIP authorship (bips_authored > 0)':<45} {n_bips:>7,}")
         print(f"    {'  cross-source (2+ signal types)':<45} {n_cross:>7,}")
         print()
@@ -273,6 +278,7 @@ def main():
         "bitcoin (Core git)":              ("data/sources/bitcoin",                  "https://github.com/bitcoin/bitcoin.git",                                      "master", False),
         "bips (BIPs git)":                 ("data/sources/bips",                     "https://github.com/bitcoin/bips.git",                                         "master", False),
         "delving (archive)":               ("data/sources/delving",                  "https://github.com/jamesob/delving-bitcoin-archive.git",                      "master", False),
+        "bnoc (archive)":                  ("data/sources/bnoc",                     "https://github.com/bitcoin-data/bnoc.xyz-mirror.git",                         "master", False),
         "bitcoin-github-metadata (PRs)":   ("data/sources/bitcoin-github-metadata",   "https://github.com/bitcoin-data/github-metadata-backup-bitcoin-bitcoin.git",    "master", False),
         "bips-github-metadata (PRs)":      ("data/sources/bips-github-metadata",      "https://github.com/bitcoin-data/github-metadata-backup-bitcoin-bips.git",       "master", False),
         "secp256k1-github-metadata (PRs)": ("data/sources/secp256k1-github-metadata", "https://github.com/bitcoin-data/github-metadata-backup-bitcoin-core-secp256k1.git",  "master", False),
@@ -322,6 +328,8 @@ def main():
         sys.exit("❌ bips_metadata ingest failed; aborting rebuild.")
     if not run("python3 scripts/01_ingest/delving.py", cwd=root_dir):
         sys.exit("❌ Delving ingest failed; aborting rebuild.")
+    if not run("python3 scripts/01_ingest/bnoc.py", cwd=root_dir):
+        sys.exit("❌ b-NoC ingest failed; aborting rebuild.")
     run("python3 scripts/01_ingest/mailing_list.py", cwd=root_dir)
     if not run("python3 scripts/01_ingest/github_metadata.py", cwd=root_dir):
         sys.exit("❌ GitHub PR metadata ingest failed; aborting rebuild.")
@@ -342,6 +350,7 @@ def main():
     # Both must run after build_identities.py and before merge_social.py.
     run("python3 scripts/identity/restamp_social_ids.py", cwd=root_dir)
     run("python3 scripts/identity/restamp_delving_ids.py", cwd=root_dir)
+    run("python3 scripts/identity/restamp_bnoc_ids.py", cwd=root_dir)
     
     # Resolve commits with canonical identities and classify sponsors
     run("python3 scripts/02_process/resolve_commits.py", cwd=root_dir)
