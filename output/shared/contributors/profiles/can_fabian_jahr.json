@@ -59,8 +59,8 @@
   "avg_concept_lead_time_days": 25.836828570668366,
   "review_reciprocity": 3.2857142857142856,
   "hybrid_score": 1.5151,
-  "p2016_hybrid_score": 1.5427,
-  "modern_hybrid_score": 1.6407,
+  "p2016_hybrid_score": 1.5426,
+  "modern_hybrid_score": 1.6414,
   "impact_score": 60.0,
   "p2016_impact_score": 60.0,
   "modern_impact_score": 63.0,
@@ -81,29 +81,29 @@
     "Cryptography"
   ],
   "expertise_by_source": {
-    "discussion": {
-      "Cryptography": 0.381,
-      "Consensus": 0.619
-    },
     "code": {
-      "Consensus": 0.068,
       "Infrastructure": 0.839,
-      "Network": 0.019,
-      "Mempool": 0.0,
       "Wallet": 0.053,
+      "Consensus": 0.068,
+      "Mempool": 0.0,
       "Script": 0.007,
+      "Network": 0.019,
       "Cryptography": 0.014
     },
+    "discussion": {
+      "Consensus": 0.619,
+      "Cryptography": 0.381
+    },
     "bips": {
-      "Infrastructure": 0.8,
-      "Consensus": 0.2
+      "Consensus": 0.2,
+      "Infrastructure": 0.8
     }
   },
   "expertise_domain_scores": {
     "Infrastructure": 0.6517,
+    "Wallet": 0.0159,
     "Consensus": 0.2442,
-    "Cryptography": 0.0804,
-    "Wallet": 0.0159
+    "Cryptography": 0.0804
   },
   "p2016_posts": 60.0,
   "modern_posts": 55.0,
@@ -273,20 +273,20 @@
       "testing-devtools": 4
     },
     "2025": {
-      "other": 19,
+      "other": 23,
       "mempool-fees": 4,
       "mining": 4,
-      "p2p-network": 5,
       "quantum": 2,
+      "scaling": 1,
       "taproot": 1,
       "utxo-sync": 3
     },
     "2026": {
-      "other": 57,
+      "other": 64,
       "mempool-fees": 5,
       "mining": 5,
-      "p2p-network": 4,
       "quantum": 13,
+      "scaling": 9,
       "signatures-sighash": 15,
       "taproot": 20,
       "testing-devtools": 6,

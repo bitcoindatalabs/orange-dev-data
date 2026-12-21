@@ -58,19 +58,19 @@
   "avg_pr_ack_velocity_days": 0.07163194444444444,
   "avg_concept_lead_time_days": null,
   "review_reciprocity": 4.0,
-  "hybrid_score": 0.7994,
-  "p2016_hybrid_score": 0.8758,
+  "hybrid_score": 0.7998,
+  "p2016_hybrid_score": 0.8759,
   "modern_hybrid_score": 0.3261,
   "impact_score": 38.0,
   "p2016_impact_score": 41.0,
   "modern_impact_score": 18.0,
-  "threads_started": 29.0,
-  "replies_sent": 88.0,
+  "threads_started": 31.0,
+  "replies_sent": 89.0,
   "ml_threads": 9.0,
-  "delving_threads": 20.0,
+  "delving_threads": 22.0,
   "bnoc_threads": 0.0,
   "ml_responses": 73.0,
-  "delving_responses": 15.0,
+  "delving_responses": 16.0,
   "bnoc_responses": 0.0,
   "first_active": "2015-08-06T12:33:49",
   "last_active": null,
@@ -82,9 +82,9 @@
   ],
   "expertise_by_source": {
     "discussion": {
-      "Cryptography": 0.314,
-      "Network": 0.371,
-      "L2": 0.314
+      "Cryptography": 0.324,
+      "L2": 0.324,
+      "Network": 0.353
     },
     "bips": {
       "Infrastructure": 0.5,
@@ -92,18 +92,18 @@
     }
   },
   "expertise_domain_scores": {
-    "Infrastructure": 0.3572,
-    "Cryptography": 0.0897,
-    "Network": 0.106,
-    "L2": 0.447
+    "Infrastructure": 0.357,
+    "Cryptography": 0.0925,
+    "L2": 0.4496,
+    "Network": 0.1008
   },
-  "p2016_posts": 116.0,
-  "modern_posts": 52.0,
+  "p2016_posts": 119.0,
+  "modern_posts": 55.0,
   "p2016_ml_posts": 81.0,
-  "p2016_delving_posts": 35.0,
+  "p2016_delving_posts": 38.0,
   "p2016_bnoc_posts": 0.0,
   "modern_ml_posts": 22.0,
-  "modern_delving_posts": 30.0,
+  "modern_delving_posts": 33.0,
   "modern_bnoc_posts": 0.0,
   "is_engineer": false,
   "is_reviewer": true,
@@ -145,9 +145,9 @@
   },
   "last_message": {
     "source": "delving",
-    "subject": "Hybrid Post Quantum Lightning Channels",
-    "date": "2026-12-12",
-    "link": "https://delvingbitcoin.org/t/hybrid-post-quantum-lightning-channels/3575/1"
+    "subject": "Re: Exploring P-521 for Bitcoin: BIP 32, Schnorr, and MuSig2",
+    "date": "2026-12-18",
+    "link": "https://delvingbitcoin.org/t/exploring-p-521-for-bitcoin-bip-32-schnorr-and-musig2/3723/15"
   },
   "social_history": {
     "2015": {
@@ -161,11 +161,10 @@
       "taproot": 2
     },
     "2018": {
-      "other": 9,
+      "other": 11,
       "lightning": 2,
       "mempool-fees": 4,
       "p2p-network": 14,
-      "signatures-sighash": 2,
       "taproot": 1
     },
     "2019": {
@@ -174,9 +173,9 @@
     "2020": {
       "lightning": 5,
       "mempool-fees": 6,
-      "other": 4,
+      "multisig-threshold": 1,
       "p2p-network": 1,
-      "signatures-sighash": 1,
+      "other": 4,
       "tokens-runes": 1
     },
     "2021": {
@@ -187,9 +186,9 @@
     },
     "2022": {
       "lightning": 1,
-      "other": 2,
+      "multisig-threshold": 2,
       "quantum": 1,
-      "signatures-sighash": 1,
+      "other": 1,
       "taproot": 10,
       "tokens-runes": 8
     },
@@ -201,28 +200,29 @@
       "tokens-runes": 3
     },
     "2024": {
-      "other": 13,
+      "other": 9,
       "lightning": 4,
+      "multisig-threshold": 3,
       "taproot": 1
     },
     "2025": {
       "other": 19,
       "lightning": 7,
       "mempool-fees": 1,
+      "multisig-threshold": 1,
       "p2p-network": 5,
       "quantum": 2,
-      "signatures-sighash": 1,
       "taproot": 2
     },
     "2026": {
-      "other": 31,
+      "other": 39,
       "lightning": 4,
+      "multisig-threshold": 6,
       "p2p-network": 4,
-      "quantum": 20,
-      "signatures-sighash": 7,
-      "taproot": 9,
+      "quantum": 21,
+      "taproot": 11,
       "tokens-runes": 1,
-      "wallet-keys": 12
+      "wallet-keys": 14
     }
   }
 }

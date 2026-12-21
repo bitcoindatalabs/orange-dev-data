@@ -58,47 +58,47 @@
   "review_reciprocity": 2.6869565217391305,
   "hybrid_score": 0.5677,
   "p2016_hybrid_score": 0.5696,
-  "modern_hybrid_score": 0.5452,
+  "modern_hybrid_score": 0.5451,
   "impact_score": 29.0,
   "p2016_impact_score": 29.0,
   "modern_impact_score": 28.0,
-  "threads_started": 20.0,
-  "replies_sent": 11.0,
+  "threads_started": 21.0,
+  "replies_sent": 10.0,
   "ml_threads": 0.0,
-  "delving_threads": 20.0,
+  "delving_threads": 21.0,
   "bnoc_threads": 0.0,
   "ml_responses": 0.0,
-  "delving_responses": 10.0,
+  "delving_responses": 9.0,
   "bnoc_responses": 1.0,
   "first_active": null,
   "last_active": null,
   "dev_type": "Builder",
   "expertise_domains": [
     "Infrastructure",
-    "Mining",
-    "Script"
+    "Script",
+    "Mining"
   ],
   "expertise_by_source": {
-    "discussion": {
-      "Mining": 0.55,
-      "Script": 0.45
-    },
     "code": {
-      "Consensus": 0.004,
       "Infrastructure": 0.838,
-      "Network": 0.071,
-      "Mempool": 0.004,
       "Wallet": 0.058,
+      "Consensus": 0.004,
+      "Mempool": 0.004,
       "Script": 0.025,
+      "Network": 0.071,
       "Cryptography": 0.001
+    },
+    "discussion": {
+      "Script": 0.5,
+      "Mining": 0.5
     }
   },
   "expertise_domain_scores": {
     "Infrastructure": 0.5025,
-    "Mining": 0.2199,
-    "Network": 0.0426,
     "Wallet": 0.0348,
-    "Script": 0.1949
+    "Script": 0.2149,
+    "Mining": 0.1999,
+    "Network": 0.0426
   },
   "p2016_posts": 31.0,
   "modern_posts": 28.0,
@@ -184,9 +184,9 @@
   },
   "last_message": {
     "source": "delving",
-    "subject": "Re: Design for a Bitcoin cryptography upgrade",
-    "date": "2026-12-10",
-    "link": "https://delvingbitcoin.org/t/design-for-a-bitcoin-cryptography-upgrade/3338/131"
+    "subject": "Quality Assurance in Bitcoin's Post-Quantum Efforts",
+    "date": "2026-12-15",
+    "link": "https://delvingbitcoin.org/t/quality-assurance-in-bitcoins-post-quantum-efforts/3709/1"
   },
   "social_history": {
     "2023": {
@@ -195,10 +195,10 @@
     },
     "2024": {
       "other": 2,
-      "mining": 4,
+      "mining": 3,
       "privacy": 1,
       "script-opcodes": 3,
-      "testing-devtools": 9
+      "testing-devtools": 8
     },
     "2025": {
       "mining": 1,
@@ -209,11 +209,11 @@
       "other": 1
     },
     "2026": {
-      "other": 10,
+      "other": 11,
       "p2p-network": 3,
       "payment-protocol": 3,
       "testing-devtools": 5,
-      "vaults": 3
+      "vaults": 4
     }
   }
 }

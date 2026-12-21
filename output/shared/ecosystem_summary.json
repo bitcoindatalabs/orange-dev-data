@@ -1,38 +1,38 @@
 {
   "generated_at": "2026-12-20",
   "groups": {
-    "committers": 1306,
-    "reviewers": 5520,
-    "research": 1894,
+    "committers": 1305,
+    "reviewers": 5519,
+    "research": 1876,
     "standards": 165,
-    "total_active": 6942,
-    "total_registry": 7681
+    "total_active": 6922,
+    "total_registry": 7661
   },
   "venn_4": {
     "0001": 8,
-    "0010": 1271,
+    "0010": 1252,
     "0011": 22,
-    "0100": 4039,
+    "0100": 4036,
     "0101": 9,
-    "0110": 244,
+    "0110": 247,
     "0111": 43,
-    "1000": 108,
+    "1000": 109,
     "1001": 1,
-    "1010": 11,
+    "1010": 10,
     "1011": 1,
     "1100": 882,
     "1101": 1,
-    "1110": 222,
+    "1110": 221,
     "1111": 80
   },
   "venn_summary": {
-    "code_only": 108,
-    "review_only": 4039,
-    "research_only": 1271,
+    "code_only": 109,
+    "review_only": 4036,
+    "research_only": 1252,
     "standards_only": 8,
     "all_four": 80,
     "code_review": 882,
-    "review_research": 244,
+    "review_research": 247,
     "research_standards": 22
   },
   "rd_focus": {},
@@ -50,8 +50,8 @@
     "new_coders_90d": 26,
     "new_coders_30d": 8,
     "new_coders_7d": 0,
-    "new_discussants_90d": 219,
-    "new_discussants_7d": 10,
+    "new_discussants_90d": 232,
+    "new_discussants_7d": 48,
     "window_days": 90
   },
   "prs": {
@@ -76,20 +76,20 @@
       {
         "category": "taproot",
         "label": "Taproot",
-        "count": 505,
-        "share": 36.0
+        "count": 564,
+        "share": 31.5
       },
       {
         "category": "quantum",
         "label": "Quantum",
-        "count": 309,
-        "share": 22.0
+        "count": 545,
+        "share": 30.4
       },
       {
-        "category": "mining",
-        "label": "Mining",
-        "count": 80,
-        "share": 5.7
+        "category": "wallet-keys",
+        "label": "Wallet Keys",
+        "count": 99,
+        "share": 5.5
       }
     ],
     "top_bips": [
@@ -102,13 +102,13 @@
       {
         "bip_id": "32",
         "title": "Hierarchical Deterministic Wallets",
-        "mentions": 278,
+        "mentions": 295,
         "theme": "Wallet & Keys"
       },
       {
         "bip_id": "39",
         "title": "Mnemonic code for generating deterministic keys",
-        "mentions": 229,
+        "mentions": 228,
         "theme": "Wallet & Keys"
       }
     ],

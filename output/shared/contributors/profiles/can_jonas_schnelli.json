@@ -1,7 +1,7 @@
 {
   "display_name": "Jonas Schnelli",
   "github_login_final": "jonasschnelli",
-  "delving_username_final": null,
+  "delving_username_final": "jonasschnelli",
   "bnoc_username_final": null,
   "uuid": "can_jonas_schnelli",
   "badges": {
@@ -64,22 +64,22 @@
   "avg_pr_ack_velocity_days": 13.971309079055322,
   "avg_concept_lead_time_days": 37.47512433087384,
   "review_reciprocity": 5.259615384615385,
-  "hybrid_score": 2.7258,
-  "p2016_hybrid_score": 1.7997,
-  "modern_hybrid_score": 0.2412,
+  "hybrid_score": 2.7253,
+  "p2016_hybrid_score": 1.7981,
+  "modern_hybrid_score": 0.2408,
   "impact_score": 81.0,
   "p2016_impact_score": 66.0,
   "modern_impact_score": 13.0,
-  "threads_started": 13.0,
-  "replies_sent": 99.0,
+  "threads_started": 14.0,
+  "replies_sent": 101.0,
   "ml_threads": 13.0,
-  "delving_threads": 0.0,
+  "delving_threads": 1.0,
   "bnoc_threads": 0.0,
   "ml_responses": 99.0,
-  "delving_responses": 0.0,
+  "delving_responses": 2.0,
   "bnoc_responses": 0.0,
   "first_active": "2013-10-08T05:31:06",
-  "last_active": "2026-05-07T00:25:09",
+  "last_active": null,
   "dev_type": "Protocol Designer",
   "expertise_domains": [
     "Infrastructure",
@@ -87,18 +87,18 @@
     "Wallet"
   ],
   "expertise_by_source": {
-    "discussion": {
-      "Network": 0.7,
-      "Wallet": 0.3
-    },
     "code": {
-      "Consensus": 0.018,
       "Infrastructure": 0.763,
-      "Network": 0.041,
-      "Mempool": 0.003,
       "Wallet": 0.17,
+      "Consensus": 0.018,
+      "Mempool": 0.003,
       "Script": 0.001,
+      "Network": 0.041,
       "Cryptography": 0.003
+    },
+    "discussion": {
+      "Wallet": 0.316,
+      "Network": 0.684
     },
     "bips": {
       "Infrastructure": 0.8,
@@ -107,23 +107,23 @@
   },
   "expertise_domain_scores": {
     "Infrastructure": 0.6291,
-    "Network": 0.2524,
-    "Wallet": 0.111
+    "Wallet": 0.1142,
+    "Network": 0.2492
   },
-  "p2016_posts": 98.0,
-  "modern_posts": 2.0,
+  "p2016_posts": 101.0,
+  "modern_posts": 5.0,
   "p2016_ml_posts": 98.0,
-  "p2016_delving_posts": 0.0,
+  "p2016_delving_posts": 3.0,
   "p2016_bnoc_posts": 0.0,
   "modern_ml_posts": 2.0,
-  "modern_delving_posts": 0.0,
+  "modern_delving_posts": 3.0,
   "modern_bnoc_posts": 0.0,
   "is_engineer": true,
   "is_reviewer": true,
   "is_researcher": true,
   "is_bip_author": true,
   "global_first_active": "2011-01-06T13:59:02",
-  "global_last_active": "2026-05-07T00:25:09",
+  "global_last_active": "2025-07-11T11:18:07",
   "github_location": "World",
   "github_company": "Bitcoin Core",
   "github_bio": "Former Bitcoin Core Developer & Maintainer (2013-2021)",
@@ -133,6 +133,7 @@
   "activity_status": "Active",
   "is_top_50": false,
   "github_url": "https://github.com/jonasschnelli",
+  "delving_url": "https://delvingbitcoin.org/u/jonasschnelli",
   "commit_history": {
     "2011": {
       "Merge": 5.0
@@ -278,10 +279,10 @@
     "link": "https://gnusha.org/pi/bitcoindev/AA2AE1E2-D0FF-4036-878C-2DDDD9080F6F@include7.ch"
   },
   "last_message": {
-    "source": "mailing_list",
-    "subject": "Re: [bitcoindev] A Post-Quantum Path for BIP 324",
-    "date": "2026-05-07",
-    "link": "https://gnusha.org/pi/bitcoindev/547ADFCA-2BB1-4E16-A26A-C92262EBBD84@gmail.com"
+    "source": "delving",
+    "subject": "Re: Hashstone: Hashcover + P-521",
+    "date": "2026-12-20",
+    "link": "https://delvingbitcoin.org/t/hashstone-hashcover-p-521/3835/34"
   },
   "social_history": {
     "2013": {
@@ -337,8 +338,12 @@
       "other": 1
     },
     "2026": {
+      "multisig-threshold": 3,
       "p2p-network": 1,
-      "other": 1
+      "privacy": 3,
+      "other": 10,
+      "segwit": 3,
+      "wallet-keys": 3
     }
   }
 }

@@ -57,15 +57,15 @@
   "avg_concept_lead_time_days": 15.037459490740739,
   "review_reciprocity": 6.923076923076923,
   "hybrid_score": 0.6052,
-  "p2016_hybrid_score": 0.6626,
+  "p2016_hybrid_score": 0.6625,
   "modern_hybrid_score": 0.7981,
   "impact_score": 30.0,
   "p2016_impact_score": 33.0,
   "modern_impact_score": 38.0,
-  "threads_started": 110.0,
+  "threads_started": 111.0,
   "replies_sent": 339.0,
   "ml_threads": 1.0,
-  "delving_threads": 53.0,
+  "delving_threads": 54.0,
   "bnoc_threads": 56.0,
   "ml_responses": 8.0,
   "delving_responses": 23.0,
@@ -79,32 +79,32 @@
     "Mining"
   ],
   "expertise_by_source": {
-    "discussion": {
-      "Mining": 0.362,
-      "Mempool": 0.319,
-      "Network": 0.319
-    },
     "code": {
-      "Consensus": 0.011,
       "Infrastructure": 0.947,
-      "Network": 0.037,
+      "Wallet": 0.002,
+      "Consensus": 0.011,
       "Mempool": 0.002,
-      "Wallet": 0.002
+      "Network": 0.037
+    },
+    "discussion": {
+      "Mempool": 0.319,
+      "Mining": 0.362,
+      "Network": 0.319
     }
   },
   "expertise_domain_scores": {
     "Infrastructure": 0.5685,
+    "Mempool": 0.1289,
     "Mining": 0.1449,
-    "Network": 0.1499,
-    "Mempool": 0.1289
+    "Network": 0.1499
   },
-  "p2016_posts": 449.0,
-  "modern_posts": 441.0,
+  "p2016_posts": 450.0,
+  "modern_posts": 442.0,
   "p2016_ml_posts": 9.0,
-  "p2016_delving_posts": 76.0,
+  "p2016_delving_posts": 77.0,
   "p2016_bnoc_posts": 364.0,
   "modern_ml_posts": 3.0,
-  "modern_delving_posts": 74.0,
+  "modern_delving_posts": 75.0,
   "modern_bnoc_posts": 364.0,
   "is_engineer": true,
   "is_reviewer": true,
@@ -218,17 +218,17 @@
       "mempool-fees": 26,
       "mining": 32,
       "p2p-network": 32,
-      "security": 2,
+      "security": 1,
       "spam-filtering": 31,
       "taproot": 19
     },
     "2026": {
-      "other": 269,
-      "core-dev": 54,
-      "mempool-fees": 141,
+      "other": 268,
+      "core-dev": 55,
+      "mempool-fees": 142,
       "mining": 158,
       "p2p-network": 99,
-      "security": 47,
+      "security": 44,
       "spam-filtering": 47,
       "taproot": 14
     }

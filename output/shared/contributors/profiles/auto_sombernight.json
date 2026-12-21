@@ -49,9 +49,9 @@
   "avg_pr_ack_velocity_days": 0.47248263888888886,
   "avg_concept_lead_time_days": null,
   "review_reciprocity": 2.8,
-  "hybrid_score": 0.218,
-  "p2016_hybrid_score": 0.2284,
-  "modern_hybrid_score": 0.2112,
+  "hybrid_score": 0.2179,
+  "p2016_hybrid_score": 0.2283,
+  "modern_hybrid_score": 0.211,
   "impact_score": 12.0,
   "p2016_impact_score": 13.0,
   "modern_impact_score": 12.0,
@@ -72,20 +72,20 @@
     "Consensus"
   ],
   "expertise_by_source": {
-    "discussion": {
-      "Cryptography": 0.306,
-      "Consensus": 0.347,
-      "Wallet": 0.347
-    },
     "code": {
       "Wallet": 0.75,
       "Script": 0.25
+    },
+    "discussion": {
+      "Consensus": 0.348,
+      "Cryptography": 0.304,
+      "Wallet": 0.348
     }
   },
   "expertise_domain_scores": {
-    "Consensus": 0.1388,
-    "Cryptography": 0.1224,
-    "Wallet": 0.5888,
+    "Wallet": 0.5892,
+    "Consensus": 0.1392,
+    "Cryptography": 0.1216,
     "Script": 0.15
   },
   "p2016_posts": 15.0,
@@ -139,13 +139,11 @@
   },
   "social_history": {
     "2018": {
-      "other": 1,
-      "privacy": 1,
+      "other": 2,
       "wallet-keys": 1
     },
     "2019": {
-      "other": 1,
-      "privacy": 1,
+      "other": 2,
       "wallet-keys": 1
     },
     "2021": {
@@ -160,6 +158,7 @@
       "other": 1,
       "signatures-sighash": 5,
       "taproot": 5,
+      "vaults": 5,
       "wallet-keys": 5
     }
   }

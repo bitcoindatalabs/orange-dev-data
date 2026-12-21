@@ -54,16 +54,16 @@
   "avg_pr_ack_velocity_days": 7.689291029704201,
   "avg_concept_lead_time_days": 10.5211629372428,
   "review_reciprocity": 3.8636363636363638,
-  "hybrid_score": 0.5681,
+  "hybrid_score": 0.5682,
   "p2016_hybrid_score": 0.5743,
   "modern_hybrid_score": 0.5735,
   "impact_score": 29.0,
   "p2016_impact_score": 29.0,
   "modern_impact_score": 29.0,
-  "threads_started": 8.0,
+  "threads_started": 9.0,
   "replies_sent": 12.0,
   "ml_threads": 0.0,
-  "delving_threads": 6.0,
+  "delving_threads": 7.0,
   "bnoc_threads": 2.0,
   "ml_responses": 0.0,
   "delving_responses": 1.0,
@@ -77,30 +77,30 @@
     "Mempool"
   ],
   "expertise_by_source": {
-    "discussion": {
-      "Mempool": 0.39,
-      "Network": 0.61
-    },
     "code": {
-      "Consensus": 0.117,
       "Infrastructure": 0.717,
-      "Network": 0.153,
-      "Wallet": 0.014
+      "Wallet": 0.014,
+      "Consensus": 0.117,
+      "Network": 0.153
+    },
+    "discussion": {
+      "Mempool": 0.389,
+      "Network": 0.611
     }
   },
   "expertise_domain_scores": {
     "Infrastructure": 0.4299,
     "Consensus": 0.0702,
-    "Network": 0.3356,
-    "Mempool": 0.1559
+    "Mempool": 0.1555,
+    "Network": 0.336
   },
-  "p2016_posts": 20.0,
-  "modern_posts": 19.0,
+  "p2016_posts": 21.0,
+  "modern_posts": 20.0,
   "p2016_ml_posts": 0.0,
-  "p2016_delving_posts": 7.0,
+  "p2016_delving_posts": 8.0,
   "p2016_bnoc_posts": 13.0,
   "modern_ml_posts": 0.0,
-  "modern_delving_posts": 6.0,
+  "modern_delving_posts": 7.0,
   "modern_bnoc_posts": 13.0,
   "is_engineer": true,
   "is_reviewer": true,
@@ -183,10 +183,10 @@
     "link": "https://delvingbitcoin.org/t/per-peer-memory-usage/194/4"
   },
   "last_message": {
-    "source": "bnoc",
-    "subject": "Re: Block staller /Satoshi:0.19.0.1/ (ViaBTC bitpeer)",
-    "date": "2026-12-07",
-    "link": "https://bnoc.xyz/t/block-staller-satoshi-0-19-0-1-viabtc-bitpeer/214/5"
+    "source": "delving",
+    "subject": "Re: Waystone: Bitcoin cryptography upgrade proposal",
+    "date": "2026-12-18",
+    "link": "https://delvingbitcoin.org/t/waystone-bitcoin-cryptography-upgrade-proposal/3789/40"
   },
   "social_history": {
     "2023": {
@@ -206,13 +206,14 @@
     },
     "2026": {
       "core-dev": 1,
-      "other": 4,
-      "lightning": 2,
+      "hard-fork-block-size": 2,
+      "other": 9,
       "mempool-fees": 5,
       "mining": 3,
       "p2p-network": 8,
       "security": 6,
-      "spam-filtering": 5
+      "spam-filtering": 5,
+      "taproot": 3
     }
   }
 }

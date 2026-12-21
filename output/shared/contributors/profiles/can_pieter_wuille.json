@@ -72,13 +72,13 @@
   "impact_score": 90.0,
   "p2016_impact_score": 78.0,
   "modern_impact_score": 60.0,
-  "threads_started": 169.0,
-  "replies_sent": 617.0,
+  "threads_started": 189.0,
+  "replies_sent": 638.0,
   "ml_threads": 67.0,
-  "delving_threads": 102.0,
+  "delving_threads": 122.0,
   "bnoc_threads": 0.0,
   "ml_responses": 458.0,
-  "delving_responses": 158.0,
+  "delving_responses": 179.0,
   "bnoc_responses": 1.0,
   "first_active": "2011-06-17T05:31:25",
   "last_active": null,
@@ -89,43 +89,43 @@
     "Script"
   ],
   "expertise_by_source": {
-    "discussion": {
-      "Mining": 0.455,
-      "Mempool": 0.545
-    },
     "code": {
-      "Consensus": 0.035,
       "Infrastructure": 0.799,
-      "Network": 0.071,
-      "Mempool": 0.01,
       "Wallet": 0.015,
+      "Consensus": 0.035,
+      "Mempool": 0.01,
       "Script": 0.053,
+      "Network": 0.071,
       "Cryptography": 0.016
     },
+    "discussion": {
+      "Mempool": 0.591,
+      "Mining": 0.409
+    },
     "bips": {
-      "Infrastructure": 0.111,
-      "Network": 0.037,
-      "Wallet": 0.037,
       "Consensus": 0.556,
+      "Infrastructure": 0.111,
+      "Wallet": 0.037,
+      "Network": 0.037,
       "Script": 0.259
     }
   },
   "expertise_domain_scores": {
     "Infrastructure": 0.2953,
-    "Mining": 0.091,
-    "Consensus": 0.2886,
-    "Network": 0.0398,
-    "Mempool": 0.112,
     "Wallet": 0.023,
-    "Script": 0.1454
+    "Consensus": 0.2886,
+    "Mempool": 0.1212,
+    "Script": 0.1454,
+    "Mining": 0.0818,
+    "Network": 0.0398
   },
-  "p2016_posts": 441.0,
-  "modern_posts": 260.0,
+  "p2016_posts": 482.0,
+  "modern_posts": 275.0,
   "p2016_ml_posts": 180.0,
-  "p2016_delving_posts": 260.0,
+  "p2016_delving_posts": 301.0,
   "p2016_bnoc_posts": 1.0,
   "modern_ml_posts": 27.0,
-  "modern_delving_posts": 232.0,
+  "modern_delving_posts": 247.0,
   "modern_bnoc_posts": 1.0,
   "is_engineer": true,
   "is_reviewer": true,
@@ -557,55 +557,52 @@
   },
   "last_message": {
     "source": "delving",
-    "subject": "Re: Subject: Question About the Technical Direction of Bitcoin’s Post-Quantum Upgrade",
-    "date": "2026-12-14",
-    "link": "https://delvingbitcoin.org/t/subject-question-about-the-technical-direction-of-bitcoin-s-post-quantum-upgrade/3654/2"
+    "subject": "Re: Waystone: Bitcoin cryptography upgrade proposal",
+    "date": "2026-12-20",
+    "link": "https://delvingbitcoin.org/t/waystone-bitcoin-cryptography-upgrade-proposal/3789/123"
   },
   "social_history": {
     "2011": {
-      "other": 33,
+      "other": 37,
       "mempool-fees": 2,
-      "mining": 1,
-      "script-opcodes": 4
+      "mining": 1
     },
     "2012": {
-      "other": 55,
+      "other": 59,
       "mempool-fees": 2,
       "mining": 11,
-      "script-opcodes": 4,
       "segwit": 1
     },
     "2013": {
-      "other": 51,
+      "other": 53,
       "hard-fork-block-size": 4,
       "mempool-fees": 3,
       "mining": 6,
-      "script-opcodes": 2,
       "taproot": 2
     },
     "2014": {
-      "other": 65,
+      "other": 83,
       "mempool-fees": 12,
       "mining": 5,
-      "script-opcodes": 19,
       "segwit": 9,
+      "signatures-sighash": 1,
       "taproot": 1
     },
     "2015": {
-      "other": 85,
+      "other": 90,
       "hard-fork-block-size": 40,
       "mempool-fees": 4,
       "mining": 29,
-      "script-opcodes": 13,
       "segwit": 6,
+      "signatures-sighash": 8,
       "taproot": 1
     },
     "2016": {
-      "other": 20,
+      "other": 23,
       "hard-fork-block-size": 1,
       "mempool-fees": 2,
-      "script-opcodes": 4,
       "segwit": 5,
+      "signatures-sighash": 1,
       "taproot": 1
     },
     "2017": {
@@ -616,30 +613,32 @@
       "taproot": 1
     },
     "2018": {
-      "other": 31,
+      "other": 29,
       "mempool-fees": 2,
-      "script-opcodes": 1,
       "segwit": 3,
+      "signatures-sighash": 3,
       "taproot": 7
     },
     "2019": {
       "mining": 1,
-      "other": 6,
-      "script-opcodes": 5,
+      "other": 10,
       "segwit": 8,
+      "signatures-sighash": 1,
       "taproot": 11
     },
     "2020": {
       "mining": 2,
-      "other": 11,
+      "other": 6,
       "segwit": 8,
+      "signatures-sighash": 5,
       "taproot": 7
     },
     "2021": {
-      "other": 20,
+      "other": 19,
       "mempool-fees": 3,
       "mining": 1,
       "segwit": 8,
+      "signatures-sighash": 1,
       "taproot": 7
     },
     "2022": {
@@ -648,40 +647,38 @@
       "taproot": 2
     },
     "2023": {
-      "other": 16,
-      "mempool-fees": 24,
+      "other": 21,
+      "mempool-fees": 50,
       "mining": 1,
       "quantum": 1,
-      "script-opcodes": 2,
       "taproot": 6
     },
     "2024": {
-      "other": 45,
+      "other": 52,
       "hard-fork-block-size": 4,
       "mempool-fees": 25,
       "mining": 14,
-      "script-opcodes": 7,
       "segwit": 1,
       "taproot": 4
     },
     "2025": {
-      "other": 76,
-      "hard-fork-block-size": 9,
-      "mempool-fees": 61,
+      "other": 82,
+      "hard-fork-block-size": 8,
+      "mempool-fees": 60,
       "mining": 67,
       "quantum": 12,
-      "script-opcodes": 10,
-      "taproot": 11
+      "signatures-sighash": 2,
+      "taproot": 10
     },
     "2026": {
-      "other": 289,
-      "hard-fork-block-size": 26,
-      "mempool-fees": 31,
+      "other": 324,
+      "hard-fork-block-size": 24,
+      "mempool-fees": 32,
       "mining": 37,
-      "quantum": 65,
-      "script-opcodes": 12,
-      "segwit": 31,
-      "taproot": 67
+      "quantum": 78,
+      "segwit": 53,
+      "signatures-sighash": 67,
+      "taproot": 83
     }
   }
 }

@@ -219,37 +219,35 @@ Summary of the core dev IRC meeting on 2026-12-17 with 25 participants.
 ## 🗣️ Research & Governance
 Top active threads across mailing lists and research forums.
 
+### [Waystone: Bitcoin cryptography upgrade proposal](https://delvingbitcoin.org/t/waystone-bitcoin-cryptography-upgrade-proposal/3789/1)
+**Source:** Delving | **Started By:** {'username': 'Pieter Wuille', 'uuid': 'can_pieter_wuille'} | **Messages:** 130
+> Bitcoin developers are discussing how to improve transaction rules and flexibility, making future wallet upgrades smoother and more private for everyday users.
+
+**Technical Details:** The thread debates soft fork requirements and leaf type flexibility, specifically focusing on P2MR spending rules, soft fork dependencies, and the inclusion of a standalone secp256k1 leaf. Proponents argue that an optional secp256k1 leaf simplifies migration and prevents over-prescriptive consensus rules, while counterarguments address ecosystem predictability and reliance on future consensus changes. Developers are weighing whether alternative proof constructions can bypass the need for explicit GSR soft forks entirely.
+
 ### [Why Bitcoin needs to move off secp256k1 quickly](https://delvingbitcoin.org/t/why-bitcoin-needs-to-move-off-secp256k1-quickly/3588/45)
-**Source:** Delving | **Started By:** {'username': 'Tim Ruffing', 'uuid': 'can_tim_ruffing'} | **Messages:** 7
-> Bitcoin developers are discussing how to better protect the network against theoretical mathematical attacks on its underlying cryptography. The goal is to proactively strengthen digital signatures to keep user funds secure long into the future.
+**Source:** Delving | **Started By:** {'username': 'Tim Ruffing', 'uuid': 'can_tim_ruffing'} | **Messages:** 41
+> Bitcoin developers are actively discussing recent cryptographic research regarding elliptic curve security to ensure the network remains safe against emerging mathematical threats. This vigilance protects user funds by evaluating proactive defensive measures before any risks materialize.
 
-**Technical Details:** The thread evaluates the urgency and architectural implications of adopting post-quantum or alternative elliptic curve signature schemes for Bitcoin hardening. Contributors debate the asymmetry of institutional upgrade timelines and the historical precedent of cryptographic agility. A central theme is evaluating defense-in-depth principles, specifically contrasting hashed public key designs like P2PKH against newer Taproot structures. The community is weighing whether immediate protocol changes are necessary or if current risk models allow for a more measured transition schedule.
+**Technical Details:** The thread revolves around the implications of Kaiyi Zhang's analysis on recent progress regarding the Discrete Logarithm Problem and its potential impact on elliptic curves used in Bitcoin. Participants are debating the community's historical complacency versus proactive defensiveness regarding protocol tripwires and upgrades. The architectural debate touches on whether to implement mandatory or optional protocol protections against advanced cryptographic attacks. Ultimately, developers are assessing how to fortify signature schemes and coordinate network-wide preparedness against theoretical breakthroughs in discrete log solvers.
 
-### [[bitcoindev] Idea vetting: MSE-1, a migration-safety envelope for
- post-quantum Bitcoin migration](https://gnusha.org/pi/bitcoindev/CAHC0vspTpKyzdFNH9k6ZSnO2RdfbP=Arx=FrUm53RaJ3AZxjRQ@mail.gmail.com)
-**Source:** Mailing List | **Started By:** {'username': 'EslaM “Mr_X” HeshAM', 'uuid': 'auto_eslam_mr_x_hesham'} | **Messages:** 3
-> Developers are exploring strategies to secure existing Bitcoin holdings against future quantum computing threats. This research ensures Bitcoin can safely transition user funds to quantum-resistant cryptography without disrupting the network.
+### [Hashstone: Hashcover + P-521](https://delvingbitcoin.org/t/hashstone-hashcover-p-521/3835/1)
+**Source:** Delving | **Started By:** {'username': "James O'Beirne", 'uuid': 'can_james_o_beirne'} | **Messages:** 34
+> Developers are discussing the integration of the P-521 elliptic curve into Bitcoin via Hashstone to meet community demands. This update aims to provide more cryptographic options while carefully balancing user privacy and system security.
 
-**Technical Details:** The discussion evaluates 'Q-Migrate,' an independent research proposal tackling the complex operational migration of existing UTXOs to post-quantum signatures. Recent replies analyze how existing standards like PSBT (BIP 174 and BIP 370) handle the necessary transaction workflows and display requirements. Participants are vetting the feasibility of these transition paths, focusing on how PSBT extensions and legacy sunset mechanisms integrate into the migration architecture. Next steps involve rigorous feedback on edge cases regarding key management and wallet interaction during the migration process.
+**Technical Details:** The debate centers on Hashstone, an extension of Hashcover that introduces P-521 elliptic curve cryptography to address widespread community demand for alternative ECC choices. Participants are analyzing the privacy implications for everyday users who share public key information and weighing the quantum hardness of hash locks versus elliptic curve assumptions. Discussion also touches on address formats like bc1z and whether adding these options alters the underlying cryptographic strength. The architectural path forward requires evaluating the exact trade-offs of expanding curve support without compromising the minimal-change philosophy of Bitcoin upgrades.
 
-### [[bitcoindev] Calendar-slotted stateful signing and role-encoded seed
- phrases for SHRINCS](https://gnusha.org/pi/bitcoindev/CAMFE_MqQz2A0Y8WXmPqoP17s_pt-nH8rygz13uRggsjc=niFvA@mail.gmail.com)
-**Source:** Mailing List | **Started By:** {'username': 'Brian Goss', 'uuid': 'auto_brian_goss'} | **Messages:** 3
-> Developers are exploring how Bitcoin can serve as a reliable time clock to improve data recovery and security. This helps ensure that restored wallets and systems stay accurate without relying on traditional clocks.
+### [What survives an elliptic-curve break? Ownership, recovery, and migration of existing coins](https://delvingbitcoin.org/t/what-survives-an-elliptic-curve-break-ownership-recovery-and-migration-of-existing-coins/3637/7)
+**Source:** Delving | **Started By:** {'username': 'Faycal', 'uuid': 'auto_faycal'} | **Messages:** 27
+> Developers are discussing how to better protect Bitcoin holders against theft and for-profit attackers. The goal is to design security measures that give rightful owners enough time to respond during a breach.
 
-**Technical Details:** The discussion focuses on managing SHRINCS signatures and state cutoffs by leveraging Bitcoin block height as a decentralized clock. Connor Avila notes similarities with P2QOP recovery methods, utilizing block height validated against user-perceived dates. Other contributors raise critical questions regarding edge cases, specifically how to handle partial records and maintain strict state cutoffs. The next steps involve refining these cutoff assumptions to ensure robust synchronization during post-restore keying.
+**Technical Details:** The discussion focuses on section 19 of the protocol notes, evaluated against v2.3 and v2.4 implementations. Participants are analyzing security mechanisms aimed at disincentivizing for-profit attackers by delaying extraction. The architectural debate centers on whether pre-break commitments are strictly necessary or if built-in time delays alone provide sufficient protection. Contributors are currently reviewing code versions and aligning their threat models to finalize these defensive measures.
 
-### [P2QOP: a gated Schnorr leaf and a hash-based one-time key in one output](https://delvingbitcoin.org/t/p2qop-a-gated-schnorr-leaf-and-a-hash-based-one-time-key-in-one-output/3650/1)
-**Source:** Delving | **Started By:** {'username': 'Connor Avila', 'uuid': 'auto_connor_avila'} | **Messages:** 3
-> Bitcoin developers are discussing how to design new address types using advanced cryptographic keys that automatically retire after a single use, enhancing long-term security. This improvement aims to make future Bitcoin transactions safer and more efficient without requiring disruptive network upgrades later.
+### [SHRINCS: subaccounts for stateful signatures after a seed restore](https://delvingbitcoin.org/t/shrincs-subaccounts-for-stateful-signatures-after-a-seed-restore/3666/1)
+**Source:** Delving | **Started By:** {'username': 'Sjors Provoost', 'uuid': 'can_sjors_provoost'} | **Messages:** 24
+> Bitcoin developers are discussing how to make transaction signing stateless to improve wallet recovery and privacy. This advancement will make wallet backups safer and easier to manage without risking duplicate spending errors.
 
-**Technical Details:** The architectural debate centers on whether a secp256k1 leaf script can be embedded in a new output type without creating legacy maintenance debt or necessitating a future soft fork to disable it. Connor Avila's latest proposal introduces a default address structure holding four W keys in a compact tree arrangement, consisting of three standard keys and one certificate key. Each spend operation consumes the next available unused position sequentially, ensuring that the signing key never signs a second time. Developers must evaluate how this stateful consumption model interacts with existing script evaluation limits, mempool policies, and compact block propagation. Resolving this requires formalizing the key-rotation state machine within the proposed output descriptor framework.
-
-### [Subject: Question About the Technical Direction of Bitcoin’s Post-Quantum Upgrade](https://delvingbitcoin.org/t/subject-question-about-the-technical-direction-of-bitcoin-s-post-quantum-upgrade/3654/1)
-**Source:** Delving | **Started By:** {'username': 'Mrkkk1999', 'uuid': 'auto_mrkkk1999'} | **Messages:** 3
-> Bitcoin developers are discussing how to protect the network from future quantum computers. The goal is to ensure your funds remain safe for decades to come.
-
-**Technical Details:** The discussion centers on preparing Bitcoin for post-quantum cryptography by shifting away from a mindset of finding a single permanent algorithm. Instead, developers argue for a flexible architectural framework that can adapt to evolving cryptographic standards. This requires designing future upgrade paths that can transition smoothly between different quantum-resistant schemes without causing catastrophic network splits. The community is evaluating how to balance long-term security guarantees with the practical challenges of implementing cryptographic agility within Bitcoin's rigid consensus rules.
+**Technical Details:** The discussion centers on adopting stateless signing for SHRINCS, balancing state deletion before acknowledgments to avoid dangerous race conditions. Oren and Bruce explore leveraging outpoints alone without randomness to optimize seed recovery, though concurrent wallet recovery attempts risk creating conflicting transactions with identical signatures. Bruce shares regtest mock-script findings demonstrating that spent-outpoint tracking successfully identifies unspent outputs efficiently without relying on OP_RETURN data. The path forward requires formalizing safety constraints around state deletion order and evaluating whether deterministic outpoint-based recovery can safely eliminate entropy dependencies.
 
 ## 🏆 Contributor Shoutouts
 ### ✍️ Top Authors

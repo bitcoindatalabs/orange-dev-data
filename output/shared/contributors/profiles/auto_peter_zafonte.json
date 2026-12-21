@@ -53,12 +53,12 @@
   "p2016_impact_score": 10.0,
   "modern_impact_score": 10.0,
   "threads_started": 1.0,
-  "replies_sent": 0.0,
+  "replies_sent": 1.0,
   "ml_threads": 0.0,
   "delving_threads": 1.0,
   "bnoc_threads": 0.0,
   "ml_responses": 0.0,
-  "delving_responses": 0.0,
+  "delving_responses": 1.0,
   "bnoc_responses": 0.0,
   "first_active": null,
   "last_active": null,
@@ -69,29 +69,27 @@
     "Wallet"
   ],
   "expertise_by_source": {
-    "discussion": {
-      "Cryptography": 0.246,
-      "Consensus": 0.509,
-      "Wallet": 0.246
-    },
     "code": {
-      "Consensus": 0.5,
-      "Infrastructure": 0.5
+      "Infrastructure": 0.5,
+      "Consensus": 0.5
+    },
+    "discussion": {
+      "Consensus": 0.377,
+      "Wallet": 0.623
     }
   },
   "expertise_domain_scores": {
-    "Infrastructure": 0.2999,
-    "Consensus": 0.5034,
-    "Cryptography": 0.0984,
-    "Wallet": 0.0984
+    "Infrastructure": 0.3,
+    "Wallet": 0.2492,
+    "Consensus": 0.4508
   },
-  "p2016_posts": 1.0,
-  "modern_posts": 1.0,
+  "p2016_posts": 2.0,
+  "modern_posts": 2.0,
   "p2016_ml_posts": 0.0,
-  "p2016_delving_posts": 1.0,
+  "p2016_delving_posts": 2.0,
   "p2016_bnoc_posts": 0.0,
   "modern_ml_posts": 0.0,
-  "modern_delving_posts": 1.0,
+  "modern_delving_posts": 2.0,
   "modern_bnoc_posts": 0.0,
   "is_engineer": true,
   "is_reviewer": true,
@@ -123,18 +121,20 @@
   },
   "last_message": {
     "source": "delving",
-    "subject": "Re: Design for a Bitcoin cryptography upgrade",
-    "date": "2026-12-09",
-    "link": "https://delvingbitcoin.org/t/design-for-a-bitcoin-cryptography-upgrade/3338/110"
+    "subject": "Re: Exploring P-521 for Bitcoin: BIP 32, Schnorr, and MuSig2",
+    "date": "2026-12-16",
+    "link": "https://delvingbitcoin.org/t/exploring-p-521-for-bitcoin-bip-32-schnorr-and-musig2/3723/12"
   },
   "social_history": {
     "2026": {
+      "bip-process": 1,
       "covenants": 1,
-      "multisig-threshold": 1,
+      "multisig-threshold": 2,
       "quantum": 1,
       "signatures-sighash": 1,
-      "taproot": 1,
-      "wallet-keys": 1
+      "taproot": 2,
+      "vaults": 1,
+      "wallet-keys": 2
     }
   }
 }

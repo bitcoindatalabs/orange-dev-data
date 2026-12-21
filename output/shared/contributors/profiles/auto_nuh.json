@@ -47,46 +47,46 @@
   "avg_concept_lead_time_days": null,
   "review_reciprocity": null,
   "hybrid_score": 0.0048,
-  "p2016_hybrid_score": 0.0069,
-  "modern_hybrid_score": 0.017,
+  "p2016_hybrid_score": 0.0068,
+  "modern_hybrid_score": 0.0168,
   "impact_score": 0.0,
   "p2016_impact_score": 0.0,
   "modern_impact_score": 1.0,
   "threads_started": 9.0,
-  "replies_sent": 25.0,
+  "replies_sent": 30.0,
   "ml_threads": 0.0,
   "delving_threads": 9.0,
   "bnoc_threads": 0.0,
   "ml_responses": 0.0,
-  "delving_responses": 25.0,
+  "delving_responses": 30.0,
   "bnoc_responses": 0.0,
   "first_active": null,
   "last_active": null,
   "dev_type": "Participant",
   "expertise_domains": [
     "Mining",
-    "Script",
-    "Consensus"
+    "Consensus",
+    "Script"
   ],
   "expertise_by_source": {
     "discussion": {
-      "Mining": 0.405,
-      "Consensus": 0.262,
-      "Script": 0.333
+      "Consensus": 0.306,
+      "Script": 0.306,
+      "Mining": 0.389
     }
   },
   "expertise_domain_scores": {
-    "Mining": 0.405,
-    "Consensus": 0.262,
-    "Script": 0.333
+    "Consensus": 0.3057,
+    "Script": 0.3057,
+    "Mining": 0.3886
   },
-  "p2016_posts": 34.0,
-  "modern_posts": 34.0,
+  "p2016_posts": 39.0,
+  "modern_posts": 39.0,
   "p2016_ml_posts": 0.0,
-  "p2016_delving_posts": 34.0,
+  "p2016_delving_posts": 39.0,
   "p2016_bnoc_posts": 0.0,
   "modern_ml_posts": 0.0,
-  "modern_delving_posts": 34.0,
+  "modern_delving_posts": 39.0,
   "modern_bnoc_posts": 0.0,
   "is_engineer": false,
   "is_reviewer": false,
@@ -111,28 +111,27 @@
   },
   "last_message": {
     "source": "delving",
-    "subject": "Re: Design for a Bitcoin cryptography upgrade",
-    "date": "2026-12-11",
-    "link": "https://delvingbitcoin.org/t/design-for-a-bitcoin-cryptography-upgrade/3338/187"
+    "subject": "Re: Waystone: Bitcoin cryptography upgrade proposal",
+    "date": "2026-12-21",
+    "link": "https://delvingbitcoin.org/t/waystone-bitcoin-cryptography-upgrade-proposal/3789/131"
   },
   "social_history": {
     "2025": {
-      "bitvm": 4,
+      "other": 5,
       "covenants": 3,
       "script-opcodes": 3,
-      "taproot": 3,
-      "other": 1
+      "taproot": 3
     },
     "2026": {
-      "bitvm": 5,
-      "covenants": 19,
+      "other": 64,
+      "covenants": 20,
       "mining": 20,
-      "other": 41,
-      "quantum": 9,
-      "script-opcodes": 10,
+      "quantum": 14,
+      "script-opcodes": 11,
+      "segwit": 16,
       "soft-fork-activation": 14,
       "spam-filtering": 16,
-      "taproot": 10
+      "taproot": 15
     }
   }
 }

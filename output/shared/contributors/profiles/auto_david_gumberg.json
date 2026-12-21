@@ -50,8 +50,8 @@
   "avg_concept_lead_time_days": 4.26253432311622,
   "review_reciprocity": 5.979166666666667,
   "hybrid_score": 0.4909,
-  "p2016_hybrid_score": 0.4955,
-  "modern_hybrid_score": 0.5227,
+  "p2016_hybrid_score": 0.4954,
+  "modern_hybrid_score": 0.5224,
   "impact_score": 26.0,
   "p2016_impact_score": 26.0,
   "modern_impact_score": 27.0,
@@ -69,30 +69,30 @@
   "expertise_domains": [
     "Infrastructure",
     "Network",
-    "Consensus"
+    "Wallet"
   ],
   "expertise_by_source": {
-    "discussion": {
-      "Mempool": 0.233,
-      "Network": 0.419,
-      "Consensus": 0.349
-    },
     "code": {
       "Infrastructure": 0.717,
-      "Network": 0.027,
-      "Mempool": 0.009,
       "Wallet": 0.227,
+      "Mempool": 0.009,
       "Script": 0.002,
+      "Network": 0.027,
       "Cryptography": 0.018
+    },
+    "discussion": {
+      "Consensus": 0.333,
+      "Mempool": 0.238,
+      "Network": 0.429
     }
   },
   "expertise_domain_scores": {
-    "Infrastructure": 0.43,
-    "Consensus": 0.1395,
+    "Infrastructure": 0.4302,
+    "Wallet": 0.1362,
+    "Consensus": 0.1332,
     "Cryptography": 0.0108,
-    "Network": 0.1837,
-    "Mempool": 0.0986,
-    "Wallet": 0.1361
+    "Mempool": 0.1006,
+    "Network": 0.1878
   },
   "p2016_posts": 16.0,
   "modern_posts": 16.0,
@@ -180,7 +180,7 @@
       "taproot": 5
     },
     "2026": {
-      "other": 17,
+      "other": 20,
       "covenants": 3,
       "mempool-fees": 2,
       "mining": 3,

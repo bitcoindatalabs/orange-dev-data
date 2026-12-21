@@ -70,15 +70,15 @@
   ],
   "expertise_by_source": {
     "discussion": {
-      "Consensus": 0.569,
-      "Wallet": 0.293,
-      "Script": 0.138
+      "Consensus": 0.574,
+      "Script": 0.148,
+      "Wallet": 0.278
     }
   },
   "expertise_domain_scores": {
-    "Consensus": 0.569,
-    "Wallet": 0.293,
-    "Script": 0.138
+    "Wallet": 0.278,
+    "Consensus": 0.574,
+    "Script": 0.148
   },
   "p2016_posts": 2.0,
   "modern_posts": 2.0,
@@ -124,7 +124,8 @@
       "signatures-sighash": 1,
       "soft-fork-activation": 1,
       "taproot": 2,
-      "wallet-keys": 1
+      "vaults": 1,
+      "other": 1
     }
   }
 }

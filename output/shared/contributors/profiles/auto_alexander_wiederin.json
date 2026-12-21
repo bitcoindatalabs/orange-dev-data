@@ -69,20 +69,20 @@
     "Consensus"
   ],
   "expertise_by_source": {
-    "discussion": {
-      "Mining": 0.33,
-      "Cryptography": 0.67
-    },
     "code": {
-      "Consensus": 0.312,
-      "Infrastructure": 0.688
+      "Infrastructure": 0.688,
+      "Consensus": 0.312
+    },
+    "discussion": {
+      "Cryptography": 0.67,
+      "Mining": 0.33
     }
   },
   "expertise_domain_scores": {
     "Infrastructure": 0.4128,
-    "Mining": 0.132,
     "Consensus": 0.1872,
-    "Cryptography": 0.268
+    "Cryptography": 0.268,
+    "Mining": 0.132
   },
   "p2016_posts": 1.0,
   "modern_posts": 1.0,

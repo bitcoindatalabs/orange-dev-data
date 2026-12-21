@@ -64,15 +64,18 @@
   "last_active": null,
   "dev_type": "Participant",
   "expertise_domains": [
-    "L2"
+    "L2",
+    "Script"
   ],
   "expertise_by_source": {
     "discussion": {
-      "L2": 1.0
+      "Script": 0.25,
+      "L2": 0.75
     }
   },
   "expertise_domain_scores": {
-    "L2": 1.0
+    "Script": 0.25,
+    "L2": 0.75
   },
   "p2016_posts": 1.0,
   "modern_posts": 1.0,
@@ -113,8 +116,7 @@
     "2026": {
       "atomic-swaps": 1,
       "lightning": 1,
-      "script-opcodes": 1,
-      "testing-devtools": 1
+      "script-opcodes": 1
     }
   }
 }

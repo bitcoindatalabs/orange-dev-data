@@ -47,8 +47,8 @@
   "avg_concept_lead_time_days": null,
   "review_reciprocity": null,
   "hybrid_score": 0.0048,
-  "p2016_hybrid_score": 0.0069,
-  "modern_hybrid_score": 0.017,
+  "p2016_hybrid_score": 0.0068,
+  "modern_hybrid_score": 0.0168,
   "impact_score": 0.0,
   "p2016_impact_score": 0.0,
   "modern_impact_score": 1.0,
@@ -64,21 +64,18 @@
   "last_active": null,
   "dev_type": "Participant",
   "expertise_domains": [
-    "Consensus",
     "Script",
-    "Cryptography"
+    "Consensus"
   ],
   "expertise_by_source": {
     "discussion": {
-      "Cryptography": 0.25,
-      "Consensus": 0.5,
-      "Script": 0.25
+      "Consensus": 0.489,
+      "Script": 0.511
     }
   },
   "expertise_domain_scores": {
-    "Consensus": 0.5,
-    "Cryptography": 0.25,
-    "Script": 0.25
+    "Consensus": 0.489,
+    "Script": 0.511
   },
   "p2016_posts": 3.0,
   "modern_posts": 3.0,
@@ -121,10 +118,10 @@
       "mining": 1,
       "multisig-threshold": 2,
       "quantum": 3,
+      "other": 3,
       "signatures-sighash": 3,
-      "soft-fork-activation": 1,
-      "other": 2,
       "taproot": 3,
+      "vaults": 3,
       "wallet-keys": 2
     }
   }

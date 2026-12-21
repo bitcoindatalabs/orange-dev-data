@@ -47,8 +47,8 @@
   "avg_concept_lead_time_days": 0.492906378600823,
   "review_reciprocity": 1.0714285714285714,
   "hybrid_score": 0.317,
-  "p2016_hybrid_score": 0.32,
-  "modern_hybrid_score": 0.3399,
+  "p2016_hybrid_score": 0.3201,
+  "modern_hybrid_score": 0.3398,
   "impact_score": 17.0,
   "p2016_impact_score": 17.0,
   "modern_impact_score": 18.0,
@@ -69,25 +69,25 @@
     "Mempool"
   ],
   "expertise_by_source": {
+    "code": {
+      "Infrastructure": 0.813,
+      "Wallet": 0.032,
+      "Consensus": 0.032,
+      "Mempool": 0.058,
+      "Script": 0.006,
+      "Network": 0.053,
+      "Cryptography": 0.006
+    },
     "discussion": {
       "Network": 1.0
-    },
-    "code": {
-      "Consensus": 0.032,
-      "Infrastructure": 0.813,
-      "Network": 0.053,
-      "Mempool": 0.058,
-      "Wallet": 0.032,
-      "Script": 0.006,
-      "Cryptography": 0.006
     }
   },
   "expertise_domain_scores": {
     "Infrastructure": 0.4878,
+    "Wallet": 0.0192,
     "Consensus": 0.0192,
-    "Network": 0.4318,
     "Mempool": 0.0348,
-    "Wallet": 0.0192
+    "Network": 0.4318
   },
   "p2016_posts": 12.0,
   "modern_posts": 12.0,

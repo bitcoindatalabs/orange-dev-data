@@ -58,16 +58,16 @@
   "avg_pr_ack_velocity_days": 142.28496527777776,
   "avg_concept_lead_time_days": 2.968283179012346,
   "review_reciprocity": 2.25,
-  "hybrid_score": 0.5974,
-  "p2016_hybrid_score": 0.6031,
-  "modern_hybrid_score": 0.4909,
+  "hybrid_score": 0.5973,
+  "p2016_hybrid_score": 0.6029,
+  "modern_hybrid_score": 0.489,
   "impact_score": 30.0,
   "p2016_impact_score": 30.0,
-  "modern_impact_score": 26.0,
-  "threads_started": 8.0,
+  "modern_impact_score": 25.0,
+  "threads_started": 11.0,
   "replies_sent": 9.0,
   "ml_threads": 0.0,
-  "delving_threads": 8.0,
+  "delving_threads": 11.0,
   "bnoc_threads": 0.0,
   "ml_responses": 6.0,
   "delving_responses": 3.0,
@@ -78,18 +78,18 @@
   "expertise_domains": [
     "Script",
     "Infrastructure",
-    "Mempool"
+    "Wallet"
   ],
   "expertise_by_source": {
-    "discussion": {
-      "Cryptography": 0.214,
-      "Consensus": 0.19,
-      "Script": 0.595
-    },
     "code": {
       "Infrastructure": 0.5,
       "Mempool": 0.167,
       "Script": 0.333
+    },
+    "discussion": {
+      "Consensus": 0.195,
+      "Script": 0.512,
+      "Wallet": 0.293
     },
     "bips": {
       "Script": 1.0
@@ -97,18 +97,18 @@
   },
   "expertise_domain_scores": {
     "Infrastructure": 0.15,
-    "Consensus": 0.038,
-    "Cryptography": 0.0428,
+    "Wallet": 0.0586,
+    "Consensus": 0.039,
     "Mempool": 0.0501,
-    "Script": 0.719
+    "Script": 0.7023
   },
-  "p2016_posts": 17.0,
-  "modern_posts": 15.0,
+  "p2016_posts": 20.0,
+  "modern_posts": 18.0,
   "p2016_ml_posts": 6.0,
-  "p2016_delving_posts": 11.0,
+  "p2016_delving_posts": 14.0,
   "p2016_bnoc_posts": 0.0,
   "modern_ml_posts": 4.0,
-  "modern_delving_posts": 11.0,
+  "modern_delving_posts": 14.0,
   "modern_bnoc_posts": 0.0,
   "is_engineer": true,
   "is_reviewer": true,
@@ -156,9 +156,9 @@
   },
   "last_message": {
     "source": "delving",
-    "subject": "Re: Confidential Script: Emulate soft forks using stateless TEEs",
-    "date": "2025-08-15",
-    "link": "https://delvingbitcoin.org/t/confidential-script-emulate-soft-forks-using-stateless-tees/1918/2"
+    "subject": "Re: SHRINCS SF+SL Key Review",
+    "date": "2026-12-20",
+    "link": "https://delvingbitcoin.org/t/shrincs-sf-sl-key-review/3808/6"
   },
   "social_history": {
     "2020": {
@@ -183,6 +183,13 @@
       "signatures-sighash": 4,
       "taproot": 5,
       "wallet-keys": 3
+    },
+    "2026": {
+      "other": 5,
+      "mempool-fees": 1,
+      "multisig-threshold": 1,
+      "taproot": 1,
+      "wallet-keys": 2
     }
   }
 }

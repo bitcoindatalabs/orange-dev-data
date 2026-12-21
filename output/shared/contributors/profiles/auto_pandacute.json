@@ -46,9 +46,9 @@
   "avg_pr_ack_velocity_days": null,
   "avg_concept_lead_time_days": null,
   "review_reciprocity": null,
-  "hybrid_score": 0.008,
-  "p2016_hybrid_score": 0.0126,
-  "modern_hybrid_score": 0.0365,
+  "hybrid_score": 0.0079,
+  "p2016_hybrid_score": 0.0125,
+  "modern_hybrid_score": 0.036,
   "impact_score": 0.0,
   "p2016_impact_score": 1.0,
   "modern_impact_score": 2.0,
@@ -65,20 +65,17 @@
   "dev_type": "Participant",
   "expertise_domains": [
     "Script",
-    "Mempool",
-    "Mining"
+    "Mempool"
   ],
   "expertise_by_source": {
     "discussion": {
-      "Mining": 0.17,
-      "Mempool": 0.33,
-      "Script": 0.5
+      "Mempool": 0.4,
+      "Script": 0.6
     }
   },
   "expertise_domain_scores": {
-    "Mining": 0.17,
-    "Mempool": 0.33,
-    "Script": 0.5
+    "Mempool": 0.4,
+    "Script": 0.6
   },
   "p2016_posts": 2.0,
   "modern_posts": 2.0,
@@ -117,7 +114,6 @@
   },
   "social_history": {
     "2025": {
-      "mining": 1,
       "script-opcodes": 2,
       "spam-filtering": 1
     }

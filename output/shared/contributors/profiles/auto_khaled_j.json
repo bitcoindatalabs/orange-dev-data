@@ -64,18 +64,21 @@
   "last_active": null,
   "dev_type": "Participant",
   "expertise_domains": [
+    "Cryptography",
     "Consensus",
-    "Cryptography"
+    "Script"
   ],
   "expertise_by_source": {
     "discussion": {
-      "Cryptography": 0.35,
-      "Consensus": 0.65
+      "Consensus": 0.316,
+      "Cryptography": 0.456,
+      "Script": 0.228
     }
   },
   "expertise_domain_scores": {
-    "Consensus": 0.65,
-    "Cryptography": 0.35
+    "Consensus": 0.316,
+    "Cryptography": 0.456,
+    "Script": 0.228
   },
   "p2016_posts": 7.0,
   "modern_posts": 7.0,
@@ -114,15 +117,15 @@
   },
   "social_history": {
     "2026": {
-      "covenants": 2,
+      "covenants": 5,
+      "hard-fork-block-size": 3,
+      "other": 4,
       "multisig-threshold": 2,
-      "other": 1,
       "quantum": 6,
       "script-opcodes": 3,
-      "segwit": 3,
       "signatures-sighash": 2,
       "taproot": 5,
-      "wallet-keys": 2
+      "vaults": 2
     }
   }
 }

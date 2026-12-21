@@ -46,8 +46,8 @@
   "avg_pr_ack_velocity_days": 0.9243142361111112,
   "avg_concept_lead_time_days": null,
   "review_reciprocity": 0.75,
-  "hybrid_score": 0.2955,
-  "p2016_hybrid_score": 0.1755,
+  "hybrid_score": 0.2951,
+  "p2016_hybrid_score": 0.1752,
   "modern_hybrid_score": 0.0396,
   "impact_score": 16.0,
   "p2016_impact_score": 10.0,
@@ -69,20 +69,20 @@
     "Mining"
   ],
   "expertise_by_source": {
-    "discussion": {
-      "Mining": 0.5,
-      "Script": 0.5
-    },
     "code": {
       "Infrastructure": 0.667,
       "Network": 0.333
+    },
+    "discussion": {
+      "Script": 0.5,
+      "Mining": 0.5
     }
   },
   "expertise_domain_scores": {
     "Infrastructure": 0.4002,
+    "Script": 0.2,
     "Mining": 0.2,
-    "Network": 0.1998,
-    "Script": 0.2
+    "Network": 0.1998
   },
   "p2016_posts": 54.0,
   "modern_posts": 0.0,

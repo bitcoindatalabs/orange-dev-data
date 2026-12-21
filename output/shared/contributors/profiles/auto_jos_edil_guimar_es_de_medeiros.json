@@ -46,51 +46,51 @@
   "avg_pr_ack_velocity_days": 1.2065239197530864,
   "avg_concept_lead_time_days": 1.2271527777777778,
   "review_reciprocity": 9.5,
-  "hybrid_score": 0.23,
-  "p2016_hybrid_score": 0.2512,
-  "modern_hybrid_score": 0.3687,
+  "hybrid_score": 0.2297,
+  "p2016_hybrid_score": 0.2507,
+  "modern_hybrid_score": 0.3658,
   "impact_score": 13.0,
   "p2016_impact_score": 14.0,
   "modern_impact_score": 20.0,
-  "threads_started": 1.0,
-  "replies_sent": 25.0,
+  "threads_started": 5.0,
+  "replies_sent": 29.0,
   "ml_threads": 0.0,
-  "delving_threads": 1.0,
+  "delving_threads": 5.0,
   "bnoc_threads": 0.0,
   "ml_responses": 10.0,
-  "delving_responses": 2.0,
+  "delving_responses": 6.0,
   "bnoc_responses": 13.0,
   "first_active": "2024-04-30T07:48:09",
-  "last_active": "2026-12-13T14:25:20",
+  "last_active": null,
   "dev_type": "Builder",
   "expertise_domains": [
     "Infrastructure",
-    "Network",
-    "Mining"
+    "Consensus",
+    "Network"
   ],
   "expertise_by_source": {
-    "discussion": {
-      "Mining": 0.317,
-      "Mempool": 0.268,
-      "Network": 0.415
-    },
     "code": {
       "Infrastructure": 1.0
+    },
+    "discussion": {
+      "Consensus": 0.333,
+      "Mining": 0.333,
+      "Network": 0.333
     }
   },
   "expertise_domain_scores": {
-    "Infrastructure": 0.6,
-    "Mining": 0.1268,
-    "Network": 0.166,
-    "Mempool": 0.1072
+    "Infrastructure": 0.6002,
+    "Consensus": 0.1333,
+    "Mining": 0.1333,
+    "Network": 0.1333
   },
-  "p2016_posts": 26.0,
-  "modern_posts": 26.0,
+  "p2016_posts": 34.0,
+  "modern_posts": 34.0,
   "p2016_ml_posts": 10.0,
-  "p2016_delving_posts": 3.0,
+  "p2016_delving_posts": 11.0,
   "p2016_bnoc_posts": 13.0,
   "modern_ml_posts": 10.0,
-  "modern_delving_posts": 3.0,
+  "modern_delving_posts": 11.0,
   "modern_bnoc_posts": 13.0,
   "is_engineer": true,
   "is_reviewer": true,
@@ -121,31 +121,32 @@
     "link": "https://gnusha.org/pi/bitcoindev/CANJiN3+tCVERL2Px19oDM5P9VGj=kYeoEUxNSrUqVod9N_mVrg@mail.gmail.com"
   },
   "last_message": {
-    "source": "mailing_list",
-    "subject": "Re: [bitcoindev] [BIP Draft] Pay-to-script tree (P2ST) outputs:\n consensus layer",
-    "date": "2026-12-13",
-    "link": "https://gnusha.org/pi/bitcoindev/CANJiN3K0WiJ8sQ_E_YseJwefJTCpmU9OG-s1EqCd8RrNAYdCiA@mail.gmail.com"
+    "source": "delving",
+    "subject": "Re: Waystone: Bitcoin cryptography upgrade proposal",
+    "date": "2026-12-18",
+    "link": "https://delvingbitcoin.org/t/waystone-bitcoin-cryptography-upgrade-proposal/3789/77"
   },
   "social_history": {
     "2024": {
       "mining": 1,
       "segwit": 1,
-      "other": 2
+      "signatures-sighash": 1,
+      "other": 1
     },
     "2025": {
       "other": 3,
       "mempool-fees": 1
     },
     "2026": {
-      "other": 12,
+      "other": 43,
       "mempool-fees": 7,
-      "mining": 8,
+      "mining": 11,
       "p2p-network": 12,
-      "privacy": 4,
+      "privacy": 7,
       "security": 7,
-      "segwit": 3,
-      "spam-filtering": 4,
-      "taproot": 4
+      "segwit": 8,
+      "signatures-sighash": 6,
+      "taproot": 11
     }
   }
 }

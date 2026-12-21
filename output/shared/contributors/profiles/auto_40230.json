@@ -65,17 +65,20 @@
   "dev_type": "Participant",
   "expertise_domains": [
     "Consensus",
-    "L2"
+    "L2",
+    "Mempool"
   ],
   "expertise_by_source": {
     "discussion": {
-      "Consensus": 0.659,
-      "L2": 0.341
+      "Consensus": 0.5,
+      "Mempool": 0.25,
+      "L2": 0.25
     }
   },
   "expertise_domain_scores": {
-    "Consensus": 0.659,
-    "L2": 0.341
+    "Consensus": 0.5,
+    "Mempool": 0.25,
+    "L2": 0.25
   },
   "p2016_posts": 4.0,
   "modern_posts": 4.0,
@@ -117,10 +120,9 @@
       "bip-process": 1,
       "bitvm": 3,
       "core-dev": 1,
-      "data-structures": 3,
       "mempool-fees": 3,
       "taproot": 3,
-      "utxo-sync": 4
+      "utxo-sync": 1
     }
   }
 }

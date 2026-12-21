@@ -1,7 +1,7 @@
 {
   "display_name": "Hao Xu",
   "github_login_final": "HowHsu",
-  "delving_username_final": null,
+  "delving_username_final": "blockchainhao",
   "bnoc_username_final": null,
   "uuid": "auto_hao_xu",
   "badges": null,
@@ -52,38 +52,46 @@
   "impact_score": 17.0,
   "p2016_impact_score": 17.0,
   "modern_impact_score": 17.0,
-  "threads_started": 0.0,
-  "replies_sent": 0.0,
+  "threads_started": 4.0,
+  "replies_sent": 1.0,
   "ml_threads": 0.0,
-  "delving_threads": 0.0,
+  "delving_threads": 4.0,
   "bnoc_threads": 0.0,
   "ml_responses": 0.0,
-  "delving_responses": 0.0,
+  "delving_responses": 1.0,
   "bnoc_responses": 0.0,
   "first_active": null,
   "last_active": null,
   "dev_type": "Builder",
   "expertise_domains": [
     "Infrastructure",
-    "Mempool"
+    "Mempool",
+    "Mining"
   ],
   "expertise_by_source": {
     "code": {
       "Infrastructure": 0.972,
       "Mempool": 0.028
+    },
+    "discussion": {
+      "Mempool": 0.717,
+      "Mining": 0.212,
+      "Privacy": 0.071
     }
   },
   "expertise_domain_scores": {
-    "Infrastructure": 0.972,
-    "Mempool": 0.028
+    "Infrastructure": 0.5832,
+    "Mempool": 0.3036,
+    "Mining": 0.0848,
+    "Privacy": 0.0284
   },
-  "p2016_posts": 0.0,
-  "modern_posts": 0.0,
+  "p2016_posts": 5.0,
+  "modern_posts": 5.0,
   "p2016_ml_posts": 0.0,
-  "p2016_delving_posts": 0.0,
+  "p2016_delving_posts": 5.0,
   "p2016_bnoc_posts": 0.0,
   "modern_ml_posts": 0.0,
-  "modern_delving_posts": 0.0,
+  "modern_delving_posts": 5.0,
   "modern_bnoc_posts": 0.0,
   "is_engineer": true,
   "is_reviewer": true,
@@ -100,6 +108,7 @@
   "activity_status": "Active",
   "is_top_50": false,
   "github_url": "https://github.com/HowHsu",
+  "delving_url": "https://delvingbitcoin.org/u/blockchainhao",
   "commit_history": {
     "2025": {
       "Node & RPC": 2.0
@@ -110,6 +119,28 @@
       "Node & RPC": 2.0,
       "Tests": 29.5,
       "Utilities": 1.0
+    }
+  },
+  "first_message": {
+    "source": "delving",
+    "subject": "Re: How to linearize your cluster",
+    "date": "2025-05-11",
+    "link": "https://delvingbitcoin.org/t/how-to-linearize-your-cluster/303/75"
+  },
+  "last_message": {
+    "source": "delving",
+    "subject": "Re: Spanning-forest cluster linearization",
+    "date": "2026-01-16",
+    "link": "https://delvingbitcoin.org/t/spanning-forest-cluster-linearization/1419/11"
+  },
+  "social_history": {
+    "2025": {
+      "mempool-fees": 3,
+      "mining": 3,
+      "privacy": 1
+    },
+    "2026": {
+      "mempool-fees": 2
     }
   }
 }

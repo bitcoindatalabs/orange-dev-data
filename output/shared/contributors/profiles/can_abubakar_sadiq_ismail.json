@@ -49,16 +49,16 @@
   "avg_pr_ack_velocity_days": 17.84837306522941,
   "avg_concept_lead_time_days": 25.211753315815816,
   "review_reciprocity": 4.279411764705882,
-  "hybrid_score": 0.5255,
-  "p2016_hybrid_score": 0.5365,
-  "modern_hybrid_score": 0.6048,
+  "hybrid_score": 0.5254,
+  "p2016_hybrid_score": 0.5364,
+  "modern_hybrid_score": 0.6041,
   "impact_score": 27.0,
   "p2016_impact_score": 28.0,
   "modern_impact_score": 30.0,
-  "threads_started": 18.0,
+  "threads_started": 17.0,
   "replies_sent": 28.0,
   "ml_threads": 0.0,
-  "delving_threads": 16.0,
+  "delving_threads": 15.0,
   "bnoc_threads": 2.0,
   "ml_responses": 5.0,
   "delving_responses": 15.0,
@@ -72,32 +72,32 @@
     "Mining"
   ],
   "expertise_by_source": {
-    "discussion": {
-      "Mining": 0.315,
-      "Mempool": 0.685
-    },
     "code": {
-      "Consensus": 0.041,
       "Infrastructure": 0.769,
-      "Network": 0.001,
+      "Wallet": 0.066,
+      "Consensus": 0.041,
       "Mempool": 0.124,
-      "Wallet": 0.066
+      "Network": 0.001
+    },
+    "discussion": {
+      "Mempool": 0.698,
+      "Mining": 0.302
     }
   },
   "expertise_domain_scores": {
     "Infrastructure": 0.4611,
-    "Mining": 0.1259,
+    "Wallet": 0.0396,
     "Consensus": 0.0246,
-    "Mempool": 0.3482,
-    "Wallet": 0.0396
+    "Mempool": 0.3534,
+    "Mining": 0.1207
   },
-  "p2016_posts": 46.0,
-  "modern_posts": 45.0,
+  "p2016_posts": 45.0,
+  "modern_posts": 44.0,
   "p2016_ml_posts": 5.0,
-  "p2016_delving_posts": 31.0,
+  "p2016_delving_posts": 30.0,
   "p2016_bnoc_posts": 10.0,
   "modern_ml_posts": 5.0,
-  "modern_delving_posts": 30.0,
+  "modern_delving_posts": 29.0,
   "modern_bnoc_posts": 10.0,
   "is_engineer": true,
   "is_reviewer": true,
@@ -183,15 +183,15 @@
     "2025": {
       "hard-fork-block-size": 4,
       "other": 5,
-      "mempool-fees": 9,
-      "mining": 7,
+      "mempool-fees": 8,
+      "mining": 6,
       "p2p-network": 1,
       "security": 2,
       "taproot": 1
     },
     "2026": {
       "bip-process": 2,
-      "other": 13,
+      "other": 14,
       "hard-fork-block-size": 2,
       "mempool-fees": 12,
       "mining": 5,

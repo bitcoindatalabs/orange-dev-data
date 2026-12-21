@@ -59,18 +59,18 @@
   "avg_concept_lead_time_days": null,
   "review_reciprocity": 10.0,
   "hybrid_score": 0.4986,
-  "p2016_hybrid_score": 0.5229,
-  "modern_hybrid_score": 0.6406,
+  "p2016_hybrid_score": 0.5228,
+  "modern_hybrid_score": 0.6392,
   "impact_score": 26.0,
   "p2016_impact_score": 27.0,
   "modern_impact_score": 32.0,
-  "threads_started": 43.0,
-  "replies_sent": 108.0,
+  "threads_started": 48.0,
+  "replies_sent": 132.0,
   "ml_threads": 4.0,
-  "delving_threads": 39.0,
+  "delving_threads": 44.0,
   "bnoc_threads": 0.0,
   "ml_responses": 25.0,
-  "delving_responses": 83.0,
+  "delving_responses": 107.0,
   "bnoc_responses": 0.0,
   "first_active": "2023-06-11T04:19:18",
   "last_active": null,
@@ -82,26 +82,26 @@
   ],
   "expertise_by_source": {
     "discussion": {
-      "Cryptography": 0.143,
-      "Consensus": 0.357,
-      "Script": 0.5
+      "Consensus": 0.366,
+      "Cryptography": 0.22,
+      "Script": 0.415
     },
     "bips": {
       "Consensus": 1.0
     }
   },
   "expertise_domain_scores": {
-    "Consensus": 0.8163,
-    "Cryptography": 0.0409,
-    "Script": 0.1429
+    "Consensus": 0.8186,
+    "Cryptography": 0.0628,
+    "Script": 0.1185
   },
-  "p2016_posts": 151.0,
-  "modern_posts": 141.0,
+  "p2016_posts": 180.0,
+  "modern_posts": 170.0,
   "p2016_ml_posts": 29.0,
-  "p2016_delving_posts": 122.0,
+  "p2016_delving_posts": 151.0,
   "p2016_bnoc_posts": 0.0,
   "modern_ml_posts": 25.0,
-  "modern_delving_posts": 116.0,
+  "modern_delving_posts": 145.0,
   "modern_bnoc_posts": 0.0,
   "is_engineer": false,
   "is_reviewer": true,
@@ -136,51 +136,51 @@
   },
   "last_message": {
     "source": "delving",
-    "subject": "Hiding PQC delegation in EC private keys",
-    "date": "2026-12-14",
-    "link": "https://delvingbitcoin.org/t/hiding-pqc-delegation-in-ec-private-keys/3665/1"
+    "subject": "Re: Hashstone: Hashcover + P-521",
+    "date": "2026-12-21",
+    "link": "https://delvingbitcoin.org/t/hashstone-hashcover-p-521/3835/35"
   },
   "social_history": {
     "2023": {
       "covenants": 8,
-      "other": 11,
+      "other": 10,
       "mining": 1,
+      "privacy": 1,
       "quantum": 6,
       "script-opcodes": 6,
-      "spam-filtering": 1,
+      "segwit": 1,
       "taproot": 7
     },
     "2024": {
-      "other": 80,
-      "covenants": 34,
-      "lightning": 15,
-      "mempool-fees": 16,
+      "other": 92,
+      "covenants": 33,
       "mining": 19,
+      "privacy": 15,
       "quantum": 7,
-      "script-opcodes": 13,
-      "spam-filtering": 12,
-      "taproot": 22
+      "script-opcodes": 12,
+      "segwit": 3,
+      "taproot": 21,
+      "wallet-keys": 10
     },
     "2025": {
-      "other": 45,
+      "other": 64,
       "covenants": 30,
-      "lightning": 9,
-      "mempool-fees": 8,
       "mining": 6,
       "quantum": 4,
       "script-opcodes": 8,
-      "spam-filtering": 6,
+      "segwit": 4,
       "taproot": 11
     },
     "2026": {
-      "other": 51,
-      "covenants": 18,
-      "mempool-fees": 3,
-      "mining": 11,
-      "quantum": 15,
+      "other": 100,
+      "covenants": 19,
+      "mining": 14,
+      "privacy": 15,
+      "quantum": 36,
       "script-opcodes": 13,
-      "spam-filtering": 2,
-      "taproot": 26
+      "segwit": 29,
+      "taproot": 47,
+      "wallet-keys": 23
     }
   }
 }

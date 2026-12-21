@@ -51,17 +51,17 @@
   "review_reciprocity": 3.8333333333333335,
   "hybrid_score": 0.3421,
   "p2016_hybrid_score": 0.3488,
-  "modern_hybrid_score": 0.3908,
+  "modern_hybrid_score": 0.3906,
   "impact_score": 19.0,
   "p2016_impact_score": 19.0,
   "modern_impact_score": 21.0,
   "threads_started": 6.0,
-  "replies_sent": 12.0,
+  "replies_sent": 11.0,
   "ml_threads": 0.0,
   "delving_threads": 3.0,
   "bnoc_threads": 3.0,
   "ml_responses": 0.0,
-  "delving_responses": 6.0,
+  "delving_responses": 5.0,
   "bnoc_responses": 6.0,
   "first_active": null,
   "last_active": null,
@@ -69,34 +69,34 @@
   "expertise_domains": [
     "Infrastructure",
     "Network",
-    "Mining"
+    "Mempool"
   ],
   "expertise_by_source": {
-    "discussion": {
-      "Mining": 0.316,
-      "Mempool": 0.289,
-      "Network": 0.395
-    },
     "code": {
       "Infrastructure": 0.917,
-      "Network": 0.028,
-      "Wallet": 0.056
+      "Wallet": 0.056,
+      "Network": 0.028
+    },
+    "discussion": {
+      "Mempool": 0.311,
+      "Mining": 0.311,
+      "Network": 0.378
     }
   },
   "expertise_domain_scores": {
     "Infrastructure": 0.5499,
-    "Mining": 0.1263,
-    "Network": 0.1747,
-    "Mempool": 0.1155,
-    "Wallet": 0.0336
+    "Wallet": 0.0336,
+    "Mempool": 0.1243,
+    "Mining": 0.1243,
+    "Network": 0.1679
   },
-  "p2016_posts": 18.0,
-  "modern_posts": 18.0,
+  "p2016_posts": 17.0,
+  "modern_posts": 17.0,
   "p2016_ml_posts": 0.0,
-  "p2016_delving_posts": 9.0,
+  "p2016_delving_posts": 8.0,
   "p2016_bnoc_posts": 9.0,
   "modern_ml_posts": 0.0,
-  "modern_delving_posts": 9.0,
+  "modern_delving_posts": 8.0,
   "modern_bnoc_posts": 9.0,
   "is_engineer": true,
   "is_reviewer": true,
@@ -145,8 +145,8 @@
   },
   "social_history": {
     "2025": {
-      "mining": 5,
-      "p2p-network": 5
+      "mining": 4,
+      "p2p-network": 4
     },
     "2026": {
       "mining": 3,

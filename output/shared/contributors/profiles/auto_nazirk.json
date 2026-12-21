@@ -52,35 +52,41 @@
   "impact_score": 0.0,
   "p2016_impact_score": 0.0,
   "modern_impact_score": 0.0,
-  "threads_started": 1.0,
-  "replies_sent": 3.0,
+  "threads_started": 2.0,
+  "replies_sent": 4.0,
   "ml_threads": 0.0,
-  "delving_threads": 1.0,
+  "delving_threads": 2.0,
   "bnoc_threads": 0.0,
   "ml_responses": 0.0,
-  "delving_responses": 3.0,
+  "delving_responses": 4.0,
   "bnoc_responses": 0.0,
   "first_active": null,
   "last_active": null,
   "dev_type": "Participant",
   "expertise_domains": [
-    "Cryptography"
+    "Cryptography",
+    "L2",
+    "Script"
   ],
   "expertise_by_source": {
     "discussion": {
-      "Cryptography": 1.0
+      "Cryptography": 0.571,
+      "Script": 0.143,
+      "L2": 0.286
     }
   },
   "expertise_domain_scores": {
-    "Cryptography": 1.0
+    "Cryptography": 0.571,
+    "Script": 0.143,
+    "L2": 0.286
   },
-  "p2016_posts": 4.0,
-  "modern_posts": 4.0,
+  "p2016_posts": 6.0,
+  "modern_posts": 6.0,
   "p2016_ml_posts": 0.0,
-  "p2016_delving_posts": 4.0,
+  "p2016_delving_posts": 6.0,
   "p2016_bnoc_posts": 0.0,
   "modern_ml_posts": 0.0,
-  "modern_delving_posts": 4.0,
+  "modern_delving_posts": 6.0,
   "modern_bnoc_posts": 0.0,
   "is_engineer": false,
   "is_reviewer": false,
@@ -105,13 +111,17 @@
   },
   "last_message": {
     "source": "delving",
-    "subject": "Re: Introducing NAEST: Watch-Only Wallets and Stealth Addresses for Post-Quantum Bitcoin",
-    "date": "2026-12-04",
-    "link": "https://delvingbitcoin.org/t/introducing-naest-watch-only-wallets-and-stealth-addresses-for-post-quantum-bitcoin/3139/7"
+    "subject": "Re: CRABS: An idea for dealerless coalition signatures for SHRINCS",
+    "date": "2026-12-17",
+    "link": "https://delvingbitcoin.org/t/crabs-an-idea-for-dealerless-coalition-signatures-for-shrincs/3754/6"
   },
   "social_history": {
     "2026": {
-      "quantum": 4
+      "bitvm": 2,
+      "core-dev": 2,
+      "quantum": 4,
+      "script-opcodes": 2,
+      "vaults": 2
     }
   }
 }

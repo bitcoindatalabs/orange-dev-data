@@ -81,13 +81,13 @@
     "Network"
   ],
   "expertise_by_source": {
-    "discussion": {
-      "Wallet": 0.78,
-      "Script": 0.22
-    },
     "code": {
       "Infrastructure": 0.5,
       "Network": 0.5
+    },
+    "discussion": {
+      "Script": 0.22,
+      "Wallet": 0.78
     },
     "bips": {
       "Script": 1.0
@@ -95,9 +95,9 @@
   },
   "expertise_domain_scores": {
     "Infrastructure": 0.15,
-    "Network": 0.15,
     "Wallet": 0.156,
-    "Script": 0.544
+    "Script": 0.544,
+    "Network": 0.15
   },
   "p2016_posts": 0.0,
   "modern_posts": 0.0,

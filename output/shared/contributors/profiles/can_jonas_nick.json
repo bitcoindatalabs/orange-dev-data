@@ -61,15 +61,15 @@
   "avg_concept_lead_time_days": 11.727422839506172,
   "review_reciprocity": 3.424778761061947,
   "hybrid_score": 1.5058,
-  "p2016_hybrid_score": 1.555,
-  "modern_hybrid_score": 1.0417,
+  "p2016_hybrid_score": 1.5549,
+  "modern_hybrid_score": 1.0466,
   "impact_score": 59.0,
   "p2016_impact_score": 61.0,
-  "modern_impact_score": 46.0,
-  "threads_started": 19.0,
+  "modern_impact_score": 47.0,
+  "threads_started": 20.0,
   "replies_sent": 57.0,
   "ml_threads": 7.0,
-  "delving_threads": 12.0,
+  "delving_threads": 13.0,
   "bnoc_threads": 0.0,
   "ml_responses": 51.0,
   "delving_responses": 6.0,
@@ -83,33 +83,33 @@
     "Cryptography"
   ],
   "expertise_by_source": {
-    "discussion": {
-      "Cryptography": 0.426,
-      "Consensus": 0.241,
-      "Wallet": 0.333
-    },
     "code": {
       "Infrastructure": 0.984,
       "Wallet": 0.016
     },
+    "discussion": {
+      "Consensus": 0.25,
+      "Cryptography": 0.423,
+      "Wallet": 0.327
+    },
     "bips": {
-      "Infrastructure": 0.6,
-      "Consensus": 0.4
+      "Consensus": 0.4,
+      "Infrastructure": 0.6
     }
   },
   "expertise_domain_scores": {
     "Infrastructure": 0.5952,
-    "Consensus": 0.2482,
-    "Cryptography": 0.0852,
-    "Wallet": 0.0714
+    "Wallet": 0.0702,
+    "Consensus": 0.25,
+    "Cryptography": 0.0846
   },
-  "p2016_posts": 75.0,
-  "modern_posts": 45.0,
+  "p2016_posts": 76.0,
+  "modern_posts": 46.0,
   "p2016_ml_posts": 57.0,
-  "p2016_delving_posts": 18.0,
+  "p2016_delving_posts": 19.0,
   "p2016_bnoc_posts": 0.0,
   "modern_ml_posts": 27.0,
-  "modern_delving_posts": 18.0,
+  "modern_delving_posts": 19.0,
   "modern_bnoc_posts": 0.0,
   "is_engineer": true,
   "is_reviewer": true,
@@ -279,12 +279,12 @@
       "taproot": 3
     },
     "2026": {
-      "other": 9,
+      "other": 13,
       "covenants": 6,
       "mining": 2,
       "multisig-threshold": 1,
       "quantum": 17,
-      "script-opcodes": 5,
+      "script-opcodes": 6,
       "signatures-sighash": 2,
       "taproot": 6
     }

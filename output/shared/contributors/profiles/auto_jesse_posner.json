@@ -60,7 +60,7 @@
   "review_reciprocity": 2.0,
   "hybrid_score": 0.4211,
   "p2016_hybrid_score": 0.4243,
-  "modern_hybrid_score": 0.416,
+  "modern_hybrid_score": 0.4157,
   "impact_score": 22.0,
   "p2016_impact_score": 22.0,
   "modern_impact_score": 22.0,
@@ -82,8 +82,8 @@
   ],
   "expertise_by_source": {
     "discussion": {
-      "Cryptography": 0.604,
-      "Consensus": 0.396
+      "Consensus": 0.4,
+      "Cryptography": 0.6
     },
     "bips": {
       "Infrastructure": 1.0
@@ -91,8 +91,8 @@
   },
   "expertise_domain_scores": {
     "Infrastructure": 0.7143,
-    "Consensus": 0.1131,
-    "Cryptography": 0.1726
+    "Consensus": 0.1143,
+    "Cryptography": 0.1714
   },
   "p2016_posts": 8.0,
   "modern_posts": 8.0,
@@ -150,12 +150,12 @@
     },
     "2026": {
       "covenants": 4,
-      "mining": 1,
+      "other": 5,
       "multisig-threshold": 3,
-      "other": 4,
       "quantum": 4,
       "signatures-sighash": 4,
       "taproot": 4,
+      "vaults": 4,
       "wallet-keys": 3
     }
   }

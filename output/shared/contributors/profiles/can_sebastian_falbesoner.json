@@ -61,21 +61,21 @@
   "avg_concept_lead_time_days": 12.078084456087824,
   "review_reciprocity": 2.256317689530686,
   "hybrid_score": 1.215,
-  "p2016_hybrid_score": 1.2168,
-  "modern_hybrid_score": 1.1656,
+  "p2016_hybrid_score": 1.2167,
+  "modern_hybrid_score": 1.1654,
   "impact_score": 52.0,
   "p2016_impact_score": 52.0,
   "modern_impact_score": 50.0,
-  "threads_started": 12.0,
+  "threads_started": 13.0,
   "replies_sent": 8.0,
   "ml_threads": 3.0,
-  "delving_threads": 9.0,
+  "delving_threads": 10.0,
   "bnoc_threads": 0.0,
   "ml_responses": 4.0,
   "delving_responses": 4.0,
   "bnoc_responses": 0.0,
   "first_active": "2020-04-02T10:26:40",
-  "last_active": "2026-08-03T17:15:04",
+  "last_active": null,
   "dev_type": "Protocol Designer",
   "expertise_domains": [
     "Infrastructure",
@@ -83,18 +83,18 @@
     "Network"
   ],
   "expertise_by_source": {
-    "discussion": {
-      "Network": 0.591,
-      "Privacy": 0.409
-    },
     "code": {
-      "Consensus": 0.009,
       "Infrastructure": 0.89,
-      "Network": 0.028,
-      "Mempool": 0.007,
       "Wallet": 0.062,
+      "Consensus": 0.009,
+      "Mempool": 0.007,
       "Script": 0.004,
+      "Network": 0.028,
       "Cryptography": 0.0
+    },
+    "discussion": {
+      "Privacy": 0.4,
+      "Network": 0.6
     },
     "bips": {
       "Infrastructure": 0.5,
@@ -103,17 +103,17 @@
   },
   "expertise_domain_scores": {
     "Infrastructure": 0.517,
-    "Network": 0.1266,
     "Wallet": 0.0186,
-    "Privacy": 0.3318
+    "Privacy": 0.33,
+    "Network": 0.1284
   },
-  "p2016_posts": 20.0,
-  "modern_posts": 19.0,
+  "p2016_posts": 21.0,
+  "modern_posts": 20.0,
   "p2016_ml_posts": 7.0,
-  "p2016_delving_posts": 13.0,
+  "p2016_delving_posts": 14.0,
   "p2016_bnoc_posts": 0.0,
   "modern_ml_posts": 6.0,
-  "modern_delving_posts": 13.0,
+  "modern_delving_posts": 14.0,
   "modern_bnoc_posts": 0.0,
   "is_engineer": true,
   "is_reviewer": true,
@@ -250,10 +250,10 @@
     "link": "https://gnusha.org/pi/bitcoindev/CACi0ghtvniaA4sVty4ZuYk84F1PG-O4QvixS3sbp_RidB0K2dQ@mail.gmail.com"
   },
   "last_message": {
-    "source": "mailing_list",
-    "subject": "[bitcoindev] libsecp256k1 v0.8.0 released",
-    "date": "2026-08-03",
-    "link": "https://gnusha.org/pi/bitcoindev/9561e809-5fbe-4df6-9726-59ccaa00680bn@googlegroups.com"
+    "source": "delving",
+    "subject": "Re: Design for a Bitcoin cryptography upgrade",
+    "date": "2026-12-17",
+    "link": "https://delvingbitcoin.org/t/design-for-a-bitcoin-cryptography-upgrade/3338/227"
   },
   "social_history": {
     "2020": {
@@ -269,13 +269,15 @@
       "signatures-sighash": 3,
       "silent-payments": 1,
       "utxo-sync": 2,
-      "other": 1
+      "wallet-keys": 1
     },
     "2026": {
-      "mempool-fees": 1,
+      "other": 5,
+      "signatures-sighash": 1,
       "silent-payments": 5,
-      "taproot": 1,
-      "testing-devtools": 1
+      "taproot": 2,
+      "testing-devtools": 1,
+      "wallet-keys": 1
     }
   }
 }

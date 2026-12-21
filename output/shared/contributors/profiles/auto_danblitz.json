@@ -46,19 +46,19 @@
   "avg_pr_ack_velocity_days": null,
   "avg_concept_lead_time_days": null,
   "review_reciprocity": null,
-  "hybrid_score": 0.0,
-  "p2016_hybrid_score": 0.0,
-  "modern_hybrid_score": 0.0,
+  "hybrid_score": 0.0048,
+  "p2016_hybrid_score": 0.0068,
+  "modern_hybrid_score": 0.0168,
   "impact_score": 0.0,
   "p2016_impact_score": 0.0,
-  "modern_impact_score": 0.0,
-  "threads_started": 5.0,
-  "replies_sent": 11.0,
+  "modern_impact_score": 1.0,
+  "threads_started": 8.0,
+  "replies_sent": 21.0,
   "ml_threads": 0.0,
-  "delving_threads": 5.0,
+  "delving_threads": 8.0,
   "bnoc_threads": 0.0,
   "ml_responses": 0.0,
-  "delving_responses": 11.0,
+  "delving_responses": 21.0,
   "bnoc_responses": 0.0,
   "first_active": null,
   "last_active": null,
@@ -69,25 +69,25 @@
   ],
   "expertise_by_source": {
     "discussion": {
-      "Cryptography": 0.603,
-      "Consensus": 0.397
+      "Consensus": 0.385,
+      "Cryptography": 0.615
     }
   },
   "expertise_domain_scores": {
-    "Consensus": 0.397,
-    "Cryptography": 0.603
+    "Consensus": 0.385,
+    "Cryptography": 0.615
   },
-  "p2016_posts": 16.0,
-  "modern_posts": 16.0,
+  "p2016_posts": 29.0,
+  "modern_posts": 29.0,
   "p2016_ml_posts": 0.0,
-  "p2016_delving_posts": 16.0,
+  "p2016_delving_posts": 29.0,
   "p2016_bnoc_posts": 0.0,
   "modern_ml_posts": 0.0,
-  "modern_delving_posts": 16.0,
+  "modern_delving_posts": 29.0,
   "modern_bnoc_posts": 0.0,
   "is_engineer": false,
   "is_reviewer": false,
-  "is_researcher": false,
+  "is_researcher": true,
   "is_bip_author": false,
   "global_first_active": null,
   "global_last_active": null,
@@ -97,7 +97,7 @@
   "github_twitter": null,
   "github_blog": null,
   "github_followers": null,
-  "activity_status": "",
+  "activity_status": "Active",
   "is_top_50": false,
   "delving_url": "https://delvingbitcoin.org/u/danblitz",
   "first_message": {
@@ -108,21 +108,21 @@
   },
   "last_message": {
     "source": "delving",
-    "subject": "Re: Evidence-graded settlement: handling quantum-vulnerable coins without a freeze (spec, prototype, second implementation)",
-    "date": "2026-12-13",
-    "link": "https://delvingbitcoin.org/t/evidence-graded-settlement-handling-quantum-vulnerable-coins-without-a-freeze-spec-prototype-second-implementation/3615/10"
+    "subject": "Re: BIP Q-Day discussion draft: Can Bitcoin’s block history serve as a second factor?",
+    "date": "2026-12-20",
+    "link": "https://delvingbitcoin.org/t/bip-q-day-discussion-draft-can-bitcoin-s-block-history-serve-as-a-second-factor/3758/4"
   },
   "social_history": {
     "2026": {
-      "covenants": 7,
-      "other": 16,
-      "mining": 4,
-      "quantum": 16,
-      "segwit": 4,
-      "signatures-sighash": 10,
-      "soft-fork-activation": 4,
-      "spam-filtering": 4,
-      "taproot": 11
+      "covenants": 12,
+      "other": 33,
+      "mining": 9,
+      "multisig-threshold": 9,
+      "quantum": 28,
+      "segwit": 14,
+      "signatures-sighash": 19,
+      "taproot": 21,
+      "vaults": 10
     }
   }
 }

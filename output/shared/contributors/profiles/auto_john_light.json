@@ -46,22 +46,22 @@
   "avg_pr_ack_velocity_days": null,
   "avg_concept_lead_time_days": null,
   "review_reciprocity": null,
-  "hybrid_score": 0.0542,
-  "p2016_hybrid_score": 0.0735,
-  "modern_hybrid_score": 0.1192,
+  "hybrid_score": 0.0541,
+  "p2016_hybrid_score": 0.0734,
+  "modern_hybrid_score": 0.1186,
   "impact_score": 3.0,
   "p2016_impact_score": 4.0,
   "modern_impact_score": 7.0,
-  "threads_started": 9.0,
+  "threads_started": 10.0,
   "replies_sent": 13.0,
   "ml_threads": 3.0,
-  "delving_threads": 6.0,
+  "delving_threads": 7.0,
   "bnoc_threads": 0.0,
   "ml_responses": 9.0,
   "delving_responses": 4.0,
   "bnoc_responses": 0.0,
   "first_active": "2022-10-11T10:40:52",
-  "last_active": "2026-12-07T17:25:04",
+  "last_active": null,
   "dev_type": "Participant",
   "expertise_domains": [
     "Script",
@@ -70,30 +70,30 @@
   ],
   "expertise_by_source": {
     "discussion": {
-      "Cryptography": 0.27,
-      "Wallet": 0.243,
-      "Script": 0.486
+      "Cryptography": 0.278,
+      "Script": 0.5,
+      "Wallet": 0.222
     }
   },
   "expertise_domain_scores": {
-    "Cryptography": 0.2703,
-    "Wallet": 0.2432,
-    "Script": 0.4865
+    "Wallet": 0.222,
+    "Cryptography": 0.278,
+    "Script": 0.5
   },
-  "p2016_posts": 22.0,
-  "modern_posts": 19.0,
+  "p2016_posts": 23.0,
+  "modern_posts": 20.0,
   "p2016_ml_posts": 12.0,
-  "p2016_delving_posts": 10.0,
+  "p2016_delving_posts": 11.0,
   "p2016_bnoc_posts": 0.0,
   "modern_ml_posts": 9.0,
-  "modern_delving_posts": 10.0,
+  "modern_delving_posts": 11.0,
   "modern_bnoc_posts": 0.0,
   "is_engineer": false,
   "is_reviewer": true,
   "is_researcher": true,
   "is_bip_author": false,
   "global_first_active": "2022-10-11T10:40:52",
-  "global_last_active": "2026-12-07T17:25:04",
+  "global_last_active": "2023-08-22T04:57:50",
   "github_location": null,
   "github_company": null,
   "github_bio": null,
@@ -111,16 +111,16 @@
     "link": "https://gnusha.org/pi/bitcoindev/689ed481-e7eb-4fea-8ca7-578503f3f285@app.fastmail.com"
   },
   "last_message": {
-    "source": "mailing_list",
-    "subject": "Re: [bitcoindev] Joint statement on post-quantum signature prioritization",
-    "date": "2026-12-07",
-    "link": "https://gnusha.org/pi/bitcoindev/8d9d05ad-3d87-4acf-9522-a49e1167eb10@app.fastmail.com"
+    "source": "delving",
+    "subject": "Tripwire Vault - An application-layer, opt-in mechanism for disabling ECC spending paths",
+    "date": "2026-12-15",
+    "link": "https://delvingbitcoin.org/t/tripwire-vault-an-application-layer-opt-in-mechanism-for-disabling-ecc-spending-paths/3698/1"
   },
   "social_history": {
     "2022": {
       "bitvm": 2,
       "covenants": 2,
-      "l2-bridges": 2,
+      "other": 2,
       "script-opcodes": 2
     },
     "2023": {
@@ -133,21 +133,23 @@
     "2025": {
       "bitvm": 1,
       "covenants": 5,
-      "other": 7,
+      "other": 6,
       "mining": 3,
       "multisig-threshold": 5,
       "script-opcodes": 1,
-      "soft-fork-activation": 1
+      "soft-fork-activation": 1,
+      "vaults": 1
     },
     "2026": {
       "bitvm": 1,
       "covenants": 1,
       "mining": 1,
       "multisig-threshold": 1,
-      "other": 15,
+      "other": 14,
       "quantum": 4,
       "script-opcodes": 1,
-      "soft-fork-activation": 2
+      "soft-fork-activation": 2,
+      "vaults": 2
     }
   }
 }

@@ -52,38 +52,41 @@
   "impact_score": 0.0,
   "p2016_impact_score": 0.0,
   "modern_impact_score": 0.0,
-  "threads_started": 4.0,
-  "replies_sent": 3.0,
+  "threads_started": 6.0,
+  "replies_sent": 7.0,
   "ml_threads": 0.0,
-  "delving_threads": 4.0,
+  "delving_threads": 6.0,
   "bnoc_threads": 0.0,
   "ml_responses": 0.0,
-  "delving_responses": 3.0,
+  "delving_responses": 7.0,
   "bnoc_responses": 0.0,
   "first_active": null,
   "last_active": null,
   "dev_type": "Participant",
   "expertise_domains": [
+    "Consensus",
     "Cryptography",
-    "Consensus"
+    "Wallet"
   ],
   "expertise_by_source": {
     "discussion": {
-      "Cryptography": 0.6,
-      "Consensus": 0.4
+      "Consensus": 0.383,
+      "Cryptography": 0.34,
+      "Wallet": 0.277
     }
   },
   "expertise_domain_scores": {
-    "Consensus": 0.4,
-    "Cryptography": 0.6
+    "Wallet": 0.277,
+    "Consensus": 0.383,
+    "Cryptography": 0.34
   },
-  "p2016_posts": 7.0,
-  "modern_posts": 7.0,
+  "p2016_posts": 13.0,
+  "modern_posts": 13.0,
   "p2016_ml_posts": 0.0,
-  "p2016_delving_posts": 7.0,
+  "p2016_delving_posts": 13.0,
   "p2016_bnoc_posts": 0.0,
   "modern_ml_posts": 0.0,
-  "modern_delving_posts": 7.0,
+  "modern_delving_posts": 13.0,
   "modern_bnoc_posts": 0.0,
   "is_engineer": false,
   "is_reviewer": false,
@@ -108,21 +111,21 @@
   },
   "last_message": {
     "source": "delving",
-    "subject": "Re: Some thoughts on Tripwire",
-    "date": "2026-12-12",
-    "link": "https://delvingbitcoin.org/t/some-thoughts-on-tripwire/3527/6"
+    "subject": "Re: BIP Q-Day discussion draft: Can Bitcoin’s block history serve as a second factor?",
+    "date": "2026-12-20",
+    "link": "https://delvingbitcoin.org/t/bip-q-day-discussion-draft-can-bitcoin-s-block-history-serve-as-a-second-factor/3758/3"
   },
   "social_history": {
     "2026": {
+      "other": 13,
       "covenants": 3,
-      "mining": 1,
-      "multisig-threshold": 4,
-      "quantum": 5,
-      "script-opcodes": 2,
-      "signatures-sighash": 4,
-      "other": 1,
-      "taproot": 4,
-      "wallet-keys": 3
+      "multisig-threshold": 6,
+      "privacy": 3,
+      "quantum": 8,
+      "signatures-sighash": 5,
+      "taproot": 6,
+      "vaults": 3,
+      "wallet-keys": 7
     }
   }
 }

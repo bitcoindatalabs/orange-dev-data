@@ -46,16 +46,16 @@
   "avg_pr_ack_velocity_days": null,
   "avg_concept_lead_time_days": null,
   "review_reciprocity": null,
-  "hybrid_score": 0.0875,
-  "p2016_hybrid_score": 0.1044,
-  "modern_hybrid_score": 0.1568,
+  "hybrid_score": 0.0874,
+  "p2016_hybrid_score": 0.1041,
+  "modern_hybrid_score": 0.1562,
   "impact_score": 5.0,
   "p2016_impact_score": 6.0,
   "modern_impact_score": 9.0,
-  "threads_started": 8.0,
+  "threads_started": 7.0,
   "replies_sent": 17.0,
   "ml_threads": 2.0,
-  "delving_threads": 6.0,
+  "delving_threads": 5.0,
   "bnoc_threads": 0.0,
   "ml_responses": 8.0,
   "delving_responses": 9.0,
@@ -70,23 +70,23 @@
   ],
   "expertise_by_source": {
     "discussion": {
-      "Cryptography": 0.295,
-      "Mempool": 0.409,
-      "Privacy": 0.295
+      "Cryptography": 0.31,
+      "Mempool": 0.381,
+      "Privacy": 0.31
     }
   },
   "expertise_domain_scores": {
-    "Cryptography": 0.2953,
-    "Mempool": 0.4094,
-    "Privacy": 0.2953
+    "Cryptography": 0.3097,
+    "Mempool": 0.3806,
+    "Privacy": 0.3097
   },
-  "p2016_posts": 25.0,
-  "modern_posts": 21.0,
+  "p2016_posts": 24.0,
+  "modern_posts": 20.0,
   "p2016_ml_posts": 10.0,
-  "p2016_delving_posts": 15.0,
+  "p2016_delving_posts": 14.0,
   "p2016_bnoc_posts": 0.0,
   "modern_ml_posts": 6.0,
-  "modern_delving_posts": 15.0,
+  "modern_delving_posts": 14.0,
   "modern_bnoc_posts": 0.0,
   "is_engineer": false,
   "is_reviewer": true,
@@ -126,28 +126,26 @@
       "mining": 1
     },
     "2023": {
-      "hard-fork-block-size": 1,
+      "other": 2,
       "mempool-fees": 2,
       "mining": 1,
-      "other": 1,
       "taproot": 1
     },
     "2025": {
-      "hard-fork-block-size": 1,
-      "mempool-fees": 2,
+      "other": 1,
+      "mempool-fees": 1,
       "quantum": 4,
-      "script-opcodes": 1,
-      "other": 1
+      "soft-fork-activation": 1
     },
     "2026": {
-      "other": 23,
-      "hard-fork-block-size": 2,
+      "other": 24,
       "mempool-fees": 6,
       "mining": 3,
       "privacy": 7,
       "quantum": 4,
       "script-opcodes": 4,
       "signatures-sighash": 5,
+      "soft-fork-activation": 3,
       "taproot": 4
     }
   }

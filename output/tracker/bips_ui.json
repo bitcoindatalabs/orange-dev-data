@@ -15,8 +15,8 @@
     "title": "Hierarchical Deterministic Wallets",
     "status": "Deployed",
     "theme": "Wallet & Keys",
-    "maturity_score": 0.55,
-    "social_mention_count": 278,
+    "maturity_score": 0.57,
+    "social_mention_count": 295,
     "revision_count": 59,
     "code_mention_count": 134,
     "authors": "Pieter Wuille"
@@ -26,8 +26,8 @@
     "title": "Mnemonic code for generating deterministic keys",
     "status": "Deployed",
     "theme": "Wallet & Keys",
-    "maturity_score": 0.53,
-    "social_mention_count": 229,
+    "maturity_score": 0.52,
+    "social_mention_count": 228,
     "revision_count": 86,
     "code_mention_count": 3,
     "authors": "Marek Palatinus, Pavol Rusnak, Aaron Voisine, Sean Bowe"
@@ -77,6 +77,17 @@
     "authors": "Peter Todd"
   },
   {
+    "bip_id": "360",
+    "title": "Pay-to-Merkle-Root (P2MR)",
+    "status": "Draft",
+    "theme": "Consensus & Soft Forks",
+    "maturity_score": 0.25,
+    "social_mention_count": 148,
+    "revision_count": 12,
+    "code_mention_count": 0,
+    "authors": "Hunter Beast, Ethan Heilman, Isabel Foxen Duke"
+  },
+  {
     "bip_id": "2",
     "title": "BIP process, revised",
     "status": "Closed",
@@ -88,28 +99,6 @@
     "authors": "Luke Dashjr"
   },
   {
-    "bip_id": "360",
-    "title": "Pay-to-Merkle-Root (P2MR)",
-    "status": "Draft",
-    "theme": "Consensus & Soft Forks",
-    "maturity_score": 0.23,
-    "social_mention_count": 136,
-    "revision_count": 12,
-    "code_mention_count": 0,
-    "authors": "Hunter Beast, Ethan Heilman, Isabel Foxen Duke"
-  },
-  {
-    "bip_id": "54",
-    "title": "Consensus Cleanup",
-    "status": "Complete",
-    "theme": "Consensus & Soft Forks",
-    "maturity_score": 0.21,
-    "social_mention_count": 91,
-    "revision_count": 33,
-    "code_mention_count": 16,
-    "authors": "Antoine Poinsot, Matt Corallo"
-  },
-  {
     "bip_id": "15",
     "title": "Aliases",
     "status": "Closed",
@@ -119,6 +108,17 @@
     "revision_count": 20,
     "code_mention_count": 0,
     "authors": "Amir Taaki"
+  },
+  {
+    "bip_id": "54",
+    "title": "Consensus Cleanup",
+    "status": "Complete",
+    "theme": "Consensus & Soft Forks",
+    "maturity_score": 0.2,
+    "social_mention_count": 89,
+    "revision_count": 33,
+    "code_mention_count": 16,
+    "authors": "Antoine Poinsot, Matt Corallo"
   },
   {
     "bip_id": "75",
@@ -192,21 +192,21 @@
     "status": "Closed",
     "theme": "Other",
     "maturity_score": 0.18,
-    "social_mention_count": 66,
+    "social_mention_count": 65,
     "revision_count": 40,
     "code_mention_count": 34,
     "authors": "Nils Schneider, Matt Corallo"
   },
   {
-    "bip_id": "352",
-    "title": "Silent Payments",
-    "status": "Complete",
-    "theme": "Privacy",
-    "maturity_score": 0.18,
-    "social_mention_count": 70,
-    "revision_count": 37,
-    "code_mention_count": 40,
-    "authors": "josibake, Ruben Somsen, Sebastian Falbesoner"
+    "bip_id": "119",
+    "title": "CHECKTEMPLATEVERIFY",
+    "status": "Draft",
+    "theme": "Consensus & Soft Forks",
+    "maturity_score": 0.17,
+    "social_mention_count": 31,
+    "revision_count": 59,
+    "code_mention_count": 0,
+    "authors": "Jeremy Rubin"
   },
   {
     "bip_id": "125",
@@ -220,15 +220,15 @@
     "authors": "David A. Harding, Peter Todd"
   },
   {
-    "bip_id": "119",
-    "title": "CHECKTEMPLATEVERIFY",
-    "status": "Draft",
-    "theme": "Consensus & Soft Forks",
+    "bip_id": "352",
+    "title": "Silent Payments",
+    "status": "Complete",
+    "theme": "Privacy",
     "maturity_score": 0.17,
-    "social_mention_count": 31,
-    "revision_count": 59,
-    "code_mention_count": 0,
-    "authors": "Jeremy Rubin"
+    "social_mention_count": 65,
+    "revision_count": 37,
+    "code_mention_count": 40,
+    "authors": "josibake, Ruben Somsen, Sebastian Falbesoner"
   },
   {
     "bip_id": "322",
@@ -257,8 +257,8 @@
     "title": "Hashrate Escrows (Consensus layer)",
     "status": "Draft",
     "theme": "Consensus & Soft Forks",
-    "maturity_score": 0.15,
-    "social_mention_count": 45,
+    "maturity_score": 0.14,
+    "social_mention_count": 43,
     "revision_count": 38,
     "code_mention_count": 0,
     "authors": "Paul Sztorc, CryptAxe"
@@ -335,7 +335,7 @@
     "status": "Complete",
     "theme": "Other",
     "maturity_score": 0.12,
-    "social_mention_count": 18,
+    "social_mention_count": 17,
     "revision_count": 47,
     "code_mention_count": 0,
     "authors": "Shaolin Fry, Luke Dashjr"
@@ -412,7 +412,7 @@
     "status": "Closed",
     "theme": "Consensus & Soft Forks",
     "maturity_score": 0.1,
-    "social_mention_count": 55,
+    "social_mention_count": 54,
     "revision_count": 9,
     "code_mention_count": 0,
     "authors": "Dathon Ohm"

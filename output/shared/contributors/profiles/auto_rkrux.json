@@ -77,20 +77,20 @@
     "Wallet"
   ],
   "expertise_by_source": {
-    "discussion": {
-      "Mempool": 1.0
-    },
     "code": {
-      "Consensus": 0.006,
       "Infrastructure": 0.721,
       "Wallet": 0.262,
+      "Consensus": 0.006,
       "Script": 0.011
+    },
+    "discussion": {
+      "Mempool": 1.0
     }
   },
   "expertise_domain_scores": {
     "Infrastructure": 0.4326,
-    "Mempool": 0.4,
-    "Wallet": 0.1572
+    "Wallet": 0.1572,
+    "Mempool": 0.4
   },
   "p2016_posts": 2.0,
   "modern_posts": 2.0,

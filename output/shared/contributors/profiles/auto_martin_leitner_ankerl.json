@@ -69,23 +69,23 @@
     "Wallet"
   ],
   "expertise_by_source": {
-    "discussion": {
-      "Cryptography": 0.246,
-      "Consensus": 0.509,
-      "Wallet": 0.246
-    },
     "code": {
-      "Consensus": 0.063,
       "Infrastructure": 0.918,
       "Wallet": 0.009,
+      "Consensus": 0.063,
       "Script": 0.009
+    },
+    "discussion": {
+      "Consensus": 0.51,
+      "Cryptography": 0.245,
+      "Wallet": 0.245
     }
   },
   "expertise_domain_scores": {
-    "Infrastructure": 0.5509,
-    "Consensus": 0.2414,
-    "Cryptography": 0.0984,
-    "Wallet": 0.1038
+    "Infrastructure": 0.5511,
+    "Wallet": 0.1035,
+    "Consensus": 0.2419,
+    "Cryptography": 0.0981
   },
   "p2016_posts": 1.0,
   "modern_posts": 1.0,
@@ -168,6 +168,7 @@
       "quantum": 1,
       "signatures-sighash": 1,
       "taproot": 1,
+      "vaults": 1,
       "wallet-keys": 1
     }
   }

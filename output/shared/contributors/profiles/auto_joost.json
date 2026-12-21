@@ -52,13 +52,13 @@
   "impact_score": 0.0,
   "p2016_impact_score": 0.0,
   "modern_impact_score": 0.0,
-  "threads_started": 7.0,
-  "replies_sent": 7.0,
+  "threads_started": 9.0,
+  "replies_sent": 8.0,
   "ml_threads": 0.0,
-  "delving_threads": 7.0,
+  "delving_threads": 9.0,
   "bnoc_threads": 0.0,
   "ml_responses": 0.0,
-  "delving_responses": 7.0,
+  "delving_responses": 8.0,
   "bnoc_responses": 0.0,
   "first_active": null,
   "last_active": null,
@@ -66,27 +66,27 @@
   "expertise_domains": [
     "L2",
     "Consensus",
-    "Privacy"
+    "Wallet"
   ],
   "expertise_by_source": {
     "discussion": {
-      "Consensus": 0.293,
-      "L2": 0.534,
-      "Privacy": 0.172
+      "Consensus": 0.304,
+      "Wallet": 0.217,
+      "L2": 0.478
     }
   },
   "expertise_domain_scores": {
-    "Consensus": 0.2933,
-    "L2": 0.5345,
-    "Privacy": 0.1722
+    "Wallet": 0.2172,
+    "Consensus": 0.3043,
+    "L2": 0.4785
   },
-  "p2016_posts": 14.0,
-  "modern_posts": 14.0,
+  "p2016_posts": 17.0,
+  "modern_posts": 17.0,
   "p2016_ml_posts": 0.0,
-  "p2016_delving_posts": 14.0,
+  "p2016_delving_posts": 17.0,
   "p2016_bnoc_posts": 0.0,
   "modern_ml_posts": 0.0,
-  "modern_delving_posts": 14.0,
+  "modern_delving_posts": 17.0,
   "modern_bnoc_posts": 0.0,
   "is_engineer": false,
   "is_reviewer": false,
@@ -111,9 +111,9 @@
   },
   "last_message": {
     "source": "delving",
-    "subject": "Re: Design for a Bitcoin cryptography upgrade",
-    "date": "2026-12-10",
-    "link": "https://delvingbitcoin.org/t/design-for-a-bitcoin-cryptography-upgrade/3338/140"
+    "subject": "Re: Is public-key confidentiality desirable, important, or even possible?",
+    "date": "2026-12-21",
+    "link": "https://delvingbitcoin.org/t/is-public-key-confidentiality-desirable-important-or-even-possible/3802/21"
   },
   "social_history": {
     "2025": {
@@ -122,11 +122,13 @@
     },
     "2026": {
       "covenants": 5,
-      "multisig-threshold": 5,
-      "quantum": 5,
-      "signatures-sighash": 5,
-      "taproot": 5,
-      "wallet-keys": 5
+      "other": 11,
+      "multisig-threshold": 6,
+      "privacy": 2,
+      "quantum": 6,
+      "signatures-sighash": 6,
+      "taproot": 6,
+      "wallet-keys": 7
     }
   }
 }

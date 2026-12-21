@@ -1,7 +1,7 @@
 {
   "display_name": "Dario Sneidermanis",
   "github_login_final": "esneider",
-  "delving_username_final": null,
+  "delving_username_final": "esneider",
   "bnoc_username_final": null,
   "uuid": "auto_dario_sneidermanis",
   "badges": null,
@@ -47,46 +47,46 @@
   "avg_concept_lead_time_days": null,
   "review_reciprocity": 2.0,
   "hybrid_score": 0.1229,
-  "p2016_hybrid_score": 0.1354,
+  "p2016_hybrid_score": 0.1353,
   "modern_hybrid_score": 0.0396,
   "impact_score": 7.0,
   "p2016_impact_score": 8.0,
   "modern_impact_score": 2.0,
   "threads_started": 2.0,
-  "replies_sent": 6.0,
+  "replies_sent": 7.0,
   "ml_threads": 2.0,
   "delving_threads": 0.0,
   "bnoc_threads": 0.0,
   "ml_responses": 6.0,
-  "delving_responses": 0.0,
+  "delving_responses": 1.0,
   "bnoc_responses": 0.0,
   "first_active": "2015-06-20T21:11:49",
-  "last_active": "2022-10-21T16:13:41",
+  "last_active": null,
   "dev_type": "Builder",
   "expertise_domains": [
     "Mempool",
     "Cryptography"
   ],
   "expertise_by_source": {
-    "discussion": {
-      "Cryptography": 0.123,
-      "Mempool": 0.877
-    },
     "code": {
       "Mempool": 1.0
+    },
+    "discussion": {
+      "Cryptography": 0.262,
+      "Mempool": 0.738
     }
   },
   "expertise_domain_scores": {
-    "Cryptography": 0.0492,
-    "Mempool": 0.9508
+    "Cryptography": 0.1048,
+    "Mempool": 0.8952
   },
-  "p2016_posts": 6.0,
-  "modern_posts": 0.0,
+  "p2016_posts": 7.0,
+  "modern_posts": 1.0,
   "p2016_ml_posts": 6.0,
-  "p2016_delving_posts": 0.0,
+  "p2016_delving_posts": 1.0,
   "p2016_bnoc_posts": 0.0,
   "modern_ml_posts": 0.0,
-  "modern_delving_posts": 0.0,
+  "modern_delving_posts": 1.0,
   "modern_bnoc_posts": 0.0,
   "is_engineer": true,
   "is_reviewer": true,
@@ -103,6 +103,7 @@
   "activity_status": "Active",
   "is_top_50": false,
   "github_url": "https://github.com/esneider",
+  "delving_url": "https://delvingbitcoin.org/u/esneider",
   "commit_history": {
     "2017": {
       "Mempool": 1.0
@@ -115,16 +116,15 @@
     "link": "https://gnusha.org/pi/bitcoindev/CAHBM8UjC_qMvrpweEDuZxMqACu=xtvsDzd2BMB_B+PAS3Y8aaA@mail.gmail.com"
   },
   "last_message": {
-    "source": "mailing_list",
-    "subject": "Re: [bitcoin-dev] Analysis of full-RBF deployment methods",
-    "date": "2022-10-21",
-    "link": "https://gnusha.org/pi/bitcoindev/CAKiPDnQ68HgVYxB5nyJ+XQzs1L1KBqiuxFpnk3eqv3egEWziaA@mail.gmail.com"
+    "source": "delving",
+    "subject": "Re: Waystone: Bitcoin cryptography upgrade proposal",
+    "date": "2026-12-20",
+    "link": "https://delvingbitcoin.org/t/waystone-bitcoin-cryptography-upgrade-proposal/3789/120"
   },
   "social_history": {
     "2015": {
       "mempool-fees": 2,
-      "security": 1,
-      "spam-filtering": 1
+      "other": 2
     },
     "2018": {
       "bip-process": 1,
@@ -135,6 +135,13 @@
       "core-dev": 1,
       "lightning": 1,
       "mempool-fees": 5
+    },
+    "2026": {
+      "hard-fork-block-size": 1,
+      "multisig-threshold": 1,
+      "privacy": 1,
+      "other": 4,
+      "signatures-sighash": 1
     }
   }
 }

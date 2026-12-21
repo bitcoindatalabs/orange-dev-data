@@ -48,7 +48,7 @@
   "review_reciprocity": 0.0,
   "hybrid_score": 0.1046,
   "p2016_hybrid_score": 0.1119,
-  "modern_hybrid_score": 0.1562,
+  "modern_hybrid_score": 0.1559,
   "impact_score": 6.0,
   "p2016_impact_score": 6.0,
   "modern_impact_score": 9.0,
@@ -69,22 +69,22 @@
     "Mining"
   ],
   "expertise_by_source": {
-    "discussion": {
-      "Mining": 0.558,
-      "Mempool": 0.231,
-      "Network": 0.212
-    },
     "code": {
       "Infrastructure": 0.5,
       "Cryptography": 0.5
+    },
+    "discussion": {
+      "Mempool": 0.231,
+      "Mining": 0.558,
+      "Network": 0.212
     }
   },
   "expertise_domain_scores": {
     "Infrastructure": 0.2999,
-    "Mining": 0.2231,
     "Cryptography": 0.2999,
-    "Network": 0.0848,
-    "Mempool": 0.0924
+    "Mempool": 0.0924,
+    "Mining": 0.2231,
+    "Network": 0.0848
   },
   "p2016_posts": 26.0,
   "modern_posts": 26.0,

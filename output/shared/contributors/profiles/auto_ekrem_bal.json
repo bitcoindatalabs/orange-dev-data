@@ -47,46 +47,46 @@
   "avg_concept_lead_time_days": null,
   "review_reciprocity": null,
   "hybrid_score": 0.0298,
-  "p2016_hybrid_score": 0.0319,
-  "modern_hybrid_score": 0.042,
+  "p2016_hybrid_score": 0.0318,
+  "modern_hybrid_score": 0.0418,
   "impact_score": 2.0,
   "p2016_impact_score": 2.0,
   "modern_impact_score": 2.0,
-  "threads_started": 3.0,
+  "threads_started": 4.0,
   "replies_sent": 1.0,
   "ml_threads": 0.0,
-  "delving_threads": 3.0,
+  "delving_threads": 4.0,
   "bnoc_threads": 0.0,
   "ml_responses": 1.0,
   "delving_responses": 0.0,
   "bnoc_responses": 0.0,
   "first_active": null,
-  "last_active": "2026-05-14T14:09:03",
+  "last_active": null,
   "dev_type": "Participant",
   "expertise_domains": [
     "Script",
     "L2",
-    "Ecosystem"
+    "Consensus"
   ],
   "expertise_by_source": {
     "discussion": {
-      "Ecosystem": 0.179,
-      "Script": 0.551,
-      "L2": 0.269
+      "Consensus": 0.236,
+      "Script": 0.458,
+      "L2": 0.306
     }
   },
   "expertise_domain_scores": {
-    "Ecosystem": 0.1792,
-    "Script": 0.5516,
-    "L2": 0.2693
+    "Consensus": 0.236,
+    "Script": 0.458,
+    "L2": 0.306
   },
-  "p2016_posts": 4.0,
-  "modern_posts": 4.0,
+  "p2016_posts": 5.0,
+  "modern_posts": 5.0,
   "p2016_ml_posts": 1.0,
-  "p2016_delving_posts": 3.0,
+  "p2016_delving_posts": 4.0,
   "p2016_bnoc_posts": 0.0,
   "modern_ml_posts": 1.0,
-  "modern_delving_posts": 3.0,
+  "modern_delving_posts": 4.0,
   "modern_bnoc_posts": 0.0,
   "is_engineer": false,
   "is_reviewer": true,
@@ -111,10 +111,10 @@
     "link": "https://delvingbitcoin.org/t/how-ctv-csfs-improves-bitvm-bridges/1591/5"
   },
   "last_message": {
-    "source": "mailing_list",
-    "subject": "[bitcoindev] Re: Knowledge Gathering: SPV Proof Applications In the\n Wild and Proposed",
-    "date": "2026-05-14",
-    "link": "https://gnusha.org/pi/bitcoindev/17f62129-3f3e-4624-ac12-2c3ede886735n@googlegroups.com"
+    "source": "delving",
+    "subject": "A case for standardizing the Taproot annex: BitVM watchtower proofs",
+    "date": "2026-12-16",
+    "link": "https://delvingbitcoin.org/t/a-case-for-standardizing-the-taproot-annex-bitvm-watchtower-proofs/3748/1"
   },
   "social_history": {
     "2025": {
@@ -123,10 +123,11 @@
       "script-opcodes": 1
     },
     "2026": {
-      "bitvm": 2,
+      "bitvm": 3,
       "covenants": 2,
+      "lightning": 1,
       "p2p-network": 1,
-      "taproot": 1,
+      "taproot": 2,
       "tokens-runes": 1
     }
   }

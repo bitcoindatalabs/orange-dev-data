@@ -60,22 +60,22 @@
   "avg_pr_ack_velocity_days": 26.66207433127572,
   "avg_concept_lead_time_days": 47.54162905092593,
   "review_reciprocity": 5.7,
-  "hybrid_score": 0.6944,
-  "p2016_hybrid_score": 0.7045,
-  "modern_hybrid_score": 0.754,
+  "hybrid_score": 0.6942,
+  "p2016_hybrid_score": 0.7041,
+  "modern_hybrid_score": 0.7528,
   "impact_score": 34.0,
   "p2016_impact_score": 34.0,
   "modern_impact_score": 36.0,
-  "threads_started": 8.0,
-  "replies_sent": 4.0,
+  "threads_started": 9.0,
+  "replies_sent": 5.0,
   "ml_threads": 4.0,
-  "delving_threads": 4.0,
+  "delving_threads": 5.0,
   "bnoc_threads": 0.0,
   "ml_responses": 3.0,
-  "delving_responses": 1.0,
+  "delving_responses": 2.0,
   "bnoc_responses": 0.0,
   "first_active": null,
-  "last_active": "2026-12-16T08:01:49",
+  "last_active": null,
   "dev_type": "Protocol Designer",
   "expertise_domains": [
     "Script",
@@ -83,14 +83,14 @@
     "Infrastructure"
   ],
   "expertise_by_source": {
-    "discussion": {
-      "Cryptography": 0.483,
-      "Consensus": 0.224,
-      "Wallet": 0.293
-    },
     "code": {
       "Infrastructure": 0.5,
       "Wallet": 0.5
+    },
+    "discussion": {
+      "Consensus": 0.3,
+      "Cryptography": 0.4,
+      "Wallet": 0.3
     },
     "bips": {
       "Script": 1.0
@@ -98,18 +98,18 @@
   },
   "expertise_domain_scores": {
     "Infrastructure": 0.15,
-    "Consensus": 0.0448,
-    "Cryptography": 0.0966,
-    "Wallet": 0.2086,
+    "Wallet": 0.21,
+    "Consensus": 0.06,
+    "Cryptography": 0.08,
     "Script": 0.5
   },
-  "p2016_posts": 12.0,
-  "modern_posts": 12.0,
+  "p2016_posts": 14.0,
+  "modern_posts": 14.0,
   "p2016_ml_posts": 7.0,
-  "p2016_delving_posts": 5.0,
+  "p2016_delving_posts": 7.0,
   "p2016_bnoc_posts": 0.0,
   "modern_ml_posts": 7.0,
-  "modern_delving_posts": 5.0,
+  "modern_delving_posts": 7.0,
   "modern_bnoc_posts": 0.0,
   "is_engineer": true,
   "is_reviewer": true,
@@ -150,22 +150,22 @@
     "link": "https://delvingbitcoin.org/t/bip-360-p2mr-implemented-in-bitcoin-core-on-regtest-vector-results-measurements-spec-feedback/2751/1"
   },
   "last_message": {
-    "source": "mailing_list",
-    "subject": "Re: [bitcoindev] [BIP Proposal] PSBT Fields for BIP 445 FROST Signing",
-    "date": "2026-12-16",
-    "link": "https://gnusha.org/pi/bitcoindev/cf6b0cdb-37f9-452d-a83c-5565670565f2n@googlegroups.com"
+    "source": "delving",
+    "subject": "Re: [BIP Draft] PSBT fields for BIP 445 FROST signing",
+    "date": "2026-12-20",
+    "link": "https://delvingbitcoin.org/t/bip-draft-psbt-fields-for-bip-445-frost-signing/3720/4"
   },
   "social_history": {
     "2026": {
       "bip-process": 1,
-      "hard-fork-block-size": 1,
       "mempool-fees": 3,
-      "multisig-threshold": 2,
-      "other": 5,
+      "multisig-threshold": 5,
+      "privacy": 1,
       "quantum": 8,
-      "taproot": 4,
+      "other": 5,
+      "taproot": 6,
       "testing-devtools": 4,
-      "wallet-keys": 6
+      "wallet-keys": 8
     }
   }
 }

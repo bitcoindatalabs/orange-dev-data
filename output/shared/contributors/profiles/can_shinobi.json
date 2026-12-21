@@ -58,19 +58,19 @@
   "avg_pr_ack_velocity_days": null,
   "avg_concept_lead_time_days": null,
   "review_reciprocity": null,
-  "hybrid_score": 0.3593,
-  "p2016_hybrid_score": 0.3642,
-  "modern_hybrid_score": 0.0412,
+  "hybrid_score": 0.3592,
+  "p2016_hybrid_score": 0.3641,
+  "modern_hybrid_score": 0.0409,
   "impact_score": 19.0,
   "p2016_impact_score": 20.0,
   "modern_impact_score": 2.0,
-  "threads_started": 7.0,
-  "replies_sent": 34.0,
+  "threads_started": 9.0,
+  "replies_sent": 37.0,
   "ml_threads": 1.0,
-  "delving_threads": 6.0,
+  "delving_threads": 8.0,
   "bnoc_threads": 0.0,
   "ml_responses": 2.0,
-  "delving_responses": 32.0,
+  "delving_responses": 35.0,
   "bnoc_responses": 0.0,
   "first_active": null,
   "last_active": null,
@@ -81,24 +81,24 @@
   ],
   "expertise_by_source": {
     "discussion": {
-      "Cryptography": 0.547,
-      "Consensus": 0.453
+      "Consensus": 0.444,
+      "Cryptography": 0.556
     },
     "bips": {
       "Consensus": 1.0
     }
   },
   "expertise_domain_scores": {
-    "Consensus": 0.8437,
-    "Cryptography": 0.1563
+    "Consensus": 0.8411,
+    "Cryptography": 0.1589
   },
-  "p2016_posts": 41.0,
-  "modern_posts": 41.0,
+  "p2016_posts": 46.0,
+  "modern_posts": 46.0,
   "p2016_ml_posts": 3.0,
-  "p2016_delving_posts": 38.0,
+  "p2016_delving_posts": 43.0,
   "p2016_bnoc_posts": 0.0,
   "modern_ml_posts": 3.0,
-  "modern_delving_posts": 38.0,
+  "modern_delving_posts": 43.0,
   "modern_bnoc_posts": 0.0,
   "is_engineer": false,
   "is_reviewer": false,
@@ -133,21 +133,21 @@
   },
   "last_message": {
     "source": "delving",
-    "subject": "Re: The need for an expectation of ECC disabling in new output types",
-    "date": "2026-12-13",
-    "link": "https://delvingbitcoin.org/t/the-need-for-an-expectation-of-ecc-disabling-in-new-output-types/3485/91"
+    "subject": "Re: Waystone: Bitcoin cryptography upgrade proposal",
+    "date": "2026-12-20",
+    "link": "https://delvingbitcoin.org/t/waystone-bitcoin-cryptography-upgrade-proposal/3789/125"
   },
   "social_history": {
     "2026": {
-      "other": 38,
-      "covenants": 22,
+      "other": 62,
+      "covenants": 24,
       "mining": 14,
-      "quantum": 36,
-      "signatures-sighash": 29,
+      "quantum": 38,
+      "segwit": 22,
+      "signatures-sighash": 31,
       "soft-fork-activation": 14,
-      "spam-filtering": 14,
-      "taproot": 30,
-      "vaults": 14
+      "taproot": 32,
+      "vaults": 23
     }
   }
 }

@@ -56,7 +56,7 @@
   "review_reciprocity": 2.98,
   "hybrid_score": 0.5843,
   "p2016_hybrid_score": 0.588,
-  "modern_hybrid_score": 0.5192,
+  "modern_hybrid_score": 0.519,
   "impact_score": 30.0,
   "p2016_impact_score": 30.0,
   "modern_impact_score": 27.0,
@@ -77,25 +77,25 @@
     "Ecosystem"
   ],
   "expertise_by_source": {
+    "code": {
+      "Infrastructure": 0.687,
+      "Wallet": 0.012,
+      "Consensus": 0.012,
+      "Mempool": 0.012,
+      "Network": 0.277,
+      "Cryptography": 0.001
+    },
     "discussion": {
       "Ecosystem": 0.333,
       "Mempool": 0.222,
       "Network": 0.444
-    },
-    "code": {
-      "Consensus": 0.012,
-      "Infrastructure": 0.687,
-      "Network": 0.277,
-      "Mempool": 0.012,
-      "Wallet": 0.012,
-      "Cryptography": 0.001
     }
   },
   "expertise_domain_scores": {
     "Infrastructure": 0.4121,
     "Ecosystem": 0.1332,
-    "Network": 0.3437,
-    "Mempool": 0.096
+    "Mempool": 0.096,
+    "Network": 0.3437
   },
   "p2016_posts": 4.0,
   "modern_posts": 1.0,

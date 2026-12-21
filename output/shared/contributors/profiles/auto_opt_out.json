@@ -46,48 +46,51 @@
   "avg_pr_ack_velocity_days": null,
   "avg_concept_lead_time_days": null,
   "review_reciprocity": null,
-  "hybrid_score": 0.0,
-  "p2016_hybrid_score": 0.0,
-  "modern_hybrid_score": 0.0,
+  "hybrid_score": 0.0048,
+  "p2016_hybrid_score": 0.0068,
+  "modern_hybrid_score": 0.0168,
   "impact_score": 0.0,
   "p2016_impact_score": 0.0,
-  "modern_impact_score": 0.0,
-  "threads_started": 11.0,
-  "replies_sent": 8.0,
+  "modern_impact_score": 1.0,
+  "threads_started": 13.0,
+  "replies_sent": 10.0,
   "ml_threads": 0.0,
-  "delving_threads": 11.0,
+  "delving_threads": 13.0,
   "bnoc_threads": 0.0,
   "ml_responses": 0.0,
-  "delving_responses": 8.0,
+  "delving_responses": 10.0,
   "bnoc_responses": 0.0,
   "first_active": null,
   "last_active": null,
   "dev_type": "Participant",
   "expertise_domains": [
+    "Privacy",
     "Mining",
-    "Privacy"
+    "Cryptography"
   ],
   "expertise_by_source": {
     "discussion": {
-      "Mining": 0.538,
-      "Privacy": 0.462
+      "Cryptography": 0.231,
+      "Mining": 0.385,
+      "Privacy": 0.385
     }
   },
   "expertise_domain_scores": {
-    "Mining": 0.538,
-    "Privacy": 0.462
+    "Cryptography": 0.2308,
+    "Mining": 0.3846,
+    "Privacy": 0.3846
   },
-  "p2016_posts": 19.0,
-  "modern_posts": 19.0,
+  "p2016_posts": 23.0,
+  "modern_posts": 23.0,
   "p2016_ml_posts": 0.0,
-  "p2016_delving_posts": 19.0,
+  "p2016_delving_posts": 23.0,
   "p2016_bnoc_posts": 0.0,
   "modern_ml_posts": 0.0,
-  "modern_delving_posts": 19.0,
+  "modern_delving_posts": 23.0,
   "modern_bnoc_posts": 0.0,
   "is_engineer": false,
   "is_reviewer": false,
-  "is_researcher": false,
+  "is_researcher": true,
   "is_bip_author": false,
   "global_first_active": null,
   "global_last_active": null,
@@ -97,7 +100,7 @@
   "github_twitter": null,
   "github_blog": null,
   "github_followers": null,
-  "activity_status": "",
+  "activity_status": "Active",
   "is_top_50": false,
   "delving_url": "https://delvingbitcoin.org/u/optout",
   "first_message": {
@@ -108,26 +111,26 @@
   },
   "last_message": {
     "source": "delving",
-    "subject": "Re: Design for a Bitcoin cryptography upgrade",
-    "date": "2026-12-10",
-    "link": "https://delvingbitcoin.org/t/design-for-a-bitcoin-cryptography-upgrade/3338/137"
+    "subject": "Fixed-SHRINCS-key with HD-ECC keys: good combo for HD and PQ?",
+    "date": "2026-12-21",
+    "link": "https://delvingbitcoin.org/t/fixed-shrincs-key-with-hd-ecc-keys-good-combo-for-hd-and-pq/3881/1"
   },
   "social_history": {
     "2025": {
-      "mempool-fees": 1,
+      "other": 1,
       "mining": 5,
       "privacy": 2
     },
     "2026": {
-      "other": 10,
-      "data-structures": 2,
-      "mempool-fees": 1,
+      "other": 17,
       "mining": 1,
-      "multisig-threshold": 2,
+      "multisig-threshold": 4,
       "p2p-network": 3,
-      "privacy": 4,
-      "utxo-sync": 3,
-      "wallet-keys": 3
+      "privacy": 6,
+      "quantum": 4,
+      "signatures-sighash": 4,
+      "taproot": 4,
+      "wallet-keys": 5
     }
   }
 }

@@ -65,17 +65,20 @@
   "dev_type": "Participant",
   "expertise_domains": [
     "Consensus",
-    "Cryptography"
+    "Cryptography",
+    "Script"
   ],
   "expertise_by_source": {
     "discussion": {
-      "Cryptography": 0.463,
-      "Consensus": 0.537
+      "Consensus": 0.469,
+      "Cryptography": 0.327,
+      "Script": 0.204
     }
   },
   "expertise_domain_scores": {
-    "Consensus": 0.537,
-    "Cryptography": 0.463
+    "Consensus": 0.469,
+    "Cryptography": 0.327,
+    "Script": 0.204
   },
   "p2016_posts": 4.0,
   "modern_posts": 4.0,
@@ -114,11 +117,11 @@
   },
   "social_history": {
     "2026": {
-      "covenants": 2,
+      "covenants": 3,
+      "other": 4,
       "mining": 2,
       "quantum": 4,
-      "other": 3,
-      "segwit": 2,
+      "segwit": 3,
       "signatures-sighash": 3,
       "soft-fork-activation": 2,
       "spam-filtering": 2,

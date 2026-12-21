@@ -60,8 +60,8 @@
   "avg_pr_ack_velocity_days": 12.8992788972374,
   "avg_concept_lead_time_days": 16.109695825211176,
   "review_reciprocity": 2.7666666666666666,
-  "hybrid_score": 1.5767,
-  "p2016_hybrid_score": 1.717,
+  "hybrid_score": 1.5764,
+  "p2016_hybrid_score": 1.7158,
   "modern_hybrid_score": 1.6713,
   "impact_score": 61.0,
   "p2016_impact_score": 64.0,
@@ -83,17 +83,17 @@
     "Script"
   ],
   "expertise_by_source": {
-    "discussion": {
-      "Mining": 0.577,
-      "Consensus": 0.423
-    },
     "code": {
-      "Consensus": 0.037,
       "Infrastructure": 0.749,
-      "Network": 0.017,
-      "Mempool": 0.024,
       "Wallet": 0.03,
-      "Script": 0.144
+      "Consensus": 0.037,
+      "Mempool": 0.024,
+      "Script": 0.144,
+      "Network": 0.017
+    },
+    "discussion": {
+      "Consensus": 0.423,
+      "Mining": 0.577
     },
     "bips": {
       "Consensus": 0.75,
@@ -102,9 +102,9 @@
   },
   "expertise_domain_scores": {
     "Infrastructure": 0.2246,
-    "Mining": 0.1154,
     "Consensus": 0.4706,
-    "Script": 0.1681
+    "Script": 0.1681,
+    "Mining": 0.1154
   },
   "p2016_posts": 318.0,
   "modern_posts": 275.0,
@@ -247,9 +247,9 @@
   },
   "last_message": {
     "source": "delving",
-    "subject": "Re: Design for a Bitcoin cryptography upgrade",
-    "date": "2026-12-11",
-    "link": "https://delvingbitcoin.org/t/design-for-a-bitcoin-cryptography-upgrade/3338/201"
+    "subject": "Re: The need for an expectation of ECC disabling in new output types",
+    "date": "2026-12-18",
+    "link": "https://delvingbitcoin.org/t/the-need-for-an-expectation-of-ecc-disabling-in-new-output-types/3485/105"
   },
   "social_history": {
     "2020": {
@@ -286,7 +286,7 @@
       "utxo-sync": 21
     },
     "2025": {
-      "other": 130,
+      "other": 127,
       "consensus-cleanup": 31,
       "mempool-fees": 22,
       "mining": 44,
@@ -297,15 +297,15 @@
       "utxo-sync": 22
     },
     "2026": {
-      "other": 139,
+      "other": 147,
       "consensus-cleanup": 40,
-      "mempool-fees": 36,
-      "mining": 39,
+      "mempool-fees": 35,
+      "mining": 40,
       "script-opcodes": 12,
       "security": 9,
       "soft-fork-activation": 11,
-      "testing-devtools": 38,
-      "utxo-sync": 27
+      "testing-devtools": 37,
+      "utxo-sync": 26
     }
   }
 }

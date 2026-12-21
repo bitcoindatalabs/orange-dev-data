@@ -53,37 +53,40 @@
   "p2016_impact_score": 0.0,
   "modern_impact_score": 0.0,
   "threads_started": 2.0,
-  "replies_sent": 0.0,
+  "replies_sent": 4.0,
   "ml_threads": 0.0,
   "delving_threads": 2.0,
   "bnoc_threads": 0.0,
   "ml_responses": 0.0,
-  "delving_responses": 0.0,
+  "delving_responses": 4.0,
   "bnoc_responses": 0.0,
   "first_active": null,
   "last_active": null,
   "dev_type": "Participant",
   "expertise_domains": [
-    "L2",
-    "Script"
+    "Cryptography",
+    "Consensus",
+    "Wallet"
   ],
   "expertise_by_source": {
     "discussion": {
-      "Script": 0.197,
-      "L2": 0.803
+      "Consensus": 0.243,
+      "Cryptography": 0.514,
+      "Wallet": 0.243
     }
   },
   "expertise_domain_scores": {
-    "Script": 0.197,
-    "L2": 0.803
+    "Wallet": 0.243,
+    "Consensus": 0.243,
+    "Cryptography": 0.514
   },
-  "p2016_posts": 2.0,
-  "modern_posts": 2.0,
+  "p2016_posts": 6.0,
+  "modern_posts": 6.0,
   "p2016_ml_posts": 0.0,
-  "p2016_delving_posts": 2.0,
+  "p2016_delving_posts": 6.0,
   "p2016_bnoc_posts": 0.0,
   "modern_ml_posts": 0.0,
-  "modern_delving_posts": 2.0,
+  "modern_delving_posts": 6.0,
   "modern_bnoc_posts": 0.0,
   "is_engineer": false,
   "is_reviewer": false,
@@ -108,16 +111,23 @@
   },
   "last_message": {
     "source": "delving",
-    "subject": "Re: Evolving the Ark protocol using CTV and CSFS",
-    "date": "2025-05-20",
-    "link": "https://delvingbitcoin.org/t/evolving-the-ark-protocol-using-ctv-and-csfs/1602/5"
+    "subject": "Re: Waystone: Bitcoin cryptography upgrade proposal",
+    "date": "2026-12-18",
+    "link": "https://delvingbitcoin.org/t/waystone-bitcoin-cryptography-upgrade-proposal/3789/79"
   },
   "social_history": {
     "2025": {
-      "covenants": 1,
-      "l2-bridges": 2,
-      "lightning": 1,
-      "testing-devtools": 1
+      "other": 5
+    },
+    "2026": {
+      "hard-fork-block-size": 4,
+      "multisig-threshold": 4,
+      "privacy": 4,
+      "quantum": 4,
+      "segwit": 4,
+      "signatures-sighash": 4,
+      "taproot": 4,
+      "wallet-keys": 4
     }
   }
 }

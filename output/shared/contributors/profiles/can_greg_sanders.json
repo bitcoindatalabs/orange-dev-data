@@ -60,19 +60,19 @@
   "avg_pr_ack_velocity_days": 7.44376445473251,
   "avg_concept_lead_time_days": 14.452263812576312,
   "review_reciprocity": 3.867158671586716,
-  "hybrid_score": 1.564,
-  "p2016_hybrid_score": 1.6655,
+  "hybrid_score": 1.5687,
+  "p2016_hybrid_score": 1.672,
   "modern_hybrid_score": 1.577,
   "impact_score": 61.0,
   "p2016_impact_score": 63.0,
   "modern_impact_score": 61.0,
-  "threads_started": 76.0,
-  "replies_sent": 250.0,
+  "threads_started": 85.0,
+  "replies_sent": 254.0,
   "ml_threads": 6.0,
-  "delving_threads": 69.0,
+  "delving_threads": 78.0,
   "bnoc_threads": 1.0,
   "ml_responses": 127.0,
-  "delving_responses": 116.0,
+  "delving_responses": 120.0,
   "bnoc_responses": 7.0,
   "first_active": "2014-08-03T12:23:07",
   "last_active": null,
@@ -83,37 +83,37 @@
     "Mempool"
   ],
   "expertise_by_source": {
-    "discussion": {
-      "Mempool": 0.532,
-      "Script": 0.234,
-      "L2": 0.234
-    },
     "code": {
-      "Consensus": 0.036,
       "Infrastructure": 0.611,
-      "Network": 0.038,
-      "Mempool": 0.048,
       "Wallet": 0.243,
-      "Script": 0.024
+      "Consensus": 0.036,
+      "Mempool": 0.048,
+      "Script": 0.024,
+      "Network": 0.038
+    },
+    "discussion": {
+      "Mempool": 0.542,
+      "Script": 0.229,
+      "L2": 0.229
     },
     "bips": {
-      "Infrastructure": 0.25,
-      "Consensus": 0.75
+      "Consensus": 0.75,
+      "Infrastructure": 0.25
     }
   },
   "expertise_domain_scores": {
     "Infrastructure": 0.3083,
-    "Consensus": 0.3858,
-    "Network": 0.0114,
-    "Mempool": 0.1208,
     "Wallet": 0.0729,
-    "Script": 0.054,
-    "L2": 0.0468
+    "Consensus": 0.3858,
+    "Mempool": 0.1228,
+    "Script": 0.053,
+    "L2": 0.0458,
+    "Network": 0.0114
   },
-  "p2016_posts": 322.0,
+  "p2016_posts": 335.0,
   "modern_posts": 185.0,
   "p2016_ml_posts": 129.0,
-  "p2016_delving_posts": 185.0,
+  "p2016_delving_posts": 198.0,
   "p2016_bnoc_posts": 8.0,
   "modern_ml_posts": 16.0,
   "modern_delving_posts": 161.0,
@@ -285,9 +285,9 @@
   },
   "last_message": {
     "source": "delving",
-    "subject": "Re: Design for a Bitcoin cryptography upgrade",
-    "date": "2026-12-09",
-    "link": "https://delvingbitcoin.org/t/design-for-a-bitcoin-cryptography-upgrade/3338/98"
+    "subject": "Re: Is public-key confidentiality desirable, important, or even possible?",
+    "date": "2026-12-18",
+    "link": "https://delvingbitcoin.org/t/is-public-key-confidentiality-desirable-important-or-even-possible/3802/2"
   },
   "social_history": {
     "2014": {
@@ -344,19 +344,19 @@
     "2023": {
       "covenants": 21,
       "lightning": 7,
-      "mempool-fees": 31,
-      "mining": 1,
-      "other": 26,
+      "mempool-fees": 44,
+      "mining": 3,
+      "other": 30,
       "script-opcodes": 12,
-      "security": 3,
+      "security": 5,
       "segwit": 8,
       "taproot": 16
     },
     "2024": {
-      "covenants": 11,
+      "covenants": 10,
       "other": 36,
       "lightning": 40,
-      "mempool-fees": 64,
+      "mempool-fees": 63,
       "mining": 30,
       "script-opcodes": 8,
       "security": 3,
@@ -369,16 +369,16 @@
       "lightning": 40,
       "mempool-fees": 33,
       "mining": 16,
-      "script-opcodes": 17,
+      "script-opcodes": 15,
       "security": 13,
       "segwit": 16,
-      "taproot": 33
+      "taproot": 32
     },
     "2026": {
-      "other": 30,
+      "other": 35,
       "covenants": 9,
       "lightning": 9,
-      "mempool-fees": 10,
+      "mempool-fees": 11,
       "mining": 2,
       "script-opcodes": 8,
       "security": 8,

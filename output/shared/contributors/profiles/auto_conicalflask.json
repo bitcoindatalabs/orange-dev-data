@@ -46,48 +46,51 @@
   "avg_pr_ack_velocity_days": null,
   "avg_concept_lead_time_days": null,
   "review_reciprocity": null,
-  "hybrid_score": 0.0,
-  "p2016_hybrid_score": 0.0,
-  "modern_hybrid_score": 0.0,
+  "hybrid_score": 0.0048,
+  "p2016_hybrid_score": 0.0068,
+  "modern_hybrid_score": 0.0168,
   "impact_score": 0.0,
   "p2016_impact_score": 0.0,
-  "modern_impact_score": 0.0,
-  "threads_started": 1.0,
-  "replies_sent": 4.0,
+  "modern_impact_score": 1.0,
+  "threads_started": 6.0,
+  "replies_sent": 11.0,
   "ml_threads": 0.0,
-  "delving_threads": 1.0,
+  "delving_threads": 6.0,
   "bnoc_threads": 0.0,
   "ml_responses": 0.0,
-  "delving_responses": 4.0,
+  "delving_responses": 11.0,
   "bnoc_responses": 0.0,
   "first_active": null,
   "last_active": null,
   "dev_type": "Participant",
   "expertise_domains": [
     "Consensus",
-    "Cryptography"
+    "Cryptography",
+    "Wallet"
   ],
   "expertise_by_source": {
     "discussion": {
-      "Cryptography": 0.5,
-      "Consensus": 0.5
+      "Consensus": 0.422,
+      "Cryptography": 0.311,
+      "Wallet": 0.267
     }
   },
   "expertise_domain_scores": {
-    "Consensus": 0.5,
-    "Cryptography": 0.5
+    "Wallet": 0.267,
+    "Consensus": 0.422,
+    "Cryptography": 0.311
   },
-  "p2016_posts": 5.0,
-  "modern_posts": 5.0,
+  "p2016_posts": 17.0,
+  "modern_posts": 17.0,
   "p2016_ml_posts": 0.0,
-  "p2016_delving_posts": 5.0,
+  "p2016_delving_posts": 17.0,
   "p2016_bnoc_posts": 0.0,
   "modern_ml_posts": 0.0,
-  "modern_delving_posts": 5.0,
+  "modern_delving_posts": 17.0,
   "modern_bnoc_posts": 0.0,
   "is_engineer": false,
   "is_reviewer": false,
-  "is_researcher": false,
+  "is_researcher": true,
   "is_bip_author": false,
   "global_first_active": null,
   "global_last_active": null,
@@ -97,7 +100,7 @@
   "github_twitter": null,
   "github_blog": null,
   "github_followers": null,
-  "activity_status": "",
+  "activity_status": "Active",
   "is_top_50": false,
   "delving_url": "https://delvingbitcoin.org/u/conicalflask",
   "first_message": {
@@ -108,21 +111,21 @@
   },
   "last_message": {
     "source": "delving",
-    "subject": "Re: Why Bitcoin needs to move off secp256k1 quickly",
-    "date": "2026-12-14",
-    "link": "https://delvingbitcoin.org/t/why-bitcoin-needs-to-move-off-secp256k1-quickly/3588/51"
+    "subject": "Re: Is public-key confidentiality desirable, important, or even possible?",
+    "date": "2026-12-21",
+    "link": "https://delvingbitcoin.org/t/is-public-key-confidentiality-desirable-important-or-even-possible/3802/20"
   },
   "social_history": {
     "2026": {
-      "covenants": 2,
-      "mining": 2,
-      "quantum": 5,
-      "segwit": 3,
-      "signatures-sighash": 5,
-      "soft-fork-activation": 2,
-      "spam-filtering": 2,
-      "taproot": 5,
-      "other": 2
+      "other": 19,
+      "hard-fork-block-size": 4,
+      "multisig-threshold": 9,
+      "privacy": 12,
+      "quantum": 14,
+      "segwit": 14,
+      "signatures-sighash": 14,
+      "taproot": 14,
+      "wallet-keys": 12
     }
   }
 }

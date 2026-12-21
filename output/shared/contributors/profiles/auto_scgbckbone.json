@@ -72,22 +72,22 @@
     "Script"
   ],
   "expertise_by_source": {
-    "discussion": {
-      "Mining": 0.245,
-      "Cryptography": 0.245,
-      "Script": 0.51
-    },
     "code": {
       "Infrastructure": 0.375,
       "Wallet": 0.625
+    },
+    "discussion": {
+      "Cryptography": 0.245,
+      "Script": 0.51,
+      "Mining": 0.245
     }
   },
   "expertise_domain_scores": {
     "Infrastructure": 0.225,
-    "Mining": 0.098,
-    "Cryptography": 0.098,
     "Wallet": 0.375,
-    "Script": 0.204
+    "Cryptography": 0.098,
+    "Script": 0.204,
+    "Mining": 0.098
   },
   "p2016_posts": 3.0,
   "modern_posts": 3.0,

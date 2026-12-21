@@ -70,13 +70,13 @@
   "impact_score": 78.0,
   "p2016_impact_score": 53.0,
   "modern_impact_score": 27.0,
-  "threads_started": 65.0,
-  "replies_sent": 820.0,
+  "threads_started": 66.0,
+  "replies_sent": 831.0,
   "ml_threads": 42.0,
-  "delving_threads": 23.0,
+  "delving_threads": 24.0,
   "bnoc_threads": 0.0,
   "ml_responses": 784.0,
-  "delving_responses": 36.0,
+  "delving_responses": 47.0,
   "bnoc_responses": 0.0,
   "first_active": "2011-06-30T21:07:50",
   "last_active": null,
@@ -87,38 +87,38 @@
     "Mining"
   ],
   "expertise_by_source": {
-    "discussion": {
-      "Mining": 0.6,
-      "Script": 0.4
-    },
     "code": {
-      "Consensus": 0.042,
       "Infrastructure": 0.787,
-      "Network": 0.109,
-      "Mempool": 0.019,
       "Wallet": 0.039,
-      "Script": 0.004
+      "Consensus": 0.042,
+      "Mempool": 0.019,
+      "Script": 0.004,
+      "Network": 0.109
+    },
+    "discussion": {
+      "Script": 0.4,
+      "Mining": 0.6
     },
     "bips": {
-      "Infrastructure": 0.5,
-      "Consensus": 0.5
+      "Consensus": 0.5,
+      "Infrastructure": 0.5
     }
   },
   "expertise_domain_scores": {
     "Infrastructure": 0.4861,
-    "Mining": 0.12,
-    "Consensus": 0.2626,
-    "Network": 0.0327,
     "Wallet": 0.0117,
-    "Script": 0.0812
+    "Consensus": 0.2626,
+    "Script": 0.0812,
+    "Mining": 0.12,
+    "Network": 0.0327
   },
-  "p2016_posts": 331.0,
-  "modern_posts": 119.0,
+  "p2016_posts": 343.0,
+  "modern_posts": 131.0,
   "p2016_ml_posts": 272.0,
-  "p2016_delving_posts": 59.0,
+  "p2016_delving_posts": 71.0,
   "p2016_bnoc_posts": 0.0,
   "modern_ml_posts": 60.0,
-  "modern_delving_posts": 59.0,
+  "modern_delving_posts": 71.0,
   "modern_bnoc_posts": 0.0,
   "is_engineer": true,
   "is_reviewer": true,
@@ -248,82 +248,86 @@
   },
   "last_message": {
     "source": "delving",
-    "subject": "Re: The Squeezing Effect of Post-Quantum Signatures on Bitcoin Block Capacity",
-    "date": "2026-12-12",
-    "link": "https://delvingbitcoin.org/t/the-squeezing-effect-of-post-quantum-signatures-on-bitcoin-block-capacity/3574/4"
+    "subject": "Re: Waystone: Bitcoin cryptography upgrade proposal",
+    "date": "2026-12-18",
+    "link": "https://delvingbitcoin.org/t/waystone-bitcoin-cryptography-upgrade-proposal/3789/90"
   },
   "social_history": {
     "2011": {
-      "other": 34,
+      "other": 33,
+      "hard-fork-block-size": 1,
       "mempool-fees": 1,
       "mining": 6,
       "p2p-network": 2,
       "script-opcodes": 3
     },
     "2012": {
-      "other": 71,
+      "other": 72,
+      "hard-fork-block-size": 2,
       "mempool-fees": 3,
       "mining": 8,
       "p2p-network": 5,
       "script-opcodes": 7,
       "segwit": 1,
-      "utxo-sync": 4
+      "taproot": 1
     },
     "2013": {
-      "other": 93,
+      "other": 94,
+      "hard-fork-block-size": 2,
       "mempool-fees": 3,
       "mining": 10,
       "p2p-network": 5,
       "script-opcodes": 2,
-      "utxo-sync": 6
+      "taproot": 3
     },
     "2014": {
-      "other": 147,
+      "other": 148,
       "mempool-fees": 7,
       "mining": 12,
       "p2p-network": 10,
       "script-opcodes": 19,
       "segwit": 14,
-      "utxo-sync": 3
+      "taproot": 2
     },
     "2015": {
-      "other": 119,
+      "other": 113,
+      "hard-fork-block-size": 18,
       "mempool-fees": 7,
       "mining": 22,
       "p2p-network": 3,
       "script-opcodes": 23,
       "segwit": 8,
-      "soft-fork-activation": 11,
-      "utxo-sync": 3
+      "taproot": 2
     },
     "2016": {
-      "other": 29,
+      "other": 27,
+      "hard-fork-block-size": 2,
       "mempool-fees": 1,
       "mining": 4,
       "p2p-network": 13,
       "script-opcodes": 3,
       "segwit": 4,
-      "soft-fork-activation": 1
+      "taproot": 1
     },
     "2017": {
-      "other": 56,
+      "other": 74,
+      "hard-fork-block-size": 6,
       "mempool-fees": 8,
       "mining": 13,
       "p2p-network": 3,
       "script-opcodes": 6,
       "segwit": 27,
-      "soft-fork-activation": 20,
-      "utxo-sync": 5
+      "taproot": 1
     },
     "2018": {
-      "other": 68,
+      "other": 47,
+      "hard-fork-block-size": 2,
       "mempool-fees": 7,
       "mining": 15,
       "p2p-network": 15,
       "script-opcodes": 5,
       "segwit": 6,
-      "soft-fork-activation": 2,
-      "utxo-sync": 1
+      "taproot": 22
     },
     "2019": {
       "other": 4,
@@ -334,23 +338,23 @@
       "other": 4
     },
     "2025": {
-      "other": 124,
+      "other": 148,
+      "hard-fork-block-size": 3,
       "mempool-fees": 41,
-      "mining": 30,
+      "mining": 28,
       "p2p-network": 11,
       "script-opcodes": 15,
       "segwit": 3,
-      "soft-fork-activation": 9,
-      "utxo-sync": 24
+      "taproot": 6
     },
     "2026": {
-      "other": 31,
+      "other": 74,
+      "hard-fork-block-size": 15,
       "mempool-fees": 3,
       "mining": 7,
-      "script-opcodes": 4,
-      "segwit": 3,
-      "soft-fork-activation": 2,
-      "utxo-sync": 1
+      "script-opcodes": 9,
+      "segwit": 9,
+      "taproot": 18
     }
   }
 }

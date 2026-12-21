@@ -1,6 +1,6 @@
 {
   "generated_at": "2026-12-20",
-  "contributors_tracked": 7681,
+  "contributors_tracked": 7661,
   "window_reference": {
     "anchor_timestamp": "2026-12-20T23:59:59+00:00",
     "current_window_start": "2026-11-20T23:59:59+00:00",
@@ -9,9 +9,9 @@
   },
   "widgets": {
     "active_contributors_30d": {
-      "value": 274,
+      "value": 271,
       "previous_30d": 67,
-      "delta_30d": 207,
+      "delta_30d": 204,
       "window_days": 30,
       "definition": "Contributors with global_last_active in current 30-day window, compared to the previous 30-day window.",
       "latest_activity_date": "2026-12-21"
@@ -67,27 +67,27 @@
           "title": "Schnorr Signatures for secp256k1",
           "primary_author": "Pieter Wuille",
           "primary_author_uuid": "can_pieter_wuille",
-          "mentions_30d": 330,
-          "previous_30d": 21,
-          "delta_30d": 309
+          "mentions_30d": 386,
+          "previous_30d": 17,
+          "delta_30d": 369
         },
         {
           "bip_id": "32",
           "title": "Hierarchical Deterministic Wallets",
           "primary_author": "Pieter Wuille",
           "primary_author_uuid": "can_pieter_wuille",
-          "mentions_30d": 229,
-          "previous_30d": 5,
-          "delta_30d": 224
+          "mentions_30d": 300,
+          "previous_30d": 4,
+          "delta_30d": 296
         },
         {
           "bip_id": "39",
           "title": "Mnemonic code for generating deterministic keys",
           "primary_author": "Marek Palatinus",
           "primary_author_uuid": "can_marek_palatinus",
-          "mentions_30d": 224,
-          "previous_30d": 6,
-          "delta_30d": 218
+          "mentions_30d": 255,
+          "previous_30d": 4,
+          "delta_30d": 251
         }
       ]
     },
@@ -98,18 +98,18 @@
       "prs": 697
     },
     "research_activity_30d": {
-      "messages_30d": 1068,
-      "previous_30d": 277,
-      "delta_30d": 791,
+      "messages_30d": 1507,
+      "previous_30d": 241,
+      "delta_30d": 1266,
       "momentum": "rising",
       "definition": "Combined Delving Bitcoin, mailing list, and b-NoC discussion volume in current 30 days versus previous 30 days."
     },
     "discussion_voices_30d": {
-      "value": 278,
-      "previous_30d": 116,
-      "delta_30d": 162,
-      "messages_30d": 1068,
-      "messages_previous_30d": 277
+      "value": 327,
+      "previous_30d": 93,
+      "delta_30d": 234,
+      "messages_30d": 1507,
+      "messages_previous_30d": 241
     },
     "topic_momentum_30d": {
       "window_days": 30,
@@ -118,43 +118,43 @@
         {
           "topic": "taproot",
           "label": "Taproot",
-          "mentions_30d": 470,
-          "previous_30d": 33,
-          "delta_30d": 437
+          "mentions_30d": 532,
+          "previous_30d": 30,
+          "delta_30d": 502
         },
         {
           "topic": "quantum",
           "label": "Quantum",
-          "mentions_30d": 248,
-          "previous_30d": 36,
-          "delta_30d": 212
+          "mentions_30d": 491,
+          "previous_30d": 30,
+          "delta_30d": 461
+        },
+        {
+          "topic": "wallet-keys",
+          "label": "Wallet Keys",
+          "mentions_30d": 91,
+          "previous_30d": 2,
+          "delta_30d": 89
         },
         {
           "topic": "security",
           "label": "Security",
           "mentions_30d": 44,
-          "previous_30d": 21,
-          "delta_30d": 23
+          "previous_30d": 16,
+          "delta_30d": 28
         },
         {
-          "topic": "p2p-network",
-          "label": "P2P Network",
-          "mentions_30d": 33,
-          "previous_30d": 15,
-          "delta_30d": 18
-        },
-        {
-          "topic": "wallet-keys",
-          "label": "Wallet Keys",
-          "mentions_30d": 29,
-          "previous_30d": 2,
-          "delta_30d": 27
+          "topic": "vaults",
+          "label": "Vaults",
+          "mentions_30d": 41,
+          "previous_30d": 0,
+          "delta_30d": 41
         }
       ]
     },
     "active_contributors_7d": {
-      "value": 108,
-      "previous_7d": 79,
+      "value": 107,
+      "previous_7d": 78,
       "delta_7d": 29,
       "window_days": 7,
       "definition": "Contributors with global_last_active in current 7-day window, compared to the previous 7-day window.",
@@ -193,8 +193,8 @@
           "delta_7d": 6
         },
         {
-          "uuid": "can_michael_ford",
-          "display_name": "Michael Ford",
+          "uuid": "can_hennadii_stepanov",
+          "display_name": "Hennadii Stepanov",
           "reviews_7d": 13,
           "previous_7d": 21,
           "delta_7d": -8
@@ -207,31 +207,31 @@
       "definition": "Most-mentioned BIPs in current 7-day discussion window versus previous 7-day baseline.",
       "items": [
         {
-          "bip_id": "110",
-          "title": "Reduced Data Temporary Softfork",
-          "primary_author": "Dathon Ohm",
-          "primary_author_uuid": "auto_dathon_ohm",
-          "mentions_7d": 6,
-          "previous_7d": 0,
-          "delta_7d": 6
-        },
-        {
-          "bip_id": "39",
-          "title": "Mnemonic code for generating deterministic keys",
-          "primary_author": "Marek Palatinus",
-          "primary_author_uuid": "can_marek_palatinus",
-          "mentions_7d": 5,
-          "previous_7d": 219,
-          "delta_7d": -214
-        },
-        {
           "bip_id": "360",
           "title": "Pay-to-Merkle-Root (P2MR)",
           "primary_author": "Hunter Beast",
           "primary_author_uuid": "auto_hunter_beast",
-          "mentions_7d": 5,
-          "previous_7d": 55,
-          "delta_7d": -50
+          "mentions_7d": 172,
+          "previous_7d": 54,
+          "delta_7d": 118
+        },
+        {
+          "bip_id": "342",
+          "title": "Validation of Taproot Scripts",
+          "primary_author": "Pieter Wuille",
+          "primary_author_uuid": "can_pieter_wuille",
+          "mentions_7d": 149,
+          "previous_7d": 32,
+          "delta_7d": 117
+        },
+        {
+          "bip_id": "361",
+          "title": "Post Quantum Migration and Legacy Signature Sunset",
+          "primary_author": "Jameson Lopp",
+          "primary_author_uuid": "can_jameson_lopp",
+          "mentions_7d": 136,
+          "previous_7d": 3,
+          "delta_7d": 133
         }
       ]
     },
@@ -242,18 +242,18 @@
       "prs": 697
     },
     "research_activity_7d": {
-      "messages_7d": 92,
-      "previous_7d": 690,
-      "delta_7d": -598,
+      "messages_7d": 547,
+      "previous_7d": 678,
+      "delta_7d": -131,
       "momentum": "cooling",
       "definition": "Combined Delving Bitcoin, mailing list, and b-NoC discussion volume in current 7 days versus previous 7 days."
     },
     "discussion_voices_7d": {
-      "value": 38,
-      "previous_7d": 200,
-      "delta_7d": -162,
-      "messages_7d": 92,
-      "messages_previous_7d": 690
+      "value": 149,
+      "previous_7d": 196,
+      "delta_7d": -47,
+      "messages_7d": 547,
+      "messages_previous_7d": 678
     },
     "topic_momentum_7d": {
       "window_days": 7,
@@ -262,37 +262,37 @@
         {
           "topic": "quantum",
           "label": "Quantum",
-          "mentions_7d": 21,
-          "previous_7d": 140,
-          "delta_7d": -119
+          "mentions_7d": 238,
+          "previous_7d": 169,
+          "delta_7d": 69
         },
         {
           "topic": "taproot",
           "label": "Taproot",
-          "mentions_7d": 20,
-          "previous_7d": 427,
-          "delta_7d": -407
+          "mentions_7d": 122,
+          "previous_7d": 387,
+          "delta_7d": -265
         },
         {
           "topic": "wallet-keys",
           "label": "Wallet Keys",
+          "mentions_7d": 69,
+          "previous_7d": 16,
+          "delta_7d": 53
+        },
+        {
+          "topic": "vaults",
+          "label": "Vaults",
+          "mentions_7d": 28,
+          "previous_7d": 6,
+          "delta_7d": 22
+        },
+        {
+          "topic": "mempool-fees",
+          "label": "Mempool Fees",
           "mentions_7d": 14,
-          "previous_7d": 9,
-          "delta_7d": 5
-        },
-        {
-          "topic": "mining",
-          "label": "Mining",
-          "mentions_7d": 6,
-          "previous_7d": 3,
-          "delta_7d": 3
-        },
-        {
-          "topic": "hard-fork-block-size",
-          "label": "Hard Fork Block Size",
-          "mentions_7d": 5,
-          "previous_7d": 0,
-          "delta_7d": 5
+          "previous_7d": 14,
+          "delta_7d": 0
         }
       ]
     },
@@ -300,29 +300,29 @@
       "definition": "Random selection of top retired contributors by impact score to feature as ecosystem veterans.",
       "items": [
         {
-          "uuid": "auto_manuel_ar_oz",
-          "display_name": "Manuel Ar\u00e1oz",
-          "impact_score": 29.0
+          "uuid": "auto_peter_coinkite_inc",
+          "display_name": "Peter (Coinkite Inc)",
+          "impact_score": 28.0
         },
         {
-          "uuid": "auto_stefan_thomas",
-          "display_name": "Stefan Thomas",
+          "uuid": "auto_thomas_kerin",
+          "display_name": "Thomas Kerin",
+          "impact_score": 40.0
+        },
+        {
+          "uuid": "can_nils_schneider",
+          "display_name": "Nils Schneider",
+          "impact_score": 64.0
+        },
+        {
+          "uuid": "auto_james_macwhyte",
+          "display_name": "James Macwhyte",
+          "impact_score": 26.0
+        },
+        {
+          "uuid": "auto_william_swanson",
+          "display_name": "William Swanson",
           "impact_score": 25.0
-        },
-        {
-          "uuid": "can_john_newbery",
-          "display_name": "John Newbery",
-          "impact_score": 33.0
-        },
-        {
-          "uuid": "auto_dhruv_mehta",
-          "display_name": "Dhruv Mehta",
-          "impact_score": 33.0
-        },
-        {
-          "uuid": "can_amir_taaki",
-          "display_name": "Amir Taaki",
-          "impact_score": 51.0
         }
       ]
     }

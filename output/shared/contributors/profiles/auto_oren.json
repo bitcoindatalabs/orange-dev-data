@@ -47,43 +47,46 @@
   "avg_concept_lead_time_days": null,
   "review_reciprocity": null,
   "hybrid_score": 0.0062,
-  "p2016_hybrid_score": 0.0093,
-  "modern_hybrid_score": 0.0264,
+  "p2016_hybrid_score": 0.0092,
+  "modern_hybrid_score": 0.0262,
   "impact_score": 0.0,
   "p2016_impact_score": 1.0,
   "modern_impact_score": 2.0,
-  "threads_started": 2.0,
-  "replies_sent": 3.0,
+  "threads_started": 6.0,
+  "replies_sent": 9.0,
   "ml_threads": 1.0,
-  "delving_threads": 1.0,
+  "delving_threads": 5.0,
   "bnoc_threads": 0.0,
   "ml_responses": 2.0,
-  "delving_responses": 1.0,
+  "delving_responses": 7.0,
   "bnoc_responses": 0.0,
   "first_active": "2025-12-28T08:21:48",
   "last_active": null,
   "dev_type": "Participant",
   "expertise_domains": [
+    "Cryptography",
     "Consensus",
-    "Script"
+    "Wallet"
   ],
   "expertise_by_source": {
     "discussion": {
-      "Consensus": 0.564,
-      "Script": 0.436
+      "Consensus": 0.283,
+      "Cryptography": 0.457,
+      "Wallet": 0.261
     }
   },
   "expertise_domain_scores": {
-    "Consensus": 0.564,
-    "Script": 0.436
+    "Wallet": 0.2607,
+    "Consensus": 0.2827,
+    "Cryptography": 0.4565
   },
-  "p2016_posts": 5.0,
-  "modern_posts": 5.0,
+  "p2016_posts": 15.0,
+  "modern_posts": 15.0,
   "p2016_ml_posts": 3.0,
-  "p2016_delving_posts": 2.0,
+  "p2016_delving_posts": 12.0,
   "p2016_bnoc_posts": 0.0,
   "modern_ml_posts": 3.0,
-  "modern_delving_posts": 2.0,
+  "modern_delving_posts": 12.0,
   "modern_bnoc_posts": 0.0,
   "is_engineer": false,
   "is_reviewer": false,
@@ -108,23 +111,24 @@
   },
   "last_message": {
     "source": "delving",
-    "subject": "Re: Hashcover: safeguard ECC break with mimimal change",
-    "date": "2026-12-11",
-    "link": "https://delvingbitcoin.org/t/hashcover-safeguard-ecc-break-with-mimimal-change/3559/7"
+    "subject": "Re: SHRINCS: subaccounts for stateful signatures after a seed restore",
+    "date": "2026-12-21",
+    "link": "https://delvingbitcoin.org/t/shrincs-subaccounts-for-stateful-signatures-after-a-seed-restore/3666/26"
   },
   "social_history": {
     "2025": {
-      "covenants": 1
+      "other": 1
     },
     "2026": {
-      "covenants": 1,
-      "multisig-threshold": 1,
-      "other": 3,
-      "quantum": 2,
-      "script-opcodes": 1,
-      "segwit": 1,
-      "signatures-sighash": 1,
-      "taproot": 2
+      "other": 13,
+      "hard-fork-block-size": 6,
+      "multisig-threshold": 9,
+      "privacy": 6,
+      "quantum": 11,
+      "segwit": 6,
+      "signatures-sighash": 7,
+      "taproot": 10,
+      "wallet-keys": 10
     }
   }
 }

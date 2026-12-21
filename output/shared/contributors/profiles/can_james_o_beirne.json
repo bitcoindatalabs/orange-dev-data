@@ -60,19 +60,19 @@
   "avg_pr_ack_velocity_days": 5.469232933914307,
   "avg_concept_lead_time_days": 13.622168146630237,
   "review_reciprocity": 3.7857142857142856,
-  "hybrid_score": 0.9905,
-  "p2016_hybrid_score": 1.0523,
-  "modern_hybrid_score": 0.6881,
+  "hybrid_score": 0.9957,
+  "p2016_hybrid_score": 1.0606,
+  "modern_hybrid_score": 0.7152,
   "impact_score": 45.0,
   "p2016_impact_score": 47.0,
-  "modern_impact_score": 34.0,
-  "threads_started": 28.0,
-  "replies_sent": 71.0,
+  "modern_impact_score": 35.0,
+  "threads_started": 29.0,
+  "replies_sent": 75.0,
   "ml_threads": 7.0,
-  "delving_threads": 21.0,
+  "delving_threads": 22.0,
   "bnoc_threads": 0.0,
   "ml_responses": 43.0,
-  "delving_responses": 28.0,
+  "delving_responses": 32.0,
   "bnoc_responses": 0.0,
   "first_active": "2015-10-07T18:32:03",
   "last_active": null,
@@ -83,16 +83,16 @@
     "Script"
   ],
   "expertise_by_source": {
-    "discussion": {
-      "Consensus": 0.189,
-      "Script": 0.811
-    },
     "code": {
-      "Consensus": 0.273,
       "Infrastructure": 0.682,
-      "Network": 0.025,
+      "Wallet": 0.016,
+      "Consensus": 0.273,
       "Mempool": 0.004,
-      "Wallet": 0.016
+      "Network": 0.025
+    },
+    "discussion": {
+      "Consensus": 0.176,
+      "Script": 0.824
     },
     "bips": {
       "Consensus": 1.0
@@ -100,16 +100,16 @@
   },
   "expertise_domain_scores": {
     "Infrastructure": 0.2046,
-    "Consensus": 0.6197,
-    "Script": 0.1622
+    "Consensus": 0.6171,
+    "Script": 0.1648
   },
-  "p2016_posts": 97.0,
-  "modern_posts": 45.0,
+  "p2016_posts": 102.0,
+  "modern_posts": 50.0,
   "p2016_ml_posts": 48.0,
-  "p2016_delving_posts": 49.0,
+  "p2016_delving_posts": 54.0,
   "p2016_bnoc_posts": 0.0,
   "modern_ml_posts": 14.0,
-  "modern_delving_posts": 31.0,
+  "modern_delving_posts": 36.0,
   "modern_bnoc_posts": 0.0,
   "is_engineer": true,
   "is_reviewer": true,
@@ -224,9 +224,9 @@
   },
   "last_message": {
     "source": "delving",
-    "subject": "Re: Hashcover: safeguard ECC break with mimimal change",
-    "date": "2026-12-12",
-    "link": "https://delvingbitcoin.org/t/hashcover-safeguard-ecc-break-with-mimimal-change/3559/28"
+    "subject": "Hashstone: Hashcover + P-521",
+    "date": "2026-12-19",
+    "link": "https://delvingbitcoin.org/t/hashstone-hashcover-p-521/3835/1"
   },
   "social_history": {
     "2015": {
@@ -246,7 +246,7 @@
       "vaults": 3
     },
     "2023": {
-      "other": 13,
+      "other": 10,
       "covenants": 24,
       "lightning": 1,
       "mempool-fees": 4,
@@ -262,23 +262,23 @@
       "taproot": 1
     },
     "2025": {
-      "bitvm": 12,
+      "other": 30,
       "covenants": 31,
       "lightning": 18,
       "mempool-fees": 5,
-      "other": 18,
       "script-opcodes": 1,
       "segwit": 13,
       "taproot": 14,
       "vaults": 5
     },
     "2026": {
-      "covenants": 4,
-      "other": 24,
-      "script-opcodes": 4,
-      "segwit": 5,
-      "taproot": 9,
-      "vaults": 2
+      "covenants": 12,
+      "other": 27,
+      "quantum": 14,
+      "script-opcodes": 8,
+      "segwit": 4,
+      "taproot": 14,
+      "vaults": 4
     }
   }
 }

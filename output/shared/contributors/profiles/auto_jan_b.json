@@ -69,20 +69,20 @@
     "Consensus"
   ],
   "expertise_by_source": {
-    "discussion": {
-      "Mempool": 0.593,
-      "Network": 0.204,
-      "Consensus": 0.204
-    },
     "code": {
       "Infrastructure": 1.0
+    },
+    "discussion": {
+      "Consensus": 0.2,
+      "Mempool": 0.6,
+      "Network": 0.2
     }
   },
   "expertise_domain_scores": {
-    "Infrastructure": 0.5998,
-    "Consensus": 0.0816,
-    "Network": 0.0816,
-    "Mempool": 0.2371
+    "Infrastructure": 0.6,
+    "Consensus": 0.08,
+    "Mempool": 0.24,
+    "Network": 0.08
   },
   "p2016_posts": 5.0,
   "modern_posts": 5.0,
@@ -141,7 +141,7 @@
       "p2p-network": 1,
       "payment-protocol": 1,
       "quantum": 1,
-      "other": 4
+      "other": 5
     }
   }
 }

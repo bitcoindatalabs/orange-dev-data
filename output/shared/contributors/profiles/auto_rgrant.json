@@ -53,34 +53,37 @@
   "p2016_impact_score": 0.0,
   "modern_impact_score": 0.0,
   "threads_started": 0.0,
-  "replies_sent": 1.0,
+  "replies_sent": 2.0,
   "ml_threads": 0.0,
   "delving_threads": 0.0,
   "bnoc_threads": 0.0,
   "ml_responses": 0.0,
-  "delving_responses": 1.0,
+  "delving_responses": 2.0,
   "bnoc_responses": 0.0,
   "first_active": null,
   "last_active": null,
   "dev_type": "Participant",
   "expertise_domains": [
-    "Consensus"
+    "Consensus",
+    "Cryptography"
   ],
   "expertise_by_source": {
     "discussion": {
-      "Consensus": 1.0
+      "Consensus": 0.826,
+      "Cryptography": 0.174
     }
   },
   "expertise_domain_scores": {
-    "Consensus": 1.0
+    "Consensus": 0.826,
+    "Cryptography": 0.174
   },
-  "p2016_posts": 1.0,
-  "modern_posts": 1.0,
+  "p2016_posts": 2.0,
+  "modern_posts": 2.0,
   "p2016_ml_posts": 0.0,
-  "p2016_delving_posts": 1.0,
+  "p2016_delving_posts": 2.0,
   "p2016_bnoc_posts": 0.0,
   "modern_ml_posts": 0.0,
-  "modern_delving_posts": 1.0,
+  "modern_delving_posts": 2.0,
   "modern_bnoc_posts": 0.0,
   "is_engineer": false,
   "is_reviewer": false,
@@ -105,17 +108,25 @@
   },
   "last_message": {
     "source": "delving",
-    "subject": "Re: On consensus changes in bitcoin 2024",
-    "date": "2024-02-18",
-    "link": "https://delvingbitcoin.org/t/on-consensus-changes-in-bitcoin-2024/334/26"
+    "subject": "Re: Hashstone: Hashcover + P-521",
+    "date": "2026-12-21",
+    "link": "https://delvingbitcoin.org/t/hashstone-hashcover-p-521/3835/37"
   },
   "social_history": {
     "2024": {
-      "bip-process": 1,
       "hard-fork-block-size": 1,
       "mining": 1,
-      "soft-fork-activation": 1,
+      "other": 1,
       "taproot": 1
+    },
+    "2026": {
+      "multisig-threshold": 1,
+      "privacy": 1,
+      "quantum": 1,
+      "segwit": 1,
+      "signatures-sighash": 1,
+      "taproot": 1,
+      "other": 1
     }
   }
 }

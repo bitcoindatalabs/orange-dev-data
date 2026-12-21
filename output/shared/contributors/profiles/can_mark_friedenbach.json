@@ -59,18 +59,18 @@
   "avg_concept_lead_time_days": 27.952148148148147,
   "review_reciprocity": 2.2777777777777777,
   "hybrid_score": 1.6746,
-  "p2016_hybrid_score": 1.1463,
-  "modern_hybrid_score": 0.2323,
+  "p2016_hybrid_score": 1.1455,
+  "modern_hybrid_score": 0.2318,
   "impact_score": 63.0,
   "p2016_impact_score": 50.0,
   "modern_impact_score": 13.0,
   "threads_started": 15.0,
-  "replies_sent": 273.0,
+  "replies_sent": 274.0,
   "ml_threads": 14.0,
   "delving_threads": 1.0,
   "bnoc_threads": 0.0,
   "ml_responses": 272.0,
-  "delving_responses": 1.0,
+  "delving_responses": 2.0,
   "bnoc_responses": 0.0,
   "first_active": "2012-06-17T20:27:39",
   "last_active": null,
@@ -81,15 +81,15 @@
     "Script"
   ],
   "expertise_by_source": {
+    "code": {
+      "Infrastructure": 0.694,
+      "Consensus": 0.099,
+      "Mempool": 0.065,
+      "Script": 0.142
+    },
     "discussion": {
       "Consensus": 0.5,
       "Script": 0.5
-    },
-    "code": {
-      "Consensus": 0.099,
-      "Infrastructure": 0.694,
-      "Mempool": 0.065,
-      "Script": 0.142
     },
     "bips": {
       "Consensus": 1.0
@@ -101,13 +101,13 @@
     "Mempool": 0.0195,
     "Script": 0.1426
   },
-  "p2016_posts": 70.0,
-  "modern_posts": 4.0,
+  "p2016_posts": 71.0,
+  "modern_posts": 5.0,
   "p2016_ml_posts": 68.0,
-  "p2016_delving_posts": 2.0,
+  "p2016_delving_posts": 3.0,
   "p2016_bnoc_posts": 0.0,
   "modern_ml_posts": 2.0,
-  "modern_delving_posts": 2.0,
+  "modern_delving_posts": 3.0,
   "modern_bnoc_posts": 0.0,
   "is_engineer": true,
   "is_reviewer": true,
@@ -222,8 +222,8 @@
   "last_message": {
     "source": "delving",
     "subject": "Re: Why Bitcoin needs to move off secp256k1 quickly",
-    "date": "2026-12-14",
-    "link": "https://delvingbitcoin.org/t/why-bitcoin-needs-to-move-off-secp256k1-quickly/3588/45"
+    "date": "2026-12-15",
+    "link": "https://delvingbitcoin.org/t/why-bitcoin-needs-to-move-off-secp256k1-quickly/3588/54"
   },
   "social_history": {
     "2012": {
@@ -286,10 +286,10 @@
     },
     "2026": {
       "mempool-fees": 1,
-      "other": 3,
-      "segwit": 1,
+      "other": 5,
+      "segwit": 2,
       "soft-fork-activation": 1,
-      "taproot": 2
+      "taproot": 3
     }
   }
 }

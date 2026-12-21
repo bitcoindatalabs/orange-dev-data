@@ -54,16 +54,16 @@
   "avg_pr_ack_velocity_days": 6.189934640522876,
   "avg_concept_lead_time_days": 12.159468981481481,
   "review_reciprocity": 6.326086956521739,
-  "hybrid_score": 0.6872,
+  "hybrid_score": 0.6873,
   "p2016_hybrid_score": 0.7844,
   "modern_hybrid_score": 0.4971,
   "impact_score": 34.0,
   "p2016_impact_score": 38.0,
   "modern_impact_score": 26.0,
-  "threads_started": 128.0,
+  "threads_started": 125.0,
   "replies_sent": 312.0,
   "ml_threads": 60.0,
-  "delving_threads": 67.0,
+  "delving_threads": 64.0,
   "bnoc_threads": 1.0,
   "ml_responses": 305.0,
   "delving_responses": 7.0,
@@ -77,33 +77,33 @@
     "Mempool"
   ],
   "expertise_by_source": {
+    "code": {
+      "Infrastructure": 0.451,
+      "Wallet": 0.426,
+      "Consensus": 0.053,
+      "Mempool": 0.004,
+      "Network": 0.067
+    },
     "discussion": {
       "Mempool": 0.607,
       "Script": 0.393
-    },
-    "code": {
-      "Consensus": 0.053,
-      "Infrastructure": 0.451,
-      "Network": 0.067,
-      "Mempool": 0.004,
-      "Wallet": 0.426
     }
   },
   "expertise_domain_scores": {
     "Infrastructure": 0.2704,
-    "Consensus": 0.0318,
-    "Network": 0.0402,
-    "Mempool": 0.2451,
     "Wallet": 0.2554,
-    "Script": 0.1571
+    "Consensus": 0.0318,
+    "Mempool": 0.2451,
+    "Script": 0.1571,
+    "Network": 0.0402
   },
-  "p2016_posts": 440.0,
-  "modern_posts": 229.0,
+  "p2016_posts": 437.0,
+  "modern_posts": 225.0,
   "p2016_ml_posts": 365.0,
-  "p2016_delving_posts": 74.0,
+  "p2016_delving_posts": 71.0,
   "p2016_bnoc_posts": 1.0,
-  "modern_ml_posts": 155.0,
-  "modern_delving_posts": 73.0,
+  "modern_ml_posts": 154.0,
+  "modern_delving_posts": 70.0,
   "modern_bnoc_posts": 1.0,
   "is_engineer": true,
   "is_reviewer": true,
@@ -207,29 +207,29 @@
       "taproot": 14
     },
     "2024": {
-      "other": 67,
+      "other": 66,
       "consensus-cleanup": 14,
-      "covenants": 16,
+      "covenants": 7,
       "lightning": 19,
-      "mempool-fees": 36,
+      "mempool-fees": 35,
       "mining": 12,
       "script-opcodes": 11,
-      "security": 33,
+      "security": 32,
       "taproot": 6
     },
     "2025": {
-      "other": 64,
+      "other": 62,
       "consensus-cleanup": 6,
       "covenants": 22,
-      "lightning": 21,
+      "lightning": 20,
       "mempool-fees": 9,
       "mining": 16,
-      "script-opcodes": 3,
+      "script-opcodes": 2,
       "security": 15,
       "taproot": 9
     },
     "2026": {
-      "other": 63,
+      "other": 65,
       "consensus-cleanup": 15,
       "covenants": 2,
       "lightning": 6,

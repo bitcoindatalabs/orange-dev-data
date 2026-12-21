@@ -46,51 +46,48 @@
   "avg_pr_ack_velocity_days": null,
   "avg_concept_lead_time_days": null,
   "review_reciprocity": null,
-  "hybrid_score": 0.0,
-  "p2016_hybrid_score": 0.0,
-  "modern_hybrid_score": 0.0,
+  "hybrid_score": 0.0048,
+  "p2016_hybrid_score": 0.0068,
+  "modern_hybrid_score": 0.0168,
   "impact_score": 0.0,
   "p2016_impact_score": 0.0,
-  "modern_impact_score": 0.0,
-  "threads_started": 2.0,
-  "replies_sent": 3.0,
+  "modern_impact_score": 1.0,
+  "threads_started": 4.0,
+  "replies_sent": 5.0,
   "ml_threads": 0.0,
-  "delving_threads": 2.0,
+  "delving_threads": 4.0,
   "bnoc_threads": 0.0,
   "ml_responses": 0.0,
-  "delving_responses": 3.0,
+  "delving_responses": 5.0,
   "bnoc_responses": 0.0,
   "first_active": null,
   "last_active": null,
   "dev_type": "Participant",
   "expertise_domains": [
-    "Consensus",
-    "Wallet",
-    "Cryptography"
+    "Cryptography",
+    "Consensus"
   ],
   "expertise_by_source": {
     "discussion": {
-      "Cryptography": 0.246,
-      "Consensus": 0.509,
-      "Wallet": 0.246
+      "Consensus": 0.474,
+      "Cryptography": 0.526
     }
   },
   "expertise_domain_scores": {
-    "Consensus": 0.5085,
-    "Cryptography": 0.2458,
-    "Wallet": 0.2458
+    "Consensus": 0.474,
+    "Cryptography": 0.526
   },
-  "p2016_posts": 5.0,
-  "modern_posts": 5.0,
+  "p2016_posts": 9.0,
+  "modern_posts": 9.0,
   "p2016_ml_posts": 0.0,
-  "p2016_delving_posts": 5.0,
+  "p2016_delving_posts": 9.0,
   "p2016_bnoc_posts": 0.0,
   "modern_ml_posts": 0.0,
-  "modern_delving_posts": 5.0,
+  "modern_delving_posts": 9.0,
   "modern_bnoc_posts": 0.0,
   "is_engineer": false,
   "is_reviewer": false,
-  "is_researcher": false,
+  "is_researcher": true,
   "is_bip_author": false,
   "global_first_active": null,
   "global_last_active": null,
@@ -100,7 +97,7 @@
   "github_twitter": null,
   "github_blog": null,
   "github_followers": null,
-  "activity_status": "",
+  "activity_status": "Active",
   "is_top_50": false,
   "delving_url": "https://delvingbitcoin.org/u/cora",
   "first_message": {
@@ -111,18 +108,21 @@
   },
   "last_message": {
     "source": "delving",
-    "subject": "Re: Design for a Bitcoin cryptography upgrade",
-    "date": "2026-12-10",
-    "link": "https://delvingbitcoin.org/t/design-for-a-bitcoin-cryptography-upgrade/3338/154"
+    "subject": "Re: Waystone: Bitcoin cryptography upgrade proposal",
+    "date": "2026-12-18",
+    "link": "https://delvingbitcoin.org/t/waystone-bitcoin-cryptography-upgrade-proposal/3789/28"
   },
   "social_history": {
     "2026": {
       "covenants": 5,
-      "multisig-threshold": 5,
-      "quantum": 5,
-      "signatures-sighash": 5,
-      "taproot": 5,
-      "wallet-keys": 5
+      "other": 2,
+      "multisig-threshold": 6,
+      "quantum": 9,
+      "segwit": 4,
+      "signatures-sighash": 9,
+      "taproot": 9,
+      "vaults": 5,
+      "wallet-keys": 6
     }
   }
 }

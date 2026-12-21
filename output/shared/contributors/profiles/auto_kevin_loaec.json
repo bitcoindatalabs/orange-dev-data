@@ -46,7 +46,7 @@
   "avg_pr_ack_velocity_days": null,
   "avg_concept_lead_time_days": null,
   "review_reciprocity": null,
-  "hybrid_score": 0.0327,
+  "hybrid_score": 0.0326,
   "p2016_hybrid_score": 0.0367,
   "modern_hybrid_score": 0.025,
   "impact_score": 2.0,
@@ -70,15 +70,15 @@
   ],
   "expertise_by_source": {
     "discussion": {
-      "Cryptography": 0.263,
-      "Consensus": 0.368,
-      "Wallet": 0.368
+      "Consensus": 0.371,
+      "Cryptography": 0.257,
+      "Wallet": 0.371
     }
   },
   "expertise_domain_scores": {
-    "Consensus": 0.3684,
-    "Cryptography": 0.2633,
-    "Wallet": 0.3684
+    "Wallet": 0.3714,
+    "Consensus": 0.3714,
+    "Cryptography": 0.2573
   },
   "p2016_posts": 17.0,
   "modern_posts": 16.0,
@@ -118,14 +118,14 @@
   },
   "social_history": {
     "2021": {
-      "other": 2
+      "other": 1,
+      "vaults": 1
     },
     "2025": {
-      "other": 13,
+      "other": 15,
       "mining": 4,
       "multisig-threshold": 5,
       "quantum": 2,
-      "soft-fork-activation": 2,
       "taproot": 2,
       "wallet-keys": 7
     },
@@ -133,11 +133,11 @@
       "covenants": 6,
       "mining": 4,
       "multisig-threshold": 2,
-      "other": 10,
+      "other": 14,
       "quantum": 7,
       "signatures-sighash": 6,
-      "soft-fork-activation": 4,
       "taproot": 6,
+      "vaults": 6,
       "wallet-keys": 2
     }
   }

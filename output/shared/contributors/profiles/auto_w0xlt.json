@@ -58,8 +58,8 @@
   "avg_pr_ack_velocity_days": 10.1126304200542,
   "avg_concept_lead_time_days": 8.951912272441934,
   "review_reciprocity": 5.045112781954887,
-  "hybrid_score": 0.8788,
-  "p2016_hybrid_score": 0.884,
+  "hybrid_score": 0.879,
+  "p2016_hybrid_score": 0.8842,
   "modern_hybrid_score": 0.8262,
   "impact_score": 41.0,
   "p2016_impact_score": 41.0,
@@ -81,16 +81,16 @@
     "Privacy"
   ],
   "expertise_by_source": {
+    "code": {
+      "Infrastructure": 0.735,
+      "Wallet": 0.139,
+      "Consensus": 0.056,
+      "Script": 0.008,
+      "Network": 0.061
+    },
     "discussion": {
       "L2": 0.122,
       "Privacy": 0.878
-    },
-    "code": {
-      "Consensus": 0.056,
-      "Infrastructure": 0.735,
-      "Network": 0.061,
-      "Wallet": 0.139,
-      "Script": 0.008
     },
     "bips": {
       "Network": 1.0
@@ -98,11 +98,11 @@
   },
   "expertise_domain_scores": {
     "Infrastructure": 0.2206,
-    "Consensus": 0.0168,
-    "Network": 0.5185,
     "Wallet": 0.0417,
+    "Consensus": 0.0168,
     "L2": 0.0244,
-    "Privacy": 0.1757
+    "Privacy": 0.1757,
+    "Network": 0.5185
   },
   "p2016_posts": 7.0,
   "modern_posts": 0.0,
