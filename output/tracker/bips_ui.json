@@ -26,8 +26,8 @@
     "title": "Mnemonic code for generating deterministic keys",
     "status": "Deployed",
     "theme": "Wallet & Keys",
-    "maturity_score": 0.52,
-    "social_mention_count": 227,
+    "maturity_score": 0.53,
+    "social_mention_count": 229,
     "revision_count": 86,
     "code_mention_count": 3,
     "authors": "Marek Palatinus, Pavol Rusnak, Aaron Voisine, Sean Bowe"
@@ -92,9 +92,9 @@
     "title": "Pay-to-Merkle-Root (P2MR)",
     "status": "Draft",
     "theme": "Consensus & Soft Forks",
-    "maturity_score": 0.22,
-    "social_mention_count": 132,
-    "revision_count": 10,
+    "maturity_score": 0.23,
+    "social_mention_count": 136,
+    "revision_count": 12,
     "code_mention_count": 0,
     "authors": "Hunter Beast, Ethan Heilman, Isabel Foxen Duke"
   },
@@ -126,7 +126,7 @@
     "status": "Complete",
     "theme": "Consensus & Soft Forks",
     "maturity_score": 0.19,
-    "social_mention_count": 78,
+    "social_mention_count": 80,
     "revision_count": 33,
     "code_mention_count": 16,
     "authors": "Antoine Poinsot, Matt Corallo"
@@ -216,7 +216,7 @@
     "maturity_score": 0.17,
     "social_mention_count": 85,
     "revision_count": 18,
-    "code_mention_count": 138,
+    "code_mention_count": 140,
     "authors": "David A. Harding, Peter Todd"
   },
   {
@@ -335,7 +335,7 @@
     "status": "Complete",
     "theme": "Other",
     "maturity_score": 0.12,
-    "social_mention_count": 19,
+    "social_mention_count": 18,
     "revision_count": 47,
     "code_mention_count": 0,
     "authors": "Shaolin Fry, Luke Dashjr"
@@ -440,26 +440,26 @@
     "authors": "Ethan Kosakovsky, Aneesh Karve"
   },
   {
-    "bip_id": "321",
-    "title": "URI Scheme",
-    "status": "Complete",
-    "theme": "Other",
+    "bip_id": "375",
+    "title": "Sending Silent Payments with PSBTs",
+    "status": "Draft",
+    "theme": "Privacy",
     "maturity_score": 0.09,
     "social_mention_count": 0,
     "revision_count": 44,
     "code_mention_count": 0,
-    "authors": "Matt Corallo"
+    "authors": "Andrew Toth, Ava Chow, josibake"
   },
   {
-    "bip_id": "67",
-    "title": "Deterministic Pay-to-script-hash multi-signature addresses through public key sorting",
-    "status": "Complete",
-    "theme": "Script & Smart Contracts",
+    "bip_id": "118",
+    "title": "SIGHASH_ANYPREVOUT for Taproot Scripts",
+    "status": "Draft",
+    "theme": "Consensus & Soft Forks",
     "maturity_score": 0.09,
-    "social_mention_count": 15,
-    "revision_count": 31,
-    "code_mention_count": 6,
-    "authors": "Thomas Kerin, Jean-Pierre Rupp, Ruben de Vries"
+    "social_mention_count": 37,
+    "revision_count": 15,
+    "code_mention_count": 0,
+    "authors": "Christian Decker, Anthony Towns"
   },
   {
     "bip_id": "138",
@@ -473,15 +473,15 @@
     "authors": "Pyth"
   },
   {
-    "bip_id": "118",
-    "title": "SIGHASH_ANYPREVOUT for Taproot Scripts",
-    "status": "Draft",
-    "theme": "Consensus & Soft Forks",
+    "bip_id": "321",
+    "title": "URI Scheme",
+    "status": "Complete",
+    "theme": "Other",
     "maturity_score": 0.09,
-    "social_mention_count": 37,
-    "revision_count": 14,
+    "social_mention_count": 0,
+    "revision_count": 44,
     "code_mention_count": 0,
-    "authors": "Christian Decker, Anthony Towns"
+    "authors": "Matt Corallo"
   },
   {
     "bip_id": "68",
@@ -491,19 +491,19 @@
     "maturity_score": 0.09,
     "social_mention_count": 14,
     "revision_count": 36,
-    "code_mention_count": 66,
+    "code_mention_count": 68,
     "authors": "Mark Friedenbach, BtcDrak, Nicolas Dorier, kinoshitajona"
   },
   {
-    "bip_id": "1",
-    "title": "BIP Purpose and Guidelines",
-    "status": "Closed",
-    "theme": "Other",
+    "bip_id": "67",
+    "title": "Deterministic Pay-to-script-hash multi-signature addresses through public key sorting",
+    "status": "Complete",
+    "theme": "Script & Smart Contracts",
     "maturity_score": 0.09,
-    "social_mention_count": 6,
-    "revision_count": 38,
-    "code_mention_count": 0,
-    "authors": "Amir Taaki"
+    "social_mention_count": 15,
+    "revision_count": 31,
+    "code_mention_count": 6,
+    "authors": "Thomas Kerin, Jean-Pierre Rupp, Ruben de Vries"
   },
   {
     "bip_id": "43",
@@ -539,6 +539,17 @@
     "authors": "Gavin Andresen"
   },
   {
+    "bip_id": "1",
+    "title": "BIP Purpose and Guidelines",
+    "status": "Closed",
+    "theme": "Other",
+    "maturity_score": 0.09,
+    "social_mention_count": 6,
+    "revision_count": 38,
+    "code_mention_count": 0,
+    "authors": "Amir Taaki"
+  },
+  {
     "bip_id": "30",
     "title": "Duplicate transactions",
     "status": "Deployed",
@@ -561,6 +572,17 @@
     "authors": "Justus Ranvier"
   },
   {
+    "bip_id": "370",
+    "title": "PSBT Version 2",
+    "status": "Deployed",
+    "theme": "Other",
+    "maturity_score": 0.08,
+    "social_mention_count": 6,
+    "revision_count": 34,
+    "code_mention_count": 16,
+    "authors": "Ava Chow"
+  },
+  {
     "bip_id": "72",
     "title": "bitcoin: uri extensions for Payment Protocol",
     "status": "Deployed",
@@ -581,28 +603,6 @@
     "revision_count": 18,
     "code_mention_count": 34,
     "authors": "Gavin Andresen"
-  },
-  {
-    "bip_id": "370",
-    "title": "PSBT Version 2",
-    "status": "Deployed",
-    "theme": "Other",
-    "maturity_score": 0.08,
-    "social_mention_count": 6,
-    "revision_count": 34,
-    "code_mention_count": 16,
-    "authors": "Ava Chow"
-  },
-  {
-    "bip_id": "374",
-    "title": "Discrete Log Equality Proofs",
-    "status": "Draft",
-    "theme": "Other",
-    "maturity_score": 0.07,
-    "social_mention_count": 0,
-    "revision_count": 37,
-    "code_mention_count": 0,
-    "authors": "Andrew Toth, Ruben Somsen, Sebastian Falbesoner"
   },
   {
     "bip_id": "69",
@@ -671,15 +671,15 @@
     "authors": "Hugo Nguyen, Peter Gray, Marko Bencun, Aaron Chen, Rodolfo Novak"
   },
   {
-    "bip_id": "375",
-    "title": "Sending Silent Payments with PSBTs",
+    "bip_id": "374",
+    "title": "Discrete Log Equality Proofs",
     "status": "Draft",
-    "theme": "Privacy",
+    "theme": "Other",
     "maturity_score": 0.07,
     "social_mention_count": 0,
-    "revision_count": 34,
+    "revision_count": 37,
     "code_mention_count": 0,
-    "authors": "Andrew Toth, Ava Chow, josibake"
+    "authors": "Andrew Toth, Ruben Somsen, Sebastian Falbesoner"
   },
   {
     "bip_id": "388",
@@ -1798,7 +1798,7 @@
     "status": "Draft",
     "theme": "Consensus & Soft Forks",
     "maturity_score": 0.02,
-    "social_mention_count": 6,
+    "social_mention_count": 8,
     "revision_count": 3,
     "code_mention_count": 0,
     "authors": "Jameson Lopp, Christian Papathanasiou, Ian Smith, Joe Ross, Steve Vaile, Pierre-Luc Dallaire-Demers"
@@ -2349,8 +2349,8 @@
     "theme": "Other",
     "maturity_score": 0.0,
     "social_mention_count": 0,
-    "revision_count": 1,
-    "code_mention_count": 535,
+    "revision_count": 2,
+    "code_mention_count": 539,
     "authors": ""
   },
   {

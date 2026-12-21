@@ -39,46 +39,56 @@
   "modern_reviews_count": 2.0,
   "first_review_date": "2026-12-05T19:44:12",
   "last_review_date": "2026-12-05T20:02:05",
-  "prs_authored": 2.0,
-  "tier1_prs_authored": 2.0,
+  "prs_authored": 3.0,
+  "tier1_prs_authored": 3.0,
   "tier2_prs_authored": 0.0,
   "avg_pr_ack_velocity_days": null,
   "avg_concept_lead_time_days": null,
-  "review_reciprocity": 1.0,
-  "hybrid_score": 0.05,
-  "p2016_hybrid_score": 0.05,
-  "modern_hybrid_score": 0.05,
-  "impact_score": 3.0,
-  "p2016_impact_score": 3.0,
-  "modern_impact_score": 3.0,
+  "review_reciprocity": 0.6666666666666666,
+  "hybrid_score": 0.0802,
+  "p2016_hybrid_score": 0.0934,
+  "modern_hybrid_score": 0.1705,
+  "impact_score": 5.0,
+  "p2016_impact_score": 5.0,
+  "modern_impact_score": 10.0,
   "threads_started": 0.0,
-  "replies_sent": 0.0,
+  "replies_sent": 16.0,
   "ml_threads": 0.0,
   "delving_threads": 0.0,
-  "ml_responses": 0.0,
+  "ml_responses": 16.0,
   "delving_responses": 0.0,
-  "first_active": null,
-  "last_active": null,
+  "first_active": "2026-12-06T20:36:30",
+  "last_active": "2026-12-18T17:59:47",
   "dev_type": "Participant",
   "expertise_domains": [
-    "Infrastructure"
+    "Cryptography",
+    "Wallet",
+    "Consensus"
   ],
-  "expertise_by_source": {},
-  "expertise_domain_scores": {
-    "Infrastructure": 1.0
+  "expertise_by_source": {
+    "discussion": {
+      "Consensus": 0.152,
+      "Wallet": 0.291,
+      "Cryptography": 0.557
+    }
   },
-  "p2016_posts": 0.0,
-  "modern_posts": 0.0,
-  "p2016_ml_posts": 0.0,
+  "expertise_domain_scores": {
+    "Consensus": 0.152,
+    "Wallet": 0.291,
+    "Cryptography": 0.557
+  },
+  "p2016_posts": 16.0,
+  "modern_posts": 16.0,
+  "p2016_ml_posts": 16.0,
   "p2016_delving_posts": 0.0,
-  "modern_ml_posts": 0.0,
+  "modern_ml_posts": 16.0,
   "modern_delving_posts": 0.0,
   "is_engineer": false,
   "is_reviewer": true,
-  "is_researcher": false,
+  "is_researcher": true,
   "is_bip_author": false,
   "global_first_active": "2026-12-05T19:44:12",
-  "global_last_active": "2026-12-05T20:02:05",
+  "global_last_active": "2026-12-18T17:59:47",
   "github_location": "Zürich Switzerland",
   "github_company": null,
   "github_bio": "Systems, security and verification. Contributor of tested fixes upstream.\r\nWorking on post-quantum Bitcoin tooling.\r\n",
@@ -87,5 +97,28 @@
   "github_followers": 1.0,
   "activity_status": "New",
   "is_top_50": false,
-  "github_url": "https://github.com/hunterinvariants"
+  "github_url": "https://github.com/hunterinvariants",
+  "first_message": {
+    "source": "mailing_list",
+    "subject": "[bitcoindev] Re: [BIP Proposal] mr() Output Script Descriptors",
+    "date": "2026-12-06",
+    "link": "https://gnusha.org/pi/bitcoindev/4b13dc80-9319-4932-af25-4f0b17b4bf48n@googlegroups.com"
+  },
+  "last_message": {
+    "source": "mailing_list",
+    "subject": "Re: [bitcoindev] Idea vetting: MSE-1, a migration-safety envelope for\n post-quantum Bitcoin migration",
+    "date": "2026-12-18",
+    "link": "https://gnusha.org/pi/bitcoindev/CADdN2+TP9snWODtHMH_RP6E9z519Y7m_u8ePW=ibtwmuApjPsg@mail.gmail.com"
+  },
+  "social_history": {
+    "2026": {
+      "consensus-cleanup": 1,
+      "multisig-threshold": 3,
+      "p2p-network": 1,
+      "quantum": 10,
+      "taproot": 3,
+      "testing-devtools": 2,
+      "wallet-keys": 7
+    }
+  }
 }

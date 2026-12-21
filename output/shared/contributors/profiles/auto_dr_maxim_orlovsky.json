@@ -57,20 +57,20 @@
   "avg_pr_ack_velocity_days": null,
   "avg_concept_lead_time_days": null,
   "review_reciprocity": 1.6666666666666667,
-  "hybrid_score": 0.5194,
-  "p2016_hybrid_score": 0.5458,
-  "modern_hybrid_score": 0.1306,
+  "hybrid_score": 0.5191,
+  "p2016_hybrid_score": 0.5452,
+  "modern_hybrid_score": 0.1298,
   "impact_score": 27.0,
   "p2016_impact_score": 28.0,
-  "modern_impact_score": 8.0,
-  "threads_started": 22.0,
-  "replies_sent": 29.0,
-  "ml_threads": 11.0,
-  "delving_threads": 11.0,
-  "ml_responses": 17.0,
+  "modern_impact_score": 7.0,
+  "threads_started": 24.0,
+  "replies_sent": 30.0,
+  "ml_threads": 12.0,
+  "delving_threads": 12.0,
+  "ml_responses": 18.0,
   "delving_responses": 12.0,
   "first_active": "2019-08-19T17:08:09",
-  "last_active": null,
+  "last_active": "2026-12-14T11:32:12",
   "dev_type": "Reviewer",
   "expertise_domains": [
     "Infrastructure",
@@ -79,39 +79,39 @@
   ],
   "expertise_by_source": {
     "discussion": {
-      "Ecosystem": 0.17,
-      "Consensus": 0.574,
-      "Wallet": 0.255
+      "Consensus": 0.587,
+      "Ecosystem": 0.152,
+      "Wallet": 0.261
     },
     "bips": {
       "Infrastructure": 1.0
     }
   },
   "expertise_domain_scores": {
-    "Ecosystem": 0.0486,
-    "Infrastructure": 0.7145,
-    "Consensus": 0.164,
-    "Wallet": 0.0729
+    "Infrastructure": 0.7143,
+    "Consensus": 0.1677,
+    "Wallet": 0.0746,
+    "Ecosystem": 0.0434
   },
-  "p2016_posts": 51.0,
-  "modern_posts": 27.0,
-  "p2016_ml_posts": 28.0,
-  "p2016_delving_posts": 23.0,
-  "modern_ml_posts": 4.0,
-  "modern_delving_posts": 23.0,
+  "p2016_posts": 54.0,
+  "modern_posts": 30.0,
+  "p2016_ml_posts": 30.0,
+  "p2016_delving_posts": 24.0,
+  "modern_ml_posts": 6.0,
+  "modern_delving_posts": 24.0,
   "is_engineer": false,
   "is_reviewer": true,
   "is_researcher": true,
   "is_bip_author": true,
   "global_first_active": "2019-08-19T17:08:09",
-  "global_last_active": "2024-04-27T15:03:57",
+  "global_last_active": "2026-12-14T11:32:12",
   "github_location": "Zug",
   "github_company": "@Pandora-Prime",
   "github_bio": "Researcher, engineer, transhumanist. @RGB-WG @BP-WG @LNP-WG @Cyphernet-Labs @AluVM @Strict-Types creator & lead engineer. // MD, PhD (Neuroscience)",
   "github_twitter": "dr_orlovsky",
   "github_blog": "https://dr.orlovsky.ch",
   "github_followers": 0.0,
-  "activity_status": "Retired",
+  "activity_status": "Active",
   "is_top_50": false,
   "github_url": "https://github.com/dr-orlovsky",
   "delving_url": "https://delvingbitcoin.org/u/dr-orlovsky",
@@ -131,10 +131,10 @@
     "link": "https://gnusha.org/pi/bitcoindev/GJgJhEIXm9MyKb_3kGCd2RdvkVQGHjJIE_lCHtp5hQUt7lHvYl1lXTfgyGwwVC0w9LfeZBf86XEbU694V0EdDrB0HwXa7dMhxD7m5MSUI-g=@protonmail.com"
   },
   "last_message": {
-    "source": "delving",
-    "subject": "Re: Hashcover: safeguard ECC break with mimimal change",
-    "date": "2026-12-12",
-    "link": "https://delvingbitcoin.org/t/hashcover-safeguard-ecc-break-with-mimimal-change/3559/15"
+    "source": "mailing_list",
+    "subject": "Re: [bitcoindev] [BIP Draft] Pay-to-script tree (P2ST) outputs:\n consensus layer",
+    "date": "2026-12-14",
+    "link": "https://gnusha.org/pi/bitcoindev/e98d6df9-3870-4f14-a413-d0104332d5c3n@googlegroups.com"
   },
   "social_history": {
     "2019": {
@@ -171,12 +171,12 @@
       "wallet-keys": 3
     },
     "2026": {
-      "other": 13,
+      "other": 16,
       "multisig-threshold": 10,
       "quantum": 7,
       "script-opcodes": 9,
       "soft-fork-activation": 6,
-      "taproot": 14,
+      "taproot": 16,
       "wallet-keys": 4
     }
   }

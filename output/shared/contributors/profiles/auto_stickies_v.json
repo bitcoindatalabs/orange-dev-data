@@ -39,24 +39,24 @@
   "modern_bips_authored": 0.0,
   "first_bip_date": null,
   "last_bip_date": null,
-  "avg_review_latency_days": 74.14496344358848,
-  "reviews_count": 616.0,
-  "avg_approval_latency_days": 67.60819598943017,
-  "approvals_count": 529.0,
-  "tier1_reviews_count": 613.0,
+  "avg_review_latency_days": 74.04860661714828,
+  "reviews_count": 617.0,
+  "avg_approval_latency_days": 67.5325070109621,
+  "approvals_count": 530.0,
+  "tier1_reviews_count": 614.0,
   "tier2_reviews_count": 3.0,
-  "p2016_reviews_count": 616.0,
+  "p2016_reviews_count": 617.0,
   "modern_reviews_count": 401.0,
   "first_review_date": "2021-10-20T18:13:51",
-  "last_review_date": "2026-12-09T23:20:20",
+  "last_review_date": "2026-12-17T22:33:17",
   "prs_authored": 68.0,
   "tier1_prs_authored": 68.0,
   "tier2_prs_authored": 0.0,
   "avg_pr_ack_velocity_days": 11.147190293742018,
   "avg_concept_lead_time_days": 21.272380829903977,
-  "review_reciprocity": 9.058823529411764,
-  "hybrid_score": 0.5243,
-  "p2016_hybrid_score": 0.5243,
+  "review_reciprocity": 9.073529411764707,
+  "hybrid_score": 0.5244,
+  "p2016_hybrid_score": 0.5244,
   "modern_hybrid_score": 0.5005,
   "impact_score": 27.0,
   "p2016_impact_score": 27.0,
@@ -76,24 +76,24 @@
     "Consensus"
   ],
   "expertise_by_source": {
-    "discussion": {
-      "Mempool": 1.0
-    },
     "code": {
       "Infrastructure": 0.723,
+      "Consensus": 0.149,
       "Wallet": 0.04,
       "Network": 0.033,
-      "Consensus": 0.149,
       "Mempool": 0.053,
       "Script": 0.002
+    },
+    "discussion": {
+      "Mempool": 1.0
     }
   },
   "expertise_domain_scores": {
     "Infrastructure": 0.4338,
+    "Mempool": 0.4318,
     "Consensus": 0.0894,
     "Wallet": 0.024,
-    "Network": 0.0198,
-    "Mempool": 0.4318
+    "Network": 0.0198
   },
   "p2016_posts": 2.0,
   "modern_posts": 2.0,
@@ -106,7 +106,7 @@
   "is_researcher": false,
   "is_bip_author": false,
   "global_first_active": "2021-10-20T18:13:51",
-  "global_last_active": "2026-12-09T23:20:20",
+  "global_last_active": "2026-12-17T22:33:17",
   "github_location": "London, UK",
   "github_company": null,
   "github_bio": "Working @bitcoin, supported by brink.dev.\r\n\r\nPGP: E60F E080 866D E5F7 1C8D  F3A0 5CB1 CE6E 5E66 A757",

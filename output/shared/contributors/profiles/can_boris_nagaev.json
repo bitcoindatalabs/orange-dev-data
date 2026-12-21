@@ -45,8 +45,8 @@
   "avg_pr_ack_velocity_days": 0.19991898148148146,
   "avg_concept_lead_time_days": 0.1012037037037037,
   "review_reciprocity": 1.3333333333333333,
-  "hybrid_score": 0.1994,
-  "p2016_hybrid_score": 0.2651,
+  "hybrid_score": 0.1991,
+  "p2016_hybrid_score": 0.2642,
   "modern_hybrid_score": 0.4575,
   "impact_score": 11.0,
   "p2016_impact_score": 15.0,
@@ -66,25 +66,25 @@
     "Consensus"
   ],
   "expertise_by_source": {
-    "discussion": {
-      "Consensus": 0.18,
-      "Cryptography": 0.58,
-      "Mempool": 0.24
-    },
     "code": {
       "Mempool": 1.0
+    },
+    "discussion": {
+      "Mempool": 0.24,
+      "Consensus": 0.18,
+      "Cryptography": 0.58
     }
   },
   "expertise_domain_scores": {
+    "Mempool": 0.696,
     "Consensus": 0.072,
-    "Cryptography": 0.232,
-    "Mempool": 0.696
+    "Cryptography": 0.232
   },
   "p2016_posts": 61.0,
-  "modern_posts": 60.0,
+  "modern_posts": 55.0,
   "p2016_ml_posts": 54.0,
   "p2016_delving_posts": 7.0,
-  "modern_ml_posts": 53.0,
+  "modern_ml_posts": 48.0,
   "modern_delving_posts": 7.0,
   "is_engineer": true,
   "is_reviewer": true,

@@ -1,5 +1,110 @@
 [
   {
+    "issue_id": 33777,
+    "project_name": "Mining Interface",
+    "description": "Clean abstraction layer for block template creation and Stratum v2 mining pool communication decoupled from node internal state.",
+    "category": "Mining & Stratum",
+    "champion": "Sjors Provoost",
+    "champion_login": "Sjors",
+    "bip": null,
+    "title": "Mining interface tracking issue",
+    "url": "https://github.com/bitcoin/bitcoin/issues/33777",
+    "created_at": "2025-11-04T15:05:33Z",
+    "updated_at": "2026-12-14T18:57:00Z",
+    "total_tasks": 13,
+    "completed_tasks": 5,
+    "completion_percentage": 38,
+    "tasks": [
+      {
+        "text": "#34020",
+        "is_completed": true,
+        "linked_prs": [
+          34020
+        ]
+      },
+      {
+        "text": "#34644",
+        "is_completed": true,
+        "linked_prs": [
+          34644
+        ]
+      },
+      {
+        "text": "#34672",
+        "is_completed": true,
+        "linked_prs": [
+          34672
+        ]
+      },
+      {
+        "text": "#35403",
+        "is_completed": true,
+        "linked_prs": [
+          35403
+        ]
+      },
+      {
+        "text": "https://github.com/bitcoin/bitcoin/pull/32387",
+        "is_completed": false,
+        "linked_prs": [
+          32387
+        ]
+      },
+      {
+        "text": "https://github.com/bitcoin-core/libmultiprocess/pull/231",
+        "is_completed": false,
+        "linked_prs": []
+      },
+      {
+        "text": "https://github.com/bitcoin-core/libmultiprocess/pull/274",
+        "is_completed": true,
+        "linked_prs": []
+      },
+      {
+        "text": "#35671",
+        "is_completed": false,
+        "linked_prs": [
+          35671
+        ]
+      },
+      {
+        "text": "#33899",
+        "is_completed": false,
+        "linked_prs": [
+          33899
+        ]
+      },
+      {
+        "text": "#33922",
+        "is_completed": false,
+        "linked_prs": [
+          33922
+        ]
+      },
+      {
+        "text": "#33756",
+        "is_completed": false,
+        "linked_prs": [
+          33756
+        ]
+      },
+      {
+        "text": "#35300",
+        "is_completed": false,
+        "linked_prs": [
+          35300
+        ]
+      },
+      {
+        "text": "#30437",
+        "is_completed": false,
+        "linked_prs": [
+          30437
+        ]
+      }
+    ]
+  },
+  {
     "issue_id": 28722,
     "project_name": "Multiprocess",
     "description": "Decouples Bitcoin Core into separate process binaries (gui, node, wallet) communicating over IPC for enhanced security and process isolation.",
@@ -2431,111 +2536,6 @@
         "text": "Test: Full integration functional test",
         "is_completed": false,
         "linked_prs": []
-      }
-    ]
-  },
-  {
-    "issue_id": 33777,
-    "project_name": "Mining Interface",
-    "description": "Clean abstraction layer for block template creation and Stratum v2 mining pool communication decoupled from node internal state.",
-    "category": "Mining & Stratum",
-    "champion": "Sjors Provoost",
-    "champion_login": "Sjors",
-    "bip": null,
-    "title": "Mining interface tracking issue",
-    "url": "https://github.com/bitcoin/bitcoin/issues/33777",
-    "created_at": "2025-11-04T15:05:33Z",
-    "updated_at": "2026-07-23T09:30:02Z",
-    "total_tasks": 13,
-    "completed_tasks": 5,
-    "completion_percentage": 38,
-    "tasks": [
-      {
-        "text": "#34020",
-        "is_completed": true,
-        "linked_prs": [
-          34020
-        ]
-      },
-      {
-        "text": "#34644",
-        "is_completed": true,
-        "linked_prs": [
-          34644
-        ]
-      },
-      {
-        "text": "#34672",
-        "is_completed": true,
-        "linked_prs": [
-          34672
-        ]
-      },
-      {
-        "text": "#35403",
-        "is_completed": true,
-        "linked_prs": [
-          35403
-        ]
-      },
-      {
-        "text": "https://github.com/bitcoin/bitcoin/pull/32387",
-        "is_completed": false,
-        "linked_prs": [
-          32387
-        ]
-      },
-      {
-        "text": "https://github.com/bitcoin-core/libmultiprocess/pull/231",
-        "is_completed": false,
-        "linked_prs": []
-      },
-      {
-        "text": "https://github.com/bitcoin-core/libmultiprocess/pull/274",
-        "is_completed": true,
-        "linked_prs": []
-      },
-      {
-        "text": "#35671",
-        "is_completed": false,
-        "linked_prs": [
-          35671
-        ]
-      },
-      {
-        "text": "#33899",
-        "is_completed": false,
-        "linked_prs": [
-          33899
-        ]
-      },
-      {
-        "text": "#33922",
-        "is_completed": false,
-        "linked_prs": [
-          33922
-        ]
-      },
-      {
-        "text": "#33756",
-        "is_completed": false,
-        "linked_prs": [
-          33756
-        ]
-      },
-      {
-        "text": "#35300",
-        "is_completed": false,
-        "linked_prs": [
-          35300
-        ]
-      },
-      {
-        "text": "#30437",
-        "is_completed": false,
-        "linked_prs": [
-          30437
-        ]
       }
     ]
   },

@@ -39,25 +39,25 @@
   "modern_bips_authored": 0.0,
   "first_bip_date": null,
   "last_bip_date": null,
-  "avg_review_latency_days": 158.20397978230892,
-  "reviews_count": 269.0,
-  "avg_approval_latency_days": 88.4487209133217,
-  "approvals_count": 161.0,
-  "tier1_reviews_count": 263.0,
+  "avg_review_latency_days": 156.9382346734893,
+  "reviews_count": 270.0,
+  "avg_approval_latency_days": 87.64189982728843,
+  "approvals_count": 162.0,
+  "tier1_reviews_count": 264.0,
   "tier2_reviews_count": 6.0,
-  "p2016_reviews_count": 269.0,
-  "modern_reviews_count": 117.0,
+  "p2016_reviews_count": 270.0,
+  "modern_reviews_count": 116.0,
   "first_review_date": "2019-05-15T18:34:57",
-  "last_review_date": "2026-12-04T20:44:15",
+  "last_review_date": "2026-12-19T00:07:20",
   "prs_authored": 39.0,
   "tier1_prs_authored": 38.0,
   "tier2_prs_authored": 1.0,
   "avg_pr_ack_velocity_days": 2.2138997615039284,
   "avg_concept_lead_time_days": 15.037459490740739,
-  "review_reciprocity": 6.897435897435898,
+  "review_reciprocity": 6.923076923076923,
   "hybrid_score": 0.5114,
-  "p2016_hybrid_score": 0.5255,
-  "modern_hybrid_score": 0.4959,
+  "p2016_hybrid_score": 0.5253,
+  "modern_hybrid_score": 0.4947,
   "impact_score": 26.0,
   "p2016_impact_score": 27.0,
   "modern_impact_score": 26.0,
@@ -76,24 +76,24 @@
     "Mempool"
   ],
   "expertise_by_source": {
-    "discussion": {
-      "Mining": 0.261,
-      "Network": 0.478,
-      "Mempool": 0.261
-    },
     "code": {
       "Infrastructure": 0.947,
+      "Consensus": 0.011,
       "Wallet": 0.002,
       "Network": 0.037,
-      "Consensus": 0.011,
       "Mempool": 0.002
+    },
+    "discussion": {
+      "Mining": 0.261,
+      "Mempool": 0.261,
+      "Network": 0.478
     }
   },
   "expertise_domain_scores": {
     "Infrastructure": 0.5685,
     "Mining": 0.1045,
-    "Network": 0.2135,
-    "Mempool": 0.1057
+    "Mempool": 0.1057,
+    "Network": 0.2135
   },
   "p2016_posts": 85.0,
   "modern_posts": 77.0,
@@ -106,7 +106,7 @@
   "is_researcher": true,
   "is_bip_author": false,
   "global_first_active": "2019-05-15T18:34:57",
-  "global_last_active": "2026-12-04T20:44:15",
+  "global_last_active": "2026-12-19T00:07:20",
   "github_location": "Zurich, CH",
   "github_company": "@bitcoin-noc",
   "github_bio": "Bitcoin developer and observer | gpg\r\n982A193E3CE0EED535E09023188CBB2648416AD5 | donate bc1qls5zwwputhasm4y77kalacac70 yzaek2ukxrf9",

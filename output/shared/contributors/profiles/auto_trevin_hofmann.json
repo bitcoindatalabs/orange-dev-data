@@ -45,8 +45,8 @@
   "avg_pr_ack_velocity_days": 0.8477893518518519,
   "avg_concept_lead_time_days": null,
   "review_reciprocity": 0.5,
-  "hybrid_score": 0.1128,
-  "p2016_hybrid_score": 0.0551,
+  "hybrid_score": 0.1127,
+  "p2016_hybrid_score": 0.0549,
   "modern_hybrid_score": 0.025,
   "impact_score": 7.0,
   "p2016_impact_score": 3.0,
@@ -66,20 +66,20 @@
     "Ecosystem"
   ],
   "expertise_by_source": {
-    "discussion": {
-      "Ecosystem": 0.246,
-      "Consensus": 0.246,
-      "Mining": 0.508
-    },
     "code": {
       "Infrastructure": 1.0
+    },
+    "discussion": {
+      "Mining": 0.508,
+      "Consensus": 0.246,
+      "Ecosystem": 0.246
     }
   },
   "expertise_domain_scores": {
-    "Ecosystem": 0.0984,
     "Infrastructure": 0.6,
+    "Mining": 0.2032,
     "Consensus": 0.0984,
-    "Mining": 0.2032
+    "Ecosystem": 0.0984
   },
   "p2016_posts": 3.0,
   "modern_posts": 0.0,

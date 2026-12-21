@@ -57,8 +57,8 @@
   "avg_pr_ack_velocity_days": 36.03384910300926,
   "avg_concept_lead_time_days": 50.93259645061729,
   "review_reciprocity": 1.7894736842105263,
-  "hybrid_score": 0.9777,
-  "p2016_hybrid_score": 1.064,
+  "hybrid_score": 0.9772,
+  "p2016_hybrid_score": 1.0626,
   "modern_hybrid_score": 0.8982,
   "impact_score": 44.0,
   "p2016_impact_score": 47.0,
@@ -78,14 +78,14 @@
     "Cryptography"
   ],
   "expertise_by_source": {
-    "discussion": {
-      "Consensus": 0.232,
-      "Cryptography": 0.429,
-      "Script": 0.339
-    },
     "code": {
       "Infrastructure": 0.769,
       "Network": 0.231
+    },
+    "discussion": {
+      "Consensus": 0.232,
+      "Script": 0.339,
+      "Cryptography": 0.429
     },
     "bips": {
       "Consensus": 1.0
@@ -94,9 +94,9 @@
   "expertise_domain_scores": {
     "Infrastructure": 0.2307,
     "Consensus": 0.5464,
+    "Script": 0.0678,
     "Cryptography": 0.0858,
-    "Network": 0.0693,
-    "Script": 0.0678
+    "Network": 0.0693
   },
   "p2016_posts": 99.0,
   "modern_posts": 73.0,

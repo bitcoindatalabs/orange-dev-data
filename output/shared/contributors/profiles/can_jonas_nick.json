@@ -50,7 +50,7 @@
   "tier1_reviews_count": 337.0,
   "tier2_reviews_count": 64.0,
   "p2016_reviews_count": 386.0,
-  "modern_reviews_count": 81.0,
+  "modern_reviews_count": 79.0,
   "first_review_date": "2015-03-11T23:42:40",
   "last_review_date": "2026-12-12T19:19:20",
   "prs_authored": 113.0,
@@ -59,20 +59,20 @@
   "avg_pr_ack_velocity_days": 8.94121495627572,
   "avg_concept_lead_time_days": 11.727422839506172,
   "review_reciprocity": 3.424778761061947,
-  "hybrid_score": 1.5056,
-  "p2016_hybrid_score": 1.5557,
-  "modern_hybrid_score": 1.0449,
+  "hybrid_score": 1.5053,
+  "p2016_hybrid_score": 1.5549,
+  "modern_hybrid_score": 1.0405,
   "impact_score": 59.0,
   "p2016_impact_score": 61.0,
-  "modern_impact_score": 47.0,
+  "modern_impact_score": 46.0,
   "threads_started": 19.0,
-  "replies_sent": 56.0,
+  "replies_sent": 57.0,
   "ml_threads": 7.0,
   "delving_threads": 12.0,
-  "ml_responses": 50.0,
+  "ml_responses": 51.0,
   "delving_responses": 6.0,
   "first_active": "2015-06-14T12:45:48",
-  "last_active": null,
+  "last_active": "2026-12-19T04:24:07",
   "dev_type": "Protocol Designer",
   "expertise_domains": [
     "Infrastructure",
@@ -80,29 +80,29 @@
     "Cryptography"
   ],
   "expertise_by_source": {
-    "discussion": {
-      "Consensus": 0.245,
-      "Wallet": 0.34,
-      "Cryptography": 0.415
-    },
     "code": {
       "Infrastructure": 0.984,
       "Wallet": 0.016
     },
+    "discussion": {
+      "Consensus": 0.241,
+      "Wallet": 0.333,
+      "Cryptography": 0.426
+    },
     "bips": {
-      "Infrastructure": 0.6,
-      "Consensus": 0.4
+      "Consensus": 0.4,
+      "Infrastructure": 0.6
     }
   },
   "expertise_domain_scores": {
     "Infrastructure": 0.5952,
-    "Consensus": 0.249,
-    "Wallet": 0.0728,
-    "Cryptography": 0.083
+    "Consensus": 0.2482,
+    "Wallet": 0.0714,
+    "Cryptography": 0.0852
   },
-  "p2016_posts": 74.0,
+  "p2016_posts": 75.0,
   "modern_posts": 45.0,
-  "p2016_ml_posts": 56.0,
+  "p2016_ml_posts": 57.0,
   "p2016_delving_posts": 18.0,
   "modern_ml_posts": 27.0,
   "modern_delving_posts": 18.0,
@@ -111,7 +111,7 @@
   "is_researcher": true,
   "is_bip_author": true,
   "global_first_active": "2015-03-11T23:42:40",
-  "global_last_active": "2026-12-12T19:19:20",
+  "global_last_active": "2026-12-19T04:24:07",
   "github_location": null,
   "github_company": null,
   "github_bio": "GPG 36C7 1A37 C9D9 88BD E825  08D9 B1A7 0E4F 8DCD 0366",
@@ -220,10 +220,10 @@
     "link": "https://gnusha.org/pi/bitcoindev/557DBDCC.5040106@student.ethz.ch"
   },
   "last_message": {
-    "source": "delving",
-    "subject": "Re: SHRINCS: 324-byte stateful post-quantum signatures with static backups",
-    "date": "2026-12-12",
-    "link": "https://delvingbitcoin.org/t/shrincs-324-byte-stateful-post-quantum-signatures-with-static-backups/2158/31"
+    "source": "mailing_list",
+    "subject": "Re: [bitcoindev] Stateful signatures are the wrong tradeoff for Bitcoin",
+    "date": "2026-12-19",
+    "link": "https://gnusha.org/pi/bitcoindev/ecbdfdd7-c660-4193-a638-ea846734c4ee@gmail.com"
   },
   "social_history": {
     "2015": {
@@ -278,7 +278,7 @@
       "covenants": 6,
       "mining": 2,
       "multisig-threshold": 1,
-      "quantum": 16,
+      "quantum": 17,
       "script-opcodes": 5,
       "signatures-sighash": 2,
       "taproot": 6

@@ -34,7 +34,7 @@
   "first_commit": "2014-09-12T17:05:09",
   "last_commit": "2026-01-23T15:10:59",
   "p2016_authored_commits": 377.0,
-  "modern_authored_commits": 84.0,
+  "modern_authored_commits": 83.0,
   "co_authored_commits": 46.0,
   "bips_authored": 4.0,
   "p2016_bips_authored": 3.0,
@@ -57,8 +57,8 @@
   "avg_pr_ack_velocity_days": 5.413163457769939,
   "avg_concept_lead_time_days": 9.707705399061032,
   "review_reciprocity": 2.6220095693779903,
-  "hybrid_score": 1.4381,
-  "p2016_hybrid_score": 1.3393,
+  "hybrid_score": 1.4379,
+  "p2016_hybrid_score": 1.3388,
   "modern_hybrid_score": 0.4566,
   "impact_score": 58.0,
   "p2016_impact_score": 55.0,
@@ -78,17 +78,17 @@
     "Mempool"
   ],
   "expertise_by_source": {
-    "discussion": {
-      "Mining": 0.148,
-      "Network": 0.115,
-      "Mempool": 0.738
-    },
     "code": {
       "Infrastructure": 0.553,
+      "Consensus": 0.1,
       "Wallet": 0.023,
       "Network": 0.17,
-      "Consensus": 0.1,
       "Mempool": 0.154
+    },
+    "discussion": {
+      "Mining": 0.148,
+      "Mempool": 0.738,
+      "Network": 0.115
     },
     "bips": {
       "Infrastructure": 0.5,
@@ -97,10 +97,10 @@
   },
   "expertise_domain_scores": {
     "Infrastructure": 0.4158,
-    "Consensus": 0.03,
     "Mining": 0.0296,
-    "Network": 0.3239,
-    "Mempool": 0.1938
+    "Mempool": 0.1938,
+    "Consensus": 0.03,
+    "Network": 0.3239
   },
   "p2016_posts": 52.0,
   "modern_posts": 25.0,

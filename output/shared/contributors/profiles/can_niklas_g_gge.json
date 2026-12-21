@@ -46,7 +46,7 @@
   "tier1_reviews_count": 540.0,
   "tier2_reviews_count": 2.0,
   "p2016_reviews_count": 542.0,
-  "modern_reviews_count": 288.0,
+  "modern_reviews_count": 287.0,
   "first_review_date": "2020-08-19T19:49:12",
   "last_review_date": "2026-09-24T09:04:38",
   "prs_authored": 87.0,
@@ -55,9 +55,9 @@
   "avg_pr_ack_velocity_days": 7.231030718218219,
   "avg_concept_lead_time_days": 10.672739854215918,
   "review_reciprocity": 6.2298850574712645,
-  "hybrid_score": 0.5257,
-  "p2016_hybrid_score": 0.5314,
-  "modern_hybrid_score": 0.529,
+  "hybrid_score": 0.5256,
+  "p2016_hybrid_score": 0.5313,
+  "modern_hybrid_score": 0.5281,
   "impact_score": 27.0,
   "p2016_impact_score": 27.0,
   "modern_impact_score": 27.0,
@@ -76,22 +76,22 @@
     "Network"
   ],
   "expertise_by_source": {
-    "discussion": {
-      "Ecosystem": 1.0
-    },
     "code": {
       "Infrastructure": 0.532,
+      "Consensus": 0.059,
       "Wallet": 0.003,
       "Network": 0.401,
-      "Consensus": 0.059,
       "Mempool": 0.003,
       "Script": 0.001
+    },
+    "discussion": {
+      "Ecosystem": 1.0
     }
   },
   "expertise_domain_scores": {
-    "Ecosystem": 0.4002,
     "Infrastructure": 0.3194,
     "Consensus": 0.0354,
+    "Ecosystem": 0.4002,
     "Network": 0.2407
   },
   "p2016_posts": 7.0,

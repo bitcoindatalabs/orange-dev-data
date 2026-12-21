@@ -36,7 +36,7 @@
   "tier1_reviews_count": 1.0,
   "tier2_reviews_count": 5.0,
   "p2016_reviews_count": 6.0,
-  "modern_reviews_count": 3.0,
+  "modern_reviews_count": 2.0,
   "first_review_date": "2020-05-18T08:54:27",
   "last_review_date": "2026-08-11T23:29:43",
   "prs_authored": 3.0,
@@ -45,9 +45,9 @@
   "avg_pr_ack_velocity_days": 418.2457523148148,
   "avg_concept_lead_time_days": 418.2457523148148,
   "review_reciprocity": 2.0,
-  "hybrid_score": 0.1991,
-  "p2016_hybrid_score": 0.2872,
-  "modern_hybrid_score": 0.4115,
+  "hybrid_score": 0.1987,
+  "p2016_hybrid_score": 0.2858,
+  "modern_hybrid_score": 0.4042,
   "impact_score": 11.0,
   "p2016_impact_score": 16.0,
   "modern_impact_score": 22.0,
@@ -67,15 +67,15 @@
   ],
   "expertise_by_source": {
     "discussion": {
-      "Privacy": 0.353,
       "Consensus": 0.382,
-      "Cryptography": 0.265
+      "Cryptography": 0.265,
+      "Privacy": 0.353
     }
   },
   "expertise_domain_scores": {
-    "Privacy": 0.353,
     "Consensus": 0.382,
-    "Cryptography": 0.265
+    "Cryptography": 0.265,
+    "Privacy": 0.353
   },
   "p2016_posts": 226.0,
   "modern_posts": 180.0,
@@ -165,7 +165,7 @@
       "mempool-fees": 22,
       "multisig-threshold": 13,
       "privacy": 21,
-      "quantum": 32,
+      "quantum": 35,
       "signatures-sighash": 19,
       "taproot": 30
     }

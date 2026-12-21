@@ -2,15 +2,15 @@
   {
     "version": "33.0",
     "status": "upcoming",
-    "last_active_date": "Dec 12, 2026",
+    "last_active_date": "Dec 17, 2026",
     "summary": "Release notes and changes for Bitcoin Core 33.0.",
-    "release_summary": "Bitcoin Core version 33.0 introduces critical improvements across P2P networking, wallet management, and RPC interfaces to enhance node resilience and developer experience. Node operators benefit from smarter peer selection and preemptive disk space warnings during compaction, while developers gain modernized, consistent APIs with new snake_case aliases and stricter JSON-RPC validation. Overall, this release focuses on hardening network security, optimizing performance under edge-case resource constraints, and streamlining the codebase for greater maintainability.",
-    "total_prs_in_release": 253,
+    "release_summary": "Bitcoin Core version 33.0 brings significant performance, security, and architectural enhancements across the P2P network, wallet management, and RPC interfaces. Node runners benefit from smarter address sampling, proactive disk space warnings, and robust DoS protections that improve resilience against stalls and resource exhaustion. Meanwhile, wallet developers and API clients gain a cleaner, more consistent experience with the introduction of snake_case aliases, improved error handling, and the removal of legacy features.",
+    "total_prs_in_release": 280,
     "highlights": [
-      "**For Node Runners:** Improved address manager bucket sampling and stricter peer timeout enforcement enhance overall network decentralization and protect nodes against stalled connection attacks.",
-      "**For Wallet Developers:** The introduction of snake_case aliases for wallet funding and unspent options alongside the deprecation of legacy RPC arguments streamlines API interactions and standardizes parameter naming.",
-      "**For API Clients:** Refactored JSON-RPC batch and error-handling mechanisms now strictly validate malformed requests and explicitly report whitelist denials, providing clearer diagnostic feedback for applications.",
-      "**Core Stability:** A new preemptive disk space warning mechanism triggers prior to chainstate compaction, helping node operators avert critical storage failures during resource-intensive operations."
+      "**For Node Runners:** Improved peer selection logic within the address manager and enhanced package relay handling reduce propagation delays and strengthen overall network resilience against transaction-stalling attacks.",
+      "**For Wallet Developers:** The addition of snake_case aliases for wallet funding and `listunspent` options standardizes parameter naming, while the deprecation of legacy arguments streamlines the API for modern workflows.",
+      "**For Node Operators:** A new disk space warning mechanism prevents abrupt failures during resource-intensive chainstate compactions, safeguarding node stability and preventing database corruption.",
+      "**For API Clients:** Refactored JSON-RPC batch processing and strict specification compliance ensure that individual request failures and malformed inputs are handled reliably with actionable diagnostic feedback."
     ],
     "prs": [
       {
@@ -72,6 +72,21 @@
         "impact_category": "Wallet & User Tools",
         "public_summary": "This update improves JSON-RPC 2.0 error handling by strictly validating and properly responding to malformed requests. It ensures compliance with RPC specification standards.",
         "technical_summary": "The RPC server parsing logic is refactored to catch and handle malformed JSON-RPC 2.0 payloads in strict accordance with the protocol specification. Instead of returning generic or unformatted error structures, the server now maps structural syntax violations and invalid object types to precise JSON-RPC error codes (e.g., Parse Error -32700, Invalid Request -32600). This hardens the RPC interface against ill-formed inputs and improves client-side interoperability."
+      },
+      {
+        "pr": "#36906",
+        "description": "Detect transaction problems early during deserialization",
+        "author": "sipa",
+        "author_uuid": "can_pieter_wuille",
+        "author_name": "Pieter Wuille",
+        "merge_time_days": 27,
+        "review_count": 32,
+        "categories": [
+          "Ecosystem"
+        ],
+        "impact_category": "Performance & Optimization",
+        "public_summary": "This PR improves transaction deserialization by identifying malformed or problematic transactions earlier in the parsing pipeline. This prevents wasted resources on invalid data.",
+        "technical_summary": "Previously, certain structural transaction anomalies were only caught deep within validation logic after full stream traversal and preliminary parsing had completed. This optimization shifts validation checks earlier into the deserialization routine, enabling the node to reject malformed payloads rapidly. This mitigates potential CPU exhaustion vectors tied to processing structured junk data."
       },
       {
         "pr": "#36759",
@@ -192,6 +207,21 @@
         "impact_category": "Wallet & User Tools",
         "public_summary": "This PR improves the `sendall` RPC by preventing the use of duplicate transaction inputs. This ensures that transactions created via `sendall` are always valid and prevents potential errors or unexpected behavior from malformed input.",
         "technical_summary": "The `sendall` RPC's input processing logic is enhanced to include a check for duplicate UTXOs (Unspent Transaction Outputs) provided as inputs. Before constructing the transaction, the code will now identify if the same `txid:vout` pair appears multiple times in the input list. If duplicates are found, the RPC call will be rejected with an error, ensuring that only unique and valid inputs are used for transaction creation."
+      },
+      {
+        "pr": "#36204",
+        "description": "http: disconnect clients that never finish a request",
+        "author": "janb84",
+        "author_uuid": "auto_jan_b",
+        "author_name": "Jan B",
+        "merge_time_days": 99,
+        "review_count": 52,
+        "categories": [
+          "Core Infrastructure"
+        ],
+        "impact_category": "Security & Consensus",
+        "public_summary": "This PR introduces a mechanism to disconnect HTTP clients that never finish sending a request. It protects the node against slow-loris style denial-of-service attacks.",
+        "technical_summary": "The HTTP server implementation is updated to track connection progress and enforce timeouts on incoming requests that stall indefinitely or send data too slowly. If a client fails to complete its HTTP request header or payload transmission within a designated window, the connection is forcefully terminated. This prevents resource exhaustion and connection pool starvation caused by malicious or malfunctioning clients."
       },
       {
         "pr": "#36696",
@@ -676,6 +706,21 @@
         "technical_summary": "The implementation modifies transaction policy logic to conditionally bypass standardness checks when the `-acceptnonstdtxn=1` flag is enabled. `CheckInputsScriptStandard` and related validation functions will incorporate a check for this new flag, allowing previously rejected non-standard scripts to pass validation on test networks. This enables developers to test experimental script constructions without requiring full network consensus for standardness. It affects how a node interacts with the network regarding non-standard transactions."
       },
       {
+        "pr": "#36844",
+        "description": "iwyu: Fix warnings in more modules in `src/` and treat them as errors",
+        "author": "hebasto",
+        "author_uuid": "can_hennadii_stepanov",
+        "author_name": "Hennadii Stepanov",
+        "merge_time_days": 32,
+        "review_count": 33,
+        "categories": [
+          "Ecosystem"
+        ],
+        "impact_category": "Maintenance & Tech Debt",
+        "public_summary": "This PR expands include-what-you-use (IWYU) enforcement to additional modules across the `src/` directory. It treats these warnings as build errors to continuously improve codebase maintainability.",
+        "technical_summary": "Building upon previous incremental IWYU cleanups, this patch resolves header inclusion warnings in several more core modules and flips the configuration switch to treat those warnings as fatal build errors. This requires adjusting multiple source and header files to explicitly include necessary dependencies rather than relying on indirect inclusions. The architectural benefit is reduced compilation times and better modular encapsulation across the codebase."
+      },
+      {
         "pr": "#35513",
         "description": "rpc: help metadata fixes",
         "author": "RuslanProgrammer",
@@ -766,13 +811,28 @@
         "technical_summary": "The `sendall` RPC handler is modified to iterate through the provided options. Instead of silently ignoring unrecognized parameters, the code now checks if each option is part of a predefined whitelist of accepted parameters. If an unknown option is encountered, the RPC call will return an error, guiding users to provide valid inputs and preventing silent failures or misinterpretations."
       },
       {
+        "pr": "#37017",
+        "description": "wallet: Use `util::Expected` for fee bumping methods",
+        "author": "rustaceanrob",
+        "author_uuid": "auto_robert_netzke",
+        "author_name": "Robert Netzke",
+        "merge_time_days": 15,
+        "review_count": 40,
+        "categories": [
+          "Wallet & Keys"
+        ],
+        "impact_category": "Wallet & User Tools",
+        "public_summary": "Refactors wallet fee bumping methods to use `util::Expected` for improved error handling. This enhances code safety and provides clearer error propagation during fee adjustment operations.",
+        "technical_summary": "The fee bumping logic is updated to leverage the `util::Expected` monad pattern instead of legacy error-reporting mechanisms like status enums or exceptions. This enforces explicit handling of expected failures and unexpected errors across methods like `bumpfee` and `psbtbumpfee`. The architectural change reduces boilerplate error-checking code and improves type safety throughout the wallet subsystem."
+      },
+      {
         "pr": "#36091",
         "description": "test: Add debug output to common tested types",
         "author": "rustaceanrob",
         "author_uuid": "auto_robert_netzke",
         "author_name": "Robert Netzke",
         "merge_time_days": 67,
-        "review_count": 63,
+        "review_count": 64,
         "categories": [
           "Core Infrastructure"
         ],
@@ -1156,6 +1216,21 @@
         "technical_summary": "The P2P networking layer is updated to tighten transaction announcement and inventory relay handling among tightly connected peers. By addressing edge cases where transactions could be delayed or withheld without triggering standard timeouts, the patch ensures more deterministic liveness. This mitigates vector paths where malicious peers could degrade transaction propagation efficiency across high-priority links."
       },
       {
+        "pr": "#33033",
+        "description": "wallet, sqlite: Encapsulate SQLite statements in a RAII class",
+        "author": "achow101",
+        "author_uuid": "can_ava_chow",
+        "author_name": "Ava Chow",
+        "merge_time_days": 512,
+        "review_count": 64,
+        "categories": [
+          "Ecosystem"
+        ],
+        "impact_category": "Maintenance & Tech Debt",
+        "public_summary": "This PR refactors the wallet's SQLite interaction by encapsulating SQL statements within a RAII (Resource Acquisition Is Initialization) class. This ensures proper resource management and prevents potential database leaks, improving the reliability and stability of the wallet's database operations.",
+        "technical_summary": "The RAII principle in C++ ties resource management to object lifetimes. This PR introduces a RAII wrapper class for SQLite prepared statements, ensuring that `sqlite3_finalize` is automatically called when the object goes out of scope, even if exceptions occur. This pattern prevents resource leaks, simplifies error handling by guaranteeing resource release, and makes the SQLite interaction code safer and more robust throughout the wallet's database layer by centralizing cleanup logic."
+      },
+      {
         "pr": "#36489",
         "description": "wallet: rpc: Add snake_case aliases for wallet funding options",
         "author": "maflcko",
@@ -1172,8 +1247,8 @@
       }
     ],
     "milestone_progress": {
-      "open_prs": 14,
-      "closed_prs": 46
+      "open_prs": 13,
+      "closed_prs": 48
     }
   },
   {
@@ -1181,12 +1256,12 @@
     "status": "upcoming",
     "last_active_date": "Dec 10, 2026",
     "summary": "Release notes and changes for Bitcoin Core 32.2.",
-    "release_summary": "Bitcoin Core version 32.2 is a maintenance release focused on improving stability, build reliability, and ecosystem interoperability for users and node operators. This version incorporates essential bug fixes and backported improvements to the 32.x branch to ensure a secure and robust operational environment. Notably, the release enhances user interaction with hardware wallets by updating the graphical interface to utilize Partially Signed Bitcoin Transactions (PSBT) version 0.",
-    "total_prs_in_release": 8,
+    "release_summary": "Bitcoin Core version 32.2 is a maintenance release that incorporates crucial bug fixes and stability improvements backported to the 32.x branch. Notably, this version enhances the built-in graphical interface to support Partially Signed Bitcoin Transactions (PSBT) version 0. These updates collectively ensure a more reliable node operation experience and streamline workflows for users interacting with external hardware signers.",
+    "total_prs_in_release": 9,
     "highlights": [
-      "**For Wallet Users:** The graphical interface has been updated to use Partially Signed Bitcoin Transactions (PSBT) version 0, significantly improving interoperability and user experience when interacting with external hardware signing devices.",
-      "**For Node Runners:** A series of backports and stability fixes have been incorporated into the 32.x release branch to ensure reliable node operation and bug-free performance.",
-      "**For Developers and Builders:** Build system refinements, including updates to Guix code-signing options and the removal of erroneous development warnings in dev-mode, streamline the compilation and release engineering process."
+      "**For Wallet Users:** The graphical user interface has been updated to utilize Partially Signed Bitcoin Transactions (PSBT) version 0, significantly improving interoperability and transaction creation security with external hardware wallets.",
+      "**For Node Runners:** A collection of critical backported bug fixes and stability improvements from the main development branch have been incorporated to ensure reliable long-term node operation on the 32.x series.",
+      "**Core Stability:** Minor build errors specific to development-mode configurations have been cleaned up in the release branch to streamline testing and maintenance processes."
     ],
     "prs": [
       {
@@ -1237,7 +1312,7 @@
     ],
     "milestone_progress": {
       "open_prs": 0,
-      "closed_prs": 8
+      "closed_prs": 9
     }
   },
   {
@@ -1398,8 +1473,8 @@
         "merge_time_days": 5,
         "review_count": 30,
         "categories": [
-          "Consensus",
-          "Core Infrastructure"
+          "Core Infrastructure",
+          "Consensus"
         ],
         "impact_category": "Strategic Initiatives",
         "public_summary": "This PR adds an accessor for the wtxid (witness transaction ID) within the Bitcoin Core kernel. This provides a standardized way for kernel components to retrieve this identifier, which is crucial for SegWit-enabled transactions.",
@@ -2760,11 +2835,11 @@
       {
         "pr": "#35037",
         "description": "ipc: support per-address max-connections options on -ipcbind",
-        "author": "enirox001",
+        "author": "enochaz",
         "author_uuid": "auto_enoch_azariah",
         "author_name": "Enoch Azariah",
         "merge_time_days": 182,
-        "review_count": 190,
+        "review_count": 200,
         "categories": [
           "Ecosystem"
         ],
@@ -2992,8 +3067,8 @@
         "merge_time_days": 242,
         "review_count": 80,
         "categories": [
-          "Core Infrastructure",
-          "Ecosystem"
+          "Ecosystem",
+          "Core Infrastructure"
         ],
         "impact_category": "Security & Consensus",
         "public_summary": "This PR introduces a new fuzzing harness specifically designed to test Bitcoin Core's compact block message processing logic. This helps identify vulnerabilities or bugs in the compact block implementation, significantly enhancing the network's resilience and security against malformed block propagation.",
@@ -3879,8 +3954,8 @@
         "merge_time_days": 10,
         "review_count": 57,
         "categories": [
-          "Core Infrastructure",
-          "Ecosystem"
+          "Ecosystem",
+          "Core Infrastructure"
         ],
         "impact_category": "Wallet & User Tools",
         "public_summary": "This PR fixes an issue on macOS where setting the RPC client timeout to zero would cause unexpected behavior. It caps the `Sock::WaitMany` timeout to ensure proper functionality and prevent potential hangs or errors specific to the macOS platform.",
@@ -5036,8 +5111,8 @@
         "merge_time_days": 27,
         "review_count": 62,
         "categories": [
-          "Core Infrastructure",
-          "Ecosystem"
+          "Ecosystem",
+          "Core Infrastructure"
         ],
         "impact_category": "Maintenance & Tech Debt",
         "public_summary": "This PR ensures that RPC commands related to 'private broadcasting' will fail gracefully and informatively if the feature is not explicitly enabled. This improves RPC robustness and provides clear feedback to users attempting to use unavailable functionality.",
@@ -5924,7 +5999,7 @@
         "author_uuid": "can_lorinc_pap",
         "author_name": "Lorinc Pap",
         "merge_time_days": 0,
-        "review_count": 6,
+        "review_count": 14,
         "categories": [
           "Consensus"
         ],
@@ -5971,8 +6046,8 @@
         "merge_time_days": 35,
         "review_count": 61,
         "categories": [
-          "Core Infrastructure",
-          "Ecosystem"
+          "Ecosystem",
+          "Core Infrastructure"
         ],
         "impact_category": "Maintenance & Tech Debt",
         "public_summary": "This PR improves the robustness of a specific network test by making it less dependent on the order in which connections are established. This makes the test more reliable and less prone to intermittent failures due to timing variations.",
@@ -6361,7 +6436,7 @@
         "author_uuid": "can_marcofalke",
         "author_name": "MarcoFalke",
         "merge_time_days": 1,
-        "review_count": 26,
+        "review_count": 34,
         "categories": [
           "Core Infrastructure"
         ],
@@ -6557,7 +6632,7 @@
         "author_uuid": "can_pieter_wuille",
         "author_name": "Pieter Wuille",
         "merge_time_days": 215,
-        "review_count": 163,
+        "review_count": 174,
         "categories": [
           "Mempool & Fees"
         ],
@@ -6634,8 +6709,8 @@
         "merge_time_days": 296,
         "review_count": 60,
         "categories": [
-          "Core Infrastructure",
-          "Ecosystem"
+          "Ecosystem",
+          "Core Infrastructure"
         ],
         "impact_category": "Wallet & User Tools",
         "public_summary": "This PR adds a fuzzing target for the `MigrateToDescriptor` wallet function, improving the robustness and security of wallet upgrades. Fuzz testing helps uncover edge cases and potential vulnerabilities in the migration process.",
@@ -6798,7 +6873,7 @@
         "author_uuid": "can_anthony_towns",
         "author_name": "Anthony Towns",
         "merge_time_days": 5,
-        "review_count": 26,
+        "review_count": 37,
         "categories": [
           "P2P Network"
         ],
@@ -7084,7 +7159,7 @@
         "author_uuid": "can_russell_yanofsky",
         "author_name": "Russell Yanofsky",
         "merge_time_days": 563,
-        "review_count": 120,
+        "review_count": 262,
         "categories": [
           "Core Infrastructure"
         ],
@@ -8132,6 +8207,21 @@
         "technical_summary": "The modification updates the help text or introduces a startup log message associated with the `-stopatheight` argument. It explains that due to the asynchronous nature of block reception and processing, and the timing of shutdown checks, the node might process one or more blocks beyond the specified height before gracefully exiting. This is a documentation and user experience improvement rather than a functional change."
       },
       {
+        "pr": "#34095",
+        "description": "refactor: enable `readability-container-contains` clang-tidy rule",
+        "author": "l0rinc",
+        "author_uuid": "can_lorinc_pap",
+        "author_name": "Lorinc Pap",
+        "merge_time_days": 1,
+        "review_count": 58,
+        "categories": [
+          "Core Infrastructure"
+        ],
+        "impact_category": "Maintenance & Tech Debt",
+        "public_summary": "This PR enables the `readability-container-contains` clang-tidy check across the codebase. It automatically enforces modern, readable container search patterns.",
+        "technical_summary": "The `.clang-tidy` configuration file is updated to enable the `readability-container-contains` check, and the codebase is refactored to comply with it. This check identifies instances where `.find() == .container.end()` or similar patterns can be replaced with more concise and expressive methods like `contains()`. The change standardizes container querying idioms and prevents potential human error in STL container lookups."
+      },
+      {
         "pr": "#34684",
         "description": "refactor: Enable -Wswitch in exhaustive switch'es, Enable -Wcovered-switch-default",
         "author": "maflcko",
@@ -8273,7 +8363,7 @@
         "author_uuid": "can_suhas_daftuar",
         "author_name": "Suhas Daftuar",
         "merge_time_days": 41,
-        "review_count": 81,
+        "review_count": 97,
         "categories": [
           "Consensus",
           "Mempool & Fees"
@@ -8289,7 +8379,7 @@
         "author_uuid": "can_marcofalke",
         "author_name": "MarcoFalke",
         "merge_time_days": 2,
-        "review_count": 33,
+        "review_count": 46,
         "categories": [
           "Core Infrastructure"
         ],
@@ -8634,7 +8724,7 @@
         "author_uuid": "can_lorinc_pap",
         "author_name": "Lorinc Pap",
         "merge_time_days": 124,
-        "review_count": 54,
+        "review_count": 67,
         "categories": [
           "Core Infrastructure"
         ],
@@ -8801,8 +8891,8 @@
         "merge_time_days": 364,
         "review_count": 84,
         "categories": [
-          "Core Infrastructure",
-          "Ecosystem"
+          "Ecosystem",
+          "Core Infrastructure"
         ],
         "impact_category": "Security & Consensus",
         "public_summary": "This PR introduces a new fuzzing target to test the block index tree and its associated validation logic. This helps identify subtle bugs and potential vulnerabilities in how Bitcoin Core manages and validates the blockchain structure.",
@@ -9440,7 +9530,7 @@
         "author_uuid": "can_marcofalke",
         "author_name": "MarcoFalke",
         "merge_time_days": 4,
-        "review_count": 64,
+        "review_count": 70,
         "categories": [
           "Core Infrastructure"
         ],
@@ -9472,8 +9562,8 @@
         "merge_time_days": 32,
         "review_count": 57,
         "categories": [
-          "Core Infrastructure",
-          "Ecosystem"
+          "Ecosystem",
+          "Core Infrastructure"
         ],
         "impact_category": "Maintenance & Tech Debt",
         "public_summary": "This PR enhances Bitcoin Core's testing infrastructure by enabling fuzz test cases to be executed in debug mode builds. This allows developers to more easily diagnose and fix issues discovered by fuzzing, ultimately improving the software's stability and security.",
@@ -12757,8 +12847,8 @@
         "merge_time_days": 5,
         "review_count": 35,
         "categories": [
-          "Core Infrastructure",
-          "Ecosystem"
+          "Ecosystem",
+          "Core Infrastructure"
         ],
         "impact_category": "Maintenance & Tech Debt",
         "public_summary": "This PR removes support for specific ARM AArch64 random number generation instructions (RNDR/RNDRRS) within Bitcoin Core. This streamlines the codebase by removing infrequently used or potentially problematic hardware-specific intrinsics.",
@@ -12953,8 +13043,8 @@
         "merge_time_days": 12,
         "review_count": 50,
         "categories": [
-          "Core Infrastructure",
-          "Ecosystem"
+          "Ecosystem",
+          "Core Infrastructure"
         ],
         "impact_category": "Maintenance & Tech Debt",
         "public_summary": "This PR updates the CMake build system to respect configuration-specific compiler flags provided by the user. This gives developers finer control over compilation options for debug and release binaries.",
@@ -13290,8 +13380,8 @@
         "merge_time_days": 11,
         "review_count": 81,
         "categories": [
-          "Core Infrastructure",
-          "Ecosystem"
+          "Ecosystem",
+          "Core Infrastructure"
         ],
         "impact_category": "Network & Privacy",
         "public_summary": "This PR enhances Bitcoin Core's startup by gracefully handling situations where UPnP (Universal Plug and Play) support is unavailable or dropped. It improves the user experience by preventing potential stalls or unexpected behavior in network configuration.",
@@ -14178,8 +14268,8 @@
         "merge_time_days": 36,
         "review_count": 29,
         "categories": [
-          "Wallet & Keys",
-          "Ecosystem"
+          "Ecosystem",
+          "Wallet & Keys"
         ],
         "impact_category": "Wallet & User Tools",
         "public_summary": "This PR fixes an inconsistency in the wallet's rescan process, ensuring all transactions and states are consistently re-evaluated. This guarantees that a wallet rescan accurately reflects the wallet's true balance and history.",
@@ -14209,8 +14299,8 @@
         "merge_time_days": 22,
         "review_count": 141,
         "categories": [
-          "Consensus",
-          "Core Infrastructure"
+          "Core Infrastructure",
+          "Consensus"
         ],
         "impact_category": "Wallet & User Tools",
         "public_summary": "This PR enhances the `getmininginfo` RPC command by adding the current mining difficulty target and details about the next block. This provides more comprehensive and useful information for miners and anyone monitoring the network's mining status.",
@@ -14555,8 +14645,8 @@
         "merge_time_days": 8,
         "review_count": 62,
         "categories": [
-          "Core Infrastructure",
-          "Ecosystem"
+          "Ecosystem",
+          "Core Infrastructure"
         ],
         "impact_category": "Maintenance & Tech Debt",
         "public_summary": "This PR improves the reliability of a fuzz test related to initial P2P header synchronization. It ensures that testing for network startup behavior is more consistent, making it easier to identify potential issues.",
@@ -15053,8 +15143,8 @@
         "merge_time_days": 32,
         "review_count": 85,
         "categories": [
-          "Core Infrastructure",
-          "Ecosystem"
+          "Ecosystem",
+          "Core Infrastructure"
         ],
         "impact_category": "Wallet & User Tools",
         "public_summary": "This PR introduces a new RPC command, `getorphantxs`, allowing users to inspect the node's current set of orphan transactions. This provides better visibility into the mempool's state and aids in debugging network propagation issues.",
@@ -16399,8 +16489,8 @@
         "merge_time_days": 1129,
         "review_count": 466,
         "categories": [
-          "Core Infrastructure",
-          "Ecosystem"
+          "Ecosystem",
+          "Core Infrastructure"
         ],
         "impact_category": "Maintenance & Tech Debt",
         "public_summary": "This PR updates the macOS build process to utilize the LLD (LLVM Linker) based toolchain. This modernization of the build infrastructure can lead to faster compilation times and potentially smaller or more optimized executables for macOS users.",
@@ -16700,8 +16790,8 @@
         "merge_time_days": 6,
         "review_count": 52,
         "categories": [
-          "Consensus",
-          "Core Infrastructure"
+          "Core Infrastructure",
+          "Consensus"
         ],
         "impact_category": "Performance & Optimization",
         "public_summary": "This PR refactors block validation functions to use `std::span` instead of `std::vector` for passing block headers, improving performance and reducing memory allocations. This is a crucial optimization for efficient block processing.",
@@ -18204,8 +18294,8 @@
         "merge_time_days": 59,
         "review_count": 60,
         "categories": [
-          "Core Infrastructure",
-          "Ecosystem"
+          "Ecosystem",
+          "Core Infrastructure"
         ],
         "impact_category": "Maintenance & Tech Debt",
         "public_summary": "This PR updates the Bitcoin Core Guix build environment to use `glibc 2.31`, ensuring compatibility with a more recent and stable C library version. This helps maintain the reliability and determinism of Bitcoin Core's reproducible builds.",
@@ -19353,8 +19443,8 @@
         "merge_time_days": 25,
         "review_count": 80,
         "categories": [
-          "Core Infrastructure",
-          "Ecosystem"
+          "Ecosystem",
+          "Core Infrastructure"
         ],
         "impact_category": "Strategic Initiatives",
         "public_summary": "This PR introduces a new, modular Mining Interface, separating mining-specific logic from the core node and significantly improving the overall architecture. This is a foundational step towards more flexible and efficient block template generation and future mining-related developments.",
@@ -20048,8 +20138,8 @@
         "merge_time_days": 6,
         "review_count": 14,
         "categories": [
-          "Consensus",
-          "Core Infrastructure"
+          "Core Infrastructure",
+          "Consensus"
         ],
         "impact_category": "Maintenance & Tech Debt",
         "public_summary": "This PR corrects misleading comments related to block index validation, improving the clarity and accuracy of the codebase. More precise comments help developers better interpret critical validation logic.",
@@ -20981,8 +21071,8 @@
         "merge_time_days": 1118,
         "review_count": 79,
         "categories": [
-          "Core Infrastructure",
-          "Ecosystem"
+          "Ecosystem",
+          "Core Infrastructure"
         ],
         "impact_category": "Performance & Optimization",
         "public_summary": "This PR significantly optimizes the Initial Block Download (IBD) process by implementing more aggressive pruning of old blocks. This reduces temporary disk space usage and can accelerate synchronization for new nodes.",
@@ -21057,8 +21147,8 @@
         "merge_time_days": 59,
         "review_count": 57,
         "categories": [
-          "Core Infrastructure",
-          "Ecosystem"
+          "Ecosystem",
+          "Core Infrastructure"
         ],
         "impact_category": "Maintenance & Tech Debt",
         "public_summary": "This PR fixes a bug in the `getnetworkhashps` RPC, ensuring it properly handles invalid input. It improves the reliability and user experience of this RPC by preventing silent failures and providing clear error messages.",
@@ -22961,8 +23051,8 @@
         "merge_time_days": 34,
         "review_count": 75,
         "categories": [
-          "Consensus",
-          "Ecosystem"
+          "Ecosystem",
+          "Consensus"
         ],
         "impact_category": "Security & Consensus",
         "public_summary": "This critical security fix addresses a bug where UTXOs could temporarily 'disappear' during transaction package validation, preventing unexpected behavior and ensuring mempool consistency. It fortifies the integrity of transaction processing and relay within the network.",
@@ -23142,8 +23232,8 @@
         "merge_time_days": 399,
         "review_count": 39,
         "categories": [
-          "P2P Network",
-          "Script & Covenants"
+          "Script & Covenants",
+          "P2P Network"
         ],
         "impact_category": "Performance & Optimization",
         "public_summary": "This PR adds a script to the repository that helps in optimizing parameters for the initial blockchain headers synchronization process. This tool assists developers in fine-tuning the node's behavior for faster and more efficient startup.",
@@ -23310,8 +23400,8 @@
         "merge_time_days": 41,
         "review_count": 83,
         "categories": [
-          "Wallet & Keys",
-          "Ecosystem"
+          "Ecosystem",
+          "Wallet & Keys"
         ],
         "impact_category": "Maintenance & Tech Debt",
         "public_summary": "This PR refactors the wallet to utilize `CTxDestination` objects instead of raw `scriptPubKey`s when defining transaction recipients. This improves type safety and overall code clarity within the wallet subsystem.",
@@ -23747,9 +23837,9 @@
         "merge_time_days": 111,
         "review_count": 86,
         "categories": [
-          "Core Infrastructure",
+          "Ecosystem",
           "Wallet & Keys",
-          "Ecosystem"
+          "Core Infrastructure"
         ],
         "impact_category": "Maintenance & Tech Debt",
         "public_summary": "This PR enhances the fuzzing tests for the `coinselection` algorithm. It helps ensure the wallet's coin selection logic is robust and reliable, preventing potential issues for users.",
@@ -25132,8 +25222,8 @@
         "merge_time_days": 36,
         "review_count": 47,
         "categories": [
-          "Consensus",
-          "Ecosystem"
+          "Ecosystem",
+          "Consensus"
         ],
         "impact_category": "Wallet & User Tools",
         "public_summary": "This bugfix enhances the clarity of error messages returned when a transaction is rejected by the mempool, providing users and developers with more precise reasons for rejection. This improves debugging and user feedback for invalid transactions.",
@@ -25830,8 +25920,8 @@
         "merge_time_days": 193,
         "review_count": 66,
         "categories": [
-          "Core Infrastructure",
-          "Ecosystem"
+          "Ecosystem",
+          "Core Infrastructure"
         ],
         "impact_category": "Performance & Optimization",
         "public_summary": "This PR refactors the `CBlockIndex` class by removing its copy constructor, preventing accidental or inefficient copies of block index objects. This improves memory safety and performance by encouraging pass-by-reference or unique ownership patterns.",
@@ -25861,8 +25951,8 @@
         "merge_time_days": 1218,
         "review_count": 147,
         "categories": [
-          "Core Infrastructure",
-          "Ecosystem"
+          "Ecosystem",
+          "Core Infrastructure"
         ],
         "impact_category": "Security & Consensus",
         "public_summary": "This PR adds advanced automated testing, known as fuzzing, to protect against specific past vulnerabilities and edge cases related to transaction handling and blockchain rules. This improves the overall security and robustness of the Bitcoin Core software.",
@@ -26584,8 +26674,8 @@
         "merge_time_days": 425,
         "review_count": 92,
         "categories": [
-          "Consensus",
           "Core Infrastructure",
+          "Consensus",
           "Mempool & Fees"
         ],
         "impact_category": "Maintenance & Tech Debt",
@@ -27146,8 +27236,8 @@
         "merge_time_days": 14,
         "review_count": 36,
         "categories": [
-          "Core Infrastructure",
-          "Ecosystem"
+          "Ecosystem",
+          "Core Infrastructure"
         ],
         "impact_category": "Maintenance & Tech Debt",
         "public_summary": "This PR consolidates platform-specific workarounds on Windows related to Address Space Layout Randomization (ASLR) to maintain compatibility with updates in the upstream secp256k1 library. It ensures the continued robust security posture of Bitcoin Core on Windows by properly integrating cryptographic library changes.",
@@ -27527,8 +27617,8 @@
         "merge_time_days": 4,
         "review_count": 42,
         "categories": [
-          "Consensus",
           "Core Infrastructure",
+          "Consensus",
           "Mempool & Fees"
         ],
         "impact_category": "Maintenance & Tech Debt",
@@ -27664,8 +27754,8 @@
         "merge_time_days": 2,
         "review_count": 32,
         "categories": [
-          "Wallet & Keys",
-          "Ecosystem"
+          "Ecosystem",
+          "Wallet & Keys"
         ],
         "impact_category": "Maintenance & Tech Debt",
         "public_summary": "wallet: ignore chainStateFlushed notifications while attaching chain",
@@ -27680,8 +27770,8 @@
         "merge_time_days": 19,
         "review_count": 62,
         "categories": [
-          "Core Infrastructure",
-          "Ecosystem"
+          "Ecosystem",
+          "Core Infrastructure"
         ],
         "impact_category": "Maintenance & Tech Debt",
         "public_summary": "[kernel 2e/n] miner: Make `mempool` optional, stop constructing temporary empty mempools",
@@ -27985,8 +28075,8 @@
         "merge_time_days": 1144,
         "review_count": 315,
         "categories": [
-          "Consensus",
-          "Ecosystem"
+          "Ecosystem",
+          "Consensus"
         ],
         "impact_category": "Maintenance & Tech Debt",
         "public_summary": "Improve runtime performance of --reindex",
@@ -28047,9 +28137,9 @@
         "merge_time_days": 350,
         "review_count": 165,
         "categories": [
-          "Core Infrastructure",
+          "Ecosystem",
           "Wallet & Keys",
-          "Ecosystem"
+          "Core Infrastructure"
         ],
         "impact_category": "Maintenance & Tech Debt",
         "public_summary": "rpc/wallet: add simulaterawtransaction RPC",
@@ -28079,8 +28169,8 @@
         "merge_time_days": 106,
         "review_count": 35,
         "categories": [
-          "Consensus",
-          "Core Infrastructure"
+          "Core Infrastructure",
+          "Consensus"
         ],
         "impact_category": "Maintenance & Tech Debt",
         "public_summary": "This PR removes an unused or redundant constant related to transaction locktime calculations, streamlining the codebase. This cleanup reduces technical debt by removing unnecessary definitions without altering any consensus rules or transaction validation behavior.",
@@ -28201,8 +28291,8 @@
         "merge_time_days": 135,
         "review_count": 51,
         "categories": [
-          "Consensus",
-          "Core Infrastructure"
+          "Core Infrastructure",
+          "Consensus"
         ],
         "impact_category": "Maintenance & Tech Debt",
         "public_summary": "This PR enhances code safety by ensuring that new soft fork deployment fields are always initialized. It prevents potential undefined behavior and improves software robustness.",
@@ -28217,8 +28307,8 @@
         "merge_time_days": 781,
         "review_count": 42,
         "categories": [
-          "Core Infrastructure",
-          "Ecosystem"
+          "Ecosystem",
+          "Core Infrastructure"
         ],
         "impact_category": "Maintenance & Tech Debt",
         "public_summary": "This PR performs a significant cleanup of Bitcoin Core's RPC and mining subsystems by removing code specifically designed for pre-Segwit miner compatibility. This simplifies the codebase, reduces maintenance overhead, and removes deprecated interfaces.",
@@ -28326,8 +28416,8 @@
         "merge_time_days": 83,
         "review_count": 78,
         "categories": [
-          "Consensus",
-          "Ecosystem"
+          "Ecosystem",
+          "Consensus"
         ],
         "impact_category": "Maintenance & Tech Debt",
         "public_summary": "assumeutxo: snapshot initialization",
@@ -28404,8 +28494,8 @@
         "merge_time_days": 372,
         "review_count": 241,
         "categories": [
-          "Core Infrastructure",
           "Ecosystem",
+          "Core Infrastructure",
           "Consensus"
         ],
         "impact_category": "Maintenance & Tech Debt",
@@ -28617,8 +28707,8 @@
         "merge_time_days": 4,
         "review_count": 20,
         "categories": [
-          "P2P Network",
-          "Script & Covenants"
+          "Script & Covenants",
+          "P2P Network"
         ],
         "impact_category": "Network & Privacy",
         "public_summary": "This PR enhances the `makeseeds.py` script, which is vital for Bitcoin Core clients to find initial peers and join the network. By addressing issues and improving its functionality, it ensures new users can reliably connect to the Bitcoin network, bolstering decentralization.",
@@ -29012,8 +29102,8 @@
         "merge_time_days": 147,
         "review_count": 18,
         "categories": [
-          "Consensus",
-          "Core Infrastructure"
+          "Core Infrastructure",
+          "Consensus"
         ],
         "impact_category": "Maintenance & Tech Debt",
         "public_summary": "doc: Clarify that CheckSequenceLocksAtTip is a validation function",
@@ -29209,8 +29299,8 @@
         "merge_time_days": 67,
         "review_count": 38,
         "categories": [
-          "Consensus",
-          "Core Infrastructure"
+          "Core Infrastructure",
+          "Consensus"
         ],
         "impact_category": "Maintenance & Tech Debt",
         "public_summary": "refactor: Replace m_params with chainman.GetParams()",
@@ -29315,8 +29405,8 @@
         "merge_time_days": 100,
         "review_count": 84,
         "categories": [
-          "Core Infrastructure",
           "Ecosystem",
+          "Core Infrastructure",
           "Script & Covenants"
         ],
         "impact_category": "Maintenance & Tech Debt",
@@ -29939,8 +30029,8 @@
         "merge_time_days": 102,
         "review_count": 61,
         "categories": [
-          "Consensus",
-          "Ecosystem"
+          "Ecosystem",
+          "Consensus"
         ],
         "impact_category": "Maintenance & Tech Debt",
         "public_summary": "This PR resolves a critical data race issue that could lead to corrupt or inconsistent responses from Bitcoin Core's REST interface regarding the chain tip. It significantly improves the reliability and accuracy of chain tip information provided by the node, especially under concurrent access.",
@@ -30461,8 +30551,8 @@
         "merge_time_days": 53,
         "review_count": 37,
         "categories": [
-          "Consensus",
-          "Ecosystem"
+          "Ecosystem",
+          "Consensus"
         ],
         "impact_category": "Maintenance & Tech Debt",
         "public_summary": "This PR improves memory management by giving `m_block_index` explicit ownership of `CBlockIndex` objects. This prevents memory leaks and enhances the reliability of the blockchain's in-memory index.",
@@ -30785,9 +30875,9 @@
         "merge_time_days": 91,
         "review_count": 129,
         "categories": [
-          "Consensus",
+          "Ecosystem",
           "Core Infrastructure",
-          "Ecosystem"
+          "Consensus"
         ],
         "impact_category": "Maintenance & Tech Debt",
         "public_summary": "[kernel 2a/n] Split hashing/index `GetUTXOStats` codepaths, decouple from `coinstatsindex`",
@@ -31086,8 +31176,8 @@
         "merge_time_days": 5,
         "review_count": 34,
         "categories": [
-          "Consensus",
-          "Core Infrastructure"
+          "Core Infrastructure",
+          "Consensus"
         ],
         "impact_category": "Performance & Optimization",
         "public_summary": "This PR optimizes the script validation process for CHECKSIGADD operations. It improves the performance of transaction and block validation, especially for complex Taproot scripts.",
@@ -31749,8 +31839,8 @@
         "merge_time_days": 23,
         "review_count": 37,
         "categories": [
-          "Consensus",
-          "Core Infrastructure"
+          "Core Infrastructure",
+          "Consensus"
         ],
         "impact_category": "Maintenance & Tech Debt",
         "public_summary": "This PR moves the `amount.h` header file, which defines the `CAmount` type, into the `consensus` directory. This clarifies that `CAmount` is a fundamental consensus-critical data type, improving architectural clarity and reinforcing the strict boundaries of consensus code.",
@@ -31954,8 +32044,8 @@
         "merge_time_days": 363,
         "review_count": 200,
         "categories": [
-          "Consensus",
-          "Core Infrastructure"
+          "Core Infrastructure",
+          "Consensus"
         ],
         "impact_category": "Maintenance & Tech Debt",
         "public_summary": "This PR introduces a new RPC command or internal mechanism to report the deployment status of soft forks. This provides users and developers with clearer, programmatic information on the activation progress of network upgrades.",
@@ -32218,8 +32308,8 @@
         "merge_time_days": 508,
         "review_count": 44,
         "categories": [
-          "Consensus",
-          "Core Infrastructure"
+          "Core Infrastructure",
+          "Consensus"
         ],
         "impact_category": "Maintenance & Tech Debt",
         "public_summary": "This PR adds clarifying documentation to the `IsFinalTx` function, explaining its interaction with `nSequence` and `OP_CLTV`. This enhances developer understanding of transaction finality rules, improving code readability and maintainability.",
@@ -32312,8 +32402,8 @@
         "review_count": 21,
         "categories": [
           "Consensus",
-          "P2P Network",
-          "Script & Covenants"
+          "Script & Covenants",
+          "P2P Network"
         ],
         "impact_category": "Network & Privacy",
         "public_summary": "This PR adds hardcoded I2P seed nodes to Bitcoin Core. This improves initial connectivity and resilience for users connecting via the privacy-enhancing I2P network.",
@@ -32958,8 +33048,8 @@
         "merge_time_days": 12,
         "review_count": 17,
         "categories": [
-          "Consensus",
-          "Core Infrastructure"
+          "Core Infrastructure",
+          "Consensus"
         ],
         "impact_category": "Maintenance & Tech Debt",
         "public_summary": "This PR corrects comments related to the `VerifyTaprootCommitment` function. It improves code clarity and accuracy for developers working with Taproot verification logic.",
@@ -32990,9 +33080,9 @@
         "merge_time_days": 1,
         "review_count": 29,
         "categories": [
+          "Ecosystem",
           "Core Infrastructure",
-          "P2P Network",
-          "Ecosystem"
+          "P2P Network"
         ],
         "impact_category": "Network & Privacy",
         "public_summary": "This PR includes important fixes for how peer addresses are relayed across the network and managed via RPC, improving the efficiency and accuracy of peer discovery. This enhances network connectivity and helps nodes find and maintain a robust set of connections.",
@@ -33037,9 +33127,9 @@
         "merge_time_days": 9,
         "review_count": 109,
         "categories": [
-          "Consensus",
           "Wallet & Keys",
           "Core Infrastructure",
+          "Consensus",
           "Script & Covenants"
         ],
         "impact_category": "Strategic Initiatives",
@@ -33101,8 +33191,8 @@
         "merge_time_days": 9,
         "review_count": 66,
         "categories": [
-          "P2P Network",
-          "Script & Covenants"
+          "Script & Covenants",
+          "P2P Network"
         ],
         "impact_category": "Security & Consensus",
         "public_summary": "This PR removes support for connecting to and advertising Tor v2 addresses within Bitcoin Core's peer-to-peer network. This aligns the client with the Tor network's deprecation of v2 services, improving security and reducing maintenance overhead by moving to more modern Tor protocols.",
@@ -33164,8 +33254,8 @@
         "review_count": 82,
         "categories": [
           "Consensus",
-          "P2P Network",
-          "Script & Covenants"
+          "Script & Covenants",
+          "P2P Network"
         ],
         "impact_category": "Maintenance & Tech Debt",
         "public_summary": "This PR enforces the use of port 0 for all I2P addresses within Bitcoin Core, standardizing I2P address representation. This simplifies internal network logic and ensures consistent handling of I2P peers.",
@@ -33211,9 +33301,9 @@
         "merge_time_days": 144,
         "review_count": 255,
         "categories": [
+          "Core Infrastructure",
           "Consensus",
           "Mempool & Fees",
-          "Core Infrastructure",
           "P2P Network"
         ],
         "impact_category": "Wallet & User Tools",
@@ -33366,8 +33456,8 @@
         "merge_time_days": 3,
         "review_count": 17,
         "categories": [
-          "Consensus",
-          "Core Infrastructure"
+          "Core Infrastructure",
+          "Consensus"
         ],
         "impact_category": "Performance & Optimization",
         "public_summary": "This PR optimizes the `VerifyTaprootCommitment` function by reducing temporary memory allocations. This refinement makes the Taproot verification process more efficient, contributing to overall node performance.",
@@ -33520,8 +33610,8 @@
         "merge_time_days": 33,
         "review_count": 73,
         "categories": [
-          "Mempool & Fees",
           "Ecosystem",
+          "Mempool & Fees",
           "P2P Network"
         ],
         "impact_category": "Network & Privacy",
@@ -33567,9 +33657,9 @@
         "merge_time_days": 17,
         "review_count": 51,
         "categories": [
-          "Consensus",
           "Wallet & Keys",
           "Core Infrastructure",
+          "Consensus",
           "Script & Covenants"
         ],
         "impact_category": "Wallet & User Tools",
@@ -33722,8 +33812,8 @@
         "merge_time_days": 55,
         "review_count": 137,
         "categories": [
-          "Consensus",
           "Core Infrastructure",
+          "Consensus",
           "P2P Network"
         ],
         "impact_category": "Maintenance & Tech Debt",
@@ -33784,8 +33874,8 @@
         "merge_time_days": 1,
         "review_count": 10,
         "categories": [
-          "Consensus",
-          "Core Infrastructure"
+          "Core Infrastructure",
+          "Consensus"
         ],
         "impact_category": "Maintenance & Tech Debt",
         "public_summary": "As a follow-up to the Taproot upgrade, this PR refactors internal signature computation functions to explicitly declare them as constant. This clarifies their behavior, assuring developers that they do not modify the object they operate on.",
@@ -33847,8 +33937,8 @@
         "merge_time_days": 16,
         "review_count": 46,
         "categories": [
-          "Consensus",
-          "Core Infrastructure"
+          "Core Infrastructure",
+          "Consensus"
         ],
         "impact_category": "Wallet & User Tools",
         "public_summary": "This PR enhances the `gettxoutsetinfo` RPC command by adding an option to specify the hashing algorithm used for the UTXO set hash. This offers more flexibility for verifying the UTXO set state.",
@@ -34157,9 +34247,9 @@
         "merge_time_days": 288,
         "review_count": 101,
         "categories": [
+          "Ecosystem",
           "Core Infrastructure",
-          "P2P Network",
-          "Ecosystem"
+          "P2P Network"
         ],
         "impact_category": "Maintenance & Tech Debt",
         "public_summary": "This PR introduces new tests for the peer connection eviction logic within Bitcoin Core. These tests verify the node's behavior in managing peer connections, ensuring it correctly handles scenarios where connections need to be dropped to maintain network health and stability.",
@@ -34821,8 +34911,8 @@
         "merge_time_days": 58,
         "review_count": 19,
         "categories": [
-          "Consensus",
           "Core Infrastructure",
+          "Consensus",
           "P2P Network"
         ],
         "impact_category": "Maintenance & Tech Debt",
@@ -34883,9 +34973,9 @@
         "merge_time_days": 21,
         "review_count": 89,
         "categories": [
+          "Ecosystem",
           "Core Infrastructure",
-          "P2P Network",
-          "Ecosystem"
+          "P2P Network"
         ],
         "impact_category": "Maintenance & Tech Debt",
         "public_summary": "This PR introduces new unit tests to thoroughly verify the logic used for evicting underperforming or misbehaving nodes from a peer connection. This enhances the reliability and robustness of Bitcoin Core's peer management.",
@@ -35007,9 +35097,9 @@
         "merge_time_days": 207,
         "review_count": 204,
         "categories": [
+          "Ecosystem",
           "Core Infrastructure",
-          "P2P Network",
-          "Ecosystem"
+          "P2P Network"
         ],
         "impact_category": "Maintenance & Tech Debt",
         "public_summary": "This PR enhances Bitcoin Core's functional tests to include scenarios with specific types of network connections. It allows testing of outbound and block-relay-only connections, improving the robustness and coverage of the test suite.",
@@ -35409,8 +35499,8 @@
         "merge_time_days": 173,
         "review_count": 198,
         "categories": [
-          "Mempool & Fees",
           "Ecosystem",
+          "Mempool & Fees",
           "P2P Network"
         ],
         "impact_category": "Network & Privacy",
@@ -35658,8 +35748,8 @@
         "merge_time_days": 17,
         "review_count": 26,
         "categories": [
-          "Consensus",
-          "Core Infrastructure"
+          "Core Infrastructure",
+          "Consensus"
         ],
         "impact_category": "Maintenance & Tech Debt",
         "public_summary": "This is a code refactoring that reorganizes internal consensus-critical script validation logic. It moves specific code for single-signature checking to a more appropriate, specialized function, improving the modularity and maintainability of the consensus engine.",
@@ -36024,9 +36114,9 @@
         "merge_time_days": 8,
         "review_count": 84,
         "categories": [
-          "P2P Network",
           "Consensus",
-          "Mempool & Fees"
+          "Mempool & Fees",
+          "P2P Network"
         ],
         "impact_category": "Security & Consensus",
         "public_summary": "This PR enhances the peer-to-peer transaction relay policy by adding transaction IDs (txids) with non-standard inputs to a reject filter. This helps prevent nodes from repeatedly requesting or processing transactions that are unlikely to be confirmed and might indicate malicious or wasteful peer behavior.",
@@ -36284,8 +36374,8 @@
         "merge_time_days": 9,
         "review_count": 46,
         "categories": [
-          "Consensus",
-          "Core Infrastructure"
+          "Core Infrastructure",
+          "Consensus"
         ],
         "impact_category": "Maintenance & Tech Debt",
         "public_summary": "This PR refactors the codebase by systematically replacing C-style `const char*` strings with `std::string` objects. This modernization improves string handling safety, flexibility, and reduces potential memory management errors.",
@@ -36408,8 +36498,8 @@
         "merge_time_days": 14,
         "review_count": 89,
         "categories": [
-          "Consensus",
-          "Core Infrastructure"
+          "Core Infrastructure",
+          "Consensus"
         ],
         "impact_category": "Security & Consensus",
         "public_summary": "This PR adds a crucial overflow check when summing transaction outputs. This prevents potential vulnerabilities where large transaction values could wrap around, ensuring the integrity and security of transactions.",
@@ -36545,8 +36635,8 @@
         "merge_time_days": 22,
         "review_count": 33,
         "categories": [
-          "P2P Network",
-          "Script & Covenants"
+          "Script & Covenants",
+          "P2P Network"
         ],
         "impact_category": "Maintenance & Tech Debt",
         "public_summary": "This improvement allows Bitcoin Core's network monitoring scripts to read lists of suspicious hosts from an external file rather than having them hardcoded. This makes it easier to update and distribute these lists, enhancing the flexibility and maintainability of our security measures.",
@@ -36653,8 +36743,8 @@
         "merge_time_days": 16,
         "review_count": 32,
         "categories": [
-          "Consensus",
-          "Core Infrastructure"
+          "Core Infrastructure",
+          "Consensus"
         ],
         "impact_category": "Security & Consensus",
         "public_summary": "This PR clarifies a core consensus rule regarding duplicate transaction inputs and removes a redundant check. It ensures the codebase accurately reflects the necessary validation logic for Bitcoin's security.",
@@ -36685,8 +36775,8 @@
         "merge_time_days": 48,
         "review_count": 51,
         "categories": [
-          "Consensus",
-          "Core Infrastructure"
+          "Core Infrastructure",
+          "Consensus"
         ],
         "impact_category": "Strategic Initiatives",
         "public_summary": "This PR refactors the script validation logic by abstracting script execution out of the `VerifyWitnessProgram()` function. This improves code organization and modularity, making the script interpreter more flexible and easier to maintain.",
@@ -36972,8 +37062,8 @@
         "merge_time_days": 38,
         "review_count": 55,
         "categories": [
-          "Consensus",
-          "Core Infrastructure"
+          "Core Infrastructure",
+          "Consensus"
         ],
         "impact_category": "Maintenance & Tech Debt",
         "public_summary": "This PR removes an error-prone `CScript` constructor that was only used in conjunction with `FindAndDelete`. By eliminating this problematic constructor, the change improves code safety and reduces the likelihood of subtle bugs related to script manipulation.",
@@ -37034,8 +37124,8 @@
         "merge_time_days": 86,
         "review_count": 176,
         "categories": [
-          "Consensus",
-          "Core Infrastructure"
+          "Core Infrastructure",
+          "Consensus"
         ],
         "impact_category": "Maintenance & Tech Debt",
         "public_summary": "This PR effectively retires old BIP9 soft fork deployments by 'burying' them, meaning their state transitions are no longer actively evaluated. This cleans up the codebase and removes historical soft fork logic that is no longer relevant for consensus.",
@@ -37050,8 +37140,8 @@
         "merge_time_days": 1,
         "review_count": 33,
         "categories": [
-          "P2P Network",
-          "Script & Covenants"
+          "Script & Covenants",
+          "P2P Network"
         ],
         "impact_category": "Network & Privacy",
         "public_summary": "This PR updates the list of hardcoded network seeds used by Bitcoin Core to discover peers. This ensures new nodes, especially those for the 0.19 release, can reliably connect to the network.",
@@ -37476,9 +37566,9 @@
         "merge_time_days": 1,
         "review_count": 21,
         "categories": [
+          "Ecosystem",
           "Core Infrastructure",
-          "P2P Network",
-          "Ecosystem"
+          "P2P Network"
         ],
         "impact_category": "Maintenance & Tech Debt",
         "public_summary": "This PR reverts a previous change that introduced randomization to `GetData` requests for the 0.18 release. This restores the prior behavior to maintain expected network privacy and performance characteristics.",
@@ -38087,8 +38177,8 @@
         "merge_time_days": 0,
         "review_count": 14,
         "categories": [
-          "Consensus",
-          "Ecosystem"
+          "Ecosystem",
+          "Consensus"
         ],
         "impact_category": "Security & Consensus",
         "public_summary": "This critical bug fix resolves a crash that could occur in Bitcoin Core when processing transactions containing duplicate inputs. This significantly improves the robustness and stability of the node, preventing unexpected shutdowns and ensuring more reliable transaction handling.",
@@ -38190,8 +38280,8 @@
         "merge_time_days": 0,
         "review_count": 26,
         "categories": [
-          "Consensus",
-          "Ecosystem"
+          "Ecosystem",
+          "Consensus"
         ],
         "impact_category": "Security & Consensus",
         "public_summary": "This PR fixes a critical crash bug in Bitcoin Core version 0.16 that could occur when processing transactions with duplicate inputs. This improves the stability and robustness of the client, preventing unexpected service interruptions.",
@@ -39864,9 +39954,9 @@
         "merge_time_days": 5,
         "review_count": 17,
         "categories": [
-          "P2P Network",
           "Ecosystem",
-          "Mempool & Fees"
+          "Mempool & Fees",
+          "P2P Network"
         ],
         "impact_category": "Performance & Optimization",
         "public_summary": "This PR introduces a mechanism for nodes to inform peers if they don't accept free transactions by sending a fee filter. This helps optimize network resource usage by avoiding unnecessary transaction relay.",
@@ -40142,8 +40232,8 @@
         "merge_time_days": 0,
         "review_count": 16,
         "categories": [
-          "P2P Network",
-          "Mempool & Fees"
+          "Mempool & Fees",
+          "P2P Network"
         ],
         "impact_category": "Performance & Optimization",
         "public_summary": "This PR, a refinement of #9313, ensures nodes that don't accept free transactions always communicate their minimum fee requirements. This improves network efficiency by preventing the relay of transactions that would be rejected.",
@@ -40255,8 +40345,8 @@
         "merge_time_days": 2,
         "review_count": 15,
         "categories": [
-          "Consensus",
-          "Core Infrastructure"
+          "Core Infrastructure",
+          "Consensus"
         ],
         "impact_category": "Maintenance & Tech Debt",
         "public_summary": "This PR backports an important improvement for Initial Block Download (IBD) to version 0.13, enabling the use of chainwork for progress tracking instead of just block height. This provides a more accurate and robust measure of synchronization progress for new nodes joining the network.",
@@ -40287,8 +40377,8 @@
         "merge_time_days": 2,
         "review_count": 42,
         "categories": [
-          "Consensus",
-          "Core Infrastructure"
+          "Core Infrastructure",
+          "Consensus"
         ],
         "impact_category": "Security & Consensus",
         "public_summary": "This PR significantly improves the Initial Block Download (IBD) process by prioritizing chainwork over block height and eliminating reliance on header timestamps for validation. This makes IBD more robust against potential timestamp manipulation and more accurate in identifying the heaviest chain.",
@@ -41500,8 +41590,8 @@
         "merge_time_days": 47,
         "review_count": 36,
         "categories": [
-          "Consensus",
           "Ecosystem",
+          "Consensus",
           "Mempool & Fees"
         ],
         "impact_category": "Security & Consensus",
@@ -42481,8 +42571,8 @@
         "merge_time_days": 3,
         "review_count": 20,
         "categories": [
-          "Consensus",
-          "Core Infrastructure"
+          "Core Infrastructure",
+          "Consensus"
         ],
         "impact_category": "Security & Consensus",
         "public_summary": "This PR updates the Bitcoin Core build configuration to detect and explicitly reject LibreSSL. This ensures that the software is only built with supported and thoroughly tested cryptographic backends, preventing potential compatibility or security issues from using an unsupported library.",

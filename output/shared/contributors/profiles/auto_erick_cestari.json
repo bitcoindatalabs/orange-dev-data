@@ -50,7 +50,7 @@
   "review_reciprocity": 1.0,
   "hybrid_score": 0.175,
   "p2016_hybrid_score": 0.1773,
-  "modern_hybrid_score": 0.1896,
+  "modern_hybrid_score": 0.1892,
   "impact_score": 10.0,
   "p2016_impact_score": 10.0,
   "modern_impact_score": 11.0,
@@ -69,18 +69,18 @@
     "Consensus"
   ],
   "expertise_by_source": {
-    "discussion": {
-      "L2": 0.638,
-      "Consensus": 0.362
-    },
     "code": {
       "Infrastructure": 1.0
+    },
+    "discussion": {
+      "Consensus": 0.362,
+      "L2": 0.638
     }
   },
   "expertise_domain_scores": {
-    "L2": 0.2552,
     "Infrastructure": 0.6,
-    "Consensus": 0.1448
+    "Consensus": 0.1448,
+    "L2": 0.2552
   },
   "p2016_posts": 11.0,
   "modern_posts": 11.0,

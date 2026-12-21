@@ -62,20 +62,17 @@
   "dev_type": "Participant",
   "expertise_domains": [
     "Consensus",
-    "Cryptography",
-    "Wallet"
+    "Cryptography"
   ],
   "expertise_by_source": {
     "discussion": {
-      "Consensus": 0.557,
-      "Wallet": 0.164,
-      "Cryptography": 0.279
+      "Consensus": 0.5,
+      "Cryptography": 0.5
     }
   },
   "expertise_domain_scores": {
-    "Consensus": 0.557,
-    "Wallet": 0.164,
-    "Cryptography": 0.279
+    "Consensus": 0.5,
+    "Cryptography": 0.5
   },
   "p2016_posts": 5.0,
   "modern_posts": 5.0,
@@ -114,7 +111,7 @@
     "2026": {
       "covenants": 3,
       "multisig-threshold": 3,
-      "quantum": 3,
+      "quantum": 5,
       "segwit": 2,
       "signatures-sighash": 5,
       "taproot": 5,

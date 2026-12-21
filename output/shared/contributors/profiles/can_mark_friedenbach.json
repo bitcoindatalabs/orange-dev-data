@@ -34,7 +34,7 @@
   "first_commit": "2012-09-28T05:48:27",
   "last_commit": "2024-01-16T20:03:17",
   "p2016_authored_commits": 6.0,
-  "modern_authored_commits": 1.0,
+  "modern_authored_commits": 0.0,
   "co_authored_commits": 0.0,
   "bips_authored": 6.0,
   "p2016_bips_authored": 3.0,
@@ -58,8 +58,8 @@
   "avg_concept_lead_time_days": 27.952148148148147,
   "review_reciprocity": 2.2777777777777777,
   "hybrid_score": 1.6746,
-  "p2016_hybrid_score": 1.1489,
-  "modern_hybrid_score": 0.2345,
+  "p2016_hybrid_score": 1.1474,
+  "modern_hybrid_score": 0.2339,
   "impact_score": 63.0,
   "p2016_impact_score": 50.0,
   "modern_impact_score": 13.0,
@@ -78,15 +78,15 @@
     "Script"
   ],
   "expertise_by_source": {
-    "discussion": {
-      "Consensus": 0.5,
-      "Script": 0.5
-    },
     "code": {
       "Infrastructure": 0.694,
       "Consensus": 0.099,
       "Mempool": 0.065,
       "Script": 0.142
+    },
+    "discussion": {
+      "Consensus": 0.5,
+      "Script": 0.5
     },
     "bips": {
       "Consensus": 1.0
@@ -94,8 +94,8 @@
   },
   "expertise_domain_scores": {
     "Infrastructure": 0.2082,
-    "Consensus": 0.6297,
     "Mempool": 0.0195,
+    "Consensus": 0.6297,
     "Script": 0.1426
   },
   "p2016_posts": 70.0,
@@ -281,8 +281,8 @@
     },
     "2026": {
       "mempool-fees": 1,
+      "other": 3,
       "segwit": 1,
-      "other": 2,
       "soft-fork-activation": 1,
       "taproot": 2
     }

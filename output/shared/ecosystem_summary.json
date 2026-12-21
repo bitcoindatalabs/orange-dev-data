@@ -1,38 +1,38 @@
 {
-  "generated_at": "2026-12-13",
+  "generated_at": "2026-12-20",
   "groups": {
     "committers": 1306,
-    "reviewers": 5488,
-    "research": 1887,
+    "reviewers": 5520,
+    "research": 1899,
     "standards": 165,
-    "total_active": 6905,
-    "total_registry": 7634
+    "total_active": 6947,
+    "total_registry": 7678
   },
   "venn_4": {
     "0001": 8,
-    "0010": 1267,
+    "0010": 1276,
     "0011": 22,
-    "0100": 4009,
+    "0100": 4039,
     "0101": 9,
-    "0110": 241,
+    "0110": 244,
     "0111": 43,
-    "1000": 107,
+    "1000": 108,
     "1001": 1,
     "1010": 11,
     "1011": 1,
-    "1100": 883,
+    "1100": 882,
     "1101": 1,
     "1110": 222,
     "1111": 80
   },
   "venn_summary": {
-    "code_only": 107,
-    "review_only": 4009,
-    "research_only": 1267,
+    "code_only": 108,
+    "review_only": 4039,
+    "research_only": 1276,
     "standards_only": 8,
     "all_four": 80,
-    "code_review": 883,
-    "review_research": 241,
+    "code_review": 882,
+    "review_research": 244,
     "research_standards": 22
   },
   "rd_focus": {},
@@ -47,25 +47,25 @@
     "description": "First-time core contributor recently merged PR #37172 (test: fix unloaded wallet check in -getinfo test)."
   },
   "onboarding": {
-    "new_coders_90d": 28,
-    "new_coders_30d": 10,
-    "new_coders_7d": 2,
-    "new_discussants_90d": 207,
-    "new_discussants_7d": 86,
+    "new_coders_90d": 26,
+    "new_coders_30d": 8,
+    "new_coders_7d": 0,
+    "new_discussants_90d": 218,
+    "new_discussants_7d": 10,
     "window_days": 90
   },
   "prs": {
-    "total_merged": 17400,
+    "total_merged": 17429,
     "merged_30d": 138,
-    "merged_prev_30d": 178,
-    "merged_7d": 37,
-    "merged_prev_7d": 43
+    "merged_prev_30d": 166,
+    "merged_7d": 29,
+    "merged_prev_7d": 37
   },
   "commits": {
-    "commits_30d": 376,
-    "commits_prev_30d": 577,
-    "commits_7d": 99,
-    "commits_prev_7d": 72
+    "commits_30d": 334,
+    "commits_prev_30d": 582,
+    "commits_7d": 54,
+    "commits_prev_7d": 106
   },
   "bips": {
     "total": 220,
@@ -76,20 +76,20 @@
       {
         "category": "taproot",
         "label": "Taproot",
-        "count": 484,
-        "share": 41.3
+        "count": 505,
+        "share": 42.5
       },
       {
         "category": "quantum",
         "label": "Quantum",
-        "count": 298,
-        "share": 25.4
+        "count": 306,
+        "share": 25.8
       },
       {
         "category": "mining",
         "label": "Mining",
         "count": 48,
-        "share": 4.1
+        "share": 4.0
       }
     ],
     "top_bips": [
@@ -108,7 +108,7 @@
       {
         "bip_id": "39",
         "title": "Mnemonic code for generating deterministic keys",
-        "mentions": 227,
+        "mentions": 229,
         "theme": "Wallet & Keys"
       }
     ],
