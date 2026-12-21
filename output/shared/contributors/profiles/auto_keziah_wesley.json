@@ -2,6 +2,7 @@
   "display_name": "Keziah Wesley",
   "github_login_final": "kazcw",
   "delving_username_final": null,
+  "bnoc_username_final": null,
   "uuid": "auto_keziah_wesley",
   "badges": null,
   "roles": null,
@@ -45,7 +46,7 @@
   "avg_pr_ack_velocity_days": 3.3025511695906435,
   "avg_concept_lead_time_days": 2.0426504629629627,
   "review_reciprocity": 0.9130434782608695,
-  "hybrid_score": 0.3389,
+  "hybrid_score": 0.3386,
   "p2016_hybrid_score": 0.3017,
   "modern_hybrid_score": 0.0911,
   "impact_score": 18.0,
@@ -55,8 +56,10 @@
   "replies_sent": 11.0,
   "ml_threads": 3.0,
   "delving_threads": 0.0,
+  "bnoc_threads": 0.0,
   "ml_responses": 11.0,
   "delving_responses": 0.0,
+  "bnoc_responses": 0.0,
   "first_active": "2014-07-17T16:35:35",
   "last_active": "2014-08-08T13:42:35",
   "dev_type": "Builder",
@@ -66,28 +69,30 @@
     "Mining"
   ],
   "expertise_by_source": {
+    "discussion": {
+      "Mining": 0.273,
+      "Mempool": 0.727
+    },
     "code": {
       "Infrastructure": 0.867,
       "Network": 0.12,
       "Mempool": 0.013
-    },
-    "discussion": {
-      "Mining": 0.273,
-      "Mempool": 0.727
     }
   },
   "expertise_domain_scores": {
     "Infrastructure": 0.5202,
     "Mining": 0.1092,
-    "Mempool": 0.2986,
-    "Network": 0.072
+    "Network": 0.072,
+    "Mempool": 0.2986
   },
   "p2016_posts": 0.0,
   "modern_posts": 0.0,
   "p2016_ml_posts": 0.0,
   "p2016_delving_posts": 0.0,
+  "p2016_bnoc_posts": 0.0,
   "modern_ml_posts": 0.0,
   "modern_delving_posts": 0.0,
+  "modern_bnoc_posts": 0.0,
   "is_engineer": true,
   "is_reviewer": true,
   "is_researcher": true,

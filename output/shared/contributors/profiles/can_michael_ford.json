@@ -2,6 +2,7 @@
   "display_name": "Michael Ford",
   "github_login_final": "fanquake",
   "delving_username_final": "fanquake",
+  "bnoc_username_final": null,
   "uuid": "can_michael_ford",
   "badges": {
     "is_maintainer": true,
@@ -64,8 +65,8 @@
   "avg_concept_lead_time_days": 8.05719573761137,
   "review_reciprocity": 3.481413772090189,
   "hybrid_score": 1.8335,
-  "p2016_hybrid_score": 0.8391,
-  "modern_hybrid_score": 0.7936,
+  "p2016_hybrid_score": 0.8389,
+  "modern_hybrid_score": 0.7922,
   "impact_score": 67.0,
   "p2016_impact_score": 40.0,
   "modern_impact_score": 38.0,
@@ -73,8 +74,10 @@
   "replies_sent": 2.0,
   "ml_threads": 35.0,
   "delving_threads": 15.0,
+  "bnoc_threads": 0.0,
   "ml_responses": 2.0,
   "delving_responses": 0.0,
+  "bnoc_responses": 0.0,
   "first_active": "2022-12-13T06:06:47",
   "last_active": "2026-12-16T03:18:08",
   "dev_type": "Builder",
@@ -84,30 +87,32 @@
     "Consensus"
   ],
   "expertise_by_source": {
-    "code": {
-      "Infrastructure": 0.948,
-      "Consensus": 0.018,
-      "Wallet": 0.012,
-      "Network": 0.01,
-      "Cryptography": 0.002,
-      "Mempool": 0.006,
-      "Script": 0.005
-    },
     "discussion": {
       "Mempool": 1.0
+    },
+    "code": {
+      "Consensus": 0.018,
+      "Infrastructure": 0.948,
+      "Network": 0.01,
+      "Mempool": 0.006,
+      "Wallet": 0.012,
+      "Script": 0.005,
+      "Cryptography": 0.002
     }
   },
   "expertise_domain_scores": {
     "Infrastructure": 0.5685,
-    "Mempool": 0.4034,
-    "Consensus": 0.0108
+    "Consensus": 0.0108,
+    "Mempool": 0.4034
   },
   "p2016_posts": 52.0,
   "modern_posts": 43.0,
   "p2016_ml_posts": 37.0,
   "p2016_delving_posts": 15.0,
+  "p2016_bnoc_posts": 0.0,
   "modern_ml_posts": 28.0,
   "modern_delving_posts": 15.0,
+  "modern_bnoc_posts": 0.0,
   "is_engineer": true,
   "is_reviewer": true,
   "is_researcher": true,

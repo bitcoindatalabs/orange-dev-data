@@ -2,6 +2,7 @@
   "display_name": "Riccardo Spagni",
   "github_login_final": "fluffypony",
   "delving_username_final": null,
+  "bnoc_username_final": null,
   "uuid": "auto_riccardo_spagni",
   "badges": null,
   "roles": null,
@@ -45,7 +46,7 @@
   "avg_pr_ack_velocity_days": null,
   "avg_concept_lead_time_days": null,
   "review_reciprocity": 3.0,
-  "hybrid_score": 0.1046,
+  "hybrid_score": 0.1044,
   "p2016_hybrid_score": 0.0542,
   "modern_hybrid_score": 0.033,
   "impact_score": 6.0,
@@ -55,8 +56,10 @@
   "replies_sent": 0.0,
   "ml_threads": 6.0,
   "delving_threads": 0.0,
+  "bnoc_threads": 0.0,
   "ml_responses": 0.0,
   "delving_responses": 0.0,
+  "bnoc_responses": 0.0,
   "first_active": "2015-07-14T03:29:25",
   "last_active": "2015-07-27T17:46:50",
   "dev_type": "Builder",
@@ -66,27 +69,29 @@
     "Mempool"
   ],
   "expertise_by_source": {
+    "discussion": {
+      "Ecosystem": 0.626,
+      "Mempool": 0.253,
+      "Privacy": 0.121
+    },
     "code": {
       "Infrastructure": 1.0
-    },
-    "discussion": {
-      "Mempool": 0.253,
-      "Ecosystem": 0.626,
-      "Privacy": 0.121
     }
   },
   "expertise_domain_scores": {
     "Infrastructure": 0.6,
-    "Mempool": 0.1012,
     "Ecosystem": 0.2504,
+    "Mempool": 0.1012,
     "Privacy": 0.0484
   },
   "p2016_posts": 0.0,
   "modern_posts": 0.0,
   "p2016_ml_posts": 0.0,
   "p2016_delving_posts": 0.0,
+  "p2016_bnoc_posts": 0.0,
   "modern_ml_posts": 0.0,
   "modern_delving_posts": 0.0,
+  "modern_bnoc_posts": 0.0,
   "is_engineer": true,
   "is_reviewer": true,
   "is_researcher": true,

@@ -2,6 +2,7 @@
   "display_name": "Ben Carman",
   "github_login_final": "benthecarman",
   "delving_username_final": "benthecarman",
+  "bnoc_username_final": null,
   "uuid": "auto_ben_carman",
   "badges": {
     "ecosystem_contributor": true,
@@ -48,9 +49,9 @@
   "avg_pr_ack_velocity_days": 9.230946280332056,
   "avg_concept_lead_time_days": 14.369694308278866,
   "review_reciprocity": 3.0454545454545454,
-  "hybrid_score": 0.4811,
-  "p2016_hybrid_score": 0.4891,
-  "modern_hybrid_score": 0.4195,
+  "hybrid_score": 0.481,
+  "p2016_hybrid_score": 0.4888,
+  "modern_hybrid_score": 0.4177,
   "impact_score": 25.0,
   "p2016_impact_score": 25.0,
   "modern_impact_score": 22.0,
@@ -58,8 +59,10 @@
   "replies_sent": 5.0,
   "ml_threads": 1.0,
   "delving_threads": 4.0,
+  "bnoc_threads": 0.0,
   "ml_responses": 3.0,
   "delving_responses": 2.0,
+  "bnoc_responses": 0.0,
   "first_active": "2021-06-28T05:55:30",
   "last_active": null,
   "dev_type": "Builder",
@@ -69,28 +72,30 @@
     "Script"
   ],
   "expertise_by_source": {
+    "discussion": {
+      "Consensus": 0.432,
+      "Wallet": 0.182,
+      "Script": 0.386
+    },
     "code": {
       "Infrastructure": 0.979,
       "Wallet": 0.021
-    },
-    "discussion": {
-      "Consensus": 0.432,
-      "Script": 0.386,
-      "Wallet": 0.182
     }
   },
   "expertise_domain_scores": {
     "Infrastructure": 0.5874,
     "Consensus": 0.1728,
-    "Script": 0.1544,
-    "Wallet": 0.0854
+    "Wallet": 0.0854,
+    "Script": 0.1544
   },
   "p2016_posts": 10.0,
   "modern_posts": 7.0,
   "p2016_ml_posts": 4.0,
   "p2016_delving_posts": 6.0,
+  "p2016_bnoc_posts": 0.0,
   "modern_ml_posts": 1.0,
   "modern_delving_posts": 6.0,
+  "modern_bnoc_posts": 0.0,
   "is_engineer": true,
   "is_reviewer": true,
   "is_researcher": true,

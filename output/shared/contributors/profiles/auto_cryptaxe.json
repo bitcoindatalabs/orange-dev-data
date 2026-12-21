@@ -2,6 +2,7 @@
   "display_name": "Cryptaxe",
   "github_login_final": "CryptAxe",
   "delving_username_final": null,
+  "bnoc_username_final": null,
   "uuid": "auto_cryptaxe",
   "badges": {
     "is_maintainer": false,
@@ -57,8 +58,8 @@
   "avg_pr_ack_velocity_days": 3.7797384259259252,
   "avg_concept_lead_time_days": 9.431030092592591,
   "review_reciprocity": 0.42857142857142855,
-  "hybrid_score": 0.7495,
-  "p2016_hybrid_score": 0.7661,
+  "hybrid_score": 0.7494,
+  "p2016_hybrid_score": 0.7657,
   "modern_hybrid_score": 0.0542,
   "impact_score": 36.0,
   "p2016_impact_score": 37.0,
@@ -67,8 +68,10 @@
   "replies_sent": 25.0,
   "ml_threads": 0.0,
   "delving_threads": 0.0,
+  "bnoc_threads": 0.0,
   "ml_responses": 25.0,
   "delving_responses": 0.0,
+  "bnoc_responses": 0.0,
   "first_active": "2017-05-24T12:32:22",
   "last_active": "2018-09-25T19:00:03",
   "dev_type": "Protocol Designer",
@@ -78,14 +81,14 @@
     "Mempool"
   ],
   "expertise_by_source": {
-    "code": {
-      "Infrastructure": 0.667,
-      "Mempool": 0.333
-    },
     "discussion": {
       "Consensus": 0.261,
       "Script": 0.261,
       "L2": 0.478
+    },
+    "code": {
+      "Infrastructure": 0.667,
+      "Mempool": 0.333
     },
     "bips": {
       "Consensus": 1.0
@@ -93,8 +96,8 @@
   },
   "expertise_domain_scores": {
     "Infrastructure": 0.2001,
-    "Mempool": 0.0999,
     "Consensus": 0.5522,
+    "Mempool": 0.0999,
     "Script": 0.0522,
     "L2": 0.0956
   },
@@ -102,8 +105,10 @@
   "modern_posts": 0.0,
   "p2016_ml_posts": 25.0,
   "p2016_delving_posts": 0.0,
+  "p2016_bnoc_posts": 0.0,
   "modern_ml_posts": 0.0,
   "modern_delving_posts": 0.0,
+  "modern_bnoc_posts": 0.0,
   "is_engineer": true,
   "is_reviewer": true,
   "is_researcher": true,

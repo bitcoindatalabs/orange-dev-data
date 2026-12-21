@@ -2,6 +2,7 @@
   "display_name": "Flavien Charlon",
   "github_login_final": "Flavien",
   "delving_username_final": null,
+  "bnoc_username_final": null,
   "uuid": "auto_flavien_charlon",
   "badges": null,
   "roles": null,
@@ -45,7 +46,7 @@
   "avg_pr_ack_velocity_days": 17.912858796296295,
   "avg_concept_lead_time_days": null,
   "review_reciprocity": 2.0,
-  "hybrid_score": 0.1372,
+  "hybrid_score": 0.1369,
   "p2016_hybrid_score": 0.0146,
   "modern_hybrid_score": 0.0146,
   "impact_score": 8.0,
@@ -55,8 +56,10 @@
   "replies_sent": 13.0,
   "ml_threads": 4.0,
   "delving_threads": 0.0,
+  "bnoc_threads": 0.0,
   "ml_responses": 13.0,
   "delving_responses": 0.0,
+  "bnoc_responses": 0.0,
   "first_active": "2014-04-06T15:59:34",
   "last_active": "2014-11-28T05:45:19",
   "dev_type": "Builder",
@@ -66,28 +69,30 @@
     "Ecosystem"
   ],
   "expertise_by_source": {
+    "discussion": {
+      "Ecosystem": 0.432,
+      "Consensus": 0.136,
+      "Script": 0.432
+    },
     "code": {
       "Infrastructure": 0.5,
       "Script": 0.5
-    },
-    "discussion": {
-      "Consensus": 0.136,
-      "Script": 0.432,
-      "Ecosystem": 0.432
     }
   },
   "expertise_domain_scores": {
     "Infrastructure": 0.3,
+    "Ecosystem": 0.1728,
     "Consensus": 0.0544,
-    "Script": 0.4728,
-    "Ecosystem": 0.1728
+    "Script": 0.4728
   },
   "p2016_posts": 0.0,
   "modern_posts": 0.0,
   "p2016_ml_posts": 0.0,
   "p2016_delving_posts": 0.0,
+  "p2016_bnoc_posts": 0.0,
   "modern_ml_posts": 0.0,
   "modern_delving_posts": 0.0,
+  "modern_bnoc_posts": 0.0,
   "is_engineer": true,
   "is_reviewer": true,
   "is_researcher": true,

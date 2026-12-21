@@ -2,6 +2,7 @@
   "display_name": "Antoine Poinsot",
   "github_login_final": "darosior",
   "delving_username_final": "antoinep",
+  "bnoc_username_final": "antoine",
   "uuid": "can_antoine_poinsot",
   "badges": {
     "is_maintainer": false,
@@ -59,18 +60,20 @@
   "avg_pr_ack_velocity_days": 12.8992788972374,
   "avg_concept_lead_time_days": 16.109695825211176,
   "review_reciprocity": 2.7666666666666666,
-  "hybrid_score": 1.5524,
-  "p2016_hybrid_score": 1.681,
+  "hybrid_score": 1.5767,
+  "p2016_hybrid_score": 1.717,
   "modern_hybrid_score": 1.6713,
   "impact_score": 61.0,
   "p2016_impact_score": 64.0,
   "modern_impact_score": 63.0,
-  "threads_started": 114.0,
-  "replies_sent": 178.0,
+  "threads_started": 116.0,
+  "replies_sent": 202.0,
   "ml_threads": 29.0,
   "delving_threads": 85.0,
+  "bnoc_threads": 2.0,
   "ml_responses": 107.0,
   "delving_responses": 71.0,
+  "bnoc_responses": 24.0,
   "first_active": "2020-04-24T10:00:16",
   "last_active": null,
   "dev_type": "Protocol Designer",
@@ -80,17 +83,17 @@
     "Script"
   ],
   "expertise_by_source": {
+    "discussion": {
+      "Mining": 0.577,
+      "Consensus": 0.423
+    },
     "code": {
-      "Infrastructure": 0.749,
       "Consensus": 0.037,
-      "Wallet": 0.03,
+      "Infrastructure": 0.749,
       "Network": 0.017,
       "Mempool": 0.024,
+      "Wallet": 0.03,
       "Script": 0.144
-    },
-    "discussion": {
-      "Mining": 0.583,
-      "Consensus": 0.417
     },
     "bips": {
       "Consensus": 0.75,
@@ -99,16 +102,18 @@
   },
   "expertise_domain_scores": {
     "Infrastructure": 0.2246,
-    "Mining": 0.1166,
-    "Consensus": 0.4694,
+    "Mining": 0.1154,
+    "Consensus": 0.4706,
     "Script": 0.1681
   },
-  "p2016_posts": 292.0,
-  "modern_posts": 249.0,
+  "p2016_posts": 318.0,
+  "modern_posts": 275.0,
   "p2016_ml_posts": 136.0,
   "p2016_delving_posts": 156.0,
+  "p2016_bnoc_posts": 26.0,
   "modern_ml_posts": 98.0,
   "modern_delving_posts": 151.0,
+  "modern_bnoc_posts": 26.0,
   "is_engineer": true,
   "is_reviewer": true,
   "is_researcher": true,
@@ -125,6 +130,7 @@
   "is_top_50": false,
   "github_url": "https://github.com/darosior",
   "delving_url": "https://delvingbitcoin.org/u/antoinep",
+  "bnoc_url": "https://bnoc.xyz/u/antoine",
   "commit_history": {
     "2019": {
       "Consensus": 1.0,
@@ -280,26 +286,26 @@
       "utxo-sync": 21
     },
     "2025": {
-      "other": 114,
+      "other": 130,
       "consensus-cleanup": 31,
-      "mempool-fees": 17,
-      "mining": 38,
+      "mempool-fees": 22,
+      "mining": 44,
       "script-opcodes": 33,
       "security": 23,
       "soft-fork-activation": 24,
       "testing-devtools": 27,
-      "utxo-sync": 18
+      "utxo-sync": 22
     },
     "2026": {
-      "other": 121,
-      "consensus-cleanup": 29,
-      "mempool-fees": 21,
-      "mining": 25,
+      "other": 139,
+      "consensus-cleanup": 40,
+      "mempool-fees": 36,
+      "mining": 39,
       "script-opcodes": 12,
       "security": 9,
       "soft-fork-activation": 11,
-      "testing-devtools": 27,
-      "utxo-sync": 25
+      "testing-devtools": 38,
+      "utxo-sync": 27
     }
   }
 }

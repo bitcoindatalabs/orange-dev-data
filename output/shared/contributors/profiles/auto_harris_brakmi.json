@@ -2,6 +2,7 @@
   "display_name": "Harris Brakmić",
   "github_login_final": "brakmic",
   "delving_username_final": "harris",
+  "bnoc_username_final": null,
   "uuid": "auto_harris_brakmi",
   "badges": null,
   "roles": null,
@@ -55,8 +56,10 @@
   "replies_sent": 1.0,
   "ml_threads": 0.0,
   "delving_threads": 2.0,
+  "bnoc_threads": 0.0,
   "ml_responses": 0.0,
   "delving_responses": 1.0,
+  "bnoc_responses": 0.0,
   "first_active": null,
   "last_active": null,
   "dev_type": "Builder",
@@ -66,29 +69,31 @@
     "Mempool"
   ],
   "expertise_by_source": {
+    "discussion": {
+      "Cryptography": 0.254,
+      "Mempool": 0.254,
+      "Privacy": 0.493
+    },
     "code": {
       "Infrastructure": 0.941,
       "Wallet": 0.059
-    },
-    "discussion": {
-      "Mempool": 0.254,
-      "Cryptography": 0.254,
-      "Privacy": 0.493
     }
   },
   "expertise_domain_scores": {
     "Infrastructure": 0.5644,
+    "Cryptography": 0.1016,
     "Mempool": 0.1016,
     "Wallet": 0.0354,
-    "Cryptography": 0.1016,
     "Privacy": 0.1971
   },
   "p2016_posts": 3.0,
   "modern_posts": 3.0,
   "p2016_ml_posts": 0.0,
   "p2016_delving_posts": 3.0,
+  "p2016_bnoc_posts": 0.0,
   "modern_ml_posts": 0.0,
   "modern_delving_posts": 3.0,
+  "modern_bnoc_posts": 0.0,
   "is_engineer": true,
   "is_reviewer": true,
   "is_researcher": false,

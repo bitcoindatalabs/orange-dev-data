@@ -2,6 +2,7 @@
   "display_name": "Andy Alness",
   "github_login_final": "aalness",
   "delving_username_final": null,
+  "bnoc_username_final": null,
   "uuid": "auto_andy_alness",
   "badges": null,
   "roles": null,
@@ -45,7 +46,7 @@
   "avg_pr_ack_velocity_days": 27.557123842592596,
   "avg_concept_lead_time_days": null,
   "review_reciprocity": 1.7142857142857142,
-  "hybrid_score": 0.1508,
+  "hybrid_score": 0.1506,
   "p2016_hybrid_score": 0.0615,
   "modern_hybrid_score": 0.0542,
   "impact_score": 9.0,
@@ -55,8 +56,10 @@
   "replies_sent": 4.0,
   "ml_threads": 1.0,
   "delving_threads": 0.0,
+  "bnoc_threads": 0.0,
   "ml_responses": 4.0,
   "delving_responses": 0.0,
+  "bnoc_responses": 0.0,
   "first_active": "2014-05-11T20:05:20",
   "last_active": "2014-06-24T14:34:03",
   "dev_type": "Builder",
@@ -66,25 +69,27 @@
     "Mempool"
   ],
   "expertise_by_source": {
+    "discussion": {
+      "Ecosystem": 0.859,
+      "Mempool": 0.141
+    },
     "code": {
       "Script": 1.0
-    },
-    "discussion": {
-      "Mempool": 0.141,
-      "Ecosystem": 0.859
     }
   },
   "expertise_domain_scores": {
+    "Ecosystem": 0.3436,
     "Mempool": 0.0564,
-    "Script": 0.6,
-    "Ecosystem": 0.3436
+    "Script": 0.6
   },
   "p2016_posts": 0.0,
   "modern_posts": 0.0,
   "p2016_ml_posts": 0.0,
   "p2016_delving_posts": 0.0,
+  "p2016_bnoc_posts": 0.0,
   "modern_ml_posts": 0.0,
   "modern_delving_posts": 0.0,
+  "modern_bnoc_posts": 0.0,
   "is_engineer": true,
   "is_reviewer": true,
   "is_researcher": true,

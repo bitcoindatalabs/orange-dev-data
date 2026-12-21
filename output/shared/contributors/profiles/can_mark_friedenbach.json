@@ -2,6 +2,7 @@
   "display_name": "Mark Friedenbach",
   "github_login_final": "maaku",
   "delving_username_final": "maaku",
+  "bnoc_username_final": null,
   "uuid": "can_mark_friedenbach",
   "badges": {
     "is_maintainer": false,
@@ -58,8 +59,8 @@
   "avg_concept_lead_time_days": 27.952148148148147,
   "review_reciprocity": 2.2777777777777777,
   "hybrid_score": 1.6746,
-  "p2016_hybrid_score": 1.1474,
-  "modern_hybrid_score": 0.2339,
+  "p2016_hybrid_score": 1.1463,
+  "modern_hybrid_score": 0.2323,
   "impact_score": 63.0,
   "p2016_impact_score": 50.0,
   "modern_impact_score": 13.0,
@@ -67,8 +68,10 @@
   "replies_sent": 273.0,
   "ml_threads": 14.0,
   "delving_threads": 1.0,
+  "bnoc_threads": 0.0,
   "ml_responses": 272.0,
   "delving_responses": 1.0,
+  "bnoc_responses": 0.0,
   "first_active": "2012-06-17T20:27:39",
   "last_active": null,
   "dev_type": "Protocol Designer",
@@ -78,15 +81,15 @@
     "Script"
   ],
   "expertise_by_source": {
-    "code": {
-      "Infrastructure": 0.694,
-      "Consensus": 0.099,
-      "Mempool": 0.065,
-      "Script": 0.142
-    },
     "discussion": {
       "Consensus": 0.5,
       "Script": 0.5
+    },
+    "code": {
+      "Consensus": 0.099,
+      "Infrastructure": 0.694,
+      "Mempool": 0.065,
+      "Script": 0.142
     },
     "bips": {
       "Consensus": 1.0
@@ -94,16 +97,18 @@
   },
   "expertise_domain_scores": {
     "Infrastructure": 0.2082,
-    "Mempool": 0.0195,
     "Consensus": 0.6297,
+    "Mempool": 0.0195,
     "Script": 0.1426
   },
   "p2016_posts": 70.0,
   "modern_posts": 4.0,
   "p2016_ml_posts": 68.0,
   "p2016_delving_posts": 2.0,
+  "p2016_bnoc_posts": 0.0,
   "modern_ml_posts": 2.0,
   "modern_delving_posts": 2.0,
+  "modern_bnoc_posts": 0.0,
   "is_engineer": true,
   "is_reviewer": true,
   "is_researcher": true,

@@ -2,6 +2,7 @@
   "display_name": "stratospher",
   "github_login_final": "stratospher",
   "delving_username_final": null,
+  "bnoc_username_final": "stratospher",
   "uuid": "auto_stratospher",
   "badges": {
     "is_maintainer": false,
@@ -53,51 +54,59 @@
   "avg_pr_ack_velocity_days": 11.842215711805556,
   "avg_concept_lead_time_days": 14.614373993558775,
   "review_reciprocity": 4.209302325581396,
-  "hybrid_score": 0.4603,
-  "p2016_hybrid_score": 0.4603,
-  "modern_hybrid_score": 0.4389,
-  "impact_score": 24.0,
-  "p2016_impact_score": 24.0,
-  "modern_impact_score": 23.0,
-  "threads_started": 0.0,
-  "replies_sent": 0.0,
+  "hybrid_score": 0.4818,
+  "p2016_hybrid_score": 0.4918,
+  "modern_hybrid_score": 0.5338,
+  "impact_score": 25.0,
+  "p2016_impact_score": 26.0,
+  "modern_impact_score": 27.0,
+  "threads_started": 7.0,
+  "replies_sent": 27.0,
   "ml_threads": 0.0,
   "delving_threads": 0.0,
+  "bnoc_threads": 7.0,
   "ml_responses": 0.0,
   "delving_responses": 0.0,
+  "bnoc_responses": 27.0,
   "first_active": null,
   "last_active": null,
   "dev_type": "Builder",
   "expertise_domains": [
     "Infrastructure",
-    "Consensus",
-    "Wallet"
+    "Network",
+    "Mining"
   ],
   "expertise_by_source": {
+    "discussion": {
+      "Mining": 0.447,
+      "Network": 0.553
+    },
     "code": {
-      "Infrastructure": 0.822,
       "Consensus": 0.079,
-      "Wallet": 0.051,
+      "Infrastructure": 0.822,
       "Network": 0.037,
+      "Wallet": 0.051,
       "Cryptography": 0.011
     }
   },
   "expertise_domain_scores": {
-    "Infrastructure": 0.822,
-    "Consensus": 0.079,
-    "Wallet": 0.051,
-    "Cryptography": 0.011,
-    "Network": 0.037
+    "Infrastructure": 0.4932,
+    "Mining": 0.1788,
+    "Consensus": 0.0474,
+    "Network": 0.2434,
+    "Wallet": 0.0306
   },
-  "p2016_posts": 0.0,
-  "modern_posts": 0.0,
+  "p2016_posts": 34.0,
+  "modern_posts": 34.0,
   "p2016_ml_posts": 0.0,
   "p2016_delving_posts": 0.0,
+  "p2016_bnoc_posts": 34.0,
   "modern_ml_posts": 0.0,
   "modern_delving_posts": 0.0,
+  "modern_bnoc_posts": 34.0,
   "is_engineer": true,
   "is_reviewer": true,
-  "is_researcher": false,
+  "is_researcher": true,
   "is_bip_author": false,
   "global_first_active": "2021-08-25T19:14:53",
   "global_last_active": "2026-11-12T13:21:59",
@@ -110,6 +119,7 @@
   "activity_status": "Rising",
   "is_top_50": false,
   "github_url": "https://github.com/stratospher",
+  "bnoc_url": "https://bnoc.xyz/u/stratospher",
   "commit_history": {
     "2021": {
       "Build & CI": 0.5,
@@ -144,6 +154,30 @@
       "Tests": 9.5,
       "Utilities": 0.33,
       "Wallet": 5.33
+    }
+  },
+  "first_message": {
+    "source": "bnoc",
+    "subject": "How similar are addrman of different nodes",
+    "date": "2026-05-19",
+    "link": "https://bnoc.xyz/t/how-similar-are-addrman-of-different-nodes/128/1"
+  },
+  "last_message": {
+    "source": "bnoc",
+    "subject": "Re: ProbeLab.io: Tor under DDoS, seen from the Bitcoin Network",
+    "date": "2026-12-02",
+    "link": "https://bnoc.xyz/t/probelab-io-tor-under-ddos-seen-from-the-bitcoin-network/230/2"
+  },
+  "social_history": {
+    "2026": {
+      "mempool-fees": 4,
+      "mining": 9,
+      "other": 12,
+      "p2p-network": 11,
+      "security": 1,
+      "spam-filtering": 7,
+      "transaction-format": 3,
+      "utxo-sync": 1
     }
   }
 }

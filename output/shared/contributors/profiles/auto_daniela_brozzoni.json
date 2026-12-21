@@ -1,7 +1,8 @@
 {
   "display_name": "Daniela Brozzoni",
   "github_login_final": "danielabrozzoni",
-  "delving_username_final": null,
+  "delving_username_final": "danielabrozzoni",
+  "bnoc_username_final": "danielabrozzoni",
   "uuid": "auto_daniela_brozzoni",
   "badges": {
     "is_maintainer": false,
@@ -55,52 +56,53 @@
   "avg_pr_ack_velocity_days": 6.6037563131313135,
   "avg_concept_lead_time_days": 10.603233796296298,
   "review_reciprocity": 11.916666666666666,
-  "hybrid_score": 0.3685,
-  "p2016_hybrid_score": 0.3737,
-  "modern_hybrid_score": 0.3949,
+  "hybrid_score": 0.3812,
+  "p2016_hybrid_score": 0.3921,
+  "modern_hybrid_score": 0.451,
   "impact_score": 20.0,
-  "p2016_impact_score": 20.0,
-  "modern_impact_score": 21.0,
-  "threads_started": 0.0,
-  "replies_sent": 1.0,
+  "p2016_impact_score": 21.0,
+  "modern_impact_score": 24.0,
+  "threads_started": 5.0,
+  "replies_sent": 7.0,
   "ml_threads": 0.0,
-  "delving_threads": 0.0,
+  "delving_threads": 4.0,
+  "bnoc_threads": 1.0,
   "ml_responses": 1.0,
-  "delving_responses": 0.0,
-  "first_active": "2026-11-24T12:27:52",
-  "last_active": "2026-11-24T12:27:52",
+  "delving_responses": 3.0,
+  "bnoc_responses": 3.0,
+  "first_active": null,
+  "last_active": null,
   "dev_type": "Builder",
   "expertise_domains": [
     "Infrastructure",
-    "Cryptography",
-    "Network"
+    "Network",
+    "Mining"
   ],
   "expertise_by_source": {
-    "code": {
-      "Infrastructure": 0.722,
-      "Consensus": 0.087,
-      "Network": 0.191
-    },
     "discussion": {
-      "Ecosystem": 0.25,
-      "Wallet": 0.25,
-      "Cryptography": 0.5
+      "Mining": 0.429,
+      "Network": 0.571
+    },
+    "code": {
+      "Consensus": 0.087,
+      "Infrastructure": 0.722,
+      "Network": 0.191
     }
   },
   "expertise_domain_scores": {
     "Infrastructure": 0.4332,
+    "Mining": 0.1716,
     "Consensus": 0.0522,
-    "Wallet": 0.1,
-    "Ecosystem": 0.1,
-    "Cryptography": 0.2,
-    "Network": 0.1146
+    "Network": 0.343
   },
-  "p2016_posts": 1.0,
-  "modern_posts": 1.0,
+  "p2016_posts": 12.0,
+  "modern_posts": 12.0,
   "p2016_ml_posts": 1.0,
-  "p2016_delving_posts": 0.0,
+  "p2016_delving_posts": 7.0,
+  "p2016_bnoc_posts": 4.0,
   "modern_ml_posts": 1.0,
-  "modern_delving_posts": 0.0,
+  "modern_delving_posts": 7.0,
+  "modern_bnoc_posts": 4.0,
   "is_engineer": true,
   "is_reviewer": true,
   "is_researcher": true,
@@ -116,6 +118,8 @@
   "activity_status": "Rising",
   "is_top_50": false,
   "github_url": "https://github.com/danielabrozzoni",
+  "delving_url": "https://delvingbitcoin.org/u/danielabrozzoni",
+  "bnoc_url": "https://bnoc.xyz/u/danielabrozzoni",
   "commit_history": {
     "2022": {
       "Tests": 2.0
@@ -139,22 +143,31 @@
     }
   },
   "first_message": {
-    "source": "mailing_list",
-    "subject": "Re: [bitcoindev] RFC: Two years of BIP Editing, time for some new faces?",
-    "date": "2026-11-24",
-    "link": "https://gnusha.org/pi/bitcoindev/3glMOeFcpRsbKF-4O7A4RnC6mjRoqT0P7WuXIHcHd1Nij9zQsw4Q6qKYEMyzRbx-S7lHrlH7IrPSXuxbyOM7-RYHBU-r5WmaFGHnJfjibDM=@proton.me"
+    "source": "delving",
+    "subject": "Fingerprinting nodes via addr requests",
+    "date": "2025-06-23",
+    "link": "https://delvingbitcoin.org/t/fingerprinting-nodes-via-addr-requests/1786/1"
   },
   "last_message": {
-    "source": "mailing_list",
-    "subject": "Re: [bitcoindev] RFC: Two years of BIP Editing, time for some new faces?",
-    "date": "2026-11-24",
-    "link": "https://gnusha.org/pi/bitcoindev/3glMOeFcpRsbKF-4O7A4RnC6mjRoqT0P7WuXIHcHd1Nij9zQsw4Q6qKYEMyzRbx-S7lHrlH7IrPSXuxbyOM7-RYHBU-r5WmaFGHnJfjibDM=@proton.me"
+    "source": "bnoc",
+    "subject": "Re: /Satoshi:25.0.0/ and /Satoshi:25.1.0/ clients disrespecting fRelay",
+    "date": "2026-12-07",
+    "link": "https://bnoc.xyz/t/satoshi-25-0-0-and-satoshi-25-1-0-clients-disrespecting-frelay/17/8"
   },
   "social_history": {
+    "2025": {
+      "mining": 5,
+      "p2p-network": 5
+    },
     "2026": {
       "bip-process": 1,
+      "mining": 1,
+      "other": 3,
+      "p2p-network": 2,
       "quantum": 1,
-      "wallet-keys": 1
+      "spam-filtering": 1,
+      "testing-devtools": 2,
+      "transaction-format": 1
     }
   }
 }

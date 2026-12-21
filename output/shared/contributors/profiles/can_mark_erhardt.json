@@ -2,6 +2,7 @@
   "display_name": "Mark Erhardt",
   "github_login_final": "murchandamus",
   "delving_username_final": "murch",
+  "bnoc_username_final": "murchandamus",
   "uuid": "can_mark_erhardt",
   "badges": {
     "is_maintainer": false,
@@ -59,18 +60,20 @@
   "avg_pr_ack_velocity_days": 42.56210523023023,
   "avg_concept_lead_time_days": 52.41742202729045,
   "review_reciprocity": 10.816901408450704,
-  "hybrid_score": 1.0179,
-  "p2016_hybrid_score": 1.1443,
+  "hybrid_score": 1.0214,
+  "p2016_hybrid_score": 1.1478,
   "modern_hybrid_score": 1.1785,
   "impact_score": 46.0,
   "p2016_impact_score": 50.0,
   "modern_impact_score": 51.0,
   "threads_started": 30.0,
-  "replies_sent": 109.0,
+  "replies_sent": 114.0,
   "ml_threads": 9.0,
   "delving_threads": 21.0,
+  "bnoc_threads": 0.0,
   "ml_responses": 69.0,
   "delving_responses": 40.0,
+  "bnoc_responses": 5.0,
   "first_active": "2016-09-21T07:58:25",
   "last_active": "2026-12-08T00:27:53",
   "dev_type": "Protocol Designer",
@@ -80,15 +83,15 @@
     "Mempool"
   ],
   "expertise_by_source": {
+    "discussion": {
+      "Mining": 0.343,
+      "Ecosystem": 0.314,
+      "Mempool": 0.343
+    },
     "code": {
       "Infrastructure": 0.653,
-      "Wallet": 0.303,
-      "Mempool": 0.044
-    },
-    "discussion": {
-      "Mining": 0.314,
-      "Mempool": 0.343,
-      "Ecosystem": 0.343
+      "Mempool": 0.044,
+      "Wallet": 0.303
     },
     "bips": {
       "Infrastructure": 1.0
@@ -96,17 +99,19 @@
   },
   "expertise_domain_scores": {
     "Infrastructure": 0.6959,
-    "Mining": 0.0628,
+    "Mining": 0.0686,
+    "Ecosystem": 0.0628,
     "Mempool": 0.0818,
-    "Wallet": 0.0909,
-    "Ecosystem": 0.0686
+    "Wallet": 0.0909
   },
-  "p2016_posts": 139.0,
-  "modern_posts": 126.0,
+  "p2016_posts": 144.0,
+  "modern_posts": 131.0,
   "p2016_ml_posts": 78.0,
   "p2016_delving_posts": 61.0,
+  "p2016_bnoc_posts": 5.0,
   "modern_ml_posts": 70.0,
   "modern_delving_posts": 56.0,
+  "modern_bnoc_posts": 5.0,
   "is_engineer": true,
   "is_reviewer": true,
   "is_researcher": true,
@@ -123,6 +128,7 @@
   "is_top_50": false,
   "github_url": "https://github.com/murchandamus",
   "delving_url": "https://delvingbitcoin.org/u/murch",
+  "bnoc_url": "https://bnoc.xyz/u/murchandamus",
   "commit_history": {
     "2015": {
       "Tests": 0.5,
@@ -228,10 +234,10 @@
     },
     "2026": {
       "bip-process": 11,
-      "other": 66,
+      "other": 70,
       "hard-fork-block-size": 10,
-      "mempool-fees": 8,
-      "mining": 16,
+      "mempool-fees": 12,
+      "mining": 21,
       "quantum": 17,
       "script-opcodes": 16,
       "taproot": 8,

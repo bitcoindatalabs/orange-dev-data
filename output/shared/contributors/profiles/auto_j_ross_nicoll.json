@@ -2,6 +2,7 @@
   "display_name": "J Ross Nicoll",
   "github_login_final": "rnicoll",
   "delving_username_final": null,
+  "bnoc_username_final": null,
   "uuid": "auto_j_ross_nicoll",
   "badges": null,
   "roles": null,
@@ -45,7 +46,7 @@
   "avg_pr_ack_velocity_days": 4.268248456790123,
   "avg_concept_lead_time_days": 3.7428163580246916,
   "review_reciprocity": 0.7857142857142857,
-  "hybrid_score": 0.2738,
+  "hybrid_score": 0.2734,
   "p2016_hybrid_score": 0.0792,
   "modern_hybrid_score": 0.075,
   "impact_score": 15.0,
@@ -55,8 +56,10 @@
   "replies_sent": 28.0,
   "ml_threads": 5.0,
   "delving_threads": 0.0,
+  "bnoc_threads": 0.0,
   "ml_responses": 28.0,
   "delving_responses": 0.0,
+  "bnoc_responses": 0.0,
   "first_active": "2014-04-25T14:54:05",
   "last_active": "2015-08-10T14:19:36",
   "dev_type": "Builder",
@@ -66,30 +69,32 @@
     "Ecosystem"
   ],
   "expertise_by_source": {
-    "code": {
-      "Infrastructure": 0.778,
-      "Consensus": 0.074,
-      "Wallet": 0.037,
-      "Network": 0.111
-    },
     "discussion": {
-      "Consensus": 0.556,
-      "Ecosystem": 0.444
+      "Ecosystem": 0.444,
+      "Consensus": 0.556
+    },
+    "code": {
+      "Consensus": 0.074,
+      "Infrastructure": 0.778,
+      "Network": 0.111,
+      "Wallet": 0.037
     }
   },
   "expertise_domain_scores": {
     "Infrastructure": 0.4668,
-    "Consensus": 0.2668,
-    "Wallet": 0.0222,
     "Ecosystem": 0.1776,
-    "Network": 0.0666
+    "Consensus": 0.2668,
+    "Network": 0.0666,
+    "Wallet": 0.0222
   },
   "p2016_posts": 0.0,
   "modern_posts": 0.0,
   "p2016_ml_posts": 0.0,
   "p2016_delving_posts": 0.0,
+  "p2016_bnoc_posts": 0.0,
   "modern_ml_posts": 0.0,
   "modern_delving_posts": 0.0,
+  "modern_bnoc_posts": 0.0,
   "is_engineer": true,
   "is_reviewer": true,
   "is_researcher": true,

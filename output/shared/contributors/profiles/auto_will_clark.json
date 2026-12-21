@@ -1,7 +1,8 @@
 {
   "display_name": "Will Clark",
   "github_login_final": "willcl-ark",
-  "delving_username_final": null,
+  "delving_username_final": "willcl-ark",
+  "bnoc_username_final": "willcl-ark",
   "uuid": "auto_will_clark",
   "badges": {
     "is_maintainer": false,
@@ -55,50 +56,56 @@
   "avg_pr_ack_velocity_days": 7.514390467171717,
   "avg_concept_lead_time_days": 9.139802620701058,
   "review_reciprocity": 3.7426470588235294,
-  "hybrid_score": 0.5731,
-  "p2016_hybrid_score": 0.5813,
-  "modern_hybrid_score": 0.5458,
+  "hybrid_score": 0.5785,
+  "p2016_hybrid_score": 0.589,
+  "modern_hybrid_score": 0.5628,
   "impact_score": 29.0,
-  "p2016_impact_score": 29.0,
-  "modern_impact_score": 28.0,
-  "threads_started": 2.0,
-  "replies_sent": 0.0,
+  "p2016_impact_score": 30.0,
+  "modern_impact_score": 29.0,
+  "threads_started": 7.0,
+  "replies_sent": 2.0,
   "ml_threads": 2.0,
-  "delving_threads": 0.0,
+  "delving_threads": 5.0,
+  "bnoc_threads": 0.0,
   "ml_responses": 0.0,
-  "delving_responses": 0.0,
+  "delving_responses": 1.0,
+  "bnoc_responses": 1.0,
   "first_active": "2020-05-08T07:31:06",
-  "last_active": "2023-04-18T01:37:45",
+  "last_active": null,
   "dev_type": "Builder",
   "expertise_domains": [
     "Infrastructure",
     "Network",
-    "Privacy"
+    "Mining"
   ],
   "expertise_by_source": {
-    "code": {
-      "Infrastructure": 0.967,
-      "Consensus": 0.005,
-      "Wallet": 0.015,
-      "Network": 0.009,
-      "Mempool": 0.003
-    },
     "discussion": {
-      "Privacy": 0.5,
-      "Network": 0.5
+      "Mining": 0.352,
+      "Mempool": 0.296,
+      "Network": 0.352
+    },
+    "code": {
+      "Consensus": 0.005,
+      "Infrastructure": 0.967,
+      "Network": 0.009,
+      "Mempool": 0.003,
+      "Wallet": 0.015
     }
   },
   "expertise_domain_scores": {
     "Infrastructure": 0.5805,
-    "Privacy": 0.2001,
-    "Network": 0.2055
+    "Mining": 0.1409,
+    "Network": 0.1463,
+    "Mempool": 0.1203
   },
-  "p2016_posts": 2.0,
-  "modern_posts": 0.0,
+  "p2016_posts": 9.0,
+  "modern_posts": 7.0,
   "p2016_ml_posts": 2.0,
-  "p2016_delving_posts": 0.0,
+  "p2016_delving_posts": 6.0,
+  "p2016_bnoc_posts": 1.0,
   "modern_ml_posts": 0.0,
-  "modern_delving_posts": 0.0,
+  "modern_delving_posts": 6.0,
+  "modern_bnoc_posts": 1.0,
   "is_engineer": true,
   "is_reviewer": true,
   "is_researcher": true,
@@ -114,6 +121,8 @@
   "activity_status": "Active",
   "is_top_50": false,
   "github_url": "https://github.com/willcl-ark",
+  "delving_url": "https://delvingbitcoin.org/u/willcl-ark",
+  "bnoc_url": "https://bnoc.xyz/u/willcl-ark",
   "commit_history": {
     "2012": {
       "GUI": 1.0
@@ -172,10 +181,10 @@
     "link": "https://gnusha.org/pi/bitcoindev/40DB3DBE-A1C9-4D20-A3C7-F5660307D9D7@gmail.com"
   },
   "last_message": {
-    "source": "mailing_list",
-    "subject": "[bitcoin-dev] Proposal to Remove BIP35 P2P 'mempool' Message",
-    "date": "2023-04-18",
-    "link": "https://gnusha.org/pi/bitcoindev/u2v2u2tpzcuyi7mkwmt3wwco6f54v5ys5nk6fdrx4d5ucy4unx@vpaz4n65lyqu"
+    "source": "delving",
+    "subject": "Re: TCP hole punching for Bitcoin nodes behind home NATs?",
+    "date": "2026-05-18",
+    "link": "https://delvingbitcoin.org/t/tcp-hole-punching-for-bitcoin-nodes-behind-home-nats/2497/17"
   },
   "social_history": {
     "2020": {
@@ -186,7 +195,21 @@
       "mempool-fees": 1,
       "mining": 1,
       "p2p-network": 1,
-      "privacy": 1
+      "other": 1
+    },
+    "2025": {
+      "mining": 1
+    },
+    "2026": {
+      "core-dev": 3,
+      "lightning": 1,
+      "mempool-fees": 3,
+      "mining": 4,
+      "p2p-network": 3,
+      "payment-protocol": 2,
+      "security": 3,
+      "other": 1,
+      "utxo-sync": 1
     }
   }
 }

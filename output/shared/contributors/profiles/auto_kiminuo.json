@@ -2,6 +2,7 @@
   "display_name": "Kiminuo",
   "github_login_final": "kiminuo",
   "delving_username_final": null,
+  "bnoc_username_final": null,
   "uuid": "auto_kiminuo",
   "badges": {
     "ecosystem_contributor": true,
@@ -48,8 +49,8 @@
   "avg_pr_ack_velocity_days": 5.4417180555555555,
   "avg_concept_lead_time_days": 2.862251984126984,
   "review_reciprocity": 2.310344827586207,
-  "hybrid_score": 0.3878,
-  "p2016_hybrid_score": 0.3909,
+  "hybrid_score": 0.3876,
+  "p2016_hybrid_score": 0.3905,
   "modern_hybrid_score": 0.2111,
   "impact_score": 21.0,
   "p2016_impact_score": 21.0,
@@ -58,8 +59,10 @@
   "replies_sent": 1.0,
   "ml_threads": 0.0,
   "delving_threads": 0.0,
+  "bnoc_threads": 0.0,
   "ml_responses": 1.0,
   "delving_responses": 0.0,
+  "bnoc_responses": 0.0,
   "first_active": "2023-09-08T09:36:16",
   "last_active": "2023-09-08T09:36:16",
   "dev_type": "Builder",
@@ -69,30 +72,32 @@
     "Consensus"
   ],
   "expertise_by_source": {
-    "code": {
-      "Infrastructure": 0.764,
-      "Consensus": 0.03,
-      "Wallet": 0.197,
-      "Network": 0.006,
-      "Mempool": 0.003
-    },
     "discussion": {
-      "Consensus": 0.33,
-      "Ecosystem": 0.67
+      "Ecosystem": 0.67,
+      "Consensus": 0.33
+    },
+    "code": {
+      "Consensus": 0.03,
+      "Infrastructure": 0.764,
+      "Network": 0.006,
+      "Mempool": 0.003,
+      "Wallet": 0.197
     }
   },
   "expertise_domain_scores": {
     "Infrastructure": 0.4584,
+    "Ecosystem": 0.268,
     "Consensus": 0.15,
-    "Wallet": 0.1182,
-    "Ecosystem": 0.268
+    "Wallet": 0.1182
   },
   "p2016_posts": 1.0,
   "modern_posts": 0.0,
   "p2016_ml_posts": 1.0,
   "p2016_delving_posts": 0.0,
+  "p2016_bnoc_posts": 0.0,
   "modern_ml_posts": 0.0,
   "modern_delving_posts": 0.0,
+  "modern_bnoc_posts": 0.0,
   "is_engineer": true,
   "is_reviewer": true,
   "is_researcher": true,

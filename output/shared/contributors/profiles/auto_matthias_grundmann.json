@@ -2,6 +2,7 @@
   "display_name": "Matthias Grundmann",
   "github_login_final": "matthias-g",
   "delving_username_final": null,
+  "bnoc_username_final": "matthias",
   "uuid": "auto_matthias_grundmann",
   "badges": null,
   "roles": null,
@@ -45,41 +46,51 @@
   "avg_pr_ack_velocity_days": 50.57780092592593,
   "avg_concept_lead_time_days": null,
   "review_reciprocity": 0.0,
-  "hybrid_score": 0.065,
-  "p2016_hybrid_score": 0.065,
-  "modern_hybrid_score": 0.025,
+  "hybrid_score": 0.0757,
+  "p2016_hybrid_score": 0.0806,
+  "modern_hybrid_score": 0.0727,
   "impact_score": 4.0,
-  "p2016_impact_score": 4.0,
-  "modern_impact_score": 1.0,
-  "threads_started": 0.0,
-  "replies_sent": 0.0,
+  "p2016_impact_score": 5.0,
+  "modern_impact_score": 4.0,
+  "threads_started": 5.0,
+  "replies_sent": 13.0,
   "ml_threads": 0.0,
   "delving_threads": 0.0,
+  "bnoc_threads": 5.0,
   "ml_responses": 0.0,
   "delving_responses": 0.0,
+  "bnoc_responses": 13.0,
   "first_active": null,
   "last_active": null,
   "dev_type": "Builder",
   "expertise_domains": [
-    "Network"
+    "Network",
+    "Mempool"
   ],
   "expertise_by_source": {
+    "discussion": {
+      "Mempool": 0.381,
+      "Network": 0.619
+    },
     "code": {
       "Network": 1.0
     }
   },
   "expertise_domain_scores": {
-    "Network": 1.0
+    "Network": 0.8476,
+    "Mempool": 0.1524
   },
-  "p2016_posts": 0.0,
-  "modern_posts": 0.0,
+  "p2016_posts": 18.0,
+  "modern_posts": 18.0,
   "p2016_ml_posts": 0.0,
   "p2016_delving_posts": 0.0,
+  "p2016_bnoc_posts": 18.0,
   "modern_ml_posts": 0.0,
   "modern_delving_posts": 0.0,
+  "modern_bnoc_posts": 18.0,
   "is_engineer": true,
   "is_reviewer": true,
-  "is_researcher": false,
+  "is_researcher": true,
   "is_bip_author": false,
   "global_first_active": "2017-04-26T06:50:50",
   "global_last_active": "2017-04-26T06:50:50",
@@ -92,9 +103,38 @@
   "activity_status": "Active",
   "is_top_50": false,
   "github_url": "https://github.com/matthias-g",
+  "bnoc_url": "https://bnoc.xyz/u/matthias",
   "commit_history": {
     "2017": {
       "P2P Network": 1.0
+    }
+  },
+  "first_message": {
+    "source": "bnoc",
+    "subject": "Increase in the number of reachable IPv4 nodes (bitprojects.io)",
+    "date": "2025-10-21",
+    "link": "https://bnoc.xyz/t/increase-in-the-number-of-reachable-ipv4-nodes-bitprojects-io/45/1"
+  },
+  "last_message": {
+    "source": "bnoc",
+    "subject": "Re: /mempool-observer:0.1.0/ relaying all transactions to everyone",
+    "date": "2026-12-08",
+    "link": "https://bnoc.xyz/t/mempool-observer-0-1-0-relaying-all-transactions-to-everyone/242/4"
+  },
+  "social_history": {
+    "2025": {
+      "mempool-fees": 1,
+      "spam-filtering": 4,
+      "other": 1
+    },
+    "2026": {
+      "mempool-fees": 2,
+      "mining": 3,
+      "other": 3,
+      "p2p-network": 6,
+      "privacy": 1,
+      "security": 2,
+      "taproot": 2
     }
   }
 }

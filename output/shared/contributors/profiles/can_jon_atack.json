@@ -2,6 +2,7 @@
   "display_name": "Jon Atack",
   "github_login_final": "jonatack",
   "delving_username_final": "jonatack",
+  "bnoc_username_final": null,
   "uuid": "can_jon_atack",
   "badges": {
     "is_maintainer": false,
@@ -55,9 +56,9 @@
   "avg_pr_ack_velocity_days": 4.3926924509288465,
   "avg_concept_lead_time_days": 8.038818177210057,
   "review_reciprocity": 5.5663507109004735,
-  "hybrid_score": 0.6752,
-  "p2016_hybrid_score": 0.6816,
-  "modern_hybrid_score": 0.5771,
+  "hybrid_score": 0.6751,
+  "p2016_hybrid_score": 0.6814,
+  "modern_hybrid_score": 0.5762,
   "impact_score": 33.0,
   "p2016_impact_score": 34.0,
   "modern_impact_score": 29.0,
@@ -65,8 +66,10 @@
   "replies_sent": 8.0,
   "ml_threads": 2.0,
   "delving_threads": 0.0,
+  "bnoc_threads": 0.0,
   "ml_responses": 7.0,
   "delving_responses": 1.0,
+  "bnoc_responses": 0.0,
   "first_active": "2024-03-11T11:48:04",
   "last_active": "2026-08-09T13:06:01",
   "dev_type": "Builder",
@@ -76,32 +79,34 @@
     "Consensus"
   ],
   "expertise_by_source": {
+    "discussion": {
+      "Ecosystem": 0.841,
+      "Consensus": 0.159
+    },
     "code": {
-      "Infrastructure": 0.805,
       "Consensus": 0.028,
-      "Wallet": 0.056,
+      "Infrastructure": 0.805,
       "Network": 0.108,
       "Mempool": 0.003,
+      "Wallet": 0.056,
       "Script": 0.0
-    },
-    "discussion": {
-      "Consensus": 0.159,
-      "Ecosystem": 0.841
     }
   },
   "expertise_domain_scores": {
     "Infrastructure": 0.483,
-    "Consensus": 0.0804,
-    "Wallet": 0.0336,
     "Ecosystem": 0.3364,
-    "Network": 0.0648
+    "Consensus": 0.0804,
+    "Network": 0.0648,
+    "Wallet": 0.0336
   },
   "p2016_posts": 10.0,
   "modern_posts": 10.0,
   "p2016_ml_posts": 9.0,
   "p2016_delving_posts": 1.0,
+  "p2016_bnoc_posts": 0.0,
   "modern_ml_posts": 9.0,
   "modern_delving_posts": 1.0,
+  "modern_bnoc_posts": 0.0,
   "is_engineer": true,
   "is_reviewer": true,
   "is_researcher": true,

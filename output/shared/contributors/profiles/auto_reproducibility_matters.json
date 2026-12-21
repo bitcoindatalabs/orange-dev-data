@@ -2,6 +2,7 @@
   "display_name": "Reproducibility Matters",
   "github_login_final": "TheCharlatan",
   "delving_username_final": "thecharlatan",
+  "bnoc_username_final": null,
   "uuid": "auto_reproducibility_matters",
   "badges": {
     "is_maintainer": true,
@@ -63,9 +64,9 @@
   "avg_pr_ack_velocity_days": 4.7685020437103764,
   "avg_concept_lead_time_days": 7.887764190821256,
   "review_reciprocity": 15.008771929824562,
-  "hybrid_score": 1.6583,
-  "p2016_hybrid_score": 0.6606,
-  "modern_hybrid_score": 0.6669,
+  "hybrid_score": 1.6581,
+  "p2016_hybrid_score": 0.6602,
+  "modern_hybrid_score": 0.6647,
   "impact_score": 63.0,
   "p2016_impact_score": 33.0,
   "modern_impact_score": 33.0,
@@ -73,8 +74,10 @@
   "replies_sent": 2.0,
   "ml_threads": 4.0,
   "delving_threads": 2.0,
+  "bnoc_threads": 0.0,
   "ml_responses": 1.0,
   "delving_responses": 1.0,
+  "bnoc_responses": 0.0,
   "first_active": null,
   "last_active": "2026-09-22T11:10:40",
   "dev_type": "Builder",
@@ -84,30 +87,32 @@
     "Consensus"
   ],
   "expertise_by_source": {
-    "code": {
-      "Infrastructure": 0.841,
-      "Consensus": 0.113,
-      "Wallet": 0.015,
-      "Network": 0.016,
-      "Cryptography": 0.001,
-      "Mempool": 0.005,
-      "Script": 0.01
-    },
     "discussion": {
       "Mempool": 1.0
+    },
+    "code": {
+      "Consensus": 0.113,
+      "Infrastructure": 0.841,
+      "Network": 0.016,
+      "Mempool": 0.005,
+      "Wallet": 0.015,
+      "Script": 0.01,
+      "Cryptography": 0.001
     }
   },
   "expertise_domain_scores": {
     "Infrastructure": 0.5043,
-    "Mempool": 0.4028,
-    "Consensus": 0.0678
+    "Consensus": 0.0678,
+    "Mempool": 0.4028
   },
   "p2016_posts": 8.0,
   "modern_posts": 8.0,
   "p2016_ml_posts": 5.0,
   "p2016_delving_posts": 3.0,
+  "p2016_bnoc_posts": 0.0,
   "modern_ml_posts": 5.0,
   "modern_delving_posts": 3.0,
+  "modern_bnoc_posts": 0.0,
   "is_engineer": true,
   "is_reviewer": true,
   "is_researcher": true,

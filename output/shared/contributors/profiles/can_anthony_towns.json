@@ -2,6 +2,7 @@
   "display_name": "Anthony Towns",
   "github_login_final": "ajtowns",
   "delving_username_final": "ajtowns",
+  "bnoc_username_final": "ajtowns",
   "uuid": "can_anthony_towns",
   "badges": {
     "is_maintainer": false,
@@ -64,11 +65,13 @@
   "p2016_impact_score": 70.0,
   "modern_impact_score": 61.0,
   "threads_started": 147.0,
-  "replies_sent": 552.0,
+  "replies_sent": 580.0,
   "ml_threads": 29.0,
   "delving_threads": 118.0,
+  "bnoc_threads": 0.0,
   "ml_responses": 309.0,
   "delving_responses": 243.0,
+  "bnoc_responses": 28.0,
   "first_active": "2015-08-02T17:35:45",
   "last_active": null,
   "dev_type": "Protocol Designer",
@@ -78,39 +81,41 @@
     "Network"
   ],
   "expertise_by_source": {
+    "discussion": {
+      "Mining": 0.312,
+      "Mempool": 0.375,
+      "Script": 0.312
+    },
     "code": {
-      "Infrastructure": 0.652,
       "Consensus": 0.102,
-      "Wallet": 0.026,
+      "Infrastructure": 0.652,
       "Network": 0.182,
       "Mempool": 0.023,
+      "Wallet": 0.026,
       "Script": 0.016
     },
-    "discussion": {
-      "Mining": 0.303,
-      "Mempool": 0.364,
-      "Script": 0.333
-    },
     "bips": {
-      "Consensus": 0.429,
       "Infrastructure": 0.429,
-      "Network": 0.143
+      "Network": 0.143,
+      "Consensus": 0.429
     }
   },
   "expertise_domain_scores": {
-    "Infrastructure": 0.4098,
-    "Mining": 0.0606,
-    "Mempool": 0.0796,
-    "Consensus": 0.2449,
-    "Script": 0.0713,
-    "Network": 0.126
+    "Infrastructure": 0.4099,
+    "Mining": 0.0624,
+    "Consensus": 0.245,
+    "Network": 0.126,
+    "Mempool": 0.0819,
+    "Script": 0.0672
   },
-  "p2016_posts": 671.0,
-  "modern_posts": 366.0,
+  "p2016_posts": 699.0,
+  "modern_posts": 394.0,
   "p2016_ml_posts": 310.0,
   "p2016_delving_posts": 361.0,
+  "p2016_bnoc_posts": 28.0,
   "modern_ml_posts": 71.0,
   "modern_delving_posts": 295.0,
+  "modern_bnoc_posts": 28.0,
   "is_engineer": true,
   "is_reviewer": true,
   "is_researcher": true,
@@ -127,6 +132,7 @@
   "is_top_50": false,
   "github_url": "https://github.com/ajtowns",
   "delving_url": "https://delvingbitcoin.org/u/ajtowns",
+  "bnoc_url": "https://bnoc.xyz/u/ajtowns",
   "commit_history": {
     "2016": {
       "Build & CI": 0.5,
@@ -389,26 +395,26 @@
       "testing-devtools": 34
     },
     "2025": {
-      "other": 157,
+      "other": 160,
       "covenants": 33,
       "lightning": 23,
       "mempool-fees": 49,
       "mining": 43,
       "script-opcodes": 29,
       "soft-fork-activation": 6,
-      "taproot": 27,
+      "taproot": 28,
       "testing-devtools": 17
     },
     "2026": {
-      "other": 188,
+      "other": 227,
       "covenants": 13,
       "lightning": 4,
-      "mempool-fees": 24,
-      "mining": 44,
+      "mempool-fees": 38,
+      "mining": 65,
       "script-opcodes": 13,
-      "soft-fork-activation": 6,
+      "soft-fork-activation": 8,
       "taproot": 27,
-      "testing-devtools": 22
+      "testing-devtools": 29
     }
   }
 }

@@ -2,6 +2,7 @@
   "display_name": "José Edil Guimarães de Medeiros",
   "github_login_final": "edilmedeiros",
   "delving_username_final": "edil.medeiros",
+  "bnoc_username_final": "edilmedeiros",
   "uuid": "auto_jos_edil_guimar_es_de_medeiros",
   "badges": null,
   "roles": null,
@@ -45,46 +46,52 @@
   "avg_pr_ack_velocity_days": 1.2065239197530864,
   "avg_concept_lead_time_days": 1.2271527777777778,
   "review_reciprocity": 9.5,
-  "hybrid_score": 0.2178,
-  "p2016_hybrid_score": 0.2338,
-  "modern_hybrid_score": 0.3187,
-  "impact_score": 12.0,
-  "p2016_impact_score": 13.0,
-  "modern_impact_score": 17.0,
+  "hybrid_score": 0.23,
+  "p2016_hybrid_score": 0.2512,
+  "modern_hybrid_score": 0.3687,
+  "impact_score": 13.0,
+  "p2016_impact_score": 14.0,
+  "modern_impact_score": 20.0,
   "threads_started": 1.0,
-  "replies_sent": 12.0,
+  "replies_sent": 25.0,
   "ml_threads": 0.0,
   "delving_threads": 1.0,
+  "bnoc_threads": 0.0,
   "ml_responses": 10.0,
   "delving_responses": 2.0,
+  "bnoc_responses": 13.0,
   "first_active": "2024-04-30T07:48:09",
   "last_active": "2026-12-13T14:25:20",
   "dev_type": "Builder",
   "expertise_domains": [
     "Infrastructure",
-    "Consensus",
-    "Mempool"
+    "Network",
+    "Mining"
   ],
   "expertise_by_source": {
+    "discussion": {
+      "Mining": 0.317,
+      "Mempool": 0.268,
+      "Network": 0.415
+    },
     "code": {
       "Infrastructure": 1.0
-    },
-    "discussion": {
-      "Mempool": 0.286,
-      "Consensus": 0.714
     }
   },
   "expertise_domain_scores": {
     "Infrastructure": 0.6,
-    "Mempool": 0.1144,
-    "Consensus": 0.2856
+    "Mining": 0.1268,
+    "Network": 0.166,
+    "Mempool": 0.1072
   },
-  "p2016_posts": 13.0,
-  "modern_posts": 13.0,
+  "p2016_posts": 26.0,
+  "modern_posts": 26.0,
   "p2016_ml_posts": 10.0,
   "p2016_delving_posts": 3.0,
+  "p2016_bnoc_posts": 13.0,
   "modern_ml_posts": 10.0,
   "modern_delving_posts": 3.0,
+  "modern_bnoc_posts": 13.0,
   "is_engineer": true,
   "is_reviewer": true,
   "is_researcher": true,
@@ -101,6 +108,7 @@
   "is_top_50": false,
   "github_url": "https://github.com/edilmedeiros",
   "delving_url": "https://delvingbitcoin.org/u/edil.medeiros",
+  "bnoc_url": "https://bnoc.xyz/u/edilmedeiros",
   "commit_history": {
     "2024": {
       "Documentation": 1.0
@@ -122,24 +130,22 @@
     "2024": {
       "mining": 1,
       "segwit": 1,
-      "other": 1,
-      "testing-devtools": 1
+      "other": 2
     },
     "2025": {
-      "other": 2,
-      "mempool-fees": 1,
-      "soft-fork-activation": 1
+      "other": 3,
+      "mempool-fees": 1
     },
     "2026": {
-      "bip-process": 1,
-      "other": 5,
-      "mempool-fees": 3,
-      "mining": 1,
-      "payment-protocol": 2,
+      "other": 12,
+      "mempool-fees": 7,
+      "mining": 8,
+      "p2p-network": 12,
+      "privacy": 4,
+      "security": 7,
       "segwit": 3,
-      "soft-fork-activation": 1,
-      "taproot": 4,
-      "testing-devtools": 2
+      "spam-filtering": 4,
+      "taproot": 4
     }
   }
 }

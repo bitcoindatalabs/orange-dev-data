@@ -2,6 +2,7 @@
   "display_name": "Lisa Neigut",
   "github_login_final": "niftynei",
   "delving_username_final": "niftynei",
+  "bnoc_username_final": null,
   "uuid": "can_lisa_neigut",
   "badges": {
     "is_maintainer": false,
@@ -53,8 +54,8 @@
   "avg_pr_ack_velocity_days": 10.623526234567901,
   "avg_concept_lead_time_days": 31.716712962962962,
   "review_reciprocity": 1.0,
-  "hybrid_score": 0.1194,
-  "p2016_hybrid_score": 0.1311,
+  "hybrid_score": 0.1196,
+  "p2016_hybrid_score": 0.1312,
   "modern_hybrid_score": 0.0542,
   "impact_score": 7.0,
   "p2016_impact_score": 8.0,
@@ -63,8 +64,10 @@
   "replies_sent": 2.0,
   "ml_threads": 2.0,
   "delving_threads": 3.0,
+  "bnoc_threads": 0.0,
   "ml_responses": 1.0,
   "delving_responses": 1.0,
+  "bnoc_responses": 0.0,
   "first_active": "2021-10-25T21:56:21",
   "last_active": null,
   "dev_type": "Builder",
@@ -74,27 +77,29 @@
     "Script"
   ],
   "expertise_by_source": {
+    "discussion": {
+      "Cryptography": 0.396,
+      "Mempool": 0.302,
+      "Script": 0.302
+    },
     "code": {
       "Infrastructure": 1.0
-    },
-    "discussion": {
-      "Mempool": 0.302,
-      "Script": 0.302,
-      "Cryptography": 0.396
     }
   },
   "expertise_domain_scores": {
     "Infrastructure": 0.6,
+    "Cryptography": 0.1584,
     "Mempool": 0.1208,
-    "Script": 0.1208,
-    "Cryptography": 0.1584
+    "Script": 0.1208
   },
   "p2016_posts": 7.0,
   "modern_posts": 4.0,
   "p2016_ml_posts": 3.0,
   "p2016_delving_posts": 4.0,
+  "p2016_bnoc_posts": 0.0,
   "modern_ml_posts": 0.0,
   "modern_delving_posts": 4.0,
+  "modern_bnoc_posts": 0.0,
   "is_engineer": true,
   "is_reviewer": true,
   "is_researcher": true,

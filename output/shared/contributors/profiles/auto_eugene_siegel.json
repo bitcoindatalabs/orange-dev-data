@@ -2,6 +2,7 @@
   "display_name": "Eugene Siegel",
   "github_login_final": "Crypt-iQ",
   "delving_username_final": "crypt-iq",
+  "bnoc_username_final": "crypt-iq",
   "uuid": "auto_eugene_siegel",
   "badges": {
     "is_maintainer": false,
@@ -55,53 +56,57 @@
   "avg_pr_ack_velocity_days": 6.853411351165981,
   "avg_concept_lead_time_days": 9.126688368055556,
   "review_reciprocity": 2.8974358974358974,
-  "hybrid_score": 0.3949,
-  "p2016_hybrid_score": 0.3949,
-  "modern_hybrid_score": 0.3689,
+  "hybrid_score": 0.4019,
+  "p2016_hybrid_score": 0.4051,
+  "modern_hybrid_score": 0.3958,
   "impact_score": 21.0,
-  "p2016_impact_score": 21.0,
-  "modern_impact_score": 20.0,
+  "p2016_impact_score": 22.0,
+  "modern_impact_score": 21.0,
   "threads_started": 15.0,
-  "replies_sent": 5.0,
+  "replies_sent": 12.0,
   "ml_threads": 0.0,
   "delving_threads": 15.0,
+  "bnoc_threads": 0.0,
   "ml_responses": 0.0,
   "delving_responses": 5.0,
+  "bnoc_responses": 7.0,
   "first_active": null,
   "last_active": null,
   "dev_type": "Builder",
   "expertise_domains": [
     "Infrastructure",
     "Network",
-    "Mempool"
+    "Consensus"
   ],
   "expertise_by_source": {
-    "code": {
-      "Infrastructure": 0.812,
-      "Consensus": 0.037,
-      "Network": 0.151
-    },
     "discussion": {
-      "Mempool": 0.34,
-      "Consensus": 0.277,
-      "Network": 0.383
+      "Mempool": 0.279,
+      "Network": 0.465,
+      "Consensus": 0.256
+    },
+    "code": {
+      "Consensus": 0.037,
+      "Infrastructure": 0.812,
+      "Network": 0.151
     }
   },
   "expertise_domain_scores": {
     "Infrastructure": 0.4872,
-    "Mempool": 0.136,
-    "Consensus": 0.133,
-    "Network": 0.2438
+    "Consensus": 0.1246,
+    "Network": 0.2766,
+    "Mempool": 0.1116
   },
-  "p2016_posts": 20.0,
-  "modern_posts": 20.0,
+  "p2016_posts": 27.0,
+  "modern_posts": 27.0,
   "p2016_ml_posts": 0.0,
   "p2016_delving_posts": 20.0,
+  "p2016_bnoc_posts": 7.0,
   "modern_ml_posts": 0.0,
   "modern_delving_posts": 20.0,
+  "modern_bnoc_posts": 7.0,
   "is_engineer": true,
   "is_reviewer": true,
-  "is_researcher": false,
+  "is_researcher": true,
   "is_bip_author": false,
   "global_first_active": "2019-01-02T21:25:30",
   "global_last_active": "2026-12-15T14:42:41",
@@ -115,6 +120,7 @@
   "is_top_50": false,
   "github_url": "https://github.com/Crypt-iQ",
   "delving_url": "https://delvingbitcoin.org/u/crypt-iq",
+  "bnoc_url": "https://bnoc.xyz/u/crypt-iq",
   "commit_history": {
     "2020": {
       "Build & CI": 3.0,
@@ -174,19 +180,20 @@
       "lightning": 3,
       "mempool-fees": 3,
       "mining": 2,
+      "other": 5,
       "p2p-network": 5,
-      "other": 3,
       "security": 1,
-      "spam-filtering": 3,
+      "spam-filtering": 4,
       "taproot": 3
     },
     "2026": {
       "other": 7,
-      "lightning": 1,
-      "mining": 1,
-      "p2p-network": 1,
-      "security": 2,
-      "taproot": 1
+      "lightning": 2,
+      "mining": 2,
+      "p2p-network": 4,
+      "security": 3,
+      "spam-filtering": 2,
+      "taproot": 2
     }
   }
 }

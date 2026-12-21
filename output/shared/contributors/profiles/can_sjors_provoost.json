@@ -2,6 +2,7 @@
   "display_name": "Sjors Provoost",
   "github_login_final": "Sjors",
   "delving_username_final": "sjors",
+  "bnoc_username_final": null,
   "uuid": "can_sjors_provoost",
   "badges": {
     "is_maintainer": false,
@@ -55,8 +56,8 @@
   "avg_pr_ack_velocity_days": 27.209344076219075,
   "avg_concept_lead_time_days": 38.70062592930522,
   "review_reciprocity": 4.5285714285714285,
-  "hybrid_score": 0.7784,
-  "p2016_hybrid_score": 0.8802,
+  "hybrid_score": 0.7799,
+  "p2016_hybrid_score": 0.8814,
   "modern_hybrid_score": 0.9431,
   "impact_score": 37.0,
   "p2016_impact_score": 41.0,
@@ -65,8 +66,10 @@
   "replies_sent": 117.0,
   "ml_threads": 7.0,
   "delving_threads": 50.0,
+  "bnoc_threads": 0.0,
   "ml_responses": 85.0,
   "delving_responses": 32.0,
+  "bnoc_responses": 0.0,
   "first_active": "2017-09-27T15:20:54",
   "last_active": null,
   "dev_type": "Builder",
@@ -76,17 +79,17 @@
     "Consensus"
   ],
   "expertise_by_source": {
-    "code": {
-      "Infrastructure": 0.698,
-      "Consensus": 0.038,
-      "Wallet": 0.246,
-      "Network": 0.012,
-      "Mempool": 0.001,
-      "Script": 0.005
-    },
     "discussion": {
       "Mining": 0.625,
       "Consensus": 0.375
+    },
+    "code": {
+      "Consensus": 0.038,
+      "Infrastructure": 0.698,
+      "Network": 0.012,
+      "Mempool": 0.001,
+      "Wallet": 0.246,
+      "Script": 0.005
     }
   },
   "expertise_domain_scores": {
@@ -99,8 +102,10 @@
   "modern_posts": 135.0,
   "p2016_ml_posts": 92.0,
   "p2016_delving_posts": 82.0,
+  "p2016_bnoc_posts": 0.0,
   "modern_ml_posts": 56.0,
   "modern_delving_posts": 79.0,
+  "modern_bnoc_posts": 0.0,
   "is_engineer": true,
   "is_reviewer": true,
   "is_researcher": true,

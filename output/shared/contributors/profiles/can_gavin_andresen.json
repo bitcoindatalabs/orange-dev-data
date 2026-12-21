@@ -2,6 +2,7 @@
   "display_name": "Gavin Andresen",
   "github_login_final": "gavinandresen",
   "delving_username_final": null,
+  "bnoc_username_final": null,
   "uuid": "can_gavin_andresen",
   "badges": {
     "is_maintainer": true,
@@ -73,8 +74,10 @@
   "replies_sent": 320.0,
   "ml_threads": 99.0,
   "delving_threads": 0.0,
+  "bnoc_threads": 0.0,
   "ml_responses": 320.0,
   "delving_responses": 0.0,
+  "bnoc_responses": 0.0,
   "first_active": "2011-06-13T13:41:35",
   "last_active": "2017-01-26T11:21:37",
   "dev_type": "Protocol Designer",
@@ -84,37 +87,39 @@
     "Network"
   ],
   "expertise_by_source": {
-    "code": {
-      "Infrastructure": 0.96,
-      "Consensus": 0.004,
-      "Wallet": 0.001,
-      "Network": 0.031,
-      "Mempool": 0.004
-    },
     "discussion": {
-      "Consensus": 0.577,
-      "Ecosystem": 0.423
+      "Ecosystem": 0.423,
+      "Consensus": 0.577
+    },
+    "code": {
+      "Consensus": 0.004,
+      "Infrastructure": 0.96,
+      "Network": 0.031,
+      "Mempool": 0.004,
+      "Wallet": 0.001
     },
     "bips": {
-      "Consensus": 0.417,
       "Infrastructure": 0.167,
       "Network": 0.333,
+      "Consensus": 0.417,
       "Script": 0.083
     }
   },
   "expertise_domain_scores": {
     "Infrastructure": 0.3715,
-    "Consensus": 0.3251,
-    "Script": 0.0415,
     "Ecosystem": 0.0846,
-    "Network": 0.1758
+    "Consensus": 0.3251,
+    "Network": 0.1758,
+    "Script": 0.0415
   },
   "p2016_posts": 25.0,
   "modern_posts": 0.0,
   "p2016_ml_posts": 25.0,
   "p2016_delving_posts": 0.0,
+  "p2016_bnoc_posts": 0.0,
   "modern_ml_posts": 0.0,
   "modern_delving_posts": 0.0,
+  "modern_bnoc_posts": 0.0,
   "is_engineer": true,
   "is_reviewer": true,
   "is_researcher": true,

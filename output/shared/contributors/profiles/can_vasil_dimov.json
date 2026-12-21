@@ -2,6 +2,7 @@
   "display_name": "Vasil Dimov",
   "github_login_final": "vasild",
   "delving_username_final": null,
+  "bnoc_username_final": null,
   "uuid": "can_vasil_dimov",
   "badges": {
     "is_maintainer": false,
@@ -53,9 +54,9 @@
   "avg_pr_ack_velocity_days": 13.379477858861685,
   "avg_concept_lead_time_days": 14.765578406932574,
   "review_reciprocity": 2.98,
-  "hybrid_score": 0.5842,
-  "p2016_hybrid_score": 0.5879,
-  "modern_hybrid_score": 0.5195,
+  "hybrid_score": 0.5843,
+  "p2016_hybrid_score": 0.588,
+  "modern_hybrid_score": 0.5192,
   "impact_score": 30.0,
   "p2016_impact_score": 30.0,
   "modern_impact_score": 27.0,
@@ -63,8 +64,10 @@
   "replies_sent": 4.0,
   "ml_threads": 0.0,
   "delving_threads": 0.0,
+  "bnoc_threads": 0.0,
   "ml_responses": 4.0,
   "delving_responses": 0.0,
+  "bnoc_responses": 0.0,
   "first_active": "2022-02-02T07:30:47",
   "last_active": "2024-04-03T12:24:04",
   "dev_type": "Builder",
@@ -74,32 +77,34 @@
     "Ecosystem"
   ],
   "expertise_by_source": {
-    "code": {
-      "Infrastructure": 0.687,
-      "Consensus": 0.012,
-      "Wallet": 0.012,
-      "Network": 0.277,
-      "Cryptography": 0.001,
-      "Mempool": 0.012
-    },
     "discussion": {
-      "Mempool": 0.222,
       "Ecosystem": 0.333,
+      "Mempool": 0.222,
       "Network": 0.444
+    },
+    "code": {
+      "Consensus": 0.012,
+      "Infrastructure": 0.687,
+      "Network": 0.277,
+      "Mempool": 0.012,
+      "Wallet": 0.012,
+      "Cryptography": 0.001
     }
   },
   "expertise_domain_scores": {
     "Infrastructure": 0.4121,
-    "Mempool": 0.096,
     "Ecosystem": 0.1332,
-    "Network": 0.3437
+    "Network": 0.3437,
+    "Mempool": 0.096
   },
   "p2016_posts": 4.0,
   "modern_posts": 1.0,
   "p2016_ml_posts": 4.0,
   "p2016_delving_posts": 0.0,
+  "p2016_bnoc_posts": 0.0,
   "modern_ml_posts": 1.0,
   "modern_delving_posts": 0.0,
+  "modern_bnoc_posts": 0.0,
   "is_engineer": true,
   "is_reviewer": true,
   "is_researcher": true,

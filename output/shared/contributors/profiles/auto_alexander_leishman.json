@@ -2,6 +2,7 @@
   "display_name": "Alexander Leishman",
   "github_login_final": "leishman",
   "delving_username_final": "leishman",
+  "bnoc_username_final": null,
   "uuid": "auto_alexander_leishman",
   "badges": null,
   "roles": null,
@@ -45,8 +46,8 @@
   "avg_pr_ack_velocity_days": 0.4821527777777778,
   "avg_concept_lead_time_days": 0.9502314814814815,
   "review_reciprocity": 3.0,
-  "hybrid_score": 0.1576,
-  "p2016_hybrid_score": 0.1607,
+  "hybrid_score": 0.1574,
+  "p2016_hybrid_score": 0.1604,
   "modern_hybrid_score": 0.033,
   "impact_score": 9.0,
   "p2016_impact_score": 9.0,
@@ -55,8 +56,10 @@
   "replies_sent": 4.0,
   "ml_threads": 1.0,
   "delving_threads": 1.0,
+  "bnoc_threads": 0.0,
   "ml_responses": 3.0,
   "delving_responses": 1.0,
+  "bnoc_responses": 0.0,
   "first_active": "2014-10-25T16:51:59",
   "last_active": null,
   "dev_type": "Builder",
@@ -66,12 +69,12 @@
     "Cryptography"
   ],
   "expertise_by_source": {
+    "discussion": {
+      "Cryptography": 0.25,
+      "Consensus": 0.75
+    },
     "code": {
       "Infrastructure": 1.0
-    },
-    "discussion": {
-      "Consensus": 0.75,
-      "Cryptography": 0.25
     }
   },
   "expertise_domain_scores": {
@@ -83,8 +86,10 @@
   "modern_posts": 2.0,
   "p2016_ml_posts": 3.0,
   "p2016_delving_posts": 2.0,
+  "p2016_bnoc_posts": 0.0,
   "modern_ml_posts": 0.0,
   "modern_delving_posts": 2.0,
+  "modern_bnoc_posts": 0.0,
   "is_engineer": true,
   "is_reviewer": true,
   "is_researcher": true,

@@ -1,6 +1,6 @@
 {
   "generated_at": "2026-12-20",
-  "contributors_tracked": 7678,
+  "contributors_tracked": 7681,
   "window_reference": {
     "anchor_timestamp": "2026-12-20T23:59:59+00:00",
     "current_window_start": "2026-11-20T23:59:59+00:00",
@@ -98,18 +98,18 @@
       "prs": 697
     },
     "research_activity_30d": {
-      "messages_30d": 932,
-      "previous_30d": 215,
-      "delta_30d": 717,
+      "messages_30d": 1068,
+      "previous_30d": 277,
+      "delta_30d": 791,
       "momentum": "rising",
-      "definition": "Combined Delving Bitcoin and mailing list discussion volume in current 30 days versus previous 30 days."
+      "definition": "Combined Delving Bitcoin, mailing list, and b-NoC discussion volume in current 30 days versus previous 30 days."
     },
     "discussion_voices_30d": {
-      "value": 263,
-      "previous_30d": 107,
-      "delta_30d": 156,
-      "messages_30d": 932,
-      "messages_previous_30d": 215
+      "value": 278,
+      "previous_30d": 116,
+      "delta_30d": 162,
+      "messages_30d": 1068,
+      "messages_previous_30d": 277
     },
     "topic_momentum_30d": {
       "window_days": 30,
@@ -125,9 +125,23 @@
         {
           "topic": "quantum",
           "label": "Quantum",
-          "mentions_30d": 245,
+          "mentions_30d": 248,
           "previous_30d": 36,
-          "delta_30d": 209
+          "delta_30d": 212
+        },
+        {
+          "topic": "security",
+          "label": "Security",
+          "mentions_30d": 44,
+          "previous_30d": 21,
+          "delta_30d": 23
+        },
+        {
+          "topic": "p2p-network",
+          "label": "P2P Network",
+          "mentions_30d": 33,
+          "previous_30d": 15,
+          "delta_30d": 18
         },
         {
           "topic": "wallet-keys",
@@ -135,20 +149,6 @@
           "mentions_30d": 29,
           "previous_30d": 2,
           "delta_30d": 27
-        },
-        {
-          "topic": "mempool-fees",
-          "label": "Mempool Fees",
-          "mentions_30d": 15,
-          "previous_30d": 3,
-          "delta_30d": 12
-        },
-        {
-          "topic": "mining",
-          "label": "Mining",
-          "mentions_30d": 15,
-          "previous_30d": 18,
-          "delta_30d": -3
         }
       ]
     },
@@ -207,6 +207,15 @@
       "definition": "Most-mentioned BIPs in current 7-day discussion window versus previous 7-day baseline.",
       "items": [
         {
+          "bip_id": "110",
+          "title": "Reduced Data Temporary Softfork",
+          "primary_author": "Dathon Ohm",
+          "primary_author_uuid": "auto_dathon_ohm",
+          "mentions_7d": 6,
+          "previous_7d": 0,
+          "delta_7d": 6
+        },
+        {
           "bip_id": "39",
           "title": "Mnemonic code for generating deterministic keys",
           "primary_author": "Marek Palatinus",
@@ -223,15 +232,6 @@
           "mentions_7d": 5,
           "previous_7d": 55,
           "delta_7d": -50
-        },
-        {
-          "bip_id": "361",
-          "title": "Post Quantum Migration and Legacy Signature Sunset",
-          "primary_author": "Jameson Lopp",
-          "primary_author_uuid": "can_jameson_lopp",
-          "mentions_7d": 4,
-          "previous_7d": 3,
-          "delta_7d": 1
         }
       ]
     },
@@ -242,18 +242,18 @@
       "prs": 697
     },
     "research_activity_7d": {
-      "messages_7d": 74,
-      "previous_7d": 662,
-      "delta_7d": -588,
+      "messages_7d": 92,
+      "previous_7d": 690,
+      "delta_7d": -598,
       "momentum": "cooling",
-      "definition": "Combined Delving Bitcoin and mailing list discussion volume in current 7 days versus previous 7 days."
+      "definition": "Combined Delving Bitcoin, mailing list, and b-NoC discussion volume in current 7 days versus previous 7 days."
     },
     "discussion_voices_7d": {
-      "value": 33,
-      "previous_7d": 193,
-      "delta_7d": -160,
-      "messages_7d": 74,
-      "messages_previous_7d": 662
+      "value": 38,
+      "previous_7d": 200,
+      "delta_7d": -162,
+      "messages_7d": 92,
+      "messages_previous_7d": 690
     },
     "topic_momentum_7d": {
       "window_days": 7,
@@ -263,8 +263,8 @@
           "topic": "quantum",
           "label": "Quantum",
           "mentions_7d": 21,
-          "previous_7d": 137,
-          "delta_7d": -116
+          "previous_7d": 140,
+          "delta_7d": -119
         },
         {
           "topic": "taproot",
@@ -281,18 +281,18 @@
           "delta_7d": 5
         },
         {
-          "topic": "multisig-threshold",
-          "label": "Multisig Threshold",
-          "mentions_7d": 3,
-          "previous_7d": 0,
+          "topic": "mining",
+          "label": "Mining",
+          "mentions_7d": 6,
+          "previous_7d": 3,
           "delta_7d": 3
         },
         {
-          "topic": "core-dev",
-          "label": "Core Dev",
-          "mentions_7d": 3,
-          "previous_7d": 2,
-          "delta_7d": 1
+          "topic": "hard-fork-block-size",
+          "label": "Hard Fork Block Size",
+          "mentions_7d": 5,
+          "previous_7d": 0,
+          "delta_7d": 5
         }
       ]
     },
@@ -300,24 +300,29 @@
       "definition": "Random selection of top retired contributors by impact score to feature as ecosystem veterans.",
       "items": [
         {
-          "uuid": "auto_cryptaxe",
-          "display_name": "Cryptaxe",
-          "impact_score": 36.0
-        },
-        {
-          "uuid": "auto_upal_chakraborty",
-          "display_name": "Upal Chakraborty",
-          "impact_score": 23.0
-        },
-        {
-          "uuid": "auto_robert_spigler",
-          "display_name": "Robert Spigler",
+          "uuid": "auto_manuel_ar_oz",
+          "display_name": "Manuel Ar\u00e1oz",
           "impact_score": 29.0
         },
         {
-          "uuid": "can_chris_moore",
-          "display_name": "Chris Moore",
-          "impact_score": 55.0
+          "uuid": "auto_stefan_thomas",
+          "display_name": "Stefan Thomas",
+          "impact_score": 25.0
+        },
+        {
+          "uuid": "can_john_newbery",
+          "display_name": "John Newbery",
+          "impact_score": 33.0
+        },
+        {
+          "uuid": "auto_dhruv_mehta",
+          "display_name": "Dhruv Mehta",
+          "impact_score": 33.0
+        },
+        {
+          "uuid": "can_amir_taaki",
+          "display_name": "Amir Taaki",
+          "impact_score": 51.0
         }
       ]
     }
@@ -336,13 +341,13 @@
     ]
   },
   "sources": {
-    "registry_index": "/home/sorukumar/dev/github/orange-dev-data/output/shared/contributors/registry_index.json",
+    "registry_index": "output/shared/contributors/registry_index.json",
     "review_events": [
-      "/home/sorukumar/dev/github/orange-dev-data/data/raw/github_review_events.parquet",
-      "/home/sorukumar/dev/github/orange-dev-data/data/raw/bips_review_events.parquet"
+      "data/raw/github_review_events.parquet",
+      "data/raw/bips_review_events.parquet"
     ],
-    "social_combined": "/home/sorukumar/dev/github/orange-dev-data/data/raw/social_combined.parquet",
-    "social_threads": "/home/sorukumar/dev/github/orange-dev-data/data/enriched/social_threads.parquet",
-    "bips_ui": "/home/sorukumar/dev/github/orange-dev-data/output/tracker/bips_ui.json"
+    "social_combined": "data/raw/social_combined.parquet",
+    "social_threads": "data/enriched/social_threads.parquet",
+    "bips_ui": "output/tracker/bips_ui.json"
   }
 }

@@ -2,6 +2,7 @@
   "display_name": "Strakeljahn",
   "github_login_final": null,
   "delving_username_final": "jorisstrakeljahn",
+  "bnoc_username_final": "jorisstrakeljahn",
   "uuid": "auto_strakeljahn",
   "badges": null,
   "roles": null,
@@ -45,37 +46,48 @@
   "avg_pr_ack_velocity_days": null,
   "avg_concept_lead_time_days": null,
   "review_reciprocity": null,
-  "hybrid_score": 0.0,
-  "p2016_hybrid_score": 0.0,
-  "modern_hybrid_score": 0.0,
-  "impact_score": 0.0,
-  "p2016_impact_score": 0.0,
-  "modern_impact_score": 0.0,
-  "threads_started": 1.0,
-  "replies_sent": 1.0,
+  "hybrid_score": 0.0108,
+  "p2016_hybrid_score": 0.0157,
+  "modern_hybrid_score": 0.0456,
+  "impact_score": 1.0,
+  "p2016_impact_score": 1.0,
+  "modern_impact_score": 3.0,
+  "threads_started": 3.0,
+  "replies_sent": 11.0,
   "ml_threads": 0.0,
   "delving_threads": 1.0,
+  "bnoc_threads": 2.0,
   "ml_responses": 0.0,
   "delving_responses": 1.0,
+  "bnoc_responses": 10.0,
   "first_active": null,
   "last_active": null,
   "dev_type": "Participant",
   "expertise_domains": [
-    "Infrastructure"
+    "Network",
+    "Mining"
   ],
-  "expertise_by_source": {},
-  "expertise_domain_scores": {
-    "Infrastructure": 1.0
+  "expertise_by_source": {
+    "discussion": {
+      "Mining": 0.45,
+      "Network": 0.55
+    }
   },
-  "p2016_posts": 2.0,
-  "modern_posts": 2.0,
+  "expertise_domain_scores": {
+    "Mining": 0.45,
+    "Network": 0.55
+  },
+  "p2016_posts": 14.0,
+  "modern_posts": 14.0,
   "p2016_ml_posts": 0.0,
   "p2016_delving_posts": 2.0,
+  "p2016_bnoc_posts": 12.0,
   "modern_ml_posts": 0.0,
   "modern_delving_posts": 2.0,
+  "modern_bnoc_posts": 12.0,
   "is_engineer": false,
   "is_reviewer": false,
-  "is_researcher": false,
+  "is_researcher": true,
   "is_bip_author": false,
   "global_first_active": null,
   "global_last_active": null,
@@ -85,24 +97,28 @@
   "github_twitter": null,
   "github_blog": null,
   "github_followers": null,
-  "activity_status": "",
+  "activity_status": "Active",
   "is_top_50": false,
   "delving_url": "https://delvingbitcoin.org/u/jorisstrakeljahn",
+  "bnoc_url": "https://bnoc.xyz/u/jorisstrakeljahn",
   "first_message": {
-    "source": "delving",
-    "subject": "ASmap dashboard: tracking the asmap-data history against the observed network",
-    "date": "2026-06-25",
-    "link": "https://delvingbitcoin.org/t/asmap-dashboard-tracking-the-asmap-data-history-against-the-observed-network/2652/1"
+    "source": "bnoc",
+    "subject": "ASmap dashboard: first version, looking for feedback",
+    "date": "2026-06-15",
+    "link": "https://bnoc.xyz/t/asmap-dashboard-first-version-looking-for-feedback/140/1"
   },
   "last_message": {
-    "source": "delving",
-    "subject": "Re: ASmap dashboard: tracking the asmap-data history against the observed network",
-    "date": "2026-06-26",
-    "link": "https://delvingbitcoin.org/t/asmap-dashboard-tracking-the-asmap-data-history-against-the-observed-network/2652/3"
+    "source": "bnoc",
+    "subject": "Re: Wiki: Resources for monitoring and network data",
+    "date": "2026-12-08",
+    "link": "https://bnoc.xyz/t/wiki-resources-for-monitoring-and-network-data/37/10"
   },
   "social_history": {
     "2026": {
-      "other": 2
+      "mining": 4,
+      "other": 3,
+      "p2p-network": 6,
+      "spam-filtering": 3
     }
   }
 }

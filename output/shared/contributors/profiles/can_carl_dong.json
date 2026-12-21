@@ -2,6 +2,7 @@
   "display_name": "Carl Dong",
   "github_login_final": "dongcarl",
   "delving_username_final": "dongcarl",
+  "bnoc_username_final": null,
   "uuid": "can_carl_dong",
   "badges": {
     "is_maintainer": true,
@@ -63,8 +64,8 @@
   "avg_pr_ack_velocity_days": 6.7681894465488215,
   "avg_concept_lead_time_days": 9.136084150326797,
   "review_reciprocity": 1.7887323943661972,
-  "hybrid_score": 1.5762,
-  "p2016_hybrid_score": 0.5792,
+  "hybrid_score": 1.576,
+  "p2016_hybrid_score": 0.5788,
   "modern_hybrid_score": 0.2685,
   "impact_score": 61.0,
   "p2016_impact_score": 29.0,
@@ -73,8 +74,10 @@
   "replies_sent": 1.0,
   "ml_threads": 0.0,
   "delving_threads": 1.0,
+  "bnoc_threads": 0.0,
   "ml_responses": 1.0,
   "delving_responses": 0.0,
+  "bnoc_responses": 0.0,
   "first_active": "2019-11-18T10:44:00",
   "last_active": null,
   "dev_type": "Builder",
@@ -84,32 +87,34 @@
     "Consensus"
   ],
   "expertise_by_source": {
-    "code": {
-      "Infrastructure": 0.798,
-      "Consensus": 0.152,
-      "Wallet": 0.002,
-      "Network": 0.028,
-      "Mempool": 0.017,
-      "Script": 0.003
-    },
     "discussion": {
       "Mining": 0.194,
       "Network": 0.806
+    },
+    "code": {
+      "Consensus": 0.152,
+      "Infrastructure": 0.798,
+      "Network": 0.028,
+      "Mempool": 0.017,
+      "Wallet": 0.002,
+      "Script": 0.003
     }
   },
   "expertise_domain_scores": {
     "Infrastructure": 0.4788,
     "Mining": 0.0776,
-    "Mempool": 0.0102,
     "Consensus": 0.0912,
-    "Network": 0.3392
+    "Network": 0.3392,
+    "Mempool": 0.0102
   },
   "p2016_posts": 2.0,
   "modern_posts": 1.0,
   "p2016_ml_posts": 1.0,
   "p2016_delving_posts": 1.0,
+  "p2016_bnoc_posts": 0.0,
   "modern_ml_posts": 0.0,
   "modern_delving_posts": 1.0,
+  "modern_bnoc_posts": 0.0,
   "is_engineer": true,
   "is_reviewer": true,
   "is_researcher": true,

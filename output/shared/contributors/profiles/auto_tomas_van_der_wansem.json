@@ -2,6 +2,7 @@
   "display_name": "Tomas van der Wansem",
   "github_login_final": "tomasvdw",
   "delving_username_final": null,
+  "bnoc_username_final": null,
   "uuid": "auto_tomas_van_der_wansem",
   "badges": null,
   "roles": null,
@@ -46,7 +47,7 @@
   "avg_concept_lead_time_days": 0.8372164351851852,
   "review_reciprocity": 0.5,
   "hybrid_score": 0.1101,
-  "p2016_hybrid_score": 0.1292,
+  "p2016_hybrid_score": 0.129,
   "modern_hybrid_score": 0.025,
   "impact_score": 6.0,
   "p2016_impact_score": 7.0,
@@ -55,8 +56,10 @@
   "replies_sent": 21.0,
   "ml_threads": 7.0,
   "delving_threads": 0.0,
+  "bnoc_threads": 0.0,
   "ml_responses": 21.0,
   "delving_responses": 0.0,
+  "bnoc_responses": 0.0,
   "first_active": "2015-12-30T10:35:17",
   "last_active": "2017-09-29T08:14:03",
   "dev_type": "Builder",
@@ -66,27 +69,29 @@
     "Network"
   ],
   "expertise_by_source": {
+    "discussion": {
+      "Network": 0.5,
+      "Consensus": 0.5
+    },
     "code": {
       "Infrastructure": 0.5,
       "Wallet": 0.5
-    },
-    "discussion": {
-      "Consensus": 0.5,
-      "Network": 0.5
     }
   },
   "expertise_domain_scores": {
     "Infrastructure": 0.3,
     "Consensus": 0.2,
-    "Wallet": 0.3,
-    "Network": 0.2
+    "Network": 0.2,
+    "Wallet": 0.3
   },
   "p2016_posts": 26.0,
   "modern_posts": 0.0,
   "p2016_ml_posts": 26.0,
   "p2016_delving_posts": 0.0,
+  "p2016_bnoc_posts": 0.0,
   "modern_ml_posts": 0.0,
   "modern_delving_posts": 0.0,
+  "modern_bnoc_posts": 0.0,
   "is_engineer": true,
   "is_reviewer": true,
   "is_researcher": true,

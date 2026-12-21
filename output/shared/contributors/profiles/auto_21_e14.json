@@ -2,6 +2,7 @@
   "display_name": "21 e14",
   "github_login_final": null,
   "delving_username_final": null,
+  "bnoc_username_final": null,
   "uuid": "auto_21_e14",
   "badges": null,
   "roles": null,
@@ -45,7 +46,7 @@
   "avg_pr_ack_velocity_days": null,
   "avg_concept_lead_time_days": null,
   "review_reciprocity": null,
-  "hybrid_score": 0.1536,
+  "hybrid_score": 0.1533,
   "p2016_hybrid_score": 0.0928,
   "modern_hybrid_score": 0.0,
   "impact_score": 9.0,
@@ -55,8 +56,10 @@
   "replies_sent": 4.0,
   "ml_threads": 4.0,
   "delving_threads": 0.0,
+  "bnoc_threads": 0.0,
   "ml_responses": 4.0,
   "delving_responses": 0.0,
+  "bnoc_responses": 0.0,
   "first_active": "2014-08-19T21:23:34",
   "last_active": "2015-05-07T18:05:29",
   "dev_type": "Builder",
@@ -66,30 +69,32 @@
     "Ecosystem"
   ],
   "expertise_by_source": {
+    "discussion": {
+      "Ecosystem": 0.5,
+      "Consensus": 0.5
+    },
     "code": {
-      "Infrastructure": 0.765,
       "Consensus": 0.182,
+      "Infrastructure": 0.765,
       "Network": 0.023,
       "Mempool": 0.03
-    },
-    "discussion": {
-      "Consensus": 0.5,
-      "Ecosystem": 0.5
     }
   },
   "expertise_domain_scores": {
     "Infrastructure": 0.459,
-    "Mempool": 0.018,
-    "Consensus": 0.3092,
     "Ecosystem": 0.2,
-    "Network": 0.0138
+    "Consensus": 0.3092,
+    "Network": 0.0138,
+    "Mempool": 0.018
   },
   "p2016_posts": 0.0,
   "modern_posts": 0.0,
   "p2016_ml_posts": 0.0,
   "p2016_delving_posts": 0.0,
+  "p2016_bnoc_posts": 0.0,
   "modern_ml_posts": 0.0,
   "modern_delving_posts": 0.0,
+  "modern_bnoc_posts": 0.0,
   "is_engineer": true,
   "is_reviewer": false,
   "is_researcher": true,

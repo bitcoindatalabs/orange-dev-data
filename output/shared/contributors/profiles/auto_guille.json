@@ -1,8 +1,9 @@
 {
-  "display_name": "Anonymous_6612",
+  "display_name": "Guille",
   "github_login_final": null,
-  "delving_username_final": "willcl-ark",
-  "uuid": "auto_6612",
+  "delving_username_final": null,
+  "bnoc_username_final": "guischet",
+  "uuid": "auto_guille",
   "badges": null,
   "roles": null,
   "total_commits": 0.0,
@@ -45,44 +46,51 @@
   "avg_pr_ack_velocity_days": null,
   "avg_concept_lead_time_days": null,
   "review_reciprocity": null,
-  "hybrid_score": 0.0,
-  "p2016_hybrid_score": 0.0,
-  "modern_hybrid_score": 0.0,
+  "hybrid_score": 0.0053,
+  "p2016_hybrid_score": 0.0077,
+  "modern_hybrid_score": 0.0205,
   "impact_score": 0.0,
   "p2016_impact_score": 0.0,
-  "modern_impact_score": 0.0,
-  "threads_started": 5.0,
-  "replies_sent": 1.0,
+  "modern_impact_score": 1.0,
+  "threads_started": 0.0,
+  "replies_sent": 6.0,
   "ml_threads": 0.0,
-  "delving_threads": 5.0,
+  "delving_threads": 0.0,
+  "bnoc_threads": 0.0,
   "ml_responses": 0.0,
-  "delving_responses": 1.0,
+  "delving_responses": 0.0,
+  "bnoc_responses": 6.0,
   "first_active": null,
   "last_active": null,
   "dev_type": "Participant",
   "expertise_domains": [
+    "L2",
     "Mining",
-    "Network"
+    "Ecosystem"
   ],
   "expertise_by_source": {
     "discussion": {
-      "Mining": 0.561,
-      "Network": 0.439
+      "Mining": 0.29,
+      "Ecosystem": 0.242,
+      "L2": 0.468
     }
   },
   "expertise_domain_scores": {
-    "Mining": 0.561,
-    "Network": 0.439
+    "Mining": 0.29,
+    "Ecosystem": 0.242,
+    "L2": 0.468
   },
   "p2016_posts": 6.0,
   "modern_posts": 6.0,
   "p2016_ml_posts": 0.0,
-  "p2016_delving_posts": 6.0,
+  "p2016_delving_posts": 0.0,
+  "p2016_bnoc_posts": 6.0,
   "modern_ml_posts": 0.0,
-  "modern_delving_posts": 6.0,
+  "modern_delving_posts": 0.0,
+  "modern_bnoc_posts": 6.0,
   "is_engineer": false,
   "is_reviewer": false,
-  "is_researcher": false,
+  "is_researcher": true,
   "is_bip_author": false,
   "global_first_active": null,
   "global_last_active": null,
@@ -92,33 +100,30 @@
   "github_twitter": null,
   "github_blog": null,
   "github_followers": null,
-  "activity_status": "",
+  "activity_status": "Active",
   "is_top_50": false,
-  "delving_url": "https://delvingbitcoin.org/u/willcl-ark",
+  "bnoc_url": "https://bnoc.xyz/u/guischet",
   "first_message": {
-    "source": "delving",
-    "subject": "Re: Bitcointap: an strace-like tool for bitcoin ebpf USDT tracepoints",
-    "date": "2025-05-15",
-    "link": "https://delvingbitcoin.org/t/bitcointap-an-strace-like-tool-for-bitcoin-ebpf-usdt-tracepoints/1694/2"
+    "source": "bnoc",
+    "subject": "Re: A BNOC data share?",
+    "date": "2026-04-13",
+    "link": "https://bnoc.xyz/t/a-bnoc-data-share/114/3"
   },
   "last_message": {
-    "source": "delving",
-    "subject": "Re: TCP hole punching for Bitcoin nodes behind home NATs?",
-    "date": "2026-05-18",
-    "link": "https://delvingbitcoin.org/t/tcp-hole-punching-for-bitcoin-nodes-behind-home-nats/2497/17"
+    "source": "bnoc",
+    "subject": "Re: Brainstorming: What data to collect and monitor during the BIP-110 & BIP-300 forks in August 2026?",
+    "date": "2026-09-16",
+    "link": "https://bnoc.xyz/t/brainstorming-what-data-to-collect-and-monitor-during-the-bip-110-bip-300-forks-in-august-2026/139/27"
   },
   "social_history": {
-    "2025": {
-      "mining": 1
-    },
     "2026": {
-      "core-dev": 2,
-      "lightning": 1,
-      "mempool-fees": 2,
-      "mining": 3,
-      "p2p-network": 2,
-      "payment-protocol": 2,
-      "security": 3
+      "ecash": 5,
+      "mining": 6,
+      "ordinals-inscriptions": 5,
+      "payment-protocol": 1,
+      "privacy": 1,
+      "sidechains-drivechain": 5,
+      "soft-fork-activation": 5
     }
   }
 }

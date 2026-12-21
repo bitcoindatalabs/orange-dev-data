@@ -2,6 +2,7 @@
   "display_name": "Drak",
   "github_login_final": "btcdrak",
   "delving_username_final": null,
+  "bnoc_username_final": null,
   "uuid": "can_drak",
   "badges": {
     "is_maintainer": false,
@@ -57,18 +58,20 @@
   "avg_pr_ack_velocity_days": 15.437886854657688,
   "avg_concept_lead_time_days": 23.749498456790125,
   "review_reciprocity": 5.855072463768116,
-  "hybrid_score": 1.6798,
-  "p2016_hybrid_score": 1.2568,
+  "hybrid_score": 1.678,
+  "p2016_hybrid_score": 1.256,
   "modern_hybrid_score": 0.1287,
-  "impact_score": 64.0,
+  "impact_score": 63.0,
   "p2016_impact_score": 53.0,
   "modern_impact_score": 7.0,
   "threads_started": 11.0,
   "replies_sent": 160.0,
   "ml_threads": 11.0,
   "delving_threads": 0.0,
+  "bnoc_threads": 0.0,
   "ml_responses": 160.0,
   "delving_responses": 0.0,
+  "bnoc_responses": 0.0,
   "first_active": "2013-11-05T16:15:27",
   "last_active": "2018-03-07T02:19:57",
   "dev_type": "Protocol Designer",
@@ -78,20 +81,20 @@
     "Mining"
   ],
   "expertise_by_source": {
-    "code": {
-      "Infrastructure": 0.844,
-      "Consensus": 0.063,
-      "Network": 0.025,
-      "Mempool": 0.013,
-      "Script": 0.056
-    },
     "discussion": {
       "Mining": 0.345,
       "Consensus": 0.655
     },
+    "code": {
+      "Consensus": 0.063,
+      "Infrastructure": 0.844,
+      "Network": 0.025,
+      "Mempool": 0.013,
+      "Script": 0.056
+    },
     "bips": {
-      "Consensus": 0.857,
-      "Infrastructure": 0.143
+      "Infrastructure": 0.143,
+      "Consensus": 0.857
     }
   },
   "expertise_domain_scores": {
@@ -104,8 +107,10 @@
   "modern_posts": 0.0,
   "p2016_ml_posts": 18.0,
   "p2016_delving_posts": 0.0,
+  "p2016_bnoc_posts": 0.0,
   "modern_ml_posts": 0.0,
   "modern_delving_posts": 0.0,
+  "modern_bnoc_posts": 0.0,
   "is_engineer": true,
   "is_reviewer": true,
   "is_researcher": true,

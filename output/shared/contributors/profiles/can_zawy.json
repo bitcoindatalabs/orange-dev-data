@@ -2,6 +2,7 @@
   "display_name": "Zawy",
   "github_login_final": "zawy12",
   "delving_username_final": "zawy",
+  "bnoc_username_final": "zawy12",
   "uuid": "can_zawy",
   "badges": null,
   "roles": null,
@@ -45,18 +46,20 @@
   "avg_pr_ack_velocity_days": null,
   "avg_concept_lead_time_days": null,
   "review_reciprocity": null,
-  "hybrid_score": 0.059,
-  "p2016_hybrid_score": 0.0751,
-  "modern_hybrid_score": 0.0441,
-  "impact_score": 3.0,
+  "hybrid_score": 0.0602,
+  "p2016_hybrid_score": 0.0767,
+  "modern_hybrid_score": 0.0541,
+  "impact_score": 4.0,
   "p2016_impact_score": 4.0,
   "modern_impact_score": 3.0,
   "threads_started": 46.0,
-  "replies_sent": 53.0,
+  "replies_sent": 57.0,
   "ml_threads": 10.0,
   "delving_threads": 36.0,
+  "bnoc_threads": 0.0,
   "ml_responses": 5.0,
   "delving_responses": 48.0,
+  "bnoc_responses": 4.0,
   "first_active": "2017-10-09T16:26:50",
   "last_active": null,
   "dev_type": "Participant",
@@ -66,20 +69,22 @@
   ],
   "expertise_by_source": {
     "discussion": {
-      "Mining": 0.712,
-      "Consensus": 0.288
+      "Mining": 0.717,
+      "Consensus": 0.283
     }
   },
   "expertise_domain_scores": {
-    "Mining": 0.712,
-    "Consensus": 0.288
+    "Mining": 0.717,
+    "Consensus": 0.283
   },
-  "p2016_posts": 99.0,
-  "modern_posts": 84.0,
+  "p2016_posts": 103.0,
+  "modern_posts": 88.0,
   "p2016_ml_posts": 15.0,
   "p2016_delving_posts": 84.0,
+  "p2016_bnoc_posts": 4.0,
   "modern_ml_posts": 0.0,
   "modern_delving_posts": 84.0,
+  "modern_bnoc_posts": 4.0,
   "is_engineer": false,
   "is_reviewer": true,
   "is_researcher": true,
@@ -96,6 +101,7 @@
   "is_top_50": false,
   "github_url": "https://github.com/zawy12",
   "delving_url": "https://delvingbitcoin.org/u/zawy",
+  "bnoc_url": "https://bnoc.xyz/u/zawy12",
   "first_message": {
     "source": "mailing_list",
     "subject": "[bitcoin-dev] New difficulty algorithm needed for SegWit2x fork?",
@@ -142,7 +148,8 @@
     },
     "2026": {
       "consensus-cleanup": 18,
-      "mining": 18,
+      "mempool-fees": 4,
+      "mining": 22,
       "spam-filtering": 18,
       "testing-devtools": 18
     }

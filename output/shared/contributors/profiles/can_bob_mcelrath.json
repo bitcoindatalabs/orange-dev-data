@@ -2,6 +2,7 @@
   "display_name": "Bob McElrath",
   "github_login_final": "mcelrath",
   "delving_username_final": "mcelrath",
+  "bnoc_username_final": null,
   "uuid": "can_bob_mcelrath",
   "badges": null,
   "roles": null,
@@ -45,8 +46,8 @@
   "avg_pr_ack_velocity_days": 1.7416782407407407,
   "avg_concept_lead_time_days": 2.607366898148148,
   "review_reciprocity": 1.25,
-  "hybrid_score": 0.2251,
-  "p2016_hybrid_score": 0.2131,
+  "hybrid_score": 0.2247,
+  "p2016_hybrid_score": 0.2123,
   "modern_hybrid_score": 0.0396,
   "impact_score": 13.0,
   "p2016_impact_score": 12.0,
@@ -55,8 +56,10 @@
   "replies_sent": 42.0,
   "ml_threads": 4.0,
   "delving_threads": 12.0,
+  "bnoc_threads": 0.0,
   "ml_responses": 23.0,
   "delving_responses": 19.0,
+  "bnoc_responses": 0.0,
   "first_active": "2014-08-10T09:07:19",
   "last_active": null,
   "dev_type": "Builder",
@@ -66,29 +69,31 @@
     "Mempool"
   ],
   "expertise_by_source": {
-    "code": {
-      "Infrastructure": 0.945,
-      "Consensus": 0.055
-    },
     "discussion": {
       "Mining": 0.679,
       "Mempool": 0.189,
       "Network": 0.132
+    },
+    "code": {
+      "Consensus": 0.055,
+      "Infrastructure": 0.945
     }
   },
   "expertise_domain_scores": {
     "Infrastructure": 0.567,
     "Mining": 0.2716,
-    "Mempool": 0.0756,
     "Consensus": 0.033,
-    "Network": 0.0528
+    "Network": 0.0528,
+    "Mempool": 0.0756
   },
   "p2016_posts": 47.0,
   "modern_posts": 31.0,
   "p2016_ml_posts": 16.0,
   "p2016_delving_posts": 31.0,
+  "p2016_bnoc_posts": 0.0,
   "modern_ml_posts": 0.0,
   "modern_delving_posts": 31.0,
+  "modern_bnoc_posts": 0.0,
   "is_engineer": true,
   "is_reviewer": true,
   "is_researcher": true,

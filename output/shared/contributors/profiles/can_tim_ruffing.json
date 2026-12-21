@@ -2,6 +2,7 @@
   "display_name": "Tim Ruffing",
   "github_login_final": "real-or-random",
   "delving_username_final": "real-or-random",
+  "bnoc_username_final": null,
   "uuid": "can_tim_ruffing",
   "badges": {
     "is_maintainer": false,
@@ -59,9 +60,9 @@
   "avg_pr_ack_velocity_days": 9.507576108305276,
   "avg_concept_lead_time_days": 31.148193226120863,
   "review_reciprocity": 4.172897196261682,
-  "hybrid_score": 1.487,
-  "p2016_hybrid_score": 1.5307,
-  "modern_hybrid_score": 1.0027,
+  "hybrid_score": 1.4867,
+  "p2016_hybrid_score": 1.5299,
+  "modern_hybrid_score": 1.0032,
   "impact_score": 59.0,
   "p2016_impact_score": 60.0,
   "modern_impact_score": 45.0,
@@ -69,8 +70,10 @@
   "replies_sent": 70.0,
   "ml_threads": 6.0,
   "delving_threads": 6.0,
+  "bnoc_threads": 0.0,
   "ml_responses": 57.0,
   "delving_responses": 13.0,
+  "bnoc_responses": 0.0,
   "first_active": "2014-08-06T17:22:31",
   "last_active": null,
   "dev_type": "Protocol Designer",
@@ -80,14 +83,14 @@
     "Consensus"
   ],
   "expertise_by_source": {
+    "discussion": {
+      "Cryptography": 0.481,
+      "Consensus": 0.519
+    },
     "code": {
       "Infrastructure": 0.988,
-      "Wallet": 0.008,
-      "Network": 0.004
-    },
-    "discussion": {
-      "Consensus": 0.519,
-      "Cryptography": 0.481
+      "Network": 0.004,
+      "Wallet": 0.008
     },
     "bips": {
       "Infrastructure": 0.75,
@@ -104,8 +107,10 @@
   "modern_posts": 33.0,
   "p2016_ml_posts": 59.0,
   "p2016_delving_posts": 19.0,
+  "p2016_bnoc_posts": 0.0,
   "modern_ml_posts": 14.0,
   "modern_delving_posts": 19.0,
+  "modern_bnoc_posts": 0.0,
   "is_engineer": true,
   "is_reviewer": true,
   "is_researcher": true,

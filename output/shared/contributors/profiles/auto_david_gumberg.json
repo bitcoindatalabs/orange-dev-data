@@ -2,6 +2,7 @@
   "display_name": "David Gumberg",
   "github_login_final": "davidgumberg",
   "delving_username_final": "davidgumberg",
+  "bnoc_username_final": "davidgumberg",
   "uuid": "auto_david_gumberg",
   "badges": {
     "ecosystem_contributor": true,
@@ -48,55 +49,59 @@
   "avg_pr_ack_velocity_days": 10.62573688271605,
   "avg_concept_lead_time_days": 4.26253432311622,
   "review_reciprocity": 5.979166666666667,
-  "hybrid_score": 0.4844,
-  "p2016_hybrid_score": 0.4861,
-  "modern_hybrid_score": 0.4962,
-  "impact_score": 25.0,
-  "p2016_impact_score": 25.0,
-  "modern_impact_score": 26.0,
-  "threads_started": 5.0,
-  "replies_sent": 7.0,
+  "hybrid_score": 0.4909,
+  "p2016_hybrid_score": 0.4955,
+  "modern_hybrid_score": 0.5227,
+  "impact_score": 26.0,
+  "p2016_impact_score": 26.0,
+  "modern_impact_score": 27.0,
+  "threads_started": 6.0,
+  "replies_sent": 10.0,
   "ml_threads": 0.0,
   "delving_threads": 5.0,
+  "bnoc_threads": 1.0,
   "ml_responses": 0.0,
   "delving_responses": 7.0,
+  "bnoc_responses": 3.0,
   "first_active": null,
   "last_active": null,
   "dev_type": "Builder",
   "expertise_domains": [
     "Infrastructure",
     "Network",
-    "Wallet"
+    "Consensus"
   ],
   "expertise_by_source": {
+    "discussion": {
+      "Mempool": 0.233,
+      "Network": 0.419,
+      "Consensus": 0.349
+    },
     "code": {
       "Infrastructure": 0.717,
-      "Wallet": 0.227,
       "Network": 0.027,
-      "Cryptography": 0.018,
       "Mempool": 0.009,
-      "Script": 0.002
-    },
-    "discussion": {
-      "Mempool": 0.289,
-      "Consensus": 0.333,
-      "Network": 0.378
+      "Wallet": 0.227,
+      "Script": 0.002,
+      "Cryptography": 0.018
     }
   },
   "expertise_domain_scores": {
-    "Infrastructure": 0.4302,
-    "Mempool": 0.121,
-    "Consensus": 0.1332,
-    "Wallet": 0.1362,
+    "Infrastructure": 0.43,
+    "Consensus": 0.1395,
     "Cryptography": 0.0108,
-    "Network": 0.1674
+    "Network": 0.1837,
+    "Mempool": 0.0986,
+    "Wallet": 0.1361
   },
-  "p2016_posts": 12.0,
-  "modern_posts": 12.0,
+  "p2016_posts": 16.0,
+  "modern_posts": 16.0,
   "p2016_ml_posts": 0.0,
   "p2016_delving_posts": 12.0,
+  "p2016_bnoc_posts": 4.0,
   "modern_ml_posts": 0.0,
   "modern_delving_posts": 12.0,
+  "modern_bnoc_posts": 4.0,
   "is_engineer": true,
   "is_reviewer": true,
   "is_researcher": true,
@@ -113,6 +118,7 @@
   "is_top_50": false,
   "github_url": "https://github.com/davidgumberg",
   "delving_url": "https://delvingbitcoin.org/u/davidgumberg",
+  "bnoc_url": "https://bnoc.xyz/u/davidgumberg",
   "commit_history": {
     "2012": {
       "GUI": 1.0
@@ -174,12 +180,13 @@
       "taproot": 5
     },
     "2026": {
-      "other": 13,
+      "other": 17,
       "covenants": 3,
-      "mining": 1,
+      "mempool-fees": 2,
+      "mining": 3,
       "multisig-threshold": 3,
-      "p2p-network": 1,
-      "taproot": 3
+      "p2p-network": 3,
+      "taproot": 5
     }
   }
 }

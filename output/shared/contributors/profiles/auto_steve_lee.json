@@ -2,6 +2,7 @@
   "display_name": "Steve Lee",
   "github_login_final": "moneyball",
   "delving_username_final": "moneyball",
+  "bnoc_username_final": null,
   "uuid": "auto_steve_lee",
   "badges": null,
   "roles": null,
@@ -45,9 +46,9 @@
   "avg_pr_ack_velocity_days": 8.067372685185186,
   "avg_concept_lead_time_days": null,
   "review_reciprocity": 4.333333333333333,
-  "hybrid_score": 0.1594,
-  "p2016_hybrid_score": 0.1744,
-  "modern_hybrid_score": 0.1358,
+  "hybrid_score": 0.1595,
+  "p2016_hybrid_score": 0.1743,
+  "modern_hybrid_score": 0.1335,
   "impact_score": 9.0,
   "p2016_impact_score": 10.0,
   "modern_impact_score": 8.0,
@@ -55,8 +56,10 @@
   "replies_sent": 17.0,
   "ml_threads": 3.0,
   "delving_threads": 1.0,
+  "bnoc_threads": 0.0,
   "ml_responses": 15.0,
   "delving_responses": 2.0,
+  "bnoc_responses": 0.0,
   "first_active": "2019-10-23T12:44:49",
   "last_active": null,
   "dev_type": "Builder",
@@ -66,25 +69,27 @@
     "Script"
   ],
   "expertise_by_source": {
+    "discussion": {
+      "Ecosystem": 0.63,
+      "Script": 0.37
+    },
     "code": {
       "Infrastructure": 1.0
-    },
-    "discussion": {
-      "Script": 0.37,
-      "Ecosystem": 0.63
     }
   },
   "expertise_domain_scores": {
     "Infrastructure": 0.6,
-    "Script": 0.148,
-    "Ecosystem": 0.252
+    "Ecosystem": 0.252,
+    "Script": 0.148
   },
   "p2016_posts": 21.0,
   "modern_posts": 9.0,
   "p2016_ml_posts": 18.0,
   "p2016_delving_posts": 3.0,
+  "p2016_bnoc_posts": 0.0,
   "modern_ml_posts": 6.0,
   "modern_delving_posts": 3.0,
+  "modern_bnoc_posts": 0.0,
   "is_engineer": true,
   "is_reviewer": true,
   "is_researcher": true,

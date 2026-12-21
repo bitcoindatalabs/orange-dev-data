@@ -2,6 +2,7 @@
   "display_name": "Shaolin Fry",
   "github_login_final": "shaolinfry",
   "delving_username_final": null,
+  "bnoc_username_final": null,
   "uuid": "can_shaolin_fry",
   "badges": {
     "is_maintainer": false,
@@ -57,8 +58,8 @@
   "avg_pr_ack_velocity_days": 0.022291666666666668,
   "avg_concept_lead_time_days": null,
   "review_reciprocity": 0.7142857142857143,
-  "hybrid_score": 0.8714,
-  "p2016_hybrid_score": 0.8956,
+  "hybrid_score": 0.8711,
+  "p2016_hybrid_score": 0.8948,
   "modern_hybrid_score": 0.075,
   "impact_score": 41.0,
   "p2016_impact_score": 42.0,
@@ -67,8 +68,10 @@
   "replies_sent": 10.0,
   "ml_threads": 6.0,
   "delving_threads": 0.0,
+  "bnoc_threads": 0.0,
   "ml_responses": 10.0,
   "delving_responses": 0.0,
+  "bnoc_responses": 0.0,
   "first_active": "2017-02-25T17:55:51",
   "last_active": "2017-07-07T00:52:13",
   "dev_type": "Protocol Designer",
@@ -78,17 +81,17 @@
     "Mining"
   ],
   "expertise_by_source": {
-    "code": {
-      "Infrastructure": 0.667,
-      "Consensus": 0.333
-    },
     "discussion": {
       "Mining": 0.129,
       "Consensus": 0.871
     },
+    "code": {
+      "Consensus": 0.333,
+      "Infrastructure": 0.667
+    },
     "bips": {
-      "Consensus": 0.667,
-      "Infrastructure": 0.333
+      "Infrastructure": 0.333,
+      "Consensus": 0.667
     }
   },
   "expertise_domain_scores": {
@@ -100,8 +103,10 @@
   "modern_posts": 0.0,
   "p2016_ml_posts": 16.0,
   "p2016_delving_posts": 0.0,
+  "p2016_bnoc_posts": 0.0,
   "modern_ml_posts": 0.0,
   "modern_delving_posts": 0.0,
+  "modern_bnoc_posts": 0.0,
   "is_engineer": true,
   "is_reviewer": true,
   "is_researcher": true,

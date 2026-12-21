@@ -2,6 +2,7 @@
   "display_name": "Abubakar Sadiq Ismail",
   "github_login_final": "ismaelsadeeq",
   "delving_username_final": "ismaelsadeeq",
+  "bnoc_username_final": "ismaelsadeeq",
   "uuid": "can_abubakar_sadiq_ismail",
   "badges": {
     "ecosystem_contributor": true,
@@ -48,18 +49,20 @@
   "avg_pr_ack_velocity_days": 17.84837306522941,
   "avg_concept_lead_time_days": 25.211753315815816,
   "review_reciprocity": 4.279411764705882,
-  "hybrid_score": 0.5177,
-  "p2016_hybrid_score": 0.5252,
-  "modern_hybrid_score": 0.5703,
+  "hybrid_score": 0.5255,
+  "p2016_hybrid_score": 0.5365,
+  "modern_hybrid_score": 0.6048,
   "impact_score": 27.0,
-  "p2016_impact_score": 27.0,
-  "modern_impact_score": 29.0,
-  "threads_started": 16.0,
-  "replies_sent": 20.0,
+  "p2016_impact_score": 28.0,
+  "modern_impact_score": 30.0,
+  "threads_started": 18.0,
+  "replies_sent": 28.0,
   "ml_threads": 0.0,
   "delving_threads": 16.0,
+  "bnoc_threads": 2.0,
   "ml_responses": 5.0,
   "delving_responses": 15.0,
+  "bnoc_responses": 8.0,
   "first_active": null,
   "last_active": null,
   "dev_type": "Builder",
@@ -69,32 +72,33 @@
     "Mining"
   ],
   "expertise_by_source": {
-    "code": {
-      "Infrastructure": 0.769,
-      "Consensus": 0.041,
-      "Wallet": 0.066,
-      "Network": 0.001,
-      "Mempool": 0.124
-    },
     "discussion": {
-      "Mining": 0.288,
-      "Mempool": 0.621,
-      "Consensus": 0.091
+      "Mining": 0.315,
+      "Mempool": 0.685
+    },
+    "code": {
+      "Consensus": 0.041,
+      "Infrastructure": 0.769,
+      "Network": 0.001,
+      "Mempool": 0.124,
+      "Wallet": 0.066
     }
   },
   "expertise_domain_scores": {
     "Infrastructure": 0.4611,
-    "Mining": 0.1151,
-    "Mempool": 0.3226,
-    "Consensus": 0.061,
+    "Mining": 0.1259,
+    "Consensus": 0.0246,
+    "Mempool": 0.3482,
     "Wallet": 0.0396
   },
-  "p2016_posts": 36.0,
-  "modern_posts": 35.0,
+  "p2016_posts": 46.0,
+  "modern_posts": 45.0,
   "p2016_ml_posts": 5.0,
   "p2016_delving_posts": 31.0,
+  "p2016_bnoc_posts": 10.0,
   "modern_ml_posts": 5.0,
   "modern_delving_posts": 30.0,
+  "modern_bnoc_posts": 10.0,
   "is_engineer": true,
   "is_reviewer": true,
   "is_researcher": true,
@@ -111,6 +115,7 @@
   "is_top_50": false,
   "github_url": "https://github.com/ismaelsadeeq",
   "delving_url": "https://delvingbitcoin.org/u/ismaelsadeeq",
+  "bnoc_url": "https://bnoc.xyz/u/ismaelsadeeq",
   "commit_history": {
     "2023": {
       "Build & CI": 0.7,
@@ -161,10 +166,10 @@
     "link": "https://delvingbitcoin.org/t/package-aware-fee-estimator-post-cluster-mempool/312/1"
   },
   "last_message": {
-    "source": "delving",
-    "subject": "Re: Handling PQ signatures on the stack",
-    "date": "2026-12-11",
-    "link": "https://delvingbitcoin.org/t/handling-pq-signatures-on-the-stack/3128/20"
+    "source": "bnoc",
+    "subject": "Measuring miner adoption of cluster mempool block building",
+    "date": "2026-12-19",
+    "link": "https://bnoc.xyz/t/measuring-miner-adoption-of-cluster-mempool-block-building/248/1"
   },
   "social_history": {
     "2023": {
@@ -177,20 +182,22 @@
     },
     "2025": {
       "hard-fork-block-size": 4,
-      "lightning": 2,
+      "other": 5,
       "mempool-fees": 9,
       "mining": 7,
-      "other": 4,
+      "p2p-network": 1,
       "security": 2,
       "taproot": 1
     },
     "2026": {
       "bip-process": 2,
-      "other": 11,
-      "mempool-fees": 3,
-      "mining": 1,
+      "other": 13,
+      "hard-fork-block-size": 2,
+      "mempool-fees": 12,
+      "mining": 5,
+      "p2p-network": 6,
       "quantum": 3,
-      "security": 3,
+      "security": 9,
       "taproot": 3
     }
   }

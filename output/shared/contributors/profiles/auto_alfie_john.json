@@ -2,6 +2,7 @@
   "display_name": "Alfie John",
   "github_login_final": "alfiedotwtf",
   "delving_username_final": null,
+  "bnoc_username_final": null,
   "uuid": "auto_alfie_john",
   "badges": null,
   "roles": null,
@@ -45,8 +46,8 @@
   "avg_pr_ack_velocity_days": 0.2942476851851852,
   "avg_concept_lead_time_days": null,
   "review_reciprocity": 0.0,
-  "hybrid_score": 0.0759,
-  "p2016_hybrid_score": 0.0834,
+  "hybrid_score": 0.0758,
+  "p2016_hybrid_score": 0.0831,
   "modern_hybrid_score": 0.025,
   "impact_score": 4.0,
   "p2016_impact_score": 5.0,
@@ -55,8 +56,10 @@
   "replies_sent": 5.0,
   "ml_threads": 1.0,
   "delving_threads": 0.0,
+  "bnoc_threads": 0.0,
   "ml_responses": 5.0,
   "delving_responses": 0.0,
+  "bnoc_responses": 0.0,
   "first_active": "2016-06-08T18:47:28",
   "last_active": "2023-01-01T06:42:50",
   "dev_type": "Builder",
@@ -66,25 +69,27 @@
     "Mempool"
   ],
   "expertise_by_source": {
-    "code": {
-      "Infrastructure": 1.0
-    },
     "discussion": {
       "Mempool": 0.304,
       "Network": 0.696
+    },
+    "code": {
+      "Infrastructure": 1.0
     }
   },
   "expertise_domain_scores": {
     "Infrastructure": 0.6,
-    "Mempool": 0.1216,
-    "Network": 0.2784
+    "Network": 0.2784,
+    "Mempool": 0.1216
   },
   "p2016_posts": 6.0,
   "modern_posts": 0.0,
   "p2016_ml_posts": 6.0,
   "p2016_delving_posts": 0.0,
+  "p2016_bnoc_posts": 0.0,
   "modern_ml_posts": 0.0,
   "modern_delving_posts": 0.0,
+  "modern_bnoc_posts": 0.0,
   "is_engineer": true,
   "is_reviewer": true,
   "is_researcher": true,

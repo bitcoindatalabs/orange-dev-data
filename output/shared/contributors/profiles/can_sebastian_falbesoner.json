@@ -2,6 +2,7 @@
   "display_name": "Sebastian Falbesoner",
   "github_login_final": "theStack",
   "delving_username_final": "thestack",
+  "bnoc_username_final": null,
   "uuid": "can_sebastian_falbesoner",
   "badges": {
     "is_maintainer": false,
@@ -59,9 +60,9 @@
   "avg_pr_ack_velocity_days": 7.295753658234127,
   "avg_concept_lead_time_days": 12.078084456087824,
   "review_reciprocity": 2.256317689530686,
-  "hybrid_score": 1.2152,
-  "p2016_hybrid_score": 1.2171,
-  "modern_hybrid_score": 1.1677,
+  "hybrid_score": 1.215,
+  "p2016_hybrid_score": 1.2168,
+  "modern_hybrid_score": 1.1656,
   "impact_score": 52.0,
   "p2016_impact_score": 52.0,
   "modern_impact_score": 50.0,
@@ -69,8 +70,10 @@
   "replies_sent": 8.0,
   "ml_threads": 3.0,
   "delving_threads": 9.0,
+  "bnoc_threads": 0.0,
   "ml_responses": 4.0,
   "delving_responses": 4.0,
+  "bnoc_responses": 0.0,
   "first_active": "2020-04-02T10:26:40",
   "last_active": "2026-08-03T17:15:04",
   "dev_type": "Protocol Designer",
@@ -80,18 +83,18 @@
     "Network"
   ],
   "expertise_by_source": {
-    "code": {
-      "Infrastructure": 0.89,
-      "Consensus": 0.009,
-      "Wallet": 0.062,
-      "Network": 0.028,
-      "Cryptography": 0.0,
-      "Mempool": 0.007,
-      "Script": 0.004
-    },
     "discussion": {
-      "Privacy": 0.409,
-      "Network": 0.591
+      "Network": 0.591,
+      "Privacy": 0.409
+    },
+    "code": {
+      "Consensus": 0.009,
+      "Infrastructure": 0.89,
+      "Network": 0.028,
+      "Mempool": 0.007,
+      "Wallet": 0.062,
+      "Script": 0.004,
+      "Cryptography": 0.0
     },
     "bips": {
       "Infrastructure": 0.5,
@@ -100,16 +103,18 @@
   },
   "expertise_domain_scores": {
     "Infrastructure": 0.517,
+    "Network": 0.1266,
     "Wallet": 0.0186,
-    "Privacy": 0.3318,
-    "Network": 0.1266
+    "Privacy": 0.3318
   },
   "p2016_posts": 20.0,
   "modern_posts": 19.0,
   "p2016_ml_posts": 7.0,
   "p2016_delving_posts": 13.0,
+  "p2016_bnoc_posts": 0.0,
   "modern_ml_posts": 6.0,
   "modern_delving_posts": 13.0,
+  "modern_bnoc_posts": 0.0,
   "is_engineer": true,
   "is_reviewer": true,
   "is_researcher": true,

@@ -2,6 +2,7 @@
   "display_name": "Matt Whitlock",
   "github_login_final": "whitslack",
   "delving_username_final": null,
+  "bnoc_username_final": null,
   "uuid": "can_matt_whitlock",
   "badges": null,
   "roles": null,
@@ -45,7 +46,7 @@
   "avg_pr_ack_velocity_days": 28.357586805555556,
   "avg_concept_lead_time_days": 37.649475308641975,
   "review_reciprocity": 1.2,
-  "hybrid_score": 0.3816,
+  "hybrid_score": 0.3795,
   "p2016_hybrid_score": 0.2076,
   "modern_hybrid_score": 0.153,
   "impact_score": 20.0,
@@ -55,8 +56,10 @@
   "replies_sent": 109.0,
   "ml_threads": 5.0,
   "delving_threads": 0.0,
+  "bnoc_threads": 0.0,
   "ml_responses": 109.0,
   "delving_responses": 0.0,
+  "bnoc_responses": 0.0,
   "first_active": "2014-03-29T03:05:17",
   "last_active": "2015-09-02T14:21:48",
   "dev_type": "Builder",
@@ -66,31 +69,33 @@
     "Mining"
   ],
   "expertise_by_source": {
-    "code": {
-      "Infrastructure": 0.5,
-      "Consensus": 0.1,
-      "Network": 0.2,
-      "Mempool": 0.2
-    },
     "discussion": {
       "Mining": 0.345,
       "Wallet": 0.655
+    },
+    "code": {
+      "Consensus": 0.1,
+      "Infrastructure": 0.5,
+      "Network": 0.2,
+      "Mempool": 0.2
     }
   },
   "expertise_domain_scores": {
     "Infrastructure": 0.3,
     "Mining": 0.138,
-    "Mempool": 0.12,
     "Consensus": 0.06,
-    "Wallet": 0.262,
-    "Network": 0.12
+    "Network": 0.12,
+    "Mempool": 0.12,
+    "Wallet": 0.262
   },
   "p2016_posts": 0.0,
   "modern_posts": 0.0,
   "p2016_ml_posts": 0.0,
   "p2016_delving_posts": 0.0,
+  "p2016_bnoc_posts": 0.0,
   "modern_ml_posts": 0.0,
   "modern_delving_posts": 0.0,
+  "modern_bnoc_posts": 0.0,
   "is_engineer": true,
   "is_reviewer": true,
   "is_researcher": true,

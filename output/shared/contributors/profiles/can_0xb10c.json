@@ -2,6 +2,7 @@
   "display_name": "0xB10C",
   "github_login_final": "0xB10C",
   "delving_username_final": "0xb10c",
+  "bnoc_username_final": "b10c",
   "uuid": "can_0xb10c",
   "badges": {
     "is_maintainer": false,
@@ -55,52 +56,56 @@
   "avg_pr_ack_velocity_days": 2.2138997615039284,
   "avg_concept_lead_time_days": 15.037459490740739,
   "review_reciprocity": 6.923076923076923,
-  "hybrid_score": 0.5114,
-  "p2016_hybrid_score": 0.5253,
-  "modern_hybrid_score": 0.4947,
-  "impact_score": 26.0,
-  "p2016_impact_score": 27.0,
-  "modern_impact_score": 26.0,
-  "threads_started": 54.0,
-  "replies_sent": 31.0,
+  "hybrid_score": 0.6052,
+  "p2016_hybrid_score": 0.6626,
+  "modern_hybrid_score": 0.7981,
+  "impact_score": 30.0,
+  "p2016_impact_score": 33.0,
+  "modern_impact_score": 38.0,
+  "threads_started": 110.0,
+  "replies_sent": 339.0,
   "ml_threads": 1.0,
   "delving_threads": 53.0,
+  "bnoc_threads": 56.0,
   "ml_responses": 8.0,
   "delving_responses": 23.0,
+  "bnoc_responses": 308.0,
   "first_active": "2021-09-07T11:07:47",
   "last_active": null,
   "dev_type": "Builder",
   "expertise_domains": [
     "Infrastructure",
     "Network",
-    "Mempool"
+    "Mining"
   ],
   "expertise_by_source": {
-    "code": {
-      "Infrastructure": 0.947,
-      "Consensus": 0.011,
-      "Wallet": 0.002,
-      "Network": 0.037,
-      "Mempool": 0.002
-    },
     "discussion": {
-      "Mining": 0.261,
-      "Mempool": 0.261,
-      "Network": 0.478
+      "Mining": 0.362,
+      "Mempool": 0.319,
+      "Network": 0.319
+    },
+    "code": {
+      "Consensus": 0.011,
+      "Infrastructure": 0.947,
+      "Network": 0.037,
+      "Mempool": 0.002,
+      "Wallet": 0.002
     }
   },
   "expertise_domain_scores": {
     "Infrastructure": 0.5685,
-    "Mining": 0.1045,
-    "Mempool": 0.1057,
-    "Network": 0.2135
+    "Mining": 0.1449,
+    "Network": 0.1499,
+    "Mempool": 0.1289
   },
-  "p2016_posts": 85.0,
-  "modern_posts": 77.0,
+  "p2016_posts": 449.0,
+  "modern_posts": 441.0,
   "p2016_ml_posts": 9.0,
   "p2016_delving_posts": 76.0,
+  "p2016_bnoc_posts": 364.0,
   "modern_ml_posts": 3.0,
   "modern_delving_posts": 74.0,
+  "modern_bnoc_posts": 364.0,
   "is_engineer": true,
   "is_reviewer": true,
   "is_researcher": true,
@@ -117,6 +122,7 @@
   "is_top_50": false,
   "github_url": "https://github.com/0xB10C",
   "delving_url": "https://delvingbitcoin.org/u/0xb10c",
+  "bnoc_url": "https://bnoc.xyz/u/b10c",
   "commit_history": {
     "2020": {
       "Tests": 1.0
@@ -176,10 +182,10 @@
     "link": "https://gnusha.org/pi/bitcoindev/83272afb-ed87-15b6-e02c-16bb1102beb4@gmail.com"
   },
   "last_message": {
-    "source": "delving",
-    "subject": "Re: TCP hole punching for Bitcoin nodes behind home NATs?",
-    "date": "2026-11-02",
-    "link": "https://delvingbitcoin.org/t/tcp-hole-punching-for-bitcoin-nodes-behind-home-nats/2497/34"
+    "source": "bnoc",
+    "subject": "Re: Measuring miner adoption of cluster mempool block building",
+    "date": "2026-12-20",
+    "link": "https://bnoc.xyz/t/measuring-miner-adoption-of-cluster-mempool-block-building/248/2"
   },
   "social_history": {
     "2021": {
@@ -200,32 +206,31 @@
     "2024": {
       "other": 13,
       "core-dev": 4,
-      "hard-fork-block-size": 3,
       "mempool-fees": 5,
       "p2p-network": 5,
       "security": 1,
+      "spam-filtering": 3,
       "taproot": 3
     },
     "2025": {
-      "core-dev": 1,
-      "hard-fork-block-size": 12,
-      "mempool-fees": 13,
-      "mining": 10,
-      "other": 12,
-      "p2p-network": 17,
+      "core-dev": 7,
+      "other": 65,
+      "mempool-fees": 26,
+      "mining": 32,
+      "p2p-network": 32,
       "security": 2,
-      "taproot": 9
+      "spam-filtering": 31,
+      "taproot": 19
     },
     "2026": {
-      "other": 33,
-      "core-dev": 22,
-      "hard-fork-block-size": 3,
-      "mempool-fees": 15,
-      "mining": 21,
-      "p2p-network": 18,
-      "payment-protocol": 15,
-      "security": 16,
-      "taproot": 4
+      "other": 269,
+      "core-dev": 54,
+      "mempool-fees": 141,
+      "mining": 158,
+      "p2p-network": 99,
+      "security": 47,
+      "spam-filtering": 47,
+      "taproot": 14
     }
   }
 }

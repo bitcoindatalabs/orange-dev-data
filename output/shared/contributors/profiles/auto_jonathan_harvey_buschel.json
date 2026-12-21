@@ -2,6 +2,7 @@
   "display_name": "Jonathan Harvey-Buschel",
   "github_login_final": null,
   "delving_username_final": "jonhbit",
+  "bnoc_username_final": "jonhbit",
   "uuid": "auto_jonathan_harvey_buschel",
   "badges": null,
   "roles": null,
@@ -45,18 +46,20 @@
   "avg_pr_ack_velocity_days": null,
   "avg_concept_lead_time_days": null,
   "review_reciprocity": null,
-  "hybrid_score": 0.0,
-  "p2016_hybrid_score": 0.0,
-  "modern_hybrid_score": 0.0,
-  "impact_score": 0.0,
-  "p2016_impact_score": 0.0,
-  "modern_impact_score": 0.0,
-  "threads_started": 3.0,
-  "replies_sent": 10.0,
+  "hybrid_score": 0.015,
+  "p2016_hybrid_score": 0.0218,
+  "modern_hybrid_score": 0.061,
+  "impact_score": 1.0,
+  "p2016_impact_score": 1.0,
+  "modern_impact_score": 4.0,
+  "threads_started": 5.0,
+  "replies_sent": 14.0,
   "ml_threads": 0.0,
   "delving_threads": 3.0,
+  "bnoc_threads": 2.0,
   "ml_responses": 0.0,
   "delving_responses": 10.0,
+  "bnoc_responses": 4.0,
   "first_active": null,
   "last_active": null,
   "dev_type": "Participant",
@@ -66,23 +69,25 @@
   ],
   "expertise_by_source": {
     "discussion": {
-      "L2": 0.319,
-      "Network": 0.681
+      "Network": 0.65,
+      "L2": 0.35
     }
   },
   "expertise_domain_scores": {
-    "L2": 0.319,
-    "Network": 0.681
+    "Network": 0.65,
+    "L2": 0.35
   },
-  "p2016_posts": 13.0,
-  "modern_posts": 13.0,
+  "p2016_posts": 19.0,
+  "modern_posts": 19.0,
   "p2016_ml_posts": 0.0,
   "p2016_delving_posts": 13.0,
+  "p2016_bnoc_posts": 6.0,
   "modern_ml_posts": 0.0,
   "modern_delving_posts": 13.0,
+  "modern_bnoc_posts": 6.0,
   "is_engineer": false,
   "is_reviewer": false,
-  "is_researcher": false,
+  "is_researcher": true,
   "is_bip_author": false,
   "global_first_active": null,
   "global_last_active": null,
@@ -92,9 +97,10 @@
   "github_twitter": null,
   "github_blog": null,
   "github_followers": null,
-  "activity_status": "",
+  "activity_status": "Active",
   "is_top_50": false,
   "delving_url": "https://delvingbitcoin.org/u/jonhbit",
+  "bnoc_url": "https://bnoc.xyz/u/jonhbit",
   "first_message": {
     "source": "delving",
     "subject": "Gossip Observer: New project to monitor the Lightning P2P network",
@@ -102,22 +108,24 @@
     "link": "https://delvingbitcoin.org/t/gossip-observer-new-project-to-monitor-the-lightning-p2p-network/2105/1"
   },
   "last_message": {
-    "source": "delving",
-    "subject": "Re: Gossip Observer: New project to monitor the Lightning P2P network",
-    "date": "2026-11-09",
-    "link": "https://delvingbitcoin.org/t/gossip-observer-new-project-to-monitor-the-lightning-p2p-network/2105/25"
+    "source": "bnoc",
+    "subject": "Re: Lightning network observations: Client diversity, upgrade dynamics,",
+    "date": "2026-11-10",
+    "link": "https://bnoc.xyz/t/lightning-network-observations-client-diversity-upgrade-dynamics/208/2"
   },
   "social_history": {
     "2025": {
-      "lightning": 9,
-      "p2p-network": 9
+      "lightning": 10,
+      "p2p-network": 10
     },
     "2026": {
       "core-dev": 1,
-      "lightning": 3,
-      "mining": 1,
-      "p2p-network": 4,
-      "payment-protocol": 1,
+      "lightning": 5,
+      "mining": 2,
+      "other": 2,
+      "p2p-network": 5,
+      "payment-protocol": 2,
+      "privacy": 1,
       "security": 1
     }
   }

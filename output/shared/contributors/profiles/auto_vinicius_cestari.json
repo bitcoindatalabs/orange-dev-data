@@ -2,6 +2,7 @@
   "display_name": "Vinicius Cestari",
   "github_login_final": "ViniciusCestarii",
   "delving_username_final": "viniciuscestarii",
+  "bnoc_username_final": "viniciuscestarii",
   "uuid": "auto_vinicius_cestari",
   "badges": null,
   "roles": null,
@@ -45,54 +46,58 @@
   "avg_pr_ack_velocity_days": 2.3162840965965965,
   "avg_concept_lead_time_days": 5.357305068226121,
   "review_reciprocity": 1.4893617021276595,
-  "hybrid_score": 0.3984,
-  "p2016_hybrid_score": 0.3984,
-  "modern_hybrid_score": 0.3984,
-  "impact_score": 21.0,
-  "p2016_impact_score": 21.0,
-  "modern_impact_score": 21.0,
-  "threads_started": 2.0,
-  "replies_sent": 0.0,
+  "hybrid_score": 0.4075,
+  "p2016_hybrid_score": 0.4116,
+  "modern_hybrid_score": 0.4374,
+  "impact_score": 22.0,
+  "p2016_impact_score": 22.0,
+  "modern_impact_score": 23.0,
+  "threads_started": 4.0,
+  "replies_sent": 2.0,
   "ml_threads": 0.0,
   "delving_threads": 2.0,
+  "bnoc_threads": 2.0,
   "ml_responses": 0.0,
   "delving_responses": 0.0,
+  "bnoc_responses": 2.0,
   "first_active": null,
   "last_active": null,
   "dev_type": "Builder",
   "expertise_domains": [
     "Infrastructure",
-    "Cryptography",
-    "Consensus"
+    "Network",
+    "Mining"
   ],
   "expertise_by_source": {
-    "code": {
-      "Infrastructure": 0.947,
-      "Consensus": 0.018,
-      "Wallet": 0.018,
-      "Network": 0.018
-    },
     "discussion": {
-      "Consensus": 0.324,
-      "Cryptography": 0.676
+      "Mining": 0.5,
+      "Network": 0.5
+    },
+    "code": {
+      "Consensus": 0.018,
+      "Infrastructure": 0.947,
+      "Network": 0.018,
+      "Wallet": 0.018
     }
   },
   "expertise_domain_scores": {
     "Infrastructure": 0.5679,
-    "Consensus": 0.1403,
-    "Wallet": 0.0108,
-    "Cryptography": 0.2702,
-    "Network": 0.0108
+    "Mining": 0.1999,
+    "Consensus": 0.0108,
+    "Network": 0.2107,
+    "Wallet": 0.0108
   },
-  "p2016_posts": 2.0,
-  "modern_posts": 2.0,
+  "p2016_posts": 6.0,
+  "modern_posts": 6.0,
   "p2016_ml_posts": 0.0,
   "p2016_delving_posts": 2.0,
+  "p2016_bnoc_posts": 4.0,
   "modern_ml_posts": 0.0,
   "modern_delving_posts": 2.0,
+  "modern_bnoc_posts": 4.0,
   "is_engineer": true,
   "is_reviewer": true,
-  "is_researcher": false,
+  "is_researcher": true,
   "is_bip_author": false,
   "global_first_active": "2026-03-06T13:10:43",
   "global_last_active": "2026-12-18T18:37:26",
@@ -106,6 +111,7 @@
   "is_top_50": false,
   "github_url": "https://github.com/ViniciusCestarii",
   "delving_url": "https://delvingbitcoin.org/u/viniciuscestarii",
+  "bnoc_url": "https://bnoc.xyz/u/viniciuscestarii",
   "commit_history": {
     "2026": {
       "Consensus": 1.0,
@@ -124,19 +130,21 @@
     "link": "https://delvingbitcoin.org/t/consensus-cleanup-demo-of-slow-blocks-on-signet/2367/19"
   },
   "last_message": {
-    "source": "delving",
-    "subject": "Re: A Novel Post-Quantum Approach: \"Proof-Of-Decay\" (Cryptographic Half-Life) for Unmigrated Dormant UTXOs",
-    "date": "2026-10-23",
-    "link": "https://delvingbitcoin.org/t/a-novel-post-quantum-approach-proof-of-decay-cryptographic-half-life-for-unmigrated-dormant-utxos/2970/2"
+    "source": "bnoc",
+    "subject": "Re: Bitcoin P2P traffic analysis with ML",
+    "date": "2026-12-17",
+    "link": "https://bnoc.xyz/t/bitcoin-p2p-traffic-analysis-with-ml/246/2"
   },
   "social_history": {
     "2026": {
       "consensus-cleanup": 1,
       "core-dev": 1,
       "mempool-fees": 1,
+      "mining": 1,
+      "other": 3,
+      "p2p-network": 1,
       "quantum": 1,
-      "testing-devtools": 1,
-      "utxo-sync": 1
+      "testing-devtools": 1
     }
   }
 }

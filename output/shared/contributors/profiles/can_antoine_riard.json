@@ -2,6 +2,7 @@
   "display_name": "Antoine Riard",
   "github_login_final": "ariard",
   "delving_username_final": "ariard",
+  "bnoc_username_final": "ariard",
   "uuid": "can_antoine_riard",
   "badges": {
     "is_maintainer": false,
@@ -53,18 +54,20 @@
   "avg_pr_ack_velocity_days": 6.189934640522876,
   "avg_concept_lead_time_days": 12.159468981481481,
   "review_reciprocity": 6.326086956521739,
-  "hybrid_score": 0.6815,
+  "hybrid_score": 0.6872,
   "p2016_hybrid_score": 0.7844,
   "modern_hybrid_score": 0.4971,
   "impact_score": 34.0,
   "p2016_impact_score": 38.0,
   "modern_impact_score": 26.0,
-  "threads_started": 127.0,
+  "threads_started": 128.0,
   "replies_sent": 312.0,
   "ml_threads": 60.0,
   "delving_threads": 67.0,
+  "bnoc_threads": 1.0,
   "ml_responses": 305.0,
   "delving_responses": 7.0,
+  "bnoc_responses": 0.0,
   "first_active": "2020-02-09T16:32:41",
   "last_active": null,
   "dev_type": "Builder",
@@ -74,32 +77,34 @@
     "Mempool"
   ],
   "expertise_by_source": {
-    "code": {
-      "Infrastructure": 0.451,
-      "Consensus": 0.053,
-      "Wallet": 0.426,
-      "Network": 0.067,
-      "Mempool": 0.004
-    },
     "discussion": {
       "Mempool": 0.607,
       "Script": 0.393
+    },
+    "code": {
+      "Consensus": 0.053,
+      "Infrastructure": 0.451,
+      "Network": 0.067,
+      "Mempool": 0.004,
+      "Wallet": 0.426
     }
   },
   "expertise_domain_scores": {
     "Infrastructure": 0.2704,
-    "Mempool": 0.2451,
     "Consensus": 0.0318,
-    "Script": 0.1571,
+    "Network": 0.0402,
+    "Mempool": 0.2451,
     "Wallet": 0.2554,
-    "Network": 0.0402
+    "Script": 0.1571
   },
-  "p2016_posts": 439.0,
-  "modern_posts": 228.0,
+  "p2016_posts": 440.0,
+  "modern_posts": 229.0,
   "p2016_ml_posts": 365.0,
   "p2016_delving_posts": 74.0,
+  "p2016_bnoc_posts": 1.0,
   "modern_ml_posts": 155.0,
   "modern_delving_posts": 73.0,
+  "modern_bnoc_posts": 1.0,
   "is_engineer": true,
   "is_reviewer": true,
   "is_researcher": true,
@@ -116,6 +121,7 @@
   "is_top_50": false,
   "github_url": "https://github.com/ariard",
   "delving_url": "https://delvingbitcoin.org/u/ariard",
+  "bnoc_url": "https://bnoc.xyz/u/ariard",
   "commit_history": {
     "2018": {
       "Node & RPC": 1.0
@@ -223,7 +229,7 @@
       "taproot": 9
     },
     "2026": {
-      "other": 62,
+      "other": 63,
       "consensus-cleanup": 15,
       "covenants": 2,
       "lightning": 6,

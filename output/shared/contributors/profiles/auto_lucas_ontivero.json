@@ -2,6 +2,7 @@
   "display_name": "Lucas Ontivero",
   "github_login_final": "lontivero",
   "delving_username_final": null,
+  "bnoc_username_final": null,
   "uuid": "auto_lucas_ontivero",
   "badges": {
     "ecosystem_contributor": true,
@@ -48,8 +49,8 @@
   "avg_pr_ack_velocity_days": 0.4067824074074074,
   "avg_concept_lead_time_days": 0.7687962962962963,
   "review_reciprocity": 3.25,
-  "hybrid_score": 0.2052,
-  "p2016_hybrid_score": 0.2075,
+  "hybrid_score": 0.2051,
+  "p2016_hybrid_score": 0.2071,
   "modern_hybrid_score": 0.0396,
   "impact_score": 12.0,
   "p2016_impact_score": 12.0,
@@ -58,8 +59,10 @@
   "replies_sent": 7.0,
   "ml_threads": 0.0,
   "delving_threads": 0.0,
+  "bnoc_threads": 0.0,
   "ml_responses": 7.0,
   "delving_responses": 0.0,
+  "bnoc_responses": 0.0,
   "first_active": "2017-03-29T23:50:54",
   "last_active": "2023-09-08T10:07:11",
   "dev_type": "Builder",
@@ -69,31 +72,33 @@
     "Privacy"
   ],
   "expertise_by_source": {
+    "discussion": {
+      "Ecosystem": 0.178,
+      "Consensus": 0.274,
+      "Privacy": 0.548
+    },
     "code": {
       "Infrastructure": 0.125,
-      "Wallet": 0.5,
-      "Network": 0.375
-    },
-    "discussion": {
-      "Consensus": 0.274,
-      "Ecosystem": 0.178,
-      "Privacy": 0.548
+      "Network": 0.375,
+      "Wallet": 0.5
     }
   },
   "expertise_domain_scores": {
     "Infrastructure": 0.075,
-    "Consensus": 0.1096,
-    "Wallet": 0.3,
     "Ecosystem": 0.0712,
-    "Privacy": 0.2192,
-    "Network": 0.225
+    "Consensus": 0.1096,
+    "Network": 0.225,
+    "Wallet": 0.3,
+    "Privacy": 0.2192
   },
   "p2016_posts": 7.0,
   "modern_posts": 0.0,
   "p2016_ml_posts": 7.0,
   "p2016_delving_posts": 0.0,
+  "p2016_bnoc_posts": 0.0,
   "modern_ml_posts": 0.0,
   "modern_delving_posts": 0.0,
+  "modern_bnoc_posts": 0.0,
   "is_engineer": true,
   "is_reviewer": true,
   "is_researcher": true,

@@ -2,6 +2,7 @@
   "display_name": "Wladimir J. van der Laan",
   "github_login_final": "laanwj",
   "delving_username_final": "laanwj",
+  "bnoc_username_final": null,
   "uuid": "can_wladimir_j_van_der_laan",
   "badges": {
     "is_maintainer": true,
@@ -65,8 +66,8 @@
   "avg_pr_ack_velocity_days": 4.978197570511882,
   "avg_concept_lead_time_days": 15.980520833333333,
   "review_reciprocity": 8.74077868852459,
-  "hybrid_score": 2.5172,
-  "p2016_hybrid_score": 1.2023,
+  "hybrid_score": 2.5132,
+  "p2016_hybrid_score": 1.2012,
   "modern_hybrid_score": 0.5258,
   "impact_score": 78.0,
   "p2016_impact_score": 51.0,
@@ -75,8 +76,10 @@
   "replies_sent": 294.0,
   "ml_threads": 97.0,
   "delving_threads": 1.0,
+  "bnoc_threads": 0.0,
   "ml_responses": 294.0,
   "delving_responses": 0.0,
+  "bnoc_responses": 0.0,
   "first_active": "2011-12-04T09:31:01",
   "last_active": null,
   "dev_type": "Protocol Designer",
@@ -86,17 +89,17 @@
     "Network"
   ],
   "expertise_by_source": {
-    "code": {
-      "Infrastructure": 0.931,
-      "Consensus": 0.015,
-      "Wallet": 0.016,
-      "Network": 0.033,
-      "Cryptography": 0.001,
-      "Mempool": 0.002,
-      "Script": 0.002
-    },
     "discussion": {
       "Ecosystem": 1.0
+    },
+    "code": {
+      "Consensus": 0.015,
+      "Infrastructure": 0.931,
+      "Network": 0.033,
+      "Mempool": 0.002,
+      "Wallet": 0.016,
+      "Script": 0.002,
+      "Cryptography": 0.001
     },
     "bips": {
       "Infrastructure": 1.0
@@ -110,8 +113,10 @@
   "modern_posts": 1.0,
   "p2016_ml_posts": 48.0,
   "p2016_delving_posts": 1.0,
+  "p2016_bnoc_posts": 0.0,
   "modern_ml_posts": 0.0,
   "modern_delving_posts": 1.0,
+  "modern_bnoc_posts": 0.0,
   "is_engineer": true,
   "is_reviewer": true,
   "is_researcher": true,

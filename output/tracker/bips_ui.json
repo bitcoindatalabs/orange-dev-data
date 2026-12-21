@@ -99,6 +99,17 @@
     "authors": "Hunter Beast, Ethan Heilman, Isabel Foxen Duke"
   },
   {
+    "bip_id": "54",
+    "title": "Consensus Cleanup",
+    "status": "Complete",
+    "theme": "Consensus & Soft Forks",
+    "maturity_score": 0.21,
+    "social_mention_count": 91,
+    "revision_count": 33,
+    "code_mention_count": 16,
+    "authors": "Antoine Poinsot, Matt Corallo"
+  },
+  {
     "bip_id": "15",
     "title": "Aliases",
     "status": "Closed",
@@ -119,17 +130,6 @@
     "revision_count": 90,
     "code_mention_count": 0,
     "authors": "Justin Newton, Matt David, Aaron Voisine, James MacWhyte"
-  },
-  {
-    "bip_id": "54",
-    "title": "Consensus Cleanup",
-    "status": "Complete",
-    "theme": "Consensus & Soft Forks",
-    "maturity_score": 0.19,
-    "social_mention_count": 80,
-    "revision_count": 33,
-    "code_mention_count": 16,
-    "authors": "Antoine Poinsot, Matt Corallo"
   },
   {
     "bip_id": "3",
@@ -253,6 +253,17 @@
     "authors": "Shaolin Fry"
   },
   {
+    "bip_id": "300",
+    "title": "Hashrate Escrows (Consensus layer)",
+    "status": "Draft",
+    "theme": "Consensus & Soft Forks",
+    "maturity_score": 0.15,
+    "social_mention_count": 45,
+    "revision_count": 38,
+    "code_mention_count": 0,
+    "authors": "Paul Sztorc, CryptAxe"
+  },
+  {
     "bip_id": "9",
     "title": "Version bits with timeout and delay",
     "status": "Deployed",
@@ -262,6 +273,17 @@
     "revision_count": 59,
     "code_mention_count": 92,
     "authors": "Pieter Wuille, Peter Todd, Greg Maxwell, Rusty Russell"
+  },
+  {
+    "bip_id": "324",
+    "title": "Version 2 P2P Encrypted Transport Protocol",
+    "status": "Deployed",
+    "theme": "P2P Network",
+    "maturity_score": 0.13,
+    "social_mention_count": 57,
+    "revision_count": 22,
+    "code_mention_count": 124,
+    "authors": "Dhruv Mehta, Tim Ruffing, Jonas Schnelli, Pieter Wuille"
   },
   {
     "bip_id": "48",
@@ -275,15 +297,15 @@
     "authors": "Fontaine"
   },
   {
-    "bip_id": "347",
-    "title": "OP_CAT in Tapscript",
-    "status": "Complete",
-    "theme": "Consensus & Soft Forks",
+    "bip_id": "78",
+    "title": "A Simple Payjoin Proposal",
+    "status": "Deployed",
+    "theme": "Other",
     "maturity_score": 0.13,
     "social_mention_count": 0,
-    "revision_count": 62,
+    "revision_count": 65,
     "code_mention_count": 0,
-    "authors": "Ethan Heilman, Armin Sabouri"
+    "authors": "Nicolas Dorier"
   },
   {
     "bip_id": "123",
@@ -297,37 +319,15 @@
     "authors": "Eric Lombrozo"
   },
   {
-    "bip_id": "78",
-    "title": "A Simple Payjoin Proposal",
-    "status": "Deployed",
-    "theme": "Other",
+    "bip_id": "347",
+    "title": "OP_CAT in Tapscript",
+    "status": "Complete",
+    "theme": "Consensus & Soft Forks",
     "maturity_score": 0.13,
     "social_mention_count": 0,
-    "revision_count": 65,
+    "revision_count": 62,
     "code_mention_count": 0,
-    "authors": "Nicolas Dorier"
-  },
-  {
-    "bip_id": "324",
-    "title": "Version 2 P2P Encrypted Transport Protocol",
-    "status": "Deployed",
-    "theme": "P2P Network",
-    "maturity_score": 0.13,
-    "social_mention_count": 54,
-    "revision_count": 22,
-    "code_mention_count": 124,
-    "authors": "Dhruv Mehta, Tim Ruffing, Jonas Schnelli, Pieter Wuille"
-  },
-  {
-    "bip_id": "44",
-    "title": "Multi-Account Hierarchy for Deterministic Wallets",
-    "status": "Deployed",
-    "theme": "Wallet & Keys",
-    "maturity_score": 0.12,
-    "social_mention_count": 39,
-    "revision_count": 31,
-    "code_mention_count": 9,
-    "authors": "Marek Palatinus, Pavol Rusnak"
+    "authors": "Ethan Heilman, Armin Sabouri"
   },
   {
     "bip_id": "8",
@@ -341,15 +341,15 @@
     "authors": "Shaolin Fry, Luke Dashjr"
   },
   {
-    "bip_id": "38",
-    "title": "Passphrase-protected private key",
+    "bip_id": "44",
+    "title": "Multi-Account Hierarchy for Deterministic Wallets",
     "status": "Deployed",
-    "theme": "Other",
+    "theme": "Wallet & Keys",
     "maturity_score": 0.12,
-    "social_mention_count": 40,
+    "social_mention_count": 39,
     "revision_count": 31,
-    "code_mention_count": 0,
-    "authors": "Mike Caldwell, Aaron Voisine"
+    "code_mention_count": 9,
+    "authors": "Marek Palatinus, Pavol Rusnak"
   },
   {
     "bip_id": "173",
@@ -361,6 +361,17 @@
     "revision_count": 20,
     "code_mention_count": 30,
     "authors": "Pieter Wuille, Greg Maxwell"
+  },
+  {
+    "bip_id": "38",
+    "title": "Passphrase-protected private key",
+    "status": "Deployed",
+    "theme": "Other",
+    "maturity_score": 0.12,
+    "social_mention_count": 40,
+    "revision_count": 31,
+    "code_mention_count": 0,
+    "authors": "Mike Caldwell, Aaron Voisine"
   },
   {
     "bip_id": "20",
@@ -385,17 +396,6 @@
     "authors": "BtcDrak, Mark Friedenbach, Eric Lombrozo"
   },
   {
-    "bip_id": "100",
-    "title": "Dynamic maximum block size by miner vote",
-    "status": "Closed",
-    "theme": "Consensus & Soft Forks",
-    "maturity_score": 0.1,
-    "social_mention_count": 54,
-    "revision_count": 10,
-    "code_mention_count": 0,
-    "authors": "Jeff Garzik, Tom Harding, Dagur Valberg Johannsson"
-  },
-  {
     "bip_id": "102",
     "title": "Block size increase to 2MB",
     "status": "Closed",
@@ -407,26 +407,26 @@
     "authors": "Jeff Garzik"
   },
   {
-    "bip_id": "300",
-    "title": "Hashrate Escrows (Consensus layer)",
-    "status": "Draft",
-    "theme": "Consensus & Soft Forks",
-    "maturity_score": 0.1,
-    "social_mention_count": 18,
-    "revision_count": 38,
-    "code_mention_count": 0,
-    "authors": "Paul Sztorc, CryptAxe"
-  },
-  {
-    "bip_id": "345",
-    "title": "OP_VAULT",
+    "bip_id": "110",
+    "title": "Reduced Data Temporary Softfork",
     "status": "Closed",
     "theme": "Consensus & Soft Forks",
     "maturity_score": 0.1,
-    "social_mention_count": 4,
-    "revision_count": 45,
+    "social_mention_count": 55,
+    "revision_count": 9,
     "code_mention_count": 0,
-    "authors": "James O'Beirne, Greg Sanders"
+    "authors": "Dathon Ohm"
+  },
+  {
+    "bip_id": "100",
+    "title": "Dynamic maximum block size by miner vote",
+    "status": "Closed",
+    "theme": "Consensus & Soft Forks",
+    "maturity_score": 0.1,
+    "social_mention_count": 54,
+    "revision_count": 10,
+    "code_mention_count": 0,
+    "authors": "Jeff Garzik, Tom Harding, Dagur Valberg Johannsson"
   },
   {
     "bip_id": "85",
@@ -440,6 +440,17 @@
     "authors": "Ethan Kosakovsky, Aneesh Karve"
   },
   {
+    "bip_id": "345",
+    "title": "OP_VAULT",
+    "status": "Closed",
+    "theme": "Consensus & Soft Forks",
+    "maturity_score": 0.1,
+    "social_mention_count": 4,
+    "revision_count": 45,
+    "code_mention_count": 0,
+    "authors": "James O'Beirne, Greg Sanders"
+  },
+  {
     "bip_id": "375",
     "title": "Sending Silent Payments with PSBTs",
     "status": "Draft",
@@ -449,17 +460,6 @@
     "revision_count": 44,
     "code_mention_count": 0,
     "authors": "Andrew Toth, Ava Chow, josibake"
-  },
-  {
-    "bip_id": "118",
-    "title": "SIGHASH_ANYPREVOUT for Taproot Scripts",
-    "status": "Draft",
-    "theme": "Consensus & Soft Forks",
-    "maturity_score": 0.09,
-    "social_mention_count": 37,
-    "revision_count": 15,
-    "code_mention_count": 0,
-    "authors": "Christian Decker, Anthony Towns"
   },
   {
     "bip_id": "138",
@@ -495,6 +495,28 @@
     "authors": "Mark Friedenbach, BtcDrak, Nicolas Dorier, kinoshitajona"
   },
   {
+    "bip_id": "118",
+    "title": "SIGHASH_ANYPREVOUT for Taproot Scripts",
+    "status": "Draft",
+    "theme": "Consensus & Soft Forks",
+    "maturity_score": 0.09,
+    "social_mention_count": 37,
+    "revision_count": 15,
+    "code_mention_count": 0,
+    "authors": "Christian Decker, Anthony Towns"
+  },
+  {
+    "bip_id": "62",
+    "title": "Dealing with malleability",
+    "status": "Closed",
+    "theme": "Consensus & Soft Forks",
+    "maturity_score": 0.09,
+    "social_mention_count": 31,
+    "revision_count": 20,
+    "code_mention_count": 20,
+    "authors": "Pieter Wuille"
+  },
+  {
     "bip_id": "67",
     "title": "Deterministic Pay-to-script-hash multi-signature addresses through public key sorting",
     "status": "Complete",
@@ -517,15 +539,15 @@
     "authors": "Marek Palatinus, Pavol Rusnak"
   },
   {
-    "bip_id": "62",
-    "title": "Dealing with malleability",
+    "bip_id": "1",
+    "title": "BIP Purpose and Guidelines",
     "status": "Closed",
-    "theme": "Consensus & Soft Forks",
+    "theme": "Other",
     "maturity_score": 0.09,
-    "social_mention_count": 31,
-    "revision_count": 20,
-    "code_mention_count": 20,
-    "authors": "Pieter Wuille"
+    "social_mention_count": 6,
+    "revision_count": 38,
+    "code_mention_count": 0,
+    "authors": "Amir Taaki"
   },
   {
     "bip_id": "16",
@@ -539,17 +561,6 @@
     "authors": "Gavin Andresen"
   },
   {
-    "bip_id": "1",
-    "title": "BIP Purpose and Guidelines",
-    "status": "Closed",
-    "theme": "Other",
-    "maturity_score": 0.09,
-    "social_mention_count": 6,
-    "revision_count": 38,
-    "code_mention_count": 0,
-    "authors": "Amir Taaki"
-  },
-  {
     "bip_id": "30",
     "title": "Duplicate transactions",
     "status": "Deployed",
@@ -561,17 +572,6 @@
     "authors": "Pieter Wuille"
   },
   {
-    "bip_id": "47",
-    "title": "Reusable Payment Codes for Hierarchical Deterministic Wallets",
-    "status": "Deployed",
-    "theme": "Wallet & Keys",
-    "maturity_score": 0.08,
-    "social_mention_count": 5,
-    "revision_count": 38,
-    "code_mention_count": 0,
-    "authors": "Justus Ranvier"
-  },
-  {
     "bip_id": "370",
     "title": "PSBT Version 2",
     "status": "Deployed",
@@ -581,6 +581,17 @@
     "revision_count": 34,
     "code_mention_count": 16,
     "authors": "Ava Chow"
+  },
+  {
+    "bip_id": "47",
+    "title": "Reusable Payment Codes for Hierarchical Deterministic Wallets",
+    "status": "Deployed",
+    "theme": "Wallet & Keys",
+    "maturity_score": 0.08,
+    "social_mention_count": 5,
+    "revision_count": 38,
+    "code_mention_count": 0,
+    "authors": "Justus Ranvier"
   },
   {
     "bip_id": "72",
@@ -638,17 +649,6 @@
     "authors": "Robert Spigler"
   },
   {
-    "bip_id": "144",
-    "title": "Segregated Witness (Peer Services)",
-    "status": "Deployed",
-    "theme": "Consensus & Soft Forks",
-    "maturity_score": 0.07,
-    "social_mention_count": 3,
-    "revision_count": 33,
-    "code_mention_count": 10,
-    "authors": "Eric Lombrozo, Pieter Wuille"
-  },
-  {
     "bip_id": "143",
     "title": "Transaction Signature Verification for Version 0 Witness Program",
     "status": "Deployed",
@@ -698,7 +698,7 @@
     "status": "Deployed",
     "theme": "Scaling & Lightning",
     "maturity_score": 0.07,
-    "social_mention_count": 1,
+    "social_mention_count": 4,
     "revision_count": 33,
     "code_mention_count": 54,
     "authors": "Matt Corallo"
@@ -726,6 +726,17 @@
     "authors": "Shaolin Fry"
   },
   {
+    "bip_id": "144",
+    "title": "Segregated Witness (Peer Services)",
+    "status": "Deployed",
+    "theme": "Consensus & Soft Forks",
+    "maturity_score": 0.07,
+    "social_mention_count": 3,
+    "revision_count": 33,
+    "code_mention_count": 10,
+    "authors": "Eric Lombrozo, Pieter Wuille"
+  },
+  {
     "bip_id": "380",
     "title": "Output Script Descriptors General Operation",
     "status": "Deployed",
@@ -746,17 +757,6 @@
     "revision_count": 12,
     "code_mention_count": 24,
     "authors": "Gavin Andresen"
-  },
-  {
-    "bip_id": "110",
-    "title": "Reduced Data Temporary Softfork",
-    "status": "Closed",
-    "theme": "Consensus & Soft Forks",
-    "maturity_score": 0.06,
-    "social_mention_count": 28,
-    "revision_count": 9,
-    "code_mention_count": 0,
-    "authors": "Dathon Ohm"
   },
   {
     "bip_id": "49",

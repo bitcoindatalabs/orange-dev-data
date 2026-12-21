@@ -2,6 +2,7 @@
   "display_name": "Ben Woosley",
   "github_login_final": "Empact",
   "delving_username_final": null,
+  "bnoc_username_final": null,
   "uuid": "can_ben_woosley",
   "badges": {
     "is_maintainer": false,
@@ -53,8 +54,8 @@
   "avg_pr_ack_velocity_days": 26.139669067215365,
   "avg_concept_lead_time_days": 14.48161128917379,
   "review_reciprocity": 3.4245810055865924,
-  "hybrid_score": 0.5313,
-  "p2016_hybrid_score": 0.5336,
+  "hybrid_score": 0.5312,
+  "p2016_hybrid_score": 0.5333,
   "modern_hybrid_score": 0.2641,
   "impact_score": 27.0,
   "p2016_impact_score": 27.0,
@@ -63,8 +64,10 @@
   "replies_sent": 2.0,
   "ml_threads": 0.0,
   "delving_threads": 0.0,
+  "bnoc_threads": 0.0,
   "ml_responses": 2.0,
   "delving_responses": 0.0,
+  "bnoc_responses": 0.0,
   "first_active": "2021-02-23T17:14:33",
   "last_active": "2021-04-01T13:05:28",
   "dev_type": "Builder",
@@ -74,31 +77,33 @@
     "Wallet"
   ],
   "expertise_by_source": {
-    "code": {
-      "Infrastructure": 0.664,
-      "Consensus": 0.036,
-      "Wallet": 0.176,
-      "Network": 0.039,
-      "Mempool": 0.01,
-      "Script": 0.075
-    },
     "discussion": {
       "Consensus": 1.0
+    },
+    "code": {
+      "Consensus": 0.036,
+      "Infrastructure": 0.664,
+      "Network": 0.039,
+      "Mempool": 0.01,
+      "Wallet": 0.176,
+      "Script": 0.075
     }
   },
   "expertise_domain_scores": {
     "Infrastructure": 0.3984,
     "Consensus": 0.4216,
-    "Script": 0.045,
+    "Network": 0.0234,
     "Wallet": 0.1056,
-    "Network": 0.0234
+    "Script": 0.045
   },
   "p2016_posts": 2.0,
   "modern_posts": 0.0,
   "p2016_ml_posts": 2.0,
   "p2016_delving_posts": 0.0,
+  "p2016_bnoc_posts": 0.0,
   "modern_ml_posts": 0.0,
   "modern_delving_posts": 0.0,
+  "modern_bnoc_posts": 0.0,
   "is_engineer": true,
   "is_reviewer": true,
   "is_researcher": true,

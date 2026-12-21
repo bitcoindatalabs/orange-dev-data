@@ -2,6 +2,7 @@
   "display_name": "Martin Leitner-Ankerl",
   "github_login_final": "martinus",
   "delving_username_final": "martinus",
+  "bnoc_username_final": null,
   "uuid": "auto_martin_leitner_ankerl",
   "badges": null,
   "roles": null,
@@ -55,8 +56,10 @@
   "replies_sent": 0.0,
   "ml_threads": 0.0,
   "delving_threads": 1.0,
+  "bnoc_threads": 0.0,
   "ml_responses": 0.0,
   "delving_responses": 0.0,
+  "bnoc_responses": 0.0,
   "first_active": null,
   "last_active": null,
   "dev_type": "Builder",
@@ -66,30 +69,32 @@
     "Wallet"
   ],
   "expertise_by_source": {
+    "discussion": {
+      "Cryptography": 0.246,
+      "Consensus": 0.509,
+      "Wallet": 0.246
+    },
     "code": {
-      "Infrastructure": 0.918,
       "Consensus": 0.063,
+      "Infrastructure": 0.918,
       "Wallet": 0.009,
       "Script": 0.009
-    },
-    "discussion": {
-      "Consensus": 0.509,
-      "Wallet": 0.246,
-      "Cryptography": 0.246
     }
   },
   "expertise_domain_scores": {
     "Infrastructure": 0.5509,
     "Consensus": 0.2414,
-    "Wallet": 0.1038,
-    "Cryptography": 0.0984
+    "Cryptography": 0.0984,
+    "Wallet": 0.1038
   },
   "p2016_posts": 1.0,
   "modern_posts": 1.0,
   "p2016_ml_posts": 0.0,
   "p2016_delving_posts": 1.0,
+  "p2016_bnoc_posts": 0.0,
   "modern_ml_posts": 0.0,
   "modern_delving_posts": 1.0,
+  "modern_bnoc_posts": 0.0,
   "is_engineer": true,
   "is_reviewer": true,
   "is_researcher": false,

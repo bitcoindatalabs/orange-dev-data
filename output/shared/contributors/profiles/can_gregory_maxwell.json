@@ -2,6 +2,7 @@
   "display_name": "Gregory Maxwell",
   "github_login_final": "gmaxwell",
   "delving_username_final": "gmaxwell",
+  "bnoc_username_final": null,
   "uuid": "can_gregory_maxwell",
   "badges": {
     "is_maintainer": true,
@@ -73,8 +74,10 @@
   "replies_sent": 820.0,
   "ml_threads": 42.0,
   "delving_threads": 23.0,
+  "bnoc_threads": 0.0,
   "ml_responses": 784.0,
   "delving_responses": 36.0,
+  "bnoc_responses": 0.0,
   "first_active": "2011-06-30T21:07:50",
   "last_active": null,
   "dev_type": "Protocol Designer",
@@ -84,37 +87,39 @@
     "Mining"
   ],
   "expertise_by_source": {
-    "code": {
-      "Infrastructure": 0.787,
-      "Consensus": 0.042,
-      "Wallet": 0.039,
-      "Network": 0.109,
-      "Mempool": 0.019,
-      "Script": 0.004
-    },
     "discussion": {
       "Mining": 0.6,
       "Script": 0.4
     },
+    "code": {
+      "Consensus": 0.042,
+      "Infrastructure": 0.787,
+      "Network": 0.109,
+      "Mempool": 0.019,
+      "Wallet": 0.039,
+      "Script": 0.004
+    },
     "bips": {
-      "Consensus": 0.5,
-      "Infrastructure": 0.5
+      "Infrastructure": 0.5,
+      "Consensus": 0.5
     }
   },
   "expertise_domain_scores": {
     "Infrastructure": 0.4861,
     "Mining": 0.12,
     "Consensus": 0.2626,
-    "Script": 0.0812,
+    "Network": 0.0327,
     "Wallet": 0.0117,
-    "Network": 0.0327
+    "Script": 0.0812
   },
   "p2016_posts": 331.0,
   "modern_posts": 119.0,
   "p2016_ml_posts": 272.0,
   "p2016_delving_posts": 59.0,
+  "p2016_bnoc_posts": 0.0,
   "modern_ml_posts": 60.0,
   "modern_delving_posts": 59.0,
+  "modern_bnoc_posts": 0.0,
   "is_engineer": true,
   "is_reviewer": true,
   "is_researcher": true,
