@@ -277,7 +277,7 @@ def main():
     sources = {
         "bitcoin (Core git)":              ("data/sources/bitcoin",                  "https://github.com/bitcoin/bitcoin.git",                                      "master", False),
         "bips (BIPs git)":                 ("data/sources/bips",                     "https://github.com/bitcoin/bips.git",                                         "master", False),
-        "delving (archive)":               ("data/sources/delving",                  "https://github.com/jamesob/delving-bitcoin-archive.git",                      "master", False),
+        "delving (archive)":               ("data/sources/delving",                  "https://github.com/bitcoin-data/delvingbitcoin.org-mirror.git",               "master", False),
         "bnoc (archive)":                  ("data/sources/bnoc",                     "https://github.com/bitcoin-data/bnoc.xyz-mirror.git",                         "master", False),
         "bitcoin-github-metadata (PRs)":   ("data/sources/bitcoin-github-metadata",   "https://github.com/bitcoin-data/github-metadata-backup-bitcoin-bitcoin.git",    "master", False),
         "bips-github-metadata (PRs)":      ("data/sources/bips-github-metadata",      "https://github.com/bitcoin-data/github-metadata-backup-bitcoin-bips.git",       "master", False),

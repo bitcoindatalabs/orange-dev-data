@@ -11,11 +11,12 @@ sys.path.append(os.getcwd())
 from scripts.utils.identity import resolver
 
 # --- Configuration ---
-ARCHIVE_REPO_URL = "https://github.com/jamesob/delving-bitcoin-archive"
+ARCHIVE_REPO_URL = "https://github.com/bitcoin-data/delvingbitcoin.org-mirror"
 ARCHIVE_PATH = "data/sources/delving"
 OUTPUT_PARQUET = "data/raw/social_delving.parquet"
-# Bump to force a full re-parse when parsing logic changes (2 = explicit UTF-8 reads).
-PARSER_VERSION = 2
+# Bump to force a full re-parse when parsing logic or upstream mirror changes
+# (2 = explicit UTF-8 reads; 3 = switched to bitcoin-data/delvingbitcoin.org-mirror).
+PARSER_VERSION = 3
 IDENTITY_CURATED_PATH = "metadata/identity_curated.json"
 STATE_PATH = "data/state.json"
 
@@ -34,19 +35,34 @@ def save_state(state):
 
 def _load_bots():
     """Return a lowercase set of bot/system usernames from identity_curated.json."""
-    if not os.path.exists(IDENTITY_CURATED_PATH):
-        return set()
-    with open(IDENTITY_CURATED_PATH) as f:
-        curated = json.load(f)
-    return {b.lower() for b in curated.get("special_nodes", {}).get("bots", [])}
+    bots = {"admin", "system"}
+    if os.path.exists(IDENTITY_CURATED_PATH):
+        with open(IDENTITY_CURATED_PATH, encoding="utf-8") as f:
+            curated = json.load(f)
+        bots.update(b.lower() for b in curated.get("special_nodes", {}).get("bots", []))
+    return bots
+
+def _norm_repo_url(url: str) -> str:
+    return (url or "").strip().rstrip("/").removesuffix(".git").lower()
 
 def setup_archive():
     """Clones or pulls the Delving Bitcoin archive repository."""
-    if not os.path.isdir(os.path.join(ARCHIVE_PATH, '.git')):
+    git_dir = os.path.join(ARCHIVE_PATH, ".git")
+    if os.path.isdir(git_dir):
+        cur_remote = subprocess.run(
+            ["git", "-C", ARCHIVE_PATH, "remote", "get-url", "origin"],
+            capture_output=True, text=True,
+        ).stdout.strip()
+        if _norm_repo_url(cur_remote) != _norm_repo_url(ARCHIVE_REPO_URL):
+            backup = f"{ARCHIVE_PATH}_migrated_backup_{int(time.time())}"
+            print(f"Remote mismatch in {ARCHIVE_PATH} ({cur_remote} != {ARCHIVE_REPO_URL}); moving aside to {backup} and re-cloning...")
+            os.rename(ARCHIVE_PATH, backup)
+
+    if not os.path.isdir(git_dir):
         if os.path.exists(ARCHIVE_PATH):
-            print(f"Warning: {ARCHIVE_PATH} exists but has no .git — removing and re-cloning...")
-            import shutil
-            shutil.rmtree(ARCHIVE_PATH)
+            backup = f"{ARCHIVE_PATH}_nogit_backup_{int(time.time())}"
+            print(f"Warning: {ARCHIVE_PATH} exists without .git — moving aside to {backup} and re-cloning...")
+            os.rename(ARCHIVE_PATH, backup)
         print(f"Cloning Delving archive to {ARCHIVE_PATH}...")
         subprocess.run(["git", "clone", "--depth", "1", ARCHIVE_REPO_URL, ARCHIVE_PATH], check=True)
     else:

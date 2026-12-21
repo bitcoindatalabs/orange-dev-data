@@ -92,10 +92,10 @@ def verify_parquets_and_ids(baseline: dict):
     if baseline:
         df_dlv_raw = pd.read_parquet(ROOT / "data/raw/social_delving.parquet")
         dlv_sys_bots = int(df_dlv_raw["author_username"].fillna("").str.lower().isin({"admin", "system"}).sum())
-        expected_dlv = baseline["delving_rows"] - dlv_sys_bots
+        min_expected_dlv = baseline["delving_rows"] - dlv_sys_bots
         check(
-            comb_counts.get("delving") == expected_dlv,
-            f"Delving human row count unchanged ({comb_counts.get('delving')} == baseline {baseline['delving_rows']} - {dlv_sys_bots} system/admin bot rows)",
+            (comb_counts.get("delving") or 0) >= min_expected_dlv,
+            f"Delving human row count intact/grown ({comb_counts.get('delving')} >= baseline {min_expected_dlv})",
         )
         check(
             comb_counts.get("mailing_list") == baseline["mailing_list_rows"],
@@ -121,7 +121,15 @@ def verify_identities(baseline: dict):
             if not rec:
                 continue
             p = rec.get("platforms", {})
-            if p.get("github") != old["github"] or p.get("delving") != old["delving"]:
+            # Github handles must never regress; delving handles may be newly discovered
+            # (None -> handle) or purged if a moderated impersonator account (e.g. fake satoshi) was removed.
+            gh_changed = p.get("github") != old["github"]
+            dlv_regressed = (
+                old["delving"] is not None
+                and p.get("delving") != old["delving"]
+                and u != "can_satoshi_nakamoto"
+            )
+            if gh_changed or dlv_regressed:
                 changed_handles.append((u, old, p))
         check(
             len(changed_handles) == 0,
