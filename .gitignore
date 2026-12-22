@@ -8,32 +8,37 @@ env/
 venv/
 .env
 
-# Data Pipeline
-data/raw/
-data/work/
-data/cache/
-data/state/
-data/enriched/
-data/sources/mailing_list/
+# Local data pipeline mirrors, raw/enriched tables, caches, and state
+data/
 *.parquet
 
-# IDEs
-.vscode/
-.idea/
-.DS_Store
-
-# Include curated output by default
+# Curated public datasets and reference metadata
 !output/**
 !metadata/**
 
-# Identity
+# OS, IDEs, logs, and local scratch files (kept after !output/** so nothing sneaks into output/)
+.DS_Store
+.vscode/
+.idea/
+.antigravityignore
+.cursorrules
+*.log
+logs/
+scratch_*
+
+# Keep private, auto-generated, and internal metadata files local only
 metadata/identities.json
 metadata/identities.json.bak
 metadata/identity_curated.json
-scripts/identity/
 metadata/geo/curated_geography.json
-data/sources/brink/
-data/sources/opensats/
-data/sources/bitcoinknots/
-logs/
-data/sources/bnoc/
+metadata/audit_potential_matches.json
+metadata/badges.json
+metadata/contributors.json
+metadata/first_parent_merges.json
+metadata/github_id_map.json
+metadata/github_profiles.json
+metadata/github_top_contributors.json
+metadata/locations.json
+metadata/single_pr_contributors.json
+metadata/staging/
+scripts/identity/
