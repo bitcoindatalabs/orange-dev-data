@@ -55,10 +55,10 @@
   "impact_score": 14.0,
   "p2016_impact_score": 14.0,
   "modern_impact_score": 14.0,
-  "threads_started": 3.0,
+  "threads_started": 5.0,
   "replies_sent": 1.0,
   "ml_threads": 0.0,
-  "delving_threads": 3.0,
+  "delving_threads": 5.0,
   "bnoc_threads": 0.0,
   "ml_responses": 0.0,
   "delving_responses": 1.0,
@@ -72,29 +72,29 @@
     "Cryptography"
   ],
   "expertise_by_source": {
+    "discussion": {
+      "Consensus": 0.31,
+      "Mempool": 0.276,
+      "Cryptography": 0.414
+    },
     "code": {
       "Infrastructure": 0.879,
       "Consensus": 0.121
-    },
-    "discussion": {
-      "Consensus": 0.324,
-      "Cryptography": 0.432,
-      "Wallet": 0.243
     }
   },
   "expertise_domain_scores": {
-    "Infrastructure": 0.5276,
-    "Wallet": 0.0972,
-    "Consensus": 0.2023,
-    "Cryptography": 0.1729
+    "Infrastructure": 0.5274,
+    "Consensus": 0.1966,
+    "Mempool": 0.1104,
+    "Cryptography": 0.1656
   },
-  "p2016_posts": 4.0,
-  "modern_posts": 4.0,
+  "p2016_posts": 6.0,
+  "modern_posts": 6.0,
   "p2016_ml_posts": 0.0,
-  "p2016_delving_posts": 4.0,
+  "p2016_delving_posts": 6.0,
   "p2016_bnoc_posts": 0.0,
   "modern_ml_posts": 0.0,
-  "modern_delving_posts": 4.0,
+  "modern_delving_posts": 6.0,
   "modern_bnoc_posts": 0.0,
   "is_engineer": true,
   "is_reviewer": true,
@@ -133,20 +133,20 @@
   "last_message": {
     "source": "delving",
     "subject": "Re: Hashstone: Hashcover + P-521",
-    "date": "2026-12-20",
-    "link": "https://delvingbitcoin.org/t/hashstone-hashcover-p-521/3835/24"
+    "date": "2026-12-26",
+    "link": "https://delvingbitcoin.org/t/hashstone-hashcover-p-521/3835/251"
   },
   "social_history": {
     "2026": {
-      "other": 5,
-      "hard-fork-block-size": 2,
-      "multisig-threshold": 3,
-      "privacy": 3,
-      "quantum": 3,
-      "segwit": 3,
-      "signatures-sighash": 3,
-      "taproot": 3,
-      "wallet-keys": 3
+      "other": 25,
+      "covenants": 4,
+      "mempool-fees": 5,
+      "multisig-threshold": 4,
+      "privacy": 4,
+      "quantum": 5,
+      "script-opcodes": 4,
+      "segwit": 4,
+      "signatures-sighash": 4
     }
   }
 }

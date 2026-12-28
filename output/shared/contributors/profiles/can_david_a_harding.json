@@ -60,19 +60,19 @@
   "avg_pr_ack_velocity_days": 0.5503285751028807,
   "avg_concept_lead_time_days": 0.613275462962963,
   "review_reciprocity": 3.625,
-  "hybrid_score": 0.9078,
+  "hybrid_score": 0.915,
   "p2016_hybrid_score": 0.6774,
-  "modern_hybrid_score": 0.4457,
+  "modern_hybrid_score": 0.4536,
   "impact_score": 42.0,
   "p2016_impact_score": 33.0,
-  "modern_impact_score": 23.0,
+  "modern_impact_score": 24.0,
   "threads_started": 49.0,
-  "replies_sent": 195.0,
+  "replies_sent": 196.0,
   "ml_threads": 6.0,
   "delving_threads": 43.0,
   "bnoc_threads": 0.0,
   "ml_responses": 153.0,
-  "delving_responses": 42.0,
+  "delving_responses": 43.0,
   "bnoc_responses": 0.0,
   "first_active": "2014-05-21T15:25:02",
   "last_active": null,
@@ -83,14 +83,14 @@
     "Mining"
   ],
   "expertise_by_source": {
+    "discussion": {
+      "Mempool": 0.485,
+      "L2": 0.242,
+      "Mining": 0.273
+    },
     "code": {
       "Infrastructure": 0.833,
       "Wallet": 0.167
-    },
-    "discussion": {
-      "Mempool": 0.471,
-      "Mining": 0.294,
-      "L2": 0.235
     },
     "bips": {
       "Infrastructure": 1.0
@@ -98,18 +98,18 @@
   },
   "expertise_domain_scores": {
     "Infrastructure": 0.7499,
+    "Mempool": 0.097,
+    "L2": 0.0484,
     "Wallet": 0.0501,
-    "Mempool": 0.0942,
-    "Mining": 0.0588,
-    "L2": 0.047
+    "Mining": 0.0546
   },
-  "p2016_posts": 236.0,
-  "modern_posts": 112.0,
+  "p2016_posts": 237.0,
+  "modern_posts": 113.0,
   "p2016_ml_posts": 151.0,
-  "p2016_delving_posts": 85.0,
+  "p2016_delving_posts": 86.0,
   "p2016_bnoc_posts": 0.0,
   "modern_ml_posts": 31.0,
-  "modern_delving_posts": 81.0,
+  "modern_delving_posts": 82.0,
   "modern_bnoc_posts": 0.0,
   "is_engineer": true,
   "is_reviewer": true,
@@ -164,9 +164,9 @@
   },
   "last_message": {
     "source": "delving",
-    "subject": "Re: The need for an expectation of ECC disabling in new output types",
-    "date": "2026-12-13",
-    "link": "https://delvingbitcoin.org/t/the-need-for-an-expectation-of-ecc-disabling-in-new-output-types/3485/85"
+    "subject": "Re: Waystone: Bitcoin cryptography upgrade proposal",
+    "date": "2026-12-25",
+    "link": "https://delvingbitcoin.org/t/waystone-bitcoin-cryptography-upgrade-proposal/3789/244"
   },
   "social_history": {
     "2014": {
@@ -265,11 +265,13 @@
       "taproot": 3
     },
     "2026": {
-      "covenants": 2,
+      "covenants": 3,
+      "other": 20,
+      "mempool-fees": 1,
       "mining": 2,
-      "other": 10,
+      "script-opcodes": 1,
       "soft-fork-activation": 2,
-      "taproot": 2
+      "taproot": 3
     }
   }
 }

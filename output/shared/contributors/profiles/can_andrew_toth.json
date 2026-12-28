@@ -58,19 +58,19 @@
   "avg_pr_ack_velocity_days": 14.054647092267707,
   "avg_concept_lead_time_days": 21.086504078483244,
   "review_reciprocity": 2.8493150684931505,
-  "hybrid_score": 1.0385,
-  "p2016_hybrid_score": 1.0416,
-  "modern_hybrid_score": 1.043,
+  "hybrid_score": 1.0384,
+  "p2016_hybrid_score": 1.0413,
+  "modern_hybrid_score": 1.0415,
   "impact_score": 46.0,
   "p2016_impact_score": 46.0,
-  "modern_impact_score": 47.0,
-  "threads_started": 14.0,
-  "replies_sent": 28.0,
+  "modern_impact_score": 46.0,
+  "threads_started": 15.0,
+  "replies_sent": 29.0,
   "ml_threads": 3.0,
-  "delving_threads": 11.0,
+  "delving_threads": 12.0,
   "bnoc_threads": 0.0,
   "ml_responses": 2.0,
-  "delving_responses": 25.0,
+  "delving_responses": 26.0,
   "bnoc_responses": 1.0,
   "first_active": null,
   "last_active": null,
@@ -81,15 +81,15 @@
     "Wallet"
   ],
   "expertise_by_source": {
+    "discussion": {
+      "Privacy": 0.613,
+      "Wallet": 0.387
+    },
     "code": {
       "Infrastructure": 0.691,
-      "Wallet": 0.036,
+      "Network": 0.031,
       "Consensus": 0.242,
-      "Network": 0.031
-    },
-    "discussion": {
-      "Wallet": 0.371,
-      "Privacy": 0.629
+      "Wallet": 0.036
     },
     "bips": {
       "Infrastructure": 0.5,
@@ -98,17 +98,17 @@
   },
   "expertise_domain_scores": {
     "Infrastructure": 0.4573,
-    "Wallet": 0.085,
     "Consensus": 0.0726,
-    "Privacy": 0.3758
+    "Privacy": 0.3726,
+    "Wallet": 0.0882
   },
-  "p2016_posts": 42.0,
-  "modern_posts": 42.0,
+  "p2016_posts": 44.0,
+  "modern_posts": 44.0,
   "p2016_ml_posts": 5.0,
-  "p2016_delving_posts": 36.0,
+  "p2016_delving_posts": 38.0,
   "p2016_bnoc_posts": 1.0,
   "modern_ml_posts": 5.0,
-  "modern_delving_posts": 36.0,
+  "modern_delving_posts": 38.0,
   "modern_bnoc_posts": 1.0,
   "is_engineer": true,
   "is_reviewer": true,
@@ -210,10 +210,10 @@
     "link": "https://delvingbitcoin.org/t/bip352-psbt-support/877/4"
   },
   "last_message": {
-    "source": "bnoc",
-    "subject": "Re: Public Electrum servers exploiting CVE-2026-117601",
-    "date": "2026-11-24",
-    "link": "https://bnoc.xyz/t/public-electrum-servers-exploiting-cve-2026-117601/215/8"
+    "source": "delving",
+    "subject": "Re: Hashstone: Hashcover + P-521",
+    "date": "2026-12-22",
+    "link": "https://delvingbitcoin.org/t/hashstone-hashcover-p-521/3835/113"
   },
   "social_history": {
     "2024": {
@@ -236,10 +236,13 @@
       "wallet-keys": 3
     },
     "2026": {
-      "other": 17,
+      "other": 33,
+      "multisig-threshold": 2,
       "p2p-network": 1,
-      "script-opcodes": 2,
-      "utxo-sync": 2
+      "script-opcodes": 4,
+      "taproot": 2,
+      "utxo-sync": 2,
+      "wallet-keys": 2
     }
   }
 }

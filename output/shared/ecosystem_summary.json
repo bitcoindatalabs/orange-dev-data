@@ -1,38 +1,38 @@
 {
-  "generated_at": "2026-12-20",
+  "generated_at": "2026-12-27",
   "groups": {
-    "committers": 1305,
-    "reviewers": 5519,
-    "research": 1876,
+    "committers": 1308,
+    "reviewers": 5537,
+    "research": 1902,
     "standards": 165,
-    "total_active": 6922,
-    "total_registry": 7661
+    "total_active": 6960,
+    "total_registry": 7698
   },
   "venn_4": {
     "0001": 8,
-    "0010": 1252,
+    "0010": 1272,
     "0011": 22,
-    "0100": 4036,
+    "0100": 4046,
     "0101": 9,
-    "0110": 247,
+    "0110": 252,
     "0111": 43,
     "1000": 109,
     "1001": 1,
     "1010": 10,
     "1011": 1,
-    "1100": 882,
+    "1100": 884,
     "1101": 1,
-    "1110": 221,
+    "1110": 222,
     "1111": 80
   },
   "venn_summary": {
     "code_only": 109,
-    "review_only": 4036,
-    "research_only": 1252,
+    "review_only": 4046,
+    "research_only": 1272,
     "standards_only": 8,
     "all_four": 80,
-    "code_review": 882,
-    "review_research": 247,
+    "code_review": 884,
+    "review_research": 252,
     "research_standards": 22
   },
   "rd_focus": {},
@@ -41,31 +41,31 @@
     "value": "BIP 70"
   },
   "spotlight": {
-    "name": "Sangyeon Woo",
-    "uuid": "auto_sangyeon_woo",
-    "github_login": "naturalflavo",
-    "description": "First-time core contributor recently merged PR #37172 (test: fix unloaded wallet check in -getinfo test)."
+    "name": "C-Elias",
+    "uuid": "auto_c_elias",
+    "github_login": "C-Elias",
+    "description": "First-time core contributor recently merged PR #37332 (test: avoid PATH lookup in rpc_signer.py)."
   },
   "onboarding": {
-    "new_coders_90d": 26,
+    "new_coders_90d": 22,
     "new_coders_30d": 8,
-    "new_coders_7d": 0,
-    "new_discussants_90d": 232,
-    "new_discussants_7d": 48,
+    "new_coders_7d": 1,
+    "new_discussants_90d": 260,
+    "new_discussants_7d": 28,
     "window_days": 90
   },
   "prs": {
-    "total_merged": 17429,
-    "merged_30d": 138,
-    "merged_prev_30d": 166,
-    "merged_7d": 29,
-    "merged_prev_7d": 37
+    "total_merged": 17438,
+    "merged_30d": 118,
+    "merged_prev_30d": 164,
+    "merged_7d": 9,
+    "merged_prev_7d": 29
   },
   "commits": {
-    "commits_30d": 334,
-    "commits_prev_30d": 582,
-    "commits_7d": 54,
-    "commits_prev_7d": 106
+    "commits_30d": 325,
+    "commits_prev_30d": 463,
+    "commits_7d": 70,
+    "commits_prev_7d": 61
   },
   "bips": {
     "total": 220,
@@ -76,20 +76,20 @@
       {
         "category": "taproot",
         "label": "Taproot",
-        "count": 564,
-        "share": 31.5
+        "count": 795,
+        "share": 33.2
       },
       {
         "category": "quantum",
         "label": "Quantum",
-        "count": 545,
-        "share": 30.4
+        "count": 787,
+        "share": 32.8
       },
       {
         "category": "wallet-keys",
         "label": "Wallet Keys",
-        "count": 99,
-        "share": 5.5
+        "count": 113,
+        "share": 4.7
       }
     ],
     "top_bips": [
@@ -102,7 +102,7 @@
       {
         "bip_id": "32",
         "title": "Hierarchical Deterministic Wallets",
-        "mentions": 295,
+        "mentions": 296,
         "theme": "Wallet & Keys"
       },
       {

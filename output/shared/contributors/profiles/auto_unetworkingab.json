@@ -1,7 +1,7 @@
 {
   "display_name": "uNetworkingAB",
   "github_login_final": "uNetworkingAB",
-  "delving_username_final": null,
+  "delving_username_final": "unetworkingab",
   "bnoc_username_final": null,
   "uuid": "auto_unetworkingab",
   "badges": null,
@@ -52,10 +52,10 @@
   "impact_score": 1.0,
   "p2016_impact_score": 1.0,
   "modern_impact_score": 1.0,
-  "threads_started": 0.0,
+  "threads_started": 3.0,
   "replies_sent": 0.0,
   "ml_threads": 0.0,
-  "delving_threads": 0.0,
+  "delving_threads": 3.0,
   "bnoc_threads": 0.0,
   "ml_responses": 0.0,
   "delving_responses": 0.0,
@@ -64,19 +64,29 @@
   "last_active": null,
   "dev_type": "Participant",
   "expertise_domains": [
-    "Infrastructure"
+    "Cryptography",
+    "Consensus",
+    "Wallet"
   ],
-  "expertise_by_source": {},
-  "expertise_domain_scores": {
-    "Infrastructure": 1.0
+  "expertise_by_source": {
+    "discussion": {
+      "Consensus": 0.321,
+      "Cryptography": 0.429,
+      "Wallet": 0.25
+    }
   },
-  "p2016_posts": 0.0,
-  "modern_posts": 0.0,
+  "expertise_domain_scores": {
+    "Consensus": 0.321,
+    "Cryptography": 0.429,
+    "Wallet": 0.25
+  },
+  "p2016_posts": 3.0,
+  "modern_posts": 3.0,
   "p2016_ml_posts": 0.0,
-  "p2016_delving_posts": 0.0,
+  "p2016_delving_posts": 3.0,
   "p2016_bnoc_posts": 0.0,
   "modern_ml_posts": 0.0,
-  "modern_delving_posts": 0.0,
+  "modern_delving_posts": 3.0,
   "modern_bnoc_posts": 0.0,
   "is_engineer": false,
   "is_reviewer": true,
@@ -92,5 +102,31 @@
   "github_followers": 87.0,
   "activity_status": "New",
   "is_top_50": false,
-  "github_url": "https://github.com/uNetworkingAB"
+  "github_url": "https://github.com/uNetworkingAB",
+  "delving_url": "https://delvingbitcoin.org/u/unetworkingab",
+  "first_message": {
+    "source": "delving",
+    "subject": "Re: Waystone: Bitcoin cryptography upgrade proposal",
+    "date": "2026-12-22",
+    "link": "https://delvingbitcoin.org/t/waystone-bitcoin-cryptography-upgrade-proposal/3789/140"
+  },
+  "last_message": {
+    "source": "delving",
+    "subject": "Re: Waystone: Bitcoin cryptography upgrade proposal",
+    "date": "2026-12-27",
+    "link": "https://delvingbitcoin.org/t/waystone-bitcoin-cryptography-upgrade-proposal/3789/270"
+  },
+  "social_history": {
+    "2026": {
+      "other": 16,
+      "covenants": 3,
+      "mempool-fees": 3,
+      "multisig-threshold": 3,
+      "privacy": 3,
+      "quantum": 3,
+      "script-opcodes": 3,
+      "segwit": 3,
+      "signatures-sighash": 3
+    }
+  }
 }

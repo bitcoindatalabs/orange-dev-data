@@ -46,16 +46,16 @@
   "avg_pr_ack_velocity_days": null,
   "avg_concept_lead_time_days": null,
   "review_reciprocity": null,
-  "hybrid_score": 0.0505,
-  "p2016_hybrid_score": 0.0574,
+  "hybrid_score": 0.0503,
+  "p2016_hybrid_score": 0.0569,
   "modern_hybrid_score": 0.0396,
   "impact_score": 3.0,
   "p2016_impact_score": 3.0,
   "modern_impact_score": 2.0,
-  "threads_started": 22.0,
+  "threads_started": 23.0,
   "replies_sent": 25.0,
   "ml_threads": 0.0,
-  "delving_threads": 22.0,
+  "delving_threads": 23.0,
   "bnoc_threads": 0.0,
   "ml_responses": 5.0,
   "delving_responses": 20.0,
@@ -69,18 +69,18 @@
   ],
   "expertise_by_source": {
     "discussion": {
-      "Mempool": 0.431,
-      "L2": 0.569
+      "Mempool": 0.436,
+      "L2": 0.564
     }
   },
   "expertise_domain_scores": {
-    "Mempool": 0.431,
-    "L2": 0.569
+    "Mempool": 0.436,
+    "L2": 0.564
   },
-  "p2016_posts": 47.0,
+  "p2016_posts": 48.0,
   "modern_posts": 39.0,
   "p2016_ml_posts": 5.0,
-  "p2016_delving_posts": 42.0,
+  "p2016_delving_posts": 43.0,
   "p2016_bnoc_posts": 0.0,
   "modern_ml_posts": 0.0,
   "modern_delving_posts": 39.0,
@@ -109,15 +109,16 @@
   },
   "last_message": {
     "source": "delving",
-    "subject": "Re: Disclosure: DoS vulnerabilities fixed in Eclair v0.14.1",
-    "date": "2026-10-06",
-    "link": "https://delvingbitcoin.org/t/disclosure-dos-vulnerabilities-fixed-in-eclair-v0-14-1/2928/3"
+    "subject": "Re: Hashstone: Hashcover + P-521",
+    "date": "2026-12-22",
+    "link": "https://delvingbitcoin.org/t/hashstone-hashcover-p-521/3835/219"
   },
   "social_history": {
     "2023": {
-      "other": 2,
+      "covenants": 1,
       "lightning": 7,
       "mempool-fees": 8,
+      "other": 1,
       "security": 8
     },
     "2024": {
@@ -130,17 +131,20 @@
     "2025": {
       "lightning": 16,
       "mempool-fees": 8,
-      "mining": 2,
+      "other": 6,
       "payment-protocol": 3,
       "security": 14,
-      "other": 6
+      "signatures-sighash": 2
     },
     "2026": {
-      "ecash": 2,
-      "lightning": 3,
-      "privacy": 2,
+      "other": 8,
+      "covenants": 1,
+      "lightning": 4,
+      "mempool-fees": 1,
+      "privacy": 3,
       "security": 2,
-      "taproot": 2
+      "signatures-sighash": 1,
+      "taproot": 3
     }
   }
 }

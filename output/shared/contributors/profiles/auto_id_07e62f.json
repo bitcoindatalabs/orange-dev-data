@@ -46,51 +46,51 @@
   "avg_pr_ack_velocity_days": null,
   "avg_concept_lead_time_days": null,
   "review_reciprocity": null,
-  "hybrid_score": 0.0,
-  "p2016_hybrid_score": 0.0,
-  "modern_hybrid_score": 0.0,
+  "hybrid_score": 0.0047,
+  "p2016_hybrid_score": 0.0067,
+  "modern_hybrid_score": 0.0159,
   "impact_score": 0.0,
   "p2016_impact_score": 0.0,
-  "modern_impact_score": 0.0,
-  "threads_started": 1.0,
-  "replies_sent": 2.0,
+  "modern_impact_score": 1.0,
+  "threads_started": 2.0,
+  "replies_sent": 5.0,
   "ml_threads": 0.0,
-  "delving_threads": 1.0,
+  "delving_threads": 2.0,
   "bnoc_threads": 0.0,
   "ml_responses": 0.0,
-  "delving_responses": 2.0,
+  "delving_responses": 5.0,
   "bnoc_responses": 0.0,
   "first_active": null,
   "last_active": null,
   "dev_type": "Participant",
   "expertise_domains": [
-    "Wallet",
-    "Cryptography",
-    "Privacy"
+    "Consensus",
+    "Privacy",
+    "Wallet"
   ],
   "expertise_by_source": {
     "discussion": {
-      "Cryptography": 0.37,
-      "Wallet": 0.37,
-      "Privacy": 0.261
+      "Consensus": 0.355,
+      "Privacy": 0.323,
+      "Wallet": 0.323
     }
   },
   "expertise_domain_scores": {
-    "Wallet": 0.3696,
-    "Cryptography": 0.3696,
-    "Privacy": 0.2607
+    "Consensus": 0.3546,
+    "Privacy": 0.3227,
+    "Wallet": 0.3227
   },
-  "p2016_posts": 3.0,
-  "modern_posts": 3.0,
+  "p2016_posts": 7.0,
+  "modern_posts": 7.0,
   "p2016_ml_posts": 0.0,
-  "p2016_delving_posts": 3.0,
+  "p2016_delving_posts": 7.0,
   "p2016_bnoc_posts": 0.0,
   "modern_ml_posts": 0.0,
-  "modern_delving_posts": 3.0,
+  "modern_delving_posts": 7.0,
   "modern_bnoc_posts": 0.0,
   "is_engineer": false,
   "is_reviewer": false,
-  "is_researcher": false,
+  "is_researcher": true,
   "is_bip_author": false,
   "global_first_active": null,
   "global_last_active": null,
@@ -100,7 +100,7 @@
   "github_twitter": null,
   "github_blog": null,
   "github_followers": null,
-  "activity_status": "",
+  "activity_status": "Active",
   "is_top_50": false,
   "delving_url": "https://delvingbitcoin.org/u/dplusplus1024",
   "first_message": {
@@ -111,21 +111,21 @@
   },
   "last_message": {
     "source": "delving",
-    "subject": "Re: Is public-key confidentiality desirable, important, or even possible?",
-    "date": "2026-12-19",
-    "link": "https://delvingbitcoin.org/t/is-public-key-confidentiality-desirable-important-or-even-possible/3802/4"
+    "subject": "Re: Qsecp512k1: A 512-bit alternative to P-521 for Bitcoin",
+    "date": "2026-12-27",
+    "link": "https://delvingbitcoin.org/t/qsecp512k1-a-512-bit-alternative-to-p-521-for-bitcoin/4040/4"
   },
   "social_history": {
     "2026": {
-      "other": 3,
-      "hard-fork-block-size": 2,
-      "multisig-threshold": 2,
-      "privacy": 3,
-      "quantum": 2,
-      "segwit": 2,
-      "signatures-sighash": 2,
-      "taproot": 2,
-      "wallet-keys": 3
+      "other": 23,
+      "covenants": 3,
+      "hard-fork-block-size": 3,
+      "mempool-fees": 4,
+      "multisig-threshold": 3,
+      "privacy": 5,
+      "signatures-sighash": 4,
+      "taproot": 5,
+      "wallet-keys": 5
     }
   }
 }

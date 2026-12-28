@@ -42,7 +42,7 @@
   "modern_bips_authored": 5.0,
   "first_bip_date": "2024-05-27T16:23:06",
   "last_bip_date": "2026-07-28T15:14:57",
-  "avg_review_latency_days": 393.29144063571823,
+  "avg_review_latency_days": 398.7865361681524,
   "reviews_count": 621.0,
   "avg_approval_latency_days": 145.86287325233022,
   "approvals_count": 527.0,
@@ -58,12 +58,12 @@
   "avg_pr_ack_velocity_days": 14.119133440413203,
   "avg_concept_lead_time_days": 25.836828570668366,
   "review_reciprocity": 3.2857142857142856,
-  "hybrid_score": 1.5151,
-  "p2016_hybrid_score": 1.5426,
-  "modern_hybrid_score": 1.6414,
+  "hybrid_score": 1.5147,
+  "p2016_hybrid_score": 1.5413,
+  "modern_hybrid_score": 1.6322,
   "impact_score": 60.0,
   "p2016_impact_score": 60.0,
-  "modern_impact_score": 63.0,
+  "modern_impact_score": 62.0,
   "threads_started": 27.0,
   "replies_sent": 33.0,
   "ml_threads": 6.0,
@@ -81,29 +81,29 @@
     "Cryptography"
   ],
   "expertise_by_source": {
-    "code": {
-      "Infrastructure": 0.839,
-      "Wallet": 0.053,
-      "Consensus": 0.068,
-      "Mempool": 0.0,
-      "Script": 0.007,
-      "Network": 0.019,
-      "Cryptography": 0.014
-    },
     "discussion": {
       "Consensus": 0.619,
       "Cryptography": 0.381
     },
+    "code": {
+      "Infrastructure": 0.839,
+      "Script": 0.007,
+      "Network": 0.019,
+      "Consensus": 0.068,
+      "Wallet": 0.053,
+      "Cryptography": 0.014,
+      "Mempool": 0.0
+    },
     "bips": {
-      "Consensus": 0.2,
-      "Infrastructure": 0.8
+      "Infrastructure": 0.8,
+      "Consensus": 0.2
     }
   },
   "expertise_domain_scores": {
     "Infrastructure": 0.6517,
-    "Wallet": 0.0159,
     "Consensus": 0.2442,
-    "Cryptography": 0.0804
+    "Cryptography": 0.0804,
+    "Wallet": 0.0159
   },
   "p2016_posts": 60.0,
   "modern_posts": 55.0,

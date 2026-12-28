@@ -46,19 +46,19 @@
   "avg_pr_ack_velocity_days": null,
   "avg_concept_lead_time_days": null,
   "review_reciprocity": null,
-  "hybrid_score": 0.0048,
-  "p2016_hybrid_score": 0.0068,
-  "modern_hybrid_score": 0.0168,
+  "hybrid_score": 0.0047,
+  "p2016_hybrid_score": 0.0067,
+  "modern_hybrid_score": 0.0159,
   "impact_score": 0.0,
   "p2016_impact_score": 0.0,
   "modern_impact_score": 1.0,
   "threads_started": 13.0,
-  "replies_sent": 10.0,
+  "replies_sent": 13.0,
   "ml_threads": 0.0,
   "delving_threads": 13.0,
   "bnoc_threads": 0.0,
   "ml_responses": 0.0,
-  "delving_responses": 10.0,
+  "delving_responses": 13.0,
   "bnoc_responses": 0.0,
   "first_active": null,
   "last_active": null,
@@ -70,23 +70,23 @@
   ],
   "expertise_by_source": {
     "discussion": {
-      "Cryptography": 0.231,
-      "Mining": 0.385,
-      "Privacy": 0.385
+      "Privacy": 0.432,
+      "Cryptography": 0.216,
+      "Mining": 0.351
     }
   },
   "expertise_domain_scores": {
-    "Cryptography": 0.2308,
-    "Mining": 0.3846,
-    "Privacy": 0.3846
+    "Privacy": 0.4324,
+    "Cryptography": 0.2162,
+    "Mining": 0.3514
   },
-  "p2016_posts": 23.0,
-  "modern_posts": 23.0,
+  "p2016_posts": 26.0,
+  "modern_posts": 26.0,
   "p2016_ml_posts": 0.0,
-  "p2016_delving_posts": 23.0,
+  "p2016_delving_posts": 26.0,
   "p2016_bnoc_posts": 0.0,
   "modern_ml_posts": 0.0,
-  "modern_delving_posts": 23.0,
+  "modern_delving_posts": 26.0,
   "modern_bnoc_posts": 0.0,
   "is_engineer": false,
   "is_reviewer": false,
@@ -111,26 +111,26 @@
   },
   "last_message": {
     "source": "delving",
-    "subject": "Fixed-SHRINCS-key with HD-ECC keys: good combo for HD and PQ?",
-    "date": "2026-12-21",
-    "link": "https://delvingbitcoin.org/t/fixed-shrincs-key-with-hd-ecc-keys-good-combo-for-hd-and-pq/3881/1"
+    "subject": "Re: Waystone: Bitcoin cryptography upgrade proposal",
+    "date": "2026-12-22",
+    "link": "https://delvingbitcoin.org/t/waystone-bitcoin-cryptography-upgrade-proposal/3789/142"
   },
   "social_history": {
     "2025": {
-      "other": 1,
+      "mempool-fees": 1,
       "mining": 5,
       "privacy": 2
     },
     "2026": {
-      "other": 17,
-      "mining": 1,
-      "multisig-threshold": 4,
-      "p2p-network": 3,
-      "privacy": 6,
-      "quantum": 4,
-      "signatures-sighash": 4,
-      "taproot": 4,
-      "wallet-keys": 5
+      "other": 35,
+      "mempool-fees": 7,
+      "mining": 4,
+      "multisig-threshold": 5,
+      "privacy": 10,
+      "quantum": 5,
+      "signatures-sighash": 5,
+      "taproot": 5,
+      "wallet-keys": 6
     }
   }
 }

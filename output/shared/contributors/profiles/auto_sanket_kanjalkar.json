@@ -58,9 +58,9 @@
   "avg_pr_ack_velocity_days": 142.28496527777776,
   "avg_concept_lead_time_days": 2.968283179012346,
   "review_reciprocity": 2.25,
-  "hybrid_score": 0.5973,
-  "p2016_hybrid_score": 0.6029,
-  "modern_hybrid_score": 0.489,
+  "hybrid_score": 0.5972,
+  "p2016_hybrid_score": 0.6024,
+  "modern_hybrid_score": 0.4825,
   "impact_score": 30.0,
   "p2016_impact_score": 30.0,
   "modern_impact_score": 25.0,
@@ -81,15 +81,15 @@
     "Wallet"
   ],
   "expertise_by_source": {
+    "discussion": {
+      "Consensus": 0.205,
+      "Script": 0.513,
+      "Wallet": 0.282
+    },
     "code": {
       "Infrastructure": 0.5,
-      "Mempool": 0.167,
-      "Script": 0.333
-    },
-    "discussion": {
-      "Consensus": 0.195,
-      "Script": 0.512,
-      "Wallet": 0.293
+      "Script": 0.333,
+      "Mempool": 0.167
     },
     "bips": {
       "Script": 1.0
@@ -97,10 +97,10 @@
   },
   "expertise_domain_scores": {
     "Infrastructure": 0.15,
-    "Wallet": 0.0586,
-    "Consensus": 0.039,
+    "Consensus": 0.041,
     "Mempool": 0.0501,
-    "Script": 0.7023
+    "Script": 0.7025,
+    "Wallet": 0.0564
   },
   "p2016_posts": 20.0,
   "modern_posts": 18.0,
@@ -185,7 +185,7 @@
       "wallet-keys": 3
     },
     "2026": {
-      "other": 5,
+      "other": 6,
       "mempool-fees": 1,
       "multisig-threshold": 1,
       "taproot": 1,

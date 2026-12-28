@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-20",
-  "contributors_tracked": 7661,
+  "generated_at": "2026-12-27",
+  "contributors_tracked": 7698,
   "window_reference": {
-    "anchor_timestamp": "2026-12-20T23:59:59+00:00",
-    "current_window_start": "2026-11-20T23:59:59+00:00",
-    "previous_window_start": "2026-10-21T23:59:59+00:00",
+    "anchor_timestamp": "2026-12-27T23:59:59+00:00",
+    "current_window_start": "2026-11-27T23:59:59+00:00",
+    "previous_window_start": "2026-10-28T23:59:59+00:00",
     "window_days": 30
   },
   "widgets": {
     "active_contributors_30d": {
-      "value": 271,
-      "previous_30d": 67,
-      "delta_30d": 204,
+      "value": 273,
+      "previous_30d": 75,
+      "delta_30d": 198,
       "window_days": 30,
       "definition": "Contributors with global_last_active in current 30-day window, compared to the previous 30-day window.",
-      "latest_activity_date": "2026-12-21"
+      "latest_activity_date": "2026-12-28"
     },
     "top_reviewers_30d": {
       "window_days": 30,
@@ -23,37 +23,37 @@
         {
           "uuid": "can_marcofalke",
           "display_name": "MarcoFalke",
-          "reviews_30d": 111,
-          "previous_30d": 164,
-          "delta_30d": -53
+          "reviews_30d": 92,
+          "previous_30d": 155,
+          "delta_30d": -63
         },
         {
           "uuid": "can_michael_ford",
           "display_name": "Michael Ford",
-          "reviews_30d": 93,
-          "previous_30d": 114,
-          "delta_30d": -21
+          "reviews_30d": 78,
+          "previous_30d": 111,
+          "delta_30d": -33
         },
         {
           "uuid": "can_jon_atack",
           "display_name": "Jon Atack",
-          "reviews_30d": 71,
-          "previous_30d": 52,
-          "delta_30d": 19
-        },
-        {
-          "uuid": "can_lorinc_pap",
-          "display_name": "Lorinc Pap",
-          "reviews_30d": 56,
-          "previous_30d": 64,
-          "delta_30d": -8
+          "reviews_30d": 69,
+          "previous_30d": 54,
+          "delta_30d": 15
         },
         {
           "uuid": "can_hennadii_stepanov",
           "display_name": "Hennadii Stepanov",
-          "reviews_30d": 52,
-          "previous_30d": 70,
-          "delta_30d": -18
+          "reviews_30d": 55,
+          "previous_30d": 72,
+          "delta_30d": -17
+        },
+        {
+          "uuid": "can_lorinc_pap",
+          "display_name": "Lorinc Pap",
+          "reviews_30d": 49,
+          "previous_30d": 64,
+          "delta_30d": -15
         }
       ],
       "aliases_collapsed": 0
@@ -67,27 +67,27 @@
           "title": "Schnorr Signatures for secp256k1",
           "primary_author": "Pieter Wuille",
           "primary_author_uuid": "can_pieter_wuille",
-          "mentions_30d": 386,
-          "previous_30d": 17,
-          "delta_30d": 369
+          "mentions_30d": 602,
+          "previous_30d": 13,
+          "delta_30d": 589
         },
         {
           "bip_id": "32",
           "title": "Hierarchical Deterministic Wallets",
           "primary_author": "Pieter Wuille",
           "primary_author_uuid": "can_pieter_wuille",
-          "mentions_30d": 300,
-          "previous_30d": 4,
-          "delta_30d": 296
+          "mentions_30d": 518,
+          "previous_30d": 7,
+          "delta_30d": 511
         },
         {
-          "bip_id": "39",
-          "title": "Mnemonic code for generating deterministic keys",
-          "primary_author": "Marek Palatinus",
-          "primary_author_uuid": "can_marek_palatinus",
-          "mentions_30d": 255,
-          "previous_30d": 4,
-          "delta_30d": 251
+          "bip_id": "363",
+          "title": "BIP 363",
+          "primary_author": "Unknown",
+          "primary_author_uuid": null,
+          "mentions_30d": 484,
+          "previous_30d": 0,
+          "delta_30d": 484
         }
       ]
     },
@@ -98,18 +98,18 @@
       "prs": 697
     },
     "research_activity_30d": {
-      "messages_30d": 1507,
-      "previous_30d": 241,
-      "delta_30d": 1266,
+      "messages_30d": 2086,
+      "previous_30d": 250,
+      "delta_30d": 1836,
       "momentum": "rising",
       "definition": "Combined Delving Bitcoin, mailing list, and b-NoC discussion volume in current 30 days versus previous 30 days."
     },
     "discussion_voices_30d": {
-      "value": 327,
-      "previous_30d": 93,
-      "delta_30d": 234,
-      "messages_30d": 1507,
-      "messages_previous_30d": 241
+      "value": 362,
+      "previous_30d": 89,
+      "delta_30d": 273,
+      "messages_30d": 2086,
+      "messages_previous_30d": 250
     },
     "topic_momentum_30d": {
       "window_days": 30,
@@ -118,86 +118,86 @@
         {
           "topic": "taproot",
           "label": "Taproot",
-          "mentions_30d": 532,
-          "previous_30d": 30,
-          "delta_30d": 502
+          "mentions_30d": 758,
+          "previous_30d": 29,
+          "delta_30d": 729
         },
         {
           "topic": "quantum",
           "label": "Quantum",
-          "mentions_30d": 491,
-          "previous_30d": 30,
-          "delta_30d": 461
+          "mentions_30d": 729,
+          "previous_30d": 33,
+          "delta_30d": 696
         },
         {
           "topic": "wallet-keys",
           "label": "Wallet Keys",
-          "mentions_30d": 91,
-          "previous_30d": 2,
-          "delta_30d": 89
+          "mentions_30d": 106,
+          "previous_30d": 1,
+          "delta_30d": 105
         },
         {
-          "topic": "security",
-          "label": "Security",
-          "mentions_30d": 44,
-          "previous_30d": 16,
-          "delta_30d": 28
+          "topic": "privacy",
+          "label": "Privacy",
+          "mentions_30d": 87,
+          "previous_30d": 11,
+          "delta_30d": 76
         },
         {
           "topic": "vaults",
           "label": "Vaults",
-          "mentions_30d": 41,
+          "mentions_30d": 54,
           "previous_30d": 0,
-          "delta_30d": 41
+          "delta_30d": 54
         }
       ]
     },
     "active_contributors_7d": {
-      "value": 107,
-      "previous_7d": 78,
-      "delta_7d": 29,
+      "value": 72,
+      "previous_7d": 70,
+      "delta_7d": 2,
       "window_days": 7,
       "definition": "Contributors with global_last_active in current 7-day window, compared to the previous 7-day window.",
-      "latest_activity_date": "2026-12-21"
+      "latest_activity_date": "2026-12-28"
     },
     "top_reviewers_7d": {
       "window_days": 7,
       "definition": "Top reviewers by unique PRs reviewed in current 7-day window (comments/reviews only), with previous 7-day comparison.",
       "items": [
         {
-          "uuid": "can_jon_atack",
-          "display_name": "Jon Atack",
-          "reviews_7d": 32,
-          "previous_7d": 5,
-          "delta_7d": 27
-        },
-        {
           "uuid": "can_marcofalke",
           "display_name": "MarcoFalke",
-          "reviews_7d": 26,
-          "previous_7d": 31,
-          "delta_7d": -5
+          "reviews_7d": 11,
+          "previous_7d": 26,
+          "delta_7d": -15
         },
         {
-          "uuid": "auto_hitechhayekian",
-          "display_name": "hitechhayekian",
-          "reviews_7d": 16,
-          "previous_7d": 0,
-          "delta_7d": 16
+          "uuid": "auto_rkrux",
+          "display_name": "rkrux",
+          "reviews_7d": 9,
+          "previous_7d": 6,
+          "delta_7d": 3
         },
         {
-          "uuid": "auto_bruce_104",
-          "display_name": "bruce-104",
-          "reviews_7d": 15,
-          "previous_7d": 9,
+          "uuid": "auto_bitcoinhodliday",
+          "display_name": "BitcoinHODLiday",
+          "reviews_7d": 8,
+          "previous_7d": 2,
           "delta_7d": 6
         },
         {
-          "uuid": "can_hennadii_stepanov",
-          "display_name": "Hennadii Stepanov",
-          "reviews_7d": 13,
-          "previous_7d": 21,
-          "delta_7d": -8
+          "uuid": "can_lorinc_pap",
+          "display_name": "Lorinc Pap",
+          "reviews_7d": 8,
+          "previous_7d": 11,
+          "delta_7d": -3
+        },
+        {
+          "uuid": "can_jon_atack",
+          "display_name": "Jon Atack",
+          "reviews_7d": 7,
+          "previous_7d": 32,
+          "delta_7d": -25
         }
       ],
       "aliases_collapsed": 0
@@ -207,31 +207,31 @@
       "definition": "Most-mentioned BIPs in current 7-day discussion window versus previous 7-day baseline.",
       "items": [
         {
-          "bip_id": "360",
-          "title": "Pay-to-Merkle-Root (P2MR)",
-          "primary_author": "Hunter Beast",
-          "primary_author_uuid": "auto_hunter_beast",
-          "mentions_7d": 172,
-          "previous_7d": 54,
-          "delta_7d": 118
-        },
-        {
-          "bip_id": "342",
-          "title": "Validation of Taproot Scripts",
+          "bip_id": "32",
+          "title": "Hierarchical Deterministic Wallets",
           "primary_author": "Pieter Wuille",
           "primary_author_uuid": "can_pieter_wuille",
-          "mentions_7d": 149,
-          "previous_7d": 32,
-          "delta_7d": 117
+          "mentions_7d": 219,
+          "previous_7d": 74,
+          "delta_7d": 145
         },
         {
-          "bip_id": "361",
-          "title": "Post Quantum Migration and Legacy Signature Sunset",
-          "primary_author": "Jameson Lopp",
-          "primary_author_uuid": "can_jameson_lopp",
-          "mentions_7d": 136,
-          "previous_7d": 3,
-          "delta_7d": 133
+          "bip_id": "340",
+          "title": "Schnorr Signatures for secp256k1",
+          "primary_author": "Pieter Wuille",
+          "primary_author_uuid": "can_pieter_wuille",
+          "mentions_7d": 216,
+          "previous_7d": 66,
+          "delta_7d": 150
+        },
+        {
+          "bip_id": "363",
+          "title": "BIP 363",
+          "primary_author": "Unknown",
+          "primary_author_uuid": null,
+          "mentions_7d": 215,
+          "previous_7d": 53,
+          "delta_7d": 162
         }
       ]
     },
@@ -242,18 +242,18 @@
       "prs": 697
     },
     "research_activity_7d": {
-      "messages_7d": 547,
-      "previous_7d": 678,
-      "delta_7d": -131,
-      "momentum": "cooling",
+      "messages_7d": 649,
+      "previous_7d": 554,
+      "delta_7d": 95,
+      "momentum": "rising",
       "definition": "Combined Delving Bitcoin, mailing list, and b-NoC discussion volume in current 7 days versus previous 7 days."
     },
     "discussion_voices_7d": {
-      "value": 149,
-      "previous_7d": 196,
-      "delta_7d": -47,
-      "messages_7d": 547,
-      "messages_previous_7d": 678
+      "value": 135,
+      "previous_7d": 151,
+      "delta_7d": -16,
+      "messages_7d": 649,
+      "messages_previous_7d": 554
     },
     "topic_momentum_7d": {
       "window_days": 7,
@@ -262,37 +262,37 @@
         {
           "topic": "quantum",
           "label": "Quantum",
-          "mentions_7d": 238,
-          "previous_7d": 169,
-          "delta_7d": 69
+          "mentions_7d": 237,
+          "previous_7d": 246,
+          "delta_7d": -9
         },
         {
           "topic": "taproot",
           "label": "Taproot",
-          "mentions_7d": 122,
-          "previous_7d": 387,
-          "delta_7d": -265
+          "mentions_7d": 229,
+          "previous_7d": 124,
+          "delta_7d": 105
+        },
+        {
+          "topic": "privacy",
+          "label": "Privacy",
+          "mentions_7d": 74,
+          "previous_7d": 5,
+          "delta_7d": 69
         },
         {
           "topic": "wallet-keys",
           "label": "Wallet Keys",
-          "mentions_7d": 69,
-          "previous_7d": 16,
-          "delta_7d": 53
+          "mentions_7d": 22,
+          "previous_7d": 61,
+          "delta_7d": -39
         },
         {
           "topic": "vaults",
           "label": "Vaults",
-          "mentions_7d": 28,
-          "previous_7d": 6,
-          "delta_7d": 22
-        },
-        {
-          "topic": "mempool-fees",
-          "label": "Mempool Fees",
-          "mentions_7d": 14,
-          "previous_7d": 14,
-          "delta_7d": 0
+          "mentions_7d": 13,
+          "previous_7d": 28,
+          "delta_7d": -15
         }
       ]
     },
@@ -300,35 +300,25 @@
       "definition": "Random selection of top retired contributors by impact score to feature as ecosystem veterans.",
       "items": [
         {
-          "uuid": "auto_peter_coinkite_inc",
-          "display_name": "Peter (Coinkite Inc)",
-          "impact_score": 28.0
+          "uuid": "can_marek_palatinus",
+          "display_name": "Marek Palatinus",
+          "impact_score": 39.0
         },
         {
-          "uuid": "auto_thomas_kerin",
-          "display_name": "Thomas Kerin",
-          "impact_score": 40.0
+          "uuid": "can_thomas_zander",
+          "display_name": "Thomas Zander",
+          "impact_score": 36.0
         },
         {
-          "uuid": "can_nils_schneider",
-          "display_name": "Nils Schneider",
-          "impact_score": 64.0
-        },
-        {
-          "uuid": "auto_james_macwhyte",
-          "display_name": "James Macwhyte",
-          "impact_score": 26.0
-        },
-        {
-          "uuid": "auto_william_swanson",
-          "display_name": "William Swanson",
-          "impact_score": 25.0
+          "uuid": "can_shaolin_fry",
+          "display_name": "Shaolin Fry",
+          "impact_score": 41.0
         }
       ]
     }
   },
   "quality": {
-    "bots_excluded": 22,
+    "bots_excluded": 23,
     "bot_filter_tokens": [
       "bot",
       "automerge",

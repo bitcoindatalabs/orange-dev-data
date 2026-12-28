@@ -46,43 +46,40 @@
   "avg_pr_ack_velocity_days": null,
   "avg_concept_lead_time_days": null,
   "review_reciprocity": null,
-  "hybrid_score": 0.0048,
-  "p2016_hybrid_score": 0.0068,
-  "modern_hybrid_score": 0.0168,
-  "impact_score": 0.0,
-  "p2016_impact_score": 0.0,
-  "modern_impact_score": 1.0,
+  "hybrid_score": 0.0087,
+  "p2016_hybrid_score": 0.0123,
+  "modern_hybrid_score": 0.0294,
+  "impact_score": 1.0,
+  "p2016_impact_score": 1.0,
+  "modern_impact_score": 2.0,
   "threads_started": 0.0,
-  "replies_sent": 4.0,
+  "replies_sent": 5.0,
   "ml_threads": 0.0,
   "delving_threads": 0.0,
   "bnoc_threads": 0.0,
-  "ml_responses": 4.0,
+  "ml_responses": 5.0,
   "delving_responses": 0.0,
   "bnoc_responses": 0.0,
   "first_active": "2025-10-05T04:59:36",
-  "last_active": "2026-12-17T06:25:11",
+  "last_active": "2026-12-25T01:22:40",
   "dev_type": "Participant",
   "expertise_domains": [
-    "Cryptography",
-    "Script"
+    "Cryptography"
   ],
   "expertise_by_source": {
     "discussion": {
-      "Cryptography": 0.667,
-      "Script": 0.333
+      "Cryptography": 1.0
     }
   },
   "expertise_domain_scores": {
-    "Cryptography": 0.667,
-    "Script": 0.333
+    "Cryptography": 1.0
   },
-  "p2016_posts": 4.0,
-  "modern_posts": 4.0,
-  "p2016_ml_posts": 4.0,
+  "p2016_posts": 5.0,
+  "modern_posts": 5.0,
+  "p2016_ml_posts": 5.0,
   "p2016_delving_posts": 0.0,
   "p2016_bnoc_posts": 0.0,
-  "modern_ml_posts": 4.0,
+  "modern_ml_posts": 5.0,
   "modern_delving_posts": 0.0,
   "modern_bnoc_posts": 0.0,
   "is_engineer": false,
@@ -90,7 +87,7 @@
   "is_researcher": true,
   "is_bip_author": false,
   "global_first_active": "2025-10-05T04:59:36",
-  "global_last_active": "2026-12-17T06:25:11",
+  "global_last_active": "2026-12-25T01:22:40",
   "github_location": null,
   "github_company": null,
   "github_bio": null,
@@ -107,9 +104,9 @@
   },
   "last_message": {
     "source": "mailing_list",
-    "subject": "Re: [bitcoindev] on freezing coins and qday",
-    "date": "2026-12-17",
-    "link": "https://gnusha.org/pi/bitcoindev/e8cb6bee-cbc1-41d6-82c5-f223e85e279a@activediscovery.net"
+    "subject": "Re: [bitcoindev] Independent wallet implementations and responsible disclosure",
+    "date": "2026-12-25",
+    "link": "https://gnusha.org/pi/bitcoindev/2c6ee0e2-d65c-4fd7-b030-83c6edc4af3a@activediscovery.net"
   },
   "social_history": {
     "2025": {
@@ -118,7 +115,8 @@
     },
     "2026": {
       "other": 1,
-      "quantum": 2
+      "quantum": 2,
+      "security": 1
     }
   }
 }

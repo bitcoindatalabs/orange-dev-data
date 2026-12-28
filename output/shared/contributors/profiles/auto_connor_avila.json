@@ -46,16 +46,16 @@
   "avg_pr_ack_velocity_days": null,
   "avg_concept_lead_time_days": null,
   "review_reciprocity": 0.0,
-  "hybrid_score": 0.0413,
-  "p2016_hybrid_score": 0.0497,
-  "modern_hybrid_score": 0.0933,
-  "impact_score": 2.0,
+  "hybrid_score": 0.0457,
+  "p2016_hybrid_score": 0.0557,
+  "modern_hybrid_score": 0.1063,
+  "impact_score": 3.0,
   "p2016_impact_score": 3.0,
-  "modern_impact_score": 5.0,
-  "threads_started": 6.0,
+  "modern_impact_score": 6.0,
+  "threads_started": 7.0,
   "replies_sent": 9.0,
   "ml_threads": 2.0,
-  "delving_threads": 4.0,
+  "delving_threads": 5.0,
   "bnoc_threads": 0.0,
   "ml_responses": 6.0,
   "delving_responses": 3.0,
@@ -70,23 +70,23 @@
   ],
   "expertise_by_source": {
     "discussion": {
-      "Consensus": 0.54,
-      "Cryptography": 0.143,
-      "Wallet": 0.317
+      "Consensus": 0.508,
+      "Cryptography": 0.19,
+      "Wallet": 0.302
     }
   },
   "expertise_domain_scores": {
-    "Wallet": 0.317,
-    "Consensus": 0.54,
-    "Cryptography": 0.143
+    "Consensus": 0.508,
+    "Cryptography": 0.19,
+    "Wallet": 0.302
   },
-  "p2016_posts": 15.0,
-  "modern_posts": 15.0,
+  "p2016_posts": 16.0,
+  "modern_posts": 16.0,
   "p2016_ml_posts": 8.0,
-  "p2016_delving_posts": 7.0,
+  "p2016_delving_posts": 8.0,
   "p2016_bnoc_posts": 0.0,
   "modern_ml_posts": 8.0,
-  "modern_delving_posts": 7.0,
+  "modern_delving_posts": 8.0,
   "modern_bnoc_posts": 0.0,
   "is_engineer": false,
   "is_reviewer": true,
@@ -112,20 +112,20 @@
   },
   "last_message": {
     "source": "delving",
-    "subject": "Re: Is public-key confidentiality desirable, important, or even possible?",
-    "date": "2026-12-19",
-    "link": "https://delvingbitcoin.org/t/is-public-key-confidentiality-desirable-important-or-even-possible/3802/5"
+    "subject": "P2QOP: Closing Notes and Unfinished Work",
+    "date": "2026-12-21",
+    "link": "https://delvingbitcoin.org/t/p2qop-closing-notes-and-unfinished-work/3884/1"
   },
   "social_history": {
     "2026": {
       "covenants": 2,
-      "other": 9,
+      "other": 10,
+      "mining": 2,
       "multisig-threshold": 4,
-      "quantum": 4,
+      "quantum": 5,
       "script-opcodes": 2,
       "signatures-sighash": 5,
       "taproot": 12,
-      "testing-devtools": 2,
       "wallet-keys": 10
     }
   }

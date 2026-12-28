@@ -46,48 +46,48 @@
   "avg_pr_ack_velocity_days": null,
   "avg_concept_lead_time_days": null,
   "review_reciprocity": null,
-  "hybrid_score": 0.0396,
-  "p2016_hybrid_score": 0.0396,
-  "modern_hybrid_score": 0.0396,
-  "impact_score": 2.0,
-  "p2016_impact_score": 2.0,
-  "modern_impact_score": 2.0,
-  "threads_started": 2.0,
-  "replies_sent": 4.0,
+  "hybrid_score": 0.0443,
+  "p2016_hybrid_score": 0.0463,
+  "modern_hybrid_score": 0.0555,
+  "impact_score": 3.0,
+  "p2016_impact_score": 3.0,
+  "modern_impact_score": 3.0,
+  "threads_started": 4.0,
+  "replies_sent": 26.0,
   "ml_threads": 0.0,
-  "delving_threads": 2.0,
+  "delving_threads": 4.0,
   "bnoc_threads": 0.0,
   "ml_responses": 0.0,
-  "delving_responses": 4.0,
+  "delving_responses": 26.0,
   "bnoc_responses": 0.0,
   "first_active": null,
   "last_active": null,
   "dev_type": "Participant",
   "expertise_domains": [
-    "Consensus",
-    "Cryptography"
+    "Cryptography",
+    "Consensus"
   ],
   "expertise_by_source": {
     "discussion": {
-      "Consensus": 0.586,
-      "Cryptography": 0.414
+      "Consensus": 0.414,
+      "Cryptography": 0.586
     }
   },
   "expertise_domain_scores": {
-    "Consensus": 0.586,
-    "Cryptography": 0.414
+    "Consensus": 0.414,
+    "Cryptography": 0.586
   },
-  "p2016_posts": 6.0,
-  "modern_posts": 6.0,
+  "p2016_posts": 30.0,
+  "modern_posts": 30.0,
   "p2016_ml_posts": 0.0,
-  "p2016_delving_posts": 6.0,
+  "p2016_delving_posts": 30.0,
   "p2016_bnoc_posts": 0.0,
   "modern_ml_posts": 0.0,
-  "modern_delving_posts": 6.0,
+  "modern_delving_posts": 30.0,
   "modern_bnoc_posts": 0.0,
   "is_engineer": false,
   "is_reviewer": true,
-  "is_researcher": false,
+  "is_researcher": true,
   "is_bip_author": false,
   "global_first_active": "2025-05-12T18:20:32",
   "global_last_active": "2025-09-25T16:54:24",
@@ -109,21 +109,21 @@
   },
   "last_message": {
     "source": "delving",
-    "subject": "Re: Hashcover: safeguard ECC break with mimimal change",
-    "date": "2026-12-12",
-    "link": "https://delvingbitcoin.org/t/hashcover-safeguard-ecc-break-with-mimimal-change/3559/30"
+    "subject": "Re: Waystone: Bitcoin cryptography upgrade proposal",
+    "date": "2026-12-25",
+    "link": "https://delvingbitcoin.org/t/waystone-bitcoin-cryptography-upgrade-proposal/3789/241"
   },
   "social_history": {
     "2026": {
-      "consensus-cleanup": 2,
-      "core-dev": 2,
-      "covenants": 3,
-      "other": 13,
-      "mempool-fees": 2,
-      "quantum": 4,
-      "segwit": 2,
-      "signatures-sighash": 3,
-      "taproot": 4
+      "other": 126,
+      "covenants": 26,
+      "mempool-fees": 25,
+      "multisig-threshold": 24,
+      "quantum": 27,
+      "segwit": 25,
+      "signatures-sighash": 27,
+      "taproot": 27,
+      "wallet-keys": 25
     }
   }
 }

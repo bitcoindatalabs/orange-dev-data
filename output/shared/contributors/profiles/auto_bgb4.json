@@ -52,10 +52,10 @@
   "impact_score": 0.0,
   "p2016_impact_score": 0.0,
   "modern_impact_score": 0.0,
-  "threads_started": 3.0,
+  "threads_started": 4.0,
   "replies_sent": 0.0,
   "ml_threads": 0.0,
-  "delving_threads": 3.0,
+  "delving_threads": 4.0,
   "bnoc_threads": 0.0,
   "ml_responses": 0.0,
   "delving_responses": 0.0,
@@ -64,19 +64,23 @@
   "last_active": null,
   "dev_type": "Participant",
   "expertise_domains": [
-    "Infrastructure"
+    "Cryptography"
   ],
-  "expertise_by_source": {},
-  "expertise_domain_scores": {
-    "Infrastructure": 1.0
+  "expertise_by_source": {
+    "discussion": {
+      "Cryptography": 1.0
+    }
   },
-  "p2016_posts": 3.0,
-  "modern_posts": 3.0,
+  "expertise_domain_scores": {
+    "Cryptography": 1.0
+  },
+  "p2016_posts": 4.0,
+  "modern_posts": 4.0,
   "p2016_ml_posts": 0.0,
-  "p2016_delving_posts": 3.0,
+  "p2016_delving_posts": 4.0,
   "p2016_bnoc_posts": 0.0,
   "modern_ml_posts": 0.0,
-  "modern_delving_posts": 3.0,
+  "modern_delving_posts": 4.0,
   "modern_bnoc_posts": 0.0,
   "is_engineer": false,
   "is_reviewer": false,
@@ -101,13 +105,14 @@
   },
   "last_message": {
     "source": "delving",
-    "subject": "Re: Agent-based tools for thinking about Bitcoin and AI",
-    "date": "2026-12-16",
-    "link": "https://delvingbitcoin.org/t/agent-based-tools-for-thinking-about-bitcoin-and-ai/3706/3"
+    "subject": "Q-Day: a simulator for teaching post-quantum signatures and Bitcoin migration trade-offs",
+    "date": "2026-12-21",
+    "link": "https://delvingbitcoin.org/t/q-day-a-simulator-for-teaching-post-quantum-signatures-and-bitcoin-migration-trade-offs/3885/1"
   },
   "social_history": {
     "2026": {
-      "other": 3
+      "other": 3,
+      "quantum": 1
     }
   }
 }

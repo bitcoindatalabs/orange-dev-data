@@ -49,20 +49,20 @@
   "avg_pr_ack_velocity_days": 3.2354075727513227,
   "avg_concept_lead_time_days": 3.2874930555555553,
   "review_reciprocity": 3.8333333333333335,
-  "hybrid_score": 0.3421,
-  "p2016_hybrid_score": 0.3488,
-  "modern_hybrid_score": 0.3906,
+  "hybrid_score": 0.3418,
+  "p2016_hybrid_score": 0.3481,
+  "modern_hybrid_score": 0.3865,
   "impact_score": 19.0,
   "p2016_impact_score": 19.0,
   "modern_impact_score": 21.0,
   "threads_started": 6.0,
-  "replies_sent": 11.0,
+  "replies_sent": 12.0,
   "ml_threads": 0.0,
   "delving_threads": 3.0,
   "bnoc_threads": 3.0,
   "ml_responses": 0.0,
   "delving_responses": 5.0,
-  "bnoc_responses": 6.0,
+  "bnoc_responses": 7.0,
   "first_active": null,
   "last_active": null,
   "dev_type": "Builder",
@@ -72,32 +72,32 @@
     "Mempool"
   ],
   "expertise_by_source": {
+    "discussion": {
+      "Mempool": 0.355,
+      "Network": 0.355,
+      "Mining": 0.289
+    },
     "code": {
       "Infrastructure": 0.917,
-      "Wallet": 0.056,
-      "Network": 0.028
-    },
-    "discussion": {
-      "Mempool": 0.311,
-      "Mining": 0.311,
-      "Network": 0.378
+      "Network": 0.028,
+      "Wallet": 0.056
     }
   },
   "expertise_domain_scores": {
-    "Infrastructure": 0.5499,
+    "Infrastructure": 0.5501,
+    "Mempool": 0.142,
     "Wallet": 0.0336,
-    "Mempool": 0.1243,
-    "Mining": 0.1243,
-    "Network": 0.1679
+    "Network": 0.1588,
+    "Mining": 0.1156
   },
-  "p2016_posts": 17.0,
-  "modern_posts": 17.0,
+  "p2016_posts": 18.0,
+  "modern_posts": 18.0,
   "p2016_ml_posts": 0.0,
   "p2016_delving_posts": 8.0,
-  "p2016_bnoc_posts": 9.0,
+  "p2016_bnoc_posts": 10.0,
   "modern_ml_posts": 0.0,
   "modern_delving_posts": 8.0,
-  "modern_bnoc_posts": 9.0,
+  "modern_bnoc_posts": 10.0,
   "is_engineer": true,
   "is_reviewer": true,
   "is_researcher": true,
@@ -140,8 +140,8 @@
   "last_message": {
     "source": "bnoc",
     "subject": "Re: A new unreachable IP address every day: Bitcoin home-nodes on ISPs that rotate IPs",
-    "date": "2026-12-07",
-    "link": "https://bnoc.xyz/t/a-new-unreachable-ip-address-every-day-bitcoin-home-nodes-on-isps-that-rotate-ips/233/8"
+    "date": "2026-12-23",
+    "link": "https://bnoc.xyz/t/a-new-unreachable-ip-address-every-day-bitcoin-home-nodes-on-isps-that-rotate-ips/233/13"
   },
   "social_history": {
     "2025": {
@@ -152,7 +152,7 @@
       "mining": 3,
       "p2p-network": 3,
       "security": 2,
-      "spam-filtering": 5,
+      "spam-filtering": 6,
       "taproot": 1,
       "testing-devtools": 4
     }

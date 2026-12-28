@@ -46,7 +46,7 @@
   "prs_authored": 16.0,
   "tier1_prs_authored": 5.0,
   "tier2_prs_authored": 11.0,
-  "avg_pr_ack_velocity_days": 35.690280092592594,
+  "avg_pr_ack_velocity_days": 35.42655960648148,
   "avg_concept_lead_time_days": 6.639224537037037,
   "review_reciprocity": 1.875,
   "hybrid_score": 0.225,
@@ -72,21 +72,21 @@
     "Script"
   ],
   "expertise_by_source": {
-    "code": {
-      "Infrastructure": 0.375,
-      "Wallet": 0.625
-    },
     "discussion": {
       "Cryptography": 0.245,
       "Script": 0.51,
       "Mining": 0.245
+    },
+    "code": {
+      "Infrastructure": 0.375,
+      "Wallet": 0.625
     }
   },
   "expertise_domain_scores": {
     "Infrastructure": 0.225,
-    "Wallet": 0.375,
     "Cryptography": 0.098,
     "Script": 0.204,
+    "Wallet": 0.375,
     "Mining": 0.098
   },
   "p2016_posts": 3.0,

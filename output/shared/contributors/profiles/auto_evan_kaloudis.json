@@ -1,7 +1,7 @@
 {
   "display_name": "Evan Kaloudis",
   "github_login_final": "kaloudis",
-  "delving_username_final": null,
+  "delving_username_final": "kaloudis",
   "bnoc_username_final": null,
   "uuid": "auto_evan_kaloudis",
   "badges": null,
@@ -52,10 +52,10 @@
   "impact_score": 3.0,
   "p2016_impact_score": 3.0,
   "modern_impact_score": 1.0,
-  "threads_started": 0.0,
+  "threads_started": 1.0,
   "replies_sent": 0.0,
   "ml_threads": 0.0,
-  "delving_threads": 0.0,
+  "delving_threads": 1.0,
   "bnoc_threads": 0.0,
   "ml_responses": 0.0,
   "delving_responses": 0.0,
@@ -64,19 +64,26 @@
   "last_active": null,
   "dev_type": "Participant",
   "expertise_domains": [
-    "Infrastructure"
+    "Cryptography",
+    "L2"
   ],
-  "expertise_by_source": {},
-  "expertise_domain_scores": {
-    "Infrastructure": 1.0
+  "expertise_by_source": {
+    "discussion": {
+      "L2": 0.33,
+      "Cryptography": 0.67
+    }
   },
-  "p2016_posts": 0.0,
-  "modern_posts": 0.0,
+  "expertise_domain_scores": {
+    "L2": 0.33,
+    "Cryptography": 0.67
+  },
+  "p2016_posts": 1.0,
+  "modern_posts": 1.0,
   "p2016_ml_posts": 0.0,
-  "p2016_delving_posts": 0.0,
+  "p2016_delving_posts": 1.0,
   "p2016_bnoc_posts": 0.0,
   "modern_ml_posts": 0.0,
-  "modern_delving_posts": 0.0,
+  "modern_delving_posts": 1.0,
   "modern_bnoc_posts": 0.0,
   "is_engineer": false,
   "is_reviewer": true,
@@ -92,5 +99,24 @@
   "github_followers": 287.0,
   "activity_status": "Active",
   "is_top_50": false,
-  "github_url": "https://github.com/kaloudis"
+  "github_url": "https://github.com/kaloudis",
+  "delving_url": "https://delvingbitcoin.org/u/kaloudis",
+  "first_message": {
+    "source": "delving",
+    "subject": "Re: Hybrid Post-Quantum BOLT 8",
+    "date": "2026-12-24",
+    "link": "https://delvingbitcoin.org/t/hybrid-post-quantum-bolt-8/3921/3"
+  },
+  "last_message": {
+    "source": "delving",
+    "subject": "Re: Hybrid Post-Quantum BOLT 8",
+    "date": "2026-12-24",
+    "link": "https://delvingbitcoin.org/t/hybrid-post-quantum-bolt-8/3921/3"
+  },
+  "social_history": {
+    "2026": {
+      "lightning": 1,
+      "quantum": 1
+    }
+  }
 }

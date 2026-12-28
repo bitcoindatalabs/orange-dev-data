@@ -46,9 +46,9 @@
   "avg_pr_ack_velocity_days": null,
   "avg_concept_lead_time_days": null,
   "review_reciprocity": null,
-  "hybrid_score": 0.0298,
-  "p2016_hybrid_score": 0.0318,
-  "modern_hybrid_score": 0.0168,
+  "hybrid_score": 0.0297,
+  "p2016_hybrid_score": 0.0317,
+  "modern_hybrid_score": 0.0159,
   "impact_score": 2.0,
   "p2016_impact_score": 2.0,
   "modern_impact_score": 1.0,
@@ -65,17 +65,20 @@
   "dev_type": "Participant",
   "expertise_domains": [
     "Cryptography",
-    "Consensus"
+    "Consensus",
+    "Mempool"
   ],
   "expertise_by_source": {
     "discussion": {
-      "Consensus": 0.286,
-      "Cryptography": 0.714
+      "Consensus": 0.29,
+      "Mempool": 0.226,
+      "Cryptography": 0.484
     }
   },
   "expertise_domain_scores": {
-    "Consensus": 0.286,
-    "Cryptography": 0.714
+    "Consensus": 0.29,
+    "Mempool": 0.226,
+    "Cryptography": 0.484
   },
   "p2016_posts": 5.0,
   "modern_posts": 5.0,
@@ -115,19 +118,18 @@
   },
   "social_history": {
     "2025": {
-      "other": 2,
-      "mining": 1
+      "other": 3
     },
     "2026": {
-      "other": 6,
+      "covenants": 3,
       "hard-fork-block-size": 2,
-      "mining": 1,
-      "multisig-threshold": 2,
-      "privacy": 2,
+      "other": 14,
       "quantum": 4,
       "segwit": 3,
       "signatures-sighash": 3,
-      "taproot": 3
+      "spam-filtering": 3,
+      "taproot": 3,
+      "vaults": 3
     }
   }
 }

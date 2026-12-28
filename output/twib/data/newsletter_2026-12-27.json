@@ -1,0 +1,701 @@
+{
+  "start_date": "2026-12-21",
+  "end_date": "2026-12-27",
+  "stats": {
+    "total_merged": 9,
+    "subsystem_merged": {
+      "bitcoin-core/secp256k1": 2
+    },
+    "total_reviews": 154,
+    "total_threads": 78,
+    "new_contributors": 1
+  },
+  "previous_stats": {
+    "total_merged": 29,
+    "subsystem_merged": {},
+    "total_reviews": 341,
+    "total_threads": 116,
+    "new_contributors": 0
+  },
+  "social_hook": {
+    "headline": "Protocol velocity across cryptographic security and testing rigor:",
+    "bullets": [
+      "Silent Payments cryptography tooling updated to securely erase keypairs in example implementations",
+      "P2P transaction privacy and fee estimation test suites hardened with deterministic mocktime and strict transaction rejection checks",
+      "Darwin debug compilation flags and dependency boundaries optimized to eliminate exposed private headers"
+    ]
+  },
+  "tldr": [
+    "Ongoing architectural discussions focused on long-term cryptographic upgrades and privacy primitives, specifically evaluating proposals like Waystone and Hashstone alongside the management of unmigrated coins and public-key confidentiality.",
+    "Engineering efforts prioritized codebase hardening and test robustness, including strict dependency hygiene (IWYU), deterministic test behavior via mocktime, and tightened macOS debug hardening flags."
+  ],
+  "meeting": {
+    "date": "2026-12-24",
+    "url": "https://achow101.com/ircmeetings/2026/bitcoin-core-dev.2026-12-24_17_00.log.json",
+    "participant_count": 2,
+    "key_participants": [
+      "abubakarsadiq",
+      "Murch[m]"
+    ],
+    "active_participants": [
+      "abubakarsadiq",
+      "Murch[m]"
+    ],
+    "topics_discussed": [
+      "[General Sync]: Weekly developer sync cancelled due to Christmas holiday absence, with zero proposed technical topics or PR discussions submitted on IRC."
+    ],
+    "decisions_made": [],
+    "action_items": [],
+    "mentioned_prs": [],
+    "card_topics": [
+      "[General Sync]: Weekly developer sync cancelled due to Christmas holiday absence, with zero proposed technical topics or PR discussions submitted on IRC."
+    ],
+    "spotlight_debate": "[Holiday Recess]: Sync meeting aborted immediately by chair abubakarsadiq following Murch[m]'s observation that developers were absent for Christmas.",
+    "referenced_artifacts": [
+      {
+        "label": "IRC Sync",
+        "icon": "terminal"
+      },
+      {
+        "label": "Christmas Holiday",
+        "icon": "calendar"
+      }
+    ],
+    "narrative_summary": "Bitcoin Core engineering sync on December 24, 2026, was cancelled immediately by meeting chair abubakarsadiq after Murch[m] noted that developers were absent for Christmas. No technical topics, PR reviews, or working group updates were submitted to the IRC channel.\n\nThe scheduled engineering sync concluded within three minutes of initiation. Zero code changes, pull requests, or release milestones were discussed during the session.\n\nNo technical decisions or architectural debates occurred during the brief IRC gathering.",
+    "x_priority_takeaway": "Bitcoin Core IRC sync cancelled for Christmas holiday.",
+    "x_bullet_points": [
+      "Sync cancelled for holiday",
+      "Zero PRs discussed",
+      "Brief 3-minute log"
+    ],
+    "linkedin_context": "Bitcoin Core engineering sync on December 24, 2026, was cancelled immediately by meeting chair abubakarsadiq after Murch[m] noted that developers were absent for Christmas. No technical topics, PR reviews, or working group updates were submitted to the IRC channel.\n\nThe scheduled engineering sync concluded within three minutes of initiation. Zero code changes, pull requests, or release milestones were discussed during the session.\n\nNo technical decisions or architectural debates occurred during the brief IRC gathering.",
+    "_text_hash": "df3acc9d772a0c8b3e97d564697d7e33"
+  },
+  "categories": {
+    "merged": [
+      {
+        "name": "Security & Consensus",
+        "prs": [
+          {
+            "number": 2026,
+            "repo": "bitcoin-core/secp256k1",
+            "title": "examples: erase the keypair in silentpayments",
+            "author": {
+              "username": "xanimo",
+              "uuid": "auto_xanimo"
+            },
+            "summary": "Updates the silentpayments usage example to securely erase sensitive keypair material from memory. This prevents residual cryptographic keys from lingering in RAM.",
+            "technical_summary": "The PR modifies the silentpayments example code to explicitly overwrite the keypair structure using secure memory wiping functions before it goes out of scope or is deallocated. By preventing sensitive scalar and point data from persisting in unmanaged memory pages, it aligns the example with best practices for cryptographic hygiene. This avoids potential side-channel vulnerabilities in downstream applications referencing the example.",
+            "importance": 3,
+            "review_count": 3
+          }
+        ]
+      },
+      {
+        "name": "Maintenance & Tech Debt",
+        "prs": [
+          {
+            "number": 37303,
+            "repo": "bitcoin/bitcoin",
+            "title": "guix: drop vendored realpath.bash",
+            "author": {
+              "username": "fanquake",
+              "uuid": "can_michael_ford"
+            },
+            "summary": "This Guix build system change drops the vendored realpath.bash script. It cleans up the repository by leveraging host or toolchain-provided utilities.",
+            "technical_summary": "The PR removes the vendored realpath.bash utility from the Guix build scripts, relying instead on standardized tools present in the modern build environment. This reduces code bloat and maintenance overhead associated with carrying duplicated shell helper scripts. The Guix determinism pipeline is verified to ensure cross-platform compilation remains unaffected.",
+            "importance": 6,
+            "review_count": 6
+          },
+          {
+            "number": 37286,
+            "repo": "bitcoin/bitcoin",
+            "title": "iwyu: Do not expose private Boost headers",
+            "author": {
+              "username": "hebasto",
+              "uuid": "can_hennadii_stepanov"
+            },
+            "summary": "This Include What You Use (IWYU) fix prevents the accidental exposure of private Boost headers. It cleans up header inclusion dependencies across the codebase.",
+            "technical_summary": "The PR restricts header inclusion visibility by cleaning up transitive dependencies involving private Boost components, aligning with IWYU guidelines. By preventing external source files from implicitly relying on unexposed Boost internals, the codebase reduces compilation coupling. This guards against future build breakage when updating external dependencies.",
+            "importance": 6,
+            "review_count": 6
+          },
+          {
+            "number": 37332,
+            "repo": "bitcoin/bitcoin",
+            "title": "test: avoid PATH lookup in rpc_signer.py",
+            "author": {
+              "username": "C-Elias",
+              "uuid": "auto_c_elias"
+            },
+            "summary": "This change updates rpc_signer.py to avoid relying on the system PATH lookup for external signers. It hardens the test environment by referencing specific binaries safely.",
+            "technical_summary": "The functional test rpc_signer.py is refactored to explicitly bypass system PATH evaluations when locating signer binaries or mocking tools. By avoiding implicit PATH lookups, the test prevents accidental execution of unintended host binaries and ensures hermetic test execution. This is a targeted improvement to test isolation and environment security.",
+            "importance": 5,
+            "review_count": 5
+          },
+          {
+            "number": 2020,
+            "repo": "bitcoin-core/secp256k1",
+            "title": "tools: fix check-abi.sh with a single argument",
+            "author": {
+              "username": "xanimo",
+              "uuid": "auto_xanimo"
+            },
+            "summary": "Fixes an argument handling bug in the check-abi.sh verification tool within the secp256k1 library. This ensures continuous integration and ABI compliance checks run reliably.",
+            "technical_summary": "The shell script check-abi.sh previously failed when invoked with a single argument due to improper parameter expansion or bounds checking. This patch adjusts the script's argument parsing logic to gracefully handle single-input scenarios. It ensures robust automated testing pipelines for library symbol exports without changing underlying cryptographic logic.",
+            "importance": 4,
+            "review_count": 4
+          },
+          {
+            "number": 37350,
+            "repo": "bitcoin/bitcoin",
+            "title": "test: catch rejected transactions in feature_fee_estimation",
+            "author": {
+              "username": "l0rinc",
+              "uuid": "can_lorinc_pap"
+            },
+            "summary": "This PR improves the feature_fee_estimation functional test by catching rejected transactions properly. It ensures that intermittent test failures are avoided, increasing test suite reliability.",
+            "technical_summary": "The test framework updates the feature_fee_estimation script to explicitly intercept transaction rejections rather than letting them cause unhandled test exceptions. By gracefully handling unexpected mempool rejections, the test state remains synchronized and robust against timing variations. This maintenance change directly improves the predictability of Bitcoin Core's continuous integration pipeline.",
+            "importance": 3,
+            "review_count": 3
+          },
+          {
+            "number": 36987,
+            "repo": "bitcoin/bitcoin",
+            "title": "test: use mocktime in p2p_tx_privacy.py",
+            "author": {
+              "username": "Waridi318",
+              "uuid": "auto_rose_njeri"
+            },
+            "summary": "This update introduces mocktime usage to the p2p_tx_privacy.py functional test. It eliminates wall-clock time dependencies to ensure deterministic test execution.",
+            "technical_summary": "The PR modifies p2p_tx_privacy.py to control the node's internal time using mocktime commands instead of relying on real system time progression. This prevents race conditions and flaky test behaviors caused by heavily loaded CI runners or slow execution environments. Consequently, the test suite gains higher determinism for privacy-related P2P timing assertions.",
+            "importance": 3,
+            "review_count": 3
+          },
+          {
+            "number": 37236,
+            "repo": "bitcoin/bitcoin",
+            "title": "depends: add _LIBCPP_HARDENING_MODE_DEBUG to darwin DEBUG flags",
+            "author": {
+              "username": "fanquake",
+              "uuid": "can_michael_ford"
+            },
+            "summary": "This dependency build fix adds the _LIBCPP_HARDENING_MODE_DEBUG flag to Darwin debug configurations. It enhances runtime error checking on macOS builds.",
+            "technical_summary": "The depends package configuration for macOS is updated to pass _LIBCPP_HARDENING_MODE_DEBUG when building LLVM libc++ in debug mode. This enables additional assertion checks within the standard library implementation during development and debugging sessions. It helps catch memory safety and iterator invalidation bugs early on Darwin platforms.",
+            "importance": 3,
+            "review_count": 3
+          },
+          {
+            "number": 37239,
+            "repo": "bitcoin/bitcoin",
+            "title": "[30.x] Finalise v30.6",
+            "author": {
+              "username": "fanquake",
+              "uuid": "can_michael_ford"
+            },
+            "summary": "This release engineering commit finalizes version 30.6 for the 30.x branch. It handles administrative tagging and version metadata updates.",
+            "technical_summary": "The commit updates version constants, release metadata, and tracking files to formally close out the 30.6 release cycle on the release branch. It ensures downstream packagers and automated build systems correctly identify the codebase state. No functional consensus or wallet logic is altered.",
+            "importance": 3,
+            "review_count": 3
+          },
+          {
+            "number": 37307,
+            "repo": "bitcoin/bitcoin",
+            "title": "test: match the address and amount on the same sendall output",
+            "author": {
+              "username": "l0rinc",
+              "uuid": "can_lorinc_pap"
+            },
+            "summary": "This PR fixes a functional test assertion to precisely match addresses and amounts on specific sendall transaction outputs. It prevents false test passes and strengthens wallet regression coverage.",
+            "technical_summary": "The test logic for sendall operations is adjusted to evaluate transaction outputs by cross-referencing both destination addresses and exact quantities simultaneously. Previously, loose matching could allow malformed output structures to bypass assertions undetected. This refinement guarantees that the sendall RPC builds precisely expected transaction templates.",
+            "importance": 2,
+            "review_count": 2
+          },
+          {
+            "number": 37315,
+            "repo": "bitcoin/bitcoin",
+            "title": "wallet: doc: fix typo on m_min_change_target comment",
+            "author": {
+              "username": "brunoerg",
+              "uuid": "can_bruno_garcia"
+            },
+            "summary": "This PR corrects a typographical error in a code comment regarding the m_min_change_target variable within the wallet component. It improves code readability and developer onboarding.",
+            "technical_summary": "The documentation update fixes a spelling mistake in the inline code comments for m_min_change_target inside the wallet source files. No functional changes, logic modifications, or execution paths are altered by this commit. It strictly serves to maintain high code documentation standards.",
+            "importance": 1,
+            "review_count": 1
+          }
+        ]
+      }
+    ],
+    "hot": [
+      {
+        "name": "Wallet & User Tools",
+        "prs": [
+          {
+            "number": 35224,
+            "repo": "bitcoin/bitcoin",
+            "title": "wallet: importdescriptors should output the request on error",
+            "author": {
+              "username": "kevkevinpal",
+              "uuid": "auto_kevkevinpal"
+            },
+            "event_count": 4,
+            "summary": "The `importdescriptors` RPC command now includes the original request data in its error messages. This greatly simplifies debugging for users by providing immediate context on what input caused an import failure.",
+            "technical_summary": "Modifications to the `importdescriptors` RPC error handling now capture and serialize the specific descriptor request object that led to an error. This allows the RPC response to embed the problematic input, significantly improving diagnostic capabilities for developers and users without altering core import logic."
+          }
+        ]
+      },
+      {
+        "name": "Maintenance & Tech Debt",
+        "prs": [
+          {
+            "number": 36318,
+            "repo": "bitcoin/bitcoin",
+            "title": "validation: Ensure Invalid ValidationState has result",
+            "author": {
+              "username": "optout21",
+              "uuid": "auto_optout21"
+            },
+            "event_count": 6,
+            "summary": "This PR ensures that any `ValidationState` marked as invalid always contains a specific error result. This improves the robustness and clarity of error reporting within the validation subsystem.",
+            "technical_summary": "The modification enforces that when `ValidationState::Invalid()` is called, a corresponding `ValidationResult` is explicitly set. Previously, it was possible for an invalid state to be returned without a specific error code or reason, making debugging and error handling more difficult. This guarantees that all invalid states provide actionable information, improving the reliability of error propagation through the validation logic."
+          },
+          {
+            "number": 37303,
+            "repo": "bitcoin/bitcoin",
+            "title": "guix: drop vendored realpath.bash",
+            "author": {
+              "username": "fanquake",
+              "uuid": "can_michael_ford"
+            },
+            "event_count": 6,
+            "summary": "This Guix build system change drops the vendored realpath.bash script. It cleans up the repository by leveraging host or toolchain-provided utilities.",
+            "technical_summary": "The PR removes the vendored realpath.bash utility from the Guix build scripts, relying instead on standardized tools present in the modern build environment. This reduces code bloat and maintenance overhead associated with carrying duplicated shell helper scripts. The Guix determinism pipeline is verified to ensure cross-platform compilation remains unaffected."
+          },
+          {
+            "number": 37332,
+            "repo": "bitcoin/bitcoin",
+            "title": "test: avoid PATH lookup in rpc_signer.py",
+            "author": {
+              "username": "C-Elias",
+              "uuid": "auto_c_elias"
+            },
+            "event_count": 5,
+            "summary": "This change updates rpc_signer.py to avoid relying on the system PATH lookup for external signers. It hardens the test environment by referencing specific binaries safely.",
+            "technical_summary": "The functional test rpc_signer.py is refactored to explicitly bypass system PATH evaluations when locating signer binaries or mocking tools. By avoiding implicit PATH lookups, the test prevents accidental execution of unintended host binaries and ensures hermetic test execution. This is a targeted improvement to test isolation and environment security."
+          },
+          {
+            "number": 37286,
+            "repo": "bitcoin/bitcoin",
+            "title": "iwyu: Do not expose private Boost headers",
+            "author": {
+              "username": "hebasto",
+              "uuid": "can_hennadii_stepanov"
+            },
+            "event_count": 4,
+            "summary": "This Include What You Use (IWYU) fix prevents the accidental exposure of private Boost headers. It cleans up header inclusion dependencies across the codebase.",
+            "technical_summary": "The PR restricts header inclusion visibility by cleaning up transitive dependencies involving private Boost components, aligning with IWYU guidelines. By preventing external source files from implicitly relying on unexposed Boost internals, the codebase reduces compilation coupling. This guards against future build breakage when updating external dependencies."
+          }
+        ]
+      }
+    ]
+  },
+  "discussions": [
+    {
+      "source": "Delving",
+      "subject": "Hashstone: Hashcover + P-521",
+      "author": {
+        "username": "James O'Beirne",
+        "uuid": "can_james_o_beirne"
+      },
+      "link": "https://delvingbitcoin.org/t/hashstone-hashcover-p-521/3835/35",
+      "message_count": 215,
+      "summary": "Bitcoin developers are actively debating how and when to adopt new cryptographic tools to protect users against future advances in quantum computing. The goal is to safely secure Bitcoin addresses while keeping the network simple and reliable.",
+      "technical_summary": "The discussion centers on proposals like Hashstone (Hashcover with P-521) and Waystone as transitional solutions to address community demand for expanded elliptic curve options and post-quantum preparedness. Contributors like Kaixuan Zhang emphasize urgency balanced with conservatism regarding AI advancements, while Shinobi highlights user-experience nuances in tree-branch signing mechanisms at spend time rather than address creation. Adam Gibson proposes a compromise of adopting Waystone first while monitoring potential secp256k1 vulnerabilities. The debate weighs the timeline of quantum threats against the risk of premature architectural complexity."
+    },
+    {
+      "source": "Delving",
+      "subject": "Waystone: Bitcoin cryptography upgrade proposal",
+      "author": {
+        "username": "Pieter Wuille",
+        "uuid": "can_pieter_wuille"
+      },
+      "link": "https://delvingbitcoin.org/t/waystone-bitcoin-cryptography-upgrade-proposal/3789/131",
+      "message_count": 143,
+      "summary": "The community is discussing how Bitcoin's base layer handles transaction fees and scaling. The focus is on ensuring the network remains efficient and accessible as adoption grows.",
+      "technical_summary": "The discussion revolves around layer-1 scaling limitations, fee sensitivity among large versus small holders, and the architectural separation between base layer constraints and higher-layer payment solutions. Participants are debating whether base layer transaction economics adequately reflect historical assumptions about network capacity and everyday utility. Proposals continue to evaluate how upgrades, leaf types, and feature deprecation schedules impact overall network performance. Developers must balance these scaling realities with maintaining a secure, decentralized foundational ledger."
+    },
+    {
+      "source": "Delving",
+      "subject": "Waystone in the Fog of War",
+      "author": {
+        "username": "7d5x9",
+        "uuid": "auto_7d5x9"
+      },
+      "link": "https://delvingbitcoin.org/t/waystone-in-the-fog-of-war/3980/1",
+      "message_count": 64,
+      "summary": "Developers are fiercely debating the security assumptions behind Waystone and how public keys are handled. The goal is to ensure long-term network safety without overcomplicating protocol rules.",
+      "technical_summary": "The debate centers on whether treating public keys as cryptographic secrets is a viable baseline assumption for emergency scenarios or if it introduces critical fragility. Critics argue that real-world deployment realities conflict with theoretical threat models, leading to debates over false dichotomies and strawman interpretations. Meanwhile, participants are scrutinizing whether any demonstrated weakening of current primitives exists to justify the proposed architectural shifts. Moving forward, the community must rigorously test these cryptographic boundary conditions and reach consensus on practical key-management trade-offs."
+    },
+    {
+      "source": "Delving",
+      "subject": "Unmigrated coins: getting the data on the table",
+      "author": {
+        "username": "Jonathan Bulkeley",
+        "uuid": "auto_jonathan_bulkeley"
+      },
+      "link": "https://delvingbitcoin.org/t/unmigrated-coins-getting-the-data-on-the-table/3834/7",
+      "message_count": 28,
+      "summary": "Bitcoin developers are discussing how to secure older, unmoving coins against future computer threats. The goal is to protect everyone's digital wealth for the long term.",
+      "technical_summary": "The discussion focuses on handling legacy coins that fail to migrate during an upcoming output-type transition and whether a precautionary freeze is necessary. Developers like Duncan0k, Ali.Mizani, and Jonathan Bulkeley analyzed independent coin-age splits using patches to evaluate risks in older blocks. Attention has turned to technical specifics like E2 reservation statuses, post-quantum recovery-key schemes, and how they integrate with new output types like E0. Resolving these dependencies is critical before any hard decisions on network upgrades and frozen coin policies can proceed."
+    },
+    {
+      "source": "Delving",
+      "subject": "Is public-key confidentiality desirable, important, or even possible?",
+      "author": {
+        "username": "Jordi",
+        "uuid": "auto_jordi"
+      },
+      "link": "https://delvingbitcoin.org/t/is-public-key-confidentiality-desirable-important-or-even-possible/3802/18",
+      "message_count": 15,
+      "summary": "Developers are discussing how to improve wallet privacy and communication protocols. The goal is to make managing Bitcoin safer and more efficient for everyday users.",
+      "technical_summary": "The debate centers on whether wallet software should adopt or adapt the Electrum protocol for improved communication and data handling. Participants are evaluating how address fingerprints and keys are stored, contrasting on-chain transparency with potential off-chain public key exposure extensions. Shridlock clarified that current implementations store address fingerprints since users interact with addresses rather than raw keys, acknowledging that off-chain exposure requires distinct handling. Next steps involve refining data storage mechanisms for both on-chain visibility and off-chain privacy without breaking existing wallet integrations."
+    }
+  ],
+  "shoutouts": {
+    "new_contributors": [
+      {
+        "username": "C-Elias",
+        "uuid": "auto_c_elias"
+      }
+    ],
+    "top_authors": [
+      {
+        "user": {
+          "username": "fanquake",
+          "uuid": "can_michael_ford"
+        },
+        "count": 3
+      },
+      {
+        "user": {
+          "username": "l0rinc",
+          "uuid": "can_lorinc_pap"
+        },
+        "count": 2
+      },
+      {
+        "user": {
+          "username": "Waridi318",
+          "uuid": "auto_rose_njeri"
+        },
+        "count": 1
+      },
+      {
+        "user": {
+          "username": "C-Elias",
+          "uuid": "auto_c_elias"
+        },
+        "count": 1
+      },
+      {
+        "user": {
+          "username": "brunoerg",
+          "uuid": "can_bruno_garcia"
+        },
+        "count": 1
+      }
+    ],
+    "top_reviewers": [
+      {
+        "user": {
+          "username": "maflcko",
+          "uuid": "can_marcofalke"
+        },
+        "count": 13
+      },
+      {
+        "user": {
+          "username": "rkrux",
+          "uuid": "auto_rkrux"
+        },
+        "count": 11
+      },
+      {
+        "user": {
+          "username": "hebasto",
+          "uuid": "can_hennadii_stepanov"
+        },
+        "count": 10
+      },
+      {
+        "user": {
+          "username": "l0rinc",
+          "uuid": "can_lorinc_pap"
+        },
+        "count": 9
+      },
+      {
+        "user": {
+          "username": "fanquake",
+          "uuid": "can_michael_ford"
+        },
+        "count": 6
+      }
+    ],
+    "all_active": [
+      {
+        "username": "0xB10C",
+        "uuid": "can_0xb10c"
+      },
+      {
+        "username": "1OF1Research",
+        "uuid": "auto_agent_embassy"
+      },
+      {
+        "username": "21Fruits",
+        "uuid": "auto_21_fruits"
+      },
+      {
+        "username": "8144225309",
+        "uuid": "auto_8144225309"
+      },
+      {
+        "username": "achow101",
+        "uuid": "can_ava_chow"
+      },
+      {
+        "username": "ANAMASGARD",
+        "uuid": "auto_gauarv_chaudhary"
+      },
+      {
+        "username": "AndreaDiazCorreia",
+        "uuid": "auto_andrea_diaz"
+      },
+      {
+        "username": "ashishpatelcs",
+        "uuid": "auto_ashish_patel"
+      },
+      {
+        "username": "BitcoinHODLiday",
+        "uuid": "auto_bitcoinhodliday"
+      },
+      {
+        "username": "bodolaigyorgy3-blip",
+        "uuid": "auto_bodolai_gy_rgy"
+      },
+      {
+        "username": "BrandonOdiwuor",
+        "uuid": "auto_brandon_odiwuor"
+      },
+      {
+        "username": "brunoerg",
+        "uuid": "can_bruno_garcia"
+      },
+      {
+        "username": "C-Elias",
+        "uuid": "auto_c_elias"
+      },
+      {
+        "username": "Conradgabe",
+        "uuid": "auto_isuekebho_gabriel"
+      },
+      {
+        "username": "Crypt-iQ",
+        "uuid": "auto_eugene_siegel"
+      },
+      {
+        "username": "dbsalinas89",
+        "uuid": "auto_dustin_blaine_salinas"
+      },
+      {
+        "username": "devdavidejesus",
+        "uuid": "auto_davi_de_jesus"
+      },
+      {
+        "username": "DukeOfShadows",
+        "uuid": "auto_dukeofshadows"
+      },
+      {
+        "username": "enessubass",
+        "uuid": "auto_enes_subas"
+      },
+      {
+        "username": "Eunovo",
+        "uuid": "auto_oghenovo_usiwoma"
+      },
+      {
+        "username": "fanquake",
+        "uuid": "can_michael_ford"
+      },
+      {
+        "username": "G-SaiVishwas",
+        "uuid": "auto_g_sai_vishwas"
+      },
+      {
+        "username": "geigerzaehler242",
+        "uuid": "auto_geigerzaehler242"
+      },
+      {
+        "username": "hebasto",
+        "uuid": "can_hennadii_stepanov"
+      },
+      {
+        "username": "hodlinator",
+        "uuid": "can_hodlinator"
+      },
+      {
+        "username": "hunterinvariants",
+        "uuid": "auto_hunterinvariants"
+      },
+      {
+        "username": "IsaqueFranklin",
+        "uuid": "auto_isaque_franklin"
+      },
+      {
+        "username": "ismaelsadeeq",
+        "uuid": "can_abubakar_sadiq_ismail"
+      },
+      {
+        "username": "jeanpablojp",
+        "uuid": "auto_jean_pablo"
+      },
+      {
+        "username": "jpk68",
+        "uuid": "auto_jpk68"
+      },
+      {
+        "username": "jrchatruc",
+        "uuid": "auto_javier_rodr_guez_chatruc"
+      },
+      {
+        "username": "jsarenik",
+        "uuid": "auto_j_n_s_ren_k"
+      },
+      {
+        "username": "juanbono",
+        "uuid": "auto_juan_bono"
+      },
+      {
+        "username": "jvanegue",
+        "uuid": "auto_julien_vanegue"
+      },
+      {
+        "username": "l0rinc",
+        "uuid": "can_lorinc_pap"
+      },
+      {
+        "username": "maflcko",
+        "uuid": "can_marcofalke"
+      },
+      {
+        "username": "marcofleon",
+        "uuid": "auto_marcofleon"
+      },
+      {
+        "username": "mercie-ux",
+        "uuid": "auto_mercy_mbao"
+      },
+      {
+        "username": "milensebastian",
+        "uuid": "auto_milen_sebastian"
+      },
+      {
+        "username": "musaHaruna",
+        "uuid": "auto_musa_haruna"
+      },
+      {
+        "username": "mzumsande",
+        "uuid": "can_martin_zumsande"
+      },
+      {
+        "username": "nebula-21",
+        "uuid": "auto_rogersala21"
+      },
+      {
+        "username": "neokamoshi",
+        "uuid": "auto_neokamoshi"
+      },
+      {
+        "username": "omidtomayer12-hue",
+        "uuid": "auto_omidtomayer12_hue"
+      },
+      {
+        "username": "optout21",
+        "uuid": "auto_optout21"
+      },
+      {
+        "username": "PaarthKantharia-B",
+        "uuid": "auto_paarth_kantharia"
+      },
+      {
+        "username": "pinheadmz",
+        "uuid": "auto_matthew_zipkin"
+      },
+      {
+        "username": "polespinasa",
+        "uuid": "auto_pol_espinasa"
+      },
+      {
+        "username": "porcupinenick",
+        "uuid": "auto_nicholas_chen"
+      },
+      {
+        "username": "rkrux",
+        "uuid": "auto_rkrux"
+      },
+      {
+        "username": "rustaceanrob",
+        "uuid": "auto_robert_netzke"
+      },
+      {
+        "username": "ryanofsky",
+        "uuid": "can_russell_yanofsky"
+      },
+      {
+        "username": "Sjors",
+        "uuid": "can_sjors_provoost"
+      },
+      {
+        "username": "stratospher",
+        "uuid": "auto_stratospher"
+      },
+      {
+        "username": "theStack",
+        "uuid": "can_sebastian_falbesoner"
+      },
+      {
+        "username": "trakshan-mishra",
+        "uuid": "auto_trakshan_mishra"
+      },
+      {
+        "username": "uqlidi",
+        "uuid": "auto_uqlidi"
+      },
+      {
+        "username": "ValeraFinebits",
+        "uuid": "auto_valerafinebits"
+      },
+      {
+        "username": "vasild",
+        "uuid": "can_vasil_dimov"
+      },
+      {
+        "username": "Waridi318",
+        "uuid": "auto_rose_njeri"
+      },
+      {
+        "username": "winterrdog",
+        "uuid": "auto_deacon_st_george"
+      },
+      {
+        "username": "xanimo",
+        "uuid": "auto_xanimo"
+      },
+      {
+        "username": "Yudis-bit",
+        "uuid": "auto_yudistira_putra"
+      }
+    ]
+  }
+}

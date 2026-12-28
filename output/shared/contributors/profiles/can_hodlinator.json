@@ -30,25 +30,25 @@
   "modern_bips_authored": 0.0,
   "first_bip_date": null,
   "last_bip_date": null,
-  "avg_review_latency_days": 104.57725306996761,
-  "reviews_count": 317.0,
-  "avg_approval_latency_days": 81.92687575860036,
-  "approvals_count": 267.0,
-  "tier1_reviews_count": 317.0,
+  "avg_review_latency_days": 104.48102794013461,
+  "reviews_count": 318.0,
+  "avg_approval_latency_days": 81.88479621439409,
+  "approvals_count": 268.0,
+  "tier1_reviews_count": 318.0,
   "tier2_reviews_count": 0.0,
-  "p2016_reviews_count": 317.0,
-  "modern_reviews_count": 317.0,
+  "p2016_reviews_count": 318.0,
+  "modern_reviews_count": 318.0,
   "first_review_date": "2024-06-19T08:52:03",
-  "last_review_date": "2026-12-16T11:09:34",
+  "last_review_date": "2026-12-23T11:11:30",
   "prs_authored": 69.0,
   "tier1_prs_authored": 68.0,
   "tier2_prs_authored": 1.0,
   "avg_pr_ack_velocity_days": 10.194533362727807,
   "avg_concept_lead_time_days": 21.167526264245016,
-  "review_reciprocity": 4.594202898550725,
+  "review_reciprocity": 4.608695652173913,
   "hybrid_score": 0.5147,
-  "p2016_hybrid_score": 0.5168,
-  "modern_hybrid_score": 0.5267,
+  "p2016_hybrid_score": 0.5167,
+  "modern_hybrid_score": 0.5259,
   "impact_score": 27.0,
   "p2016_impact_score": 27.0,
   "modern_impact_score": 27.0,
@@ -66,29 +66,30 @@
   "expertise_domains": [
     "Infrastructure",
     "Ecosystem",
-    "Network"
+    "Cryptography"
   ],
   "expertise_by_source": {
+    "discussion": {
+      "Mempool": 0.267,
+      "Cryptography": 0.267,
+      "Ecosystem": 0.467
+    },
     "code": {
       "Infrastructure": 0.875,
-      "Wallet": 0.017,
-      "Consensus": 0.013,
       "Script": 0.057,
-      "Network": 0.038
-    },
-    "discussion": {
-      "Ecosystem": 0.459,
-      "Cryptography": 0.27,
-      "Network": 0.27
+      "Network": 0.038,
+      "Consensus": 0.013,
+      "Wallet": 0.017
     }
   },
   "expertise_domain_scores": {
-    "Infrastructure": 0.5252,
-    "Wallet": 0.0102,
-    "Ecosystem": 0.1837,
-    "Cryptography": 0.108,
+    "Infrastructure": 0.5248,
+    "Mempool": 0.1068,
+    "Cryptography": 0.1068,
     "Script": 0.0342,
-    "Network": 0.1309
+    "Ecosystem": 0.1867,
+    "Wallet": 0.0102,
+    "Network": 0.0228
   },
   "p2016_posts": 6.0,
   "modern_posts": 6.0,
@@ -103,7 +104,7 @@
   "is_researcher": true,
   "is_bip_author": false,
   "global_first_active": "2024-06-19T08:52:03",
-  "global_last_active": "2026-12-16T11:09:34",
+  "global_last_active": "2026-12-23T11:11:30",
   "github_location": "Cyberspace",
   "github_company": null,
   "github_bio": "Bitcoin will cool off the human economy and provide time to stop SkyNet.\r\n\r\n@chaincodelabs 2024 FOSS alum.",
@@ -161,22 +162,25 @@
   },
   "social_history": {
     "2025": {
-      "lightning": 1,
-      "other": 4,
+      "other": 2,
+      "mempool-fees": 1,
       "mining": 1,
       "p2p-network": 1,
       "payment-protocol": 2,
+      "script-opcodes": 1,
       "signatures-sighash": 1,
+      "spam-filtering": 1,
       "taproot": 1
     },
     "2026": {
-      "core-dev": 1,
-      "hard-fork-block-size": 1,
+      "other": 11,
+      "mempool-fees": 1,
       "mining": 1,
-      "other": 6,
       "p2p-network": 1,
       "payment-protocol": 1,
+      "script-opcodes": 1,
       "signatures-sighash": 1,
+      "spam-filtering": 1,
       "taproot": 1
     }
   }

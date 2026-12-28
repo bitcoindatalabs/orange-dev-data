@@ -60,19 +60,19 @@
   "avg_pr_ack_velocity_days": 5.469232933914307,
   "avg_concept_lead_time_days": 13.622168146630237,
   "review_reciprocity": 3.7857142857142856,
-  "hybrid_score": 0.9957,
-  "p2016_hybrid_score": 1.0606,
-  "modern_hybrid_score": 0.7152,
-  "impact_score": 45.0,
-  "p2016_impact_score": 47.0,
+  "hybrid_score": 1.0259,
+  "p2016_hybrid_score": 1.1039,
+  "modern_hybrid_score": 0.7278,
+  "impact_score": 46.0,
+  "p2016_impact_score": 48.0,
   "modern_impact_score": 35.0,
-  "threads_started": 29.0,
-  "replies_sent": 75.0,
+  "threads_started": 32.0,
+  "replies_sent": 78.0,
   "ml_threads": 7.0,
-  "delving_threads": 22.0,
+  "delving_threads": 25.0,
   "bnoc_threads": 0.0,
   "ml_responses": 43.0,
-  "delving_responses": 32.0,
+  "delving_responses": 35.0,
   "bnoc_responses": 0.0,
   "first_active": "2015-10-07T18:32:03",
   "last_active": null,
@@ -83,16 +83,16 @@
     "Script"
   ],
   "expertise_by_source": {
+    "discussion": {
+      "Consensus": 0.217,
+      "Script": 0.783
+    },
     "code": {
       "Infrastructure": 0.682,
-      "Wallet": 0.016,
+      "Network": 0.025,
       "Consensus": 0.273,
-      "Mempool": 0.004,
-      "Network": 0.025
-    },
-    "discussion": {
-      "Consensus": 0.176,
-      "Script": 0.824
+      "Wallet": 0.016,
+      "Mempool": 0.004
     },
     "bips": {
       "Consensus": 1.0
@@ -100,16 +100,16 @@
   },
   "expertise_domain_scores": {
     "Infrastructure": 0.2046,
-    "Consensus": 0.6171,
-    "Script": 0.1648
+    "Consensus": 0.6253,
+    "Script": 0.1566
   },
-  "p2016_posts": 102.0,
-  "modern_posts": 50.0,
+  "p2016_posts": 108.0,
+  "modern_posts": 56.0,
   "p2016_ml_posts": 48.0,
-  "p2016_delving_posts": 54.0,
+  "p2016_delving_posts": 60.0,
   "p2016_bnoc_posts": 0.0,
   "modern_ml_posts": 14.0,
-  "modern_delving_posts": 36.0,
+  "modern_delving_posts": 42.0,
   "modern_bnoc_posts": 0.0,
   "is_engineer": true,
   "is_reviewer": true,
@@ -224,9 +224,9 @@
   },
   "last_message": {
     "source": "delving",
-    "subject": "Hashstone: Hashcover + P-521",
-    "date": "2026-12-19",
-    "link": "https://delvingbitcoin.org/t/hashstone-hashcover-p-521/3835/1"
+    "subject": "Re: Hashstone: Hashcover + P-521",
+    "date": "2026-12-22",
+    "link": "https://delvingbitcoin.org/t/hashstone-hashcover-p-521/3835/240"
   },
   "social_history": {
     "2015": {
@@ -272,12 +272,14 @@
       "vaults": 5
     },
     "2026": {
-      "covenants": 12,
-      "other": 27,
-      "quantum": 14,
-      "script-opcodes": 8,
-      "segwit": 4,
-      "taproot": 14,
+      "other": 58,
+      "covenants": 19,
+      "lightning": 7,
+      "mempool-fees": 7,
+      "quantum": 20,
+      "script-opcodes": 15,
+      "segwit": 10,
+      "taproot": 20,
       "vaults": 4
     }
   }

@@ -1,7 +1,7 @@
 {
   "display_name": "Adam Back",
   "github_login_final": "adam3us",
-  "delving_username_final": null,
+  "delving_username_final": "adam3us",
   "bnoc_username_final": null,
   "uuid": "can_adam_back",
   "badges": null,
@@ -46,22 +46,22 @@
   "avg_pr_ack_velocity_days": null,
   "avg_concept_lead_time_days": null,
   "review_reciprocity": null,
-  "hybrid_score": 0.2406,
-  "p2016_hybrid_score": 0.0585,
-  "modern_hybrid_score": 0.025,
+  "hybrid_score": 0.2374,
+  "p2016_hybrid_score": 0.0579,
+  "modern_hybrid_score": 0.0409,
   "impact_score": 13.0,
   "p2016_impact_score": 3.0,
-  "modern_impact_score": 1.0,
-  "threads_started": 25.0,
-  "replies_sent": 172.0,
+  "modern_impact_score": 2.0,
+  "threads_started": 27.0,
+  "replies_sent": 176.0,
   "ml_threads": 25.0,
-  "delving_threads": 0.0,
+  "delving_threads": 2.0,
   "bnoc_threads": 0.0,
   "ml_responses": 172.0,
-  "delving_responses": 0.0,
+  "delving_responses": 4.0,
   "bnoc_responses": 0.0,
   "first_active": "2013-05-06T13:04:18",
-  "last_active": "2021-04-06T09:51:21",
+  "last_active": null,
   "dev_type": "Reviewer",
   "expertise_domains": [
     "Consensus",
@@ -69,21 +69,21 @@
   ],
   "expertise_by_source": {
     "discussion": {
-      "Consensus": 0.548,
-      "Mining": 0.452
+      "Consensus": 0.556,
+      "Mining": 0.444
     }
   },
   "expertise_domain_scores": {
-    "Consensus": 0.548,
-    "Mining": 0.452
+    "Consensus": 0.556,
+    "Mining": 0.444
   },
-  "p2016_posts": 22.0,
-  "modern_posts": 0.0,
+  "p2016_posts": 28.0,
+  "modern_posts": 6.0,
   "p2016_ml_posts": 22.0,
-  "p2016_delving_posts": 0.0,
+  "p2016_delving_posts": 6.0,
   "p2016_bnoc_posts": 0.0,
   "modern_ml_posts": 0.0,
-  "modern_delving_posts": 0.0,
+  "modern_delving_posts": 6.0,
   "modern_bnoc_posts": 0.0,
   "is_engineer": false,
   "is_reviewer": true,
@@ -100,6 +100,7 @@
   "activity_status": "Active",
   "is_top_50": false,
   "github_url": "https://github.com/adam3us",
+  "delving_url": "https://delvingbitcoin.org/u/adam3us",
   "first_message": {
     "source": "mailing_list",
     "subject": "Re: [Bitcoin-development] Discovery/addr packets (was: Service bits\n for pruned nodes)",
@@ -107,42 +108,44 @@
     "link": "https://gnusha.org/pi/bitcoindev/20130506180418.GA3797@netbook.cypherspace.org"
   },
   "last_message": {
-    "source": "mailing_list",
-    "subject": "Re: [bitcoin-dev] Taproot Activation Meeting Reminder: April 6th\n 19:00 UTC bitcoin/bitcoin-dev",
-    "date": "2021-04-06",
-    "link": "https://gnusha.org/pi/bitcoindev/CALqxMTE5ovk8dCQAGqqdGL3dnW2kWwQ+2hjAExe5SqVc7BtTHA@mail.gmail.com"
+    "source": "delving",
+    "subject": "Re: Waystone: Bitcoin cryptography upgrade proposal",
+    "date": "2026-12-25",
+    "link": "https://delvingbitcoin.org/t/waystone-bitcoin-cryptography-upgrade-proposal/3789/232"
   },
   "social_history": {
     "2013": {
-      "other": 34,
+      "other": 35,
       "mempool-fees": 4,
       "mining": 12,
-      "payment-protocol": 4,
       "privacy": 3,
       "script-opcodes": 1,
-      "segwit": 3
+      "segwit": 3,
+      "signatures-sighash": 3
     },
     "2014": {
-      "other": 23,
+      "other": 27,
       "mining": 2,
-      "payment-protocol": 7,
       "privacy": 7,
-      "script-opcodes": 2
+      "script-opcodes": 2,
+      "signatures-sighash": 3
     },
     "2015": {
-      "other": 55,
+      "other": 52,
       "hard-fork-block-size": 38,
       "mempool-fees": 11,
       "mining": 24,
       "privacy": 9,
       "script-opcodes": 9,
-      "segwit": 5
+      "segwit": 5,
+      "signatures-sighash": 3
     },
     "2016": {
       "hard-fork-block-size": 2,
       "mining": 2,
-      "other": 2,
-      "segwit": 1
+      "other": 1,
+      "segwit": 1,
+      "signatures-sighash": 1
     },
     "2017": {
       "hard-fork-block-size": 1,
@@ -167,6 +170,15 @@
     },
     "2021": {
       "other": 4
+    },
+    "2026": {
+      "other": 40,
+      "hard-fork-block-size": 4,
+      "mempool-fees": 5,
+      "privacy": 5,
+      "script-opcodes": 5,
+      "segwit": 5,
+      "signatures-sighash": 5
     }
   }
 }

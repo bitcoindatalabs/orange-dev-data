@@ -57,22 +57,22 @@
   "prs_authored": 150.0,
   "tier1_prs_authored": 132.0,
   "tier2_prs_authored": 18.0,
-  "avg_pr_ack_velocity_days": 12.8992788972374,
-  "avg_concept_lead_time_days": 16.109695825211176,
+  "avg_pr_ack_velocity_days": 13.004754074839303,
+  "avg_concept_lead_time_days": 16.39492642195767,
   "review_reciprocity": 2.7666666666666666,
-  "hybrid_score": 1.5764,
-  "p2016_hybrid_score": 1.7158,
+  "hybrid_score": 1.5762,
+  "p2016_hybrid_score": 1.712,
   "modern_hybrid_score": 1.6713,
   "impact_score": 61.0,
   "p2016_impact_score": 64.0,
   "modern_impact_score": 63.0,
-  "threads_started": 116.0,
-  "replies_sent": 202.0,
+  "threads_started": 117.0,
+  "replies_sent": 209.0,
   "ml_threads": 29.0,
-  "delving_threads": 85.0,
+  "delving_threads": 86.0,
   "bnoc_threads": 2.0,
   "ml_responses": 107.0,
-  "delving_responses": 71.0,
+  "delving_responses": 78.0,
   "bnoc_responses": 24.0,
   "first_active": "2020-04-24T10:00:16",
   "last_active": null,
@@ -83,36 +83,36 @@
     "Script"
   ],
   "expertise_by_source": {
+    "discussion": {
+      "Consensus": 0.417,
+      "Mining": 0.583
+    },
     "code": {
       "Infrastructure": 0.749,
-      "Wallet": 0.03,
-      "Consensus": 0.037,
-      "Mempool": 0.024,
       "Script": 0.144,
-      "Network": 0.017
-    },
-    "discussion": {
-      "Consensus": 0.423,
-      "Mining": 0.577
+      "Network": 0.017,
+      "Consensus": 0.037,
+      "Wallet": 0.03,
+      "Mempool": 0.024
     },
     "bips": {
-      "Consensus": 0.75,
-      "Script": 0.25
+      "Script": 0.25,
+      "Consensus": 0.75
     }
   },
   "expertise_domain_scores": {
     "Infrastructure": 0.2246,
-    "Consensus": 0.4706,
+    "Consensus": 0.4694,
     "Script": 0.1681,
-    "Mining": 0.1154
+    "Mining": 0.1166
   },
-  "p2016_posts": 318.0,
-  "modern_posts": 275.0,
+  "p2016_posts": 326.0,
+  "modern_posts": 283.0,
   "p2016_ml_posts": 136.0,
-  "p2016_delving_posts": 156.0,
+  "p2016_delving_posts": 164.0,
   "p2016_bnoc_posts": 26.0,
   "modern_ml_posts": 98.0,
-  "modern_delving_posts": 151.0,
+  "modern_delving_posts": 159.0,
   "modern_bnoc_posts": 26.0,
   "is_engineer": true,
   "is_reviewer": true,
@@ -247,9 +247,9 @@
   },
   "last_message": {
     "source": "delving",
-    "subject": "Re: The need for an expectation of ECC disabling in new output types",
-    "date": "2026-12-18",
-    "link": "https://delvingbitcoin.org/t/the-need-for-an-expectation-of-ecc-disabling-in-new-output-types/3485/105"
+    "subject": "Re: Waystone in the Fog of War",
+    "date": "2026-12-26",
+    "link": "https://delvingbitcoin.org/t/waystone-in-the-fog-of-war/3980/58"
   },
   "social_history": {
     "2020": {
@@ -297,13 +297,13 @@
       "utxo-sync": 22
     },
     "2026": {
-      "other": 147,
+      "other": 203,
       "consensus-cleanup": 40,
-      "mempool-fees": 35,
+      "mempool-fees": 38,
       "mining": 40,
-      "script-opcodes": 12,
+      "script-opcodes": 15,
       "security": 9,
-      "soft-fork-activation": 11,
+      "soft-fork-activation": 16,
       "testing-devtools": 37,
       "utxo-sync": 26
     }

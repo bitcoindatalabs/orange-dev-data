@@ -58,19 +58,19 @@
   "avg_pr_ack_velocity_days": null,
   "avg_concept_lead_time_days": null,
   "review_reciprocity": null,
-  "hybrid_score": 0.3592,
-  "p2016_hybrid_score": 0.3641,
-  "modern_hybrid_score": 0.0409,
+  "hybrid_score": 0.359,
+  "p2016_hybrid_score": 0.3636,
+  "modern_hybrid_score": 0.0383,
   "impact_score": 19.0,
   "p2016_impact_score": 20.0,
   "modern_impact_score": 2.0,
-  "threads_started": 9.0,
-  "replies_sent": 37.0,
+  "threads_started": 10.0,
+  "replies_sent": 71.0,
   "ml_threads": 1.0,
-  "delving_threads": 8.0,
+  "delving_threads": 9.0,
   "bnoc_threads": 0.0,
   "ml_responses": 2.0,
-  "delving_responses": 35.0,
+  "delving_responses": 69.0,
   "bnoc_responses": 0.0,
   "first_active": null,
   "last_active": null,
@@ -81,24 +81,24 @@
   ],
   "expertise_by_source": {
     "discussion": {
-      "Consensus": 0.444,
-      "Cryptography": 0.556
+      "Consensus": 0.4,
+      "Cryptography": 0.6
     },
     "bips": {
       "Consensus": 1.0
     }
   },
   "expertise_domain_scores": {
-    "Consensus": 0.8411,
-    "Cryptography": 0.1589
+    "Consensus": 0.8286,
+    "Cryptography": 0.1714
   },
-  "p2016_posts": 46.0,
-  "modern_posts": 46.0,
+  "p2016_posts": 81.0,
+  "modern_posts": 81.0,
   "p2016_ml_posts": 3.0,
-  "p2016_delving_posts": 43.0,
+  "p2016_delving_posts": 78.0,
   "p2016_bnoc_posts": 0.0,
   "modern_ml_posts": 3.0,
-  "modern_delving_posts": 43.0,
+  "modern_delving_posts": 78.0,
   "modern_bnoc_posts": 0.0,
   "is_engineer": false,
   "is_reviewer": false,
@@ -133,21 +133,21 @@
   },
   "last_message": {
     "source": "delving",
-    "subject": "Re: Waystone: Bitcoin cryptography upgrade proposal",
-    "date": "2026-12-20",
-    "link": "https://delvingbitcoin.org/t/waystone-bitcoin-cryptography-upgrade-proposal/3789/125"
+    "subject": "Re: Hashstone: Hashcover + P-521",
+    "date": "2026-12-27",
+    "link": "https://delvingbitcoin.org/t/hashstone-hashcover-p-521/3835/254"
   },
   "social_history": {
     "2026": {
-      "other": 62,
-      "covenants": 24,
-      "mining": 14,
-      "quantum": 38,
-      "segwit": 22,
-      "signatures-sighash": 31,
-      "soft-fork-activation": 14,
-      "taproot": 32,
-      "vaults": 23
+      "other": 239,
+      "covenants": 50,
+      "privacy": 37,
+      "quantum": 63,
+      "segwit": 47,
+      "signatures-sighash": 64,
+      "taproot": 57,
+      "vaults": 36,
+      "wallet-keys": 46
     }
   }
 }

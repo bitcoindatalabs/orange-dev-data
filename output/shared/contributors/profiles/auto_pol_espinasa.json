@@ -42,25 +42,25 @@
   "modern_bips_authored": 1.0,
   "first_bip_date": "2026-05-08T03:49:03",
   "last_bip_date": "2026-05-08T03:49:03",
-  "avg_review_latency_days": 473.94668613623315,
-  "reviews_count": 147.0,
-  "avg_approval_latency_days": 256.66412967862044,
-  "approvals_count": 118.0,
-  "tier1_reviews_count": 142.0,
+  "avg_review_latency_days": 468.7023045989229,
+  "reviews_count": 151.0,
+  "avg_approval_latency_days": 253.8343484157986,
+  "approvals_count": 121.0,
+  "tier1_reviews_count": 146.0,
   "tier2_reviews_count": 5.0,
-  "p2016_reviews_count": 147.0,
-  "modern_reviews_count": 147.0,
+  "p2016_reviews_count": 151.0,
+  "modern_reviews_count": 151.0,
   "first_review_date": "2024-10-29T12:22:59",
-  "last_review_date": "2026-12-14T15:56:19",
+  "last_review_date": "2026-12-25T00:33:40",
   "prs_authored": 31.0,
   "tier1_prs_authored": 30.0,
   "tier2_prs_authored": 1.0,
   "avg_pr_ack_velocity_days": 34.92445286195286,
   "avg_concept_lead_time_days": 46.3809375,
-  "review_reciprocity": 4.741935483870968,
-  "hybrid_score": 0.7769,
-  "p2016_hybrid_score": 0.7801,
-  "modern_hybrid_score": 0.8194,
+  "review_reciprocity": 4.870967741935484,
+  "hybrid_score": 0.7777,
+  "p2016_hybrid_score": 0.7806,
+  "modern_hybrid_score": 0.8177,
   "impact_score": 37.0,
   "p2016_impact_score": 37.0,
   "modern_impact_score": 39.0,
@@ -81,17 +81,17 @@
     "Mempool"
   ],
   "expertise_by_source": {
-    "code": {
-      "Infrastructure": 0.65,
-      "Wallet": 0.305,
-      "Consensus": 0.023,
-      "Mempool": 0.008,
-      "Script": 0.005,
-      "Network": 0.009
-    },
     "discussion": {
       "Mempool": 0.409,
       "Wallet": 0.591
+    },
+    "code": {
+      "Infrastructure": 0.65,
+      "Script": 0.005,
+      "Network": 0.009,
+      "Consensus": 0.023,
+      "Wallet": 0.305,
+      "Mempool": 0.008
     },
     "bips": {
       "Infrastructure": 1.0
@@ -99,8 +99,8 @@
   },
   "expertise_domain_scores": {
     "Infrastructure": 0.695,
-    "Wallet": 0.2097,
-    "Mempool": 0.0842
+    "Mempool": 0.0842,
+    "Wallet": 0.2097
   },
   "p2016_posts": 11.0,
   "modern_posts": 11.0,
@@ -115,7 +115,7 @@
   "is_researcher": true,
   "is_bip_author": true,
   "global_first_active": "2012-03-19T12:13:09",
-  "global_last_active": "2026-12-14T15:56:19",
+  "global_last_active": "2026-12-25T00:33:40",
   "github_location": "BCN",
   "github_company": "UAB",
   "github_bio": "PhD student researching Bitcoin and the Lightning Network ⚡ at UAB ||||  \r\n\r\n\r\nContributing to Bitcoin Core ||||\r\n\r\n\r\nPGP: 2847 0907 B40B F26D",

@@ -52,10 +52,10 @@
   "impact_score": 0.0,
   "p2016_impact_score": 0.0,
   "modern_impact_score": 0.0,
-  "threads_started": 1.0,
+  "threads_started": 2.0,
   "replies_sent": 3.0,
   "ml_threads": 0.0,
-  "delving_threads": 1.0,
+  "delving_threads": 2.0,
   "bnoc_threads": 0.0,
   "ml_responses": 0.0,
   "delving_responses": 3.0,
@@ -71,22 +71,22 @@
   "expertise_by_source": {
     "discussion": {
       "Mempool": 0.333,
-      "Script": 0.4,
-      "Mining": 0.267
+      "Script": 0.404,
+      "Mining": 0.263
     }
   },
   "expertise_domain_scores": {
     "Mempool": 0.333,
-    "Script": 0.4,
-    "Mining": 0.267
+    "Script": 0.404,
+    "Mining": 0.263
   },
-  "p2016_posts": 4.0,
-  "modern_posts": 4.0,
+  "p2016_posts": 5.0,
+  "modern_posts": 5.0,
   "p2016_ml_posts": 0.0,
-  "p2016_delving_posts": 4.0,
+  "p2016_delving_posts": 5.0,
   "p2016_bnoc_posts": 0.0,
   "modern_ml_posts": 0.0,
-  "modern_delving_posts": 4.0,
+  "modern_delving_posts": 5.0,
   "modern_bnoc_posts": 0.0,
   "is_engineer": false,
   "is_reviewer": false,
@@ -111,9 +111,9 @@
   },
   "last_message": {
     "source": "delving",
-    "subject": "Re: Decentralized Coinbase Payout Protocols (DCPP): A Framework for Discussion",
-    "date": "2026-11-14",
-    "link": "https://delvingbitcoin.org/t/decentralized-coinbase-payout-protocols-dcpp-a-framework-for-discussion/3060/8"
+    "subject": "Waystone in the Fog of War",
+    "date": "2026-12-23",
+    "link": "https://delvingbitcoin.org/t/waystone-in-the-fog-of-war/3980/1"
   },
   "social_history": {
     "2025": {
@@ -123,10 +123,14 @@
       "security": 1
     },
     "2026": {
+      "bip-process": 1,
       "covenants": 3,
       "mempool-fees": 3,
       "mining": 3,
-      "security": 3
+      "privacy": 1,
+      "security": 3,
+      "signatures-sighash": 1,
+      "other": 2
     }
   }
 }

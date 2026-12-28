@@ -65,12 +65,12 @@
   "p2016_impact_score": 65.0,
   "modern_impact_score": 54.0,
   "threads_started": 55.0,
-  "replies_sent": 462.0,
+  "replies_sent": 476.0,
   "ml_threads": 33.0,
   "delving_threads": 22.0,
   "bnoc_threads": 0.0,
   "ml_responses": 430.0,
-  "delving_responses": 32.0,
+  "delving_responses": 46.0,
   "bnoc_responses": 0.0,
   "first_active": "2011-06-26T20:20:23",
   "last_active": null,
@@ -81,39 +81,39 @@
     "Mining"
   ],
   "expertise_by_source": {
-    "code": {
-      "Infrastructure": 0.684,
-      "Wallet": 0.048,
-      "Consensus": 0.104,
-      "Mempool": 0.026,
-      "Script": 0.002,
-      "Network": 0.138
-    },
     "discussion": {
       "Consensus": 0.533,
       "Mining": 0.467
     },
+    "code": {
+      "Infrastructure": 0.684,
+      "Script": 0.002,
+      "Network": 0.138,
+      "Consensus": 0.104,
+      "Wallet": 0.048,
+      "Mempool": 0.026
+    },
     "bips": {
-      "Consensus": 0.125,
       "Infrastructure": 0.75,
+      "Consensus": 0.125,
       "L2": 0.125
     }
   },
   "expertise_domain_scores": {
     "Infrastructure": 0.5799,
-    "Wallet": 0.0144,
     "Consensus": 0.2002,
-    "Mining": 0.0933,
     "L2": 0.0625,
-    "Network": 0.0414
+    "Wallet": 0.0144,
+    "Network": 0.0414,
+    "Mining": 0.0933
   },
-  "p2016_posts": 323.0,
-  "modern_posts": 126.0,
+  "p2016_posts": 337.0,
+  "modern_posts": 140.0,
   "p2016_ml_posts": 269.0,
-  "p2016_delving_posts": 54.0,
+  "p2016_delving_posts": 68.0,
   "p2016_bnoc_posts": 0.0,
   "modern_ml_posts": 75.0,
-  "modern_delving_posts": 51.0,
+  "modern_delving_posts": 65.0,
   "modern_bnoc_posts": 0.0,
   "is_engineer": true,
   "is_reviewer": true,
@@ -309,52 +309,50 @@
   },
   "last_message": {
     "source": "delving",
-    "subject": "Re: Hashstone: Hashcover + P-521",
-    "date": "2026-12-21",
-    "link": "https://delvingbitcoin.org/t/hashstone-hashcover-p-521/3835/36"
+    "subject": "Re: Waystone: Bitcoin cryptography upgrade proposal",
+    "date": "2026-12-24",
+    "link": "https://delvingbitcoin.org/t/waystone-bitcoin-cryptography-upgrade-proposal/3789/187"
   },
   "social_history": {
     "2011": {
-      "other": 62,
+      "other": 64,
       "mempool-fees": 3,
       "mining": 3,
-      "p2p-network": 2,
       "taproot": 2
     },
     "2012": {
-      "other": 29,
+      "other": 33,
       "mempool-fees": 3,
       "mining": 3,
-      "p2p-network": 7
+      "script-opcodes": 3
     },
     "2013": {
       "lightning": 1,
       "mempool-fees": 3,
       "mining": 1,
-      "other": 10,
-      "p2p-network": 3,
+      "other": 13,
       "taproot": 2
     },
     "2014": {
-      "other": 14,
+      "other": 17,
       "lightning": 1,
       "mempool-fees": 2,
       "mining": 2,
-      "p2p-network": 4,
+      "script-opcodes": 1,
       "soft-fork-activation": 1
     },
     "2015": {
-      "other": 57,
+      "other": 54,
       "mempool-fees": 3,
       "mining": 10,
-      "p2p-network": 3,
+      "script-opcodes": 6,
       "segwit": 3,
       "taproot": 1
     },
     "2016": {
-      "other": 13,
+      "other": 17,
       "mining": 7,
-      "p2p-network": 5,
+      "script-opcodes": 1,
       "segwit": 8,
       "soft-fork-activation": 3
     },
@@ -362,7 +360,7 @@
       "other": 31,
       "mempool-fees": 2,
       "mining": 3,
-      "p2p-network": 5,
+      "script-opcodes": 5,
       "segwit": 15,
       "soft-fork-activation": 8,
       "taproot": 1
@@ -371,35 +369,33 @@
       "lightning": 2,
       "mempool-fees": 4,
       "mining": 4,
-      "other": 12,
-      "p2p-network": 3,
+      "other": 14,
+      "script-opcodes": 1,
       "segwit": 1,
       "taproot": 5
     },
     "2019": {
-      "other": 29,
+      "other": 27,
       "lightning": 4,
       "mempool-fees": 5,
       "mining": 2,
-      "p2p-network": 5,
+      "script-opcodes": 7,
       "segwit": 4,
       "taproot": 2
     },
     "2020": {
-      "other": 21,
+      "other": 24,
       "lightning": 9,
       "mempool-fees": 10,
       "mining": 6,
-      "p2p-network": 3,
       "soft-fork-activation": 5,
       "taproot": 2
     },
     "2021": {
-      "other": 25,
+      "other": 27,
       "lightning": 1,
       "mempool-fees": 2,
       "mining": 5,
-      "p2p-network": 2,
       "segwit": 2,
       "soft-fork-activation": 25,
       "taproot": 28
@@ -412,37 +408,40 @@
       "soft-fork-activation": 8
     },
     "2023": {
-      "other": 13,
+      "other": 12,
       "lightning": 3,
       "mempool-fees": 8,
       "mining": 1,
+      "script-opcodes": 1,
       "soft-fork-activation": 1,
       "taproot": 1
     },
     "2024": {
-      "other": 68,
+      "other": 62,
       "lightning": 22,
       "mempool-fees": 5,
       "mining": 17,
+      "script-opcodes": 6,
       "segwit": 8,
       "soft-fork-activation": 12,
       "taproot": 12
     },
     "2025": {
-      "other": 51,
+      "other": 53,
       "lightning": 10,
       "mempool-fees": 2,
       "mining": 3,
-      "p2p-network": 2,
       "taproot": 5
     },
     "2026": {
-      "other": 98,
-      "mempool-fees": 1,
-      "mining": 5,
-      "segwit": 8,
+      "other": 211,
+      "lightning": 16,
+      "mempool-fees": 23,
+      "mining": 9,
+      "script-opcodes": 21,
+      "segwit": 19,
       "soft-fork-activation": 2,
-      "taproot": 15
+      "taproot": 27
     }
   }
 }

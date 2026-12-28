@@ -65,20 +65,20 @@
   "dev_type": "Participant",
   "expertise_domains": [
     "Cryptography",
-    "Consensus",
-    "Wallet"
+    "Script",
+    "Consensus"
   ],
   "expertise_by_source": {
     "discussion": {
-      "Consensus": 0.243,
-      "Cryptography": 0.514,
-      "Wallet": 0.243
+      "Consensus": 0.24,
+      "Cryptography": 0.48,
+      "Script": 0.28
     }
   },
   "expertise_domain_scores": {
-    "Wallet": 0.243,
-    "Consensus": 0.243,
-    "Cryptography": 0.514
+    "Consensus": 0.24,
+    "Cryptography": 0.48,
+    "Script": 0.28
   },
   "p2016_posts": 6.0,
   "modern_posts": 6.0,
@@ -117,17 +117,19 @@
   },
   "social_history": {
     "2025": {
-      "other": 5
+      "covenants": 1,
+      "other": 4
     },
     "2026": {
+      "covenants": 4,
       "hard-fork-block-size": 4,
+      "mempool-fees": 4,
       "multisig-threshold": 4,
+      "ordinals-inscriptions": 4,
       "privacy": 4,
       "quantum": 4,
-      "segwit": 4,
-      "signatures-sighash": 4,
-      "taproot": 4,
-      "wallet-keys": 4
+      "script-opcodes": 4,
+      "other": 24
     }
   }
 }

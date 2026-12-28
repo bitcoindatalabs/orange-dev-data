@@ -66,19 +66,19 @@
   "expertise_domains": [
     "Cryptography",
     "Consensus",
-    "Wallet"
+    "Mempool"
   ],
   "expertise_by_source": {
     "discussion": {
-      "Consensus": 0.25,
-      "Cryptography": 0.5,
-      "Wallet": 0.25
+      "Consensus": 0.259,
+      "Mempool": 0.259,
+      "Cryptography": 0.481
     }
   },
   "expertise_domain_scores": {
-    "Wallet": 0.25,
-    "Consensus": 0.25,
-    "Cryptography": 0.5
+    "Consensus": 0.2593,
+    "Mempool": 0.2593,
+    "Cryptography": 0.4815
   },
   "p2016_posts": 4.0,
   "modern_posts": 4.0,
@@ -117,14 +117,15 @@
   },
   "social_history": {
     "2026": {
+      "covenants": 4,
       "hard-fork-block-size": 4,
+      "mempool-fees": 4,
       "multisig-threshold": 4,
+      "ordinals-inscriptions": 4,
       "privacy": 4,
       "quantum": 4,
-      "segwit": 4,
-      "signatures-sighash": 4,
-      "taproot": 4,
-      "wallet-keys": 4
+      "script-opcodes": 4,
+      "other": 24
     }
   }
 }

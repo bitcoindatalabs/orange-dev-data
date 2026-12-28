@@ -46,8 +46,8 @@
   "avg_pr_ack_velocity_days": 1.2738368055555556,
   "avg_concept_lead_time_days": 1.452332175925926,
   "review_reciprocity": 0.0,
-  "hybrid_score": 0.0778,
-  "p2016_hybrid_score": 0.085,
+  "hybrid_score": 0.0777,
+  "p2016_hybrid_score": 0.0846,
   "modern_hybrid_score": 0.025,
   "impact_score": 5.0,
   "p2016_impact_score": 5.0,
@@ -69,20 +69,20 @@
     "Mempool"
   ],
   "expertise_by_source": {
-    "code": {
-      "Infrastructure": 1.0
-    },
     "discussion": {
       "Mempool": 0.274,
-      "Mining": 0.179,
-      "L2": 0.548
+      "L2": 0.548,
+      "Mining": 0.179
+    },
+    "code": {
+      "Infrastructure": 1.0
     }
   },
   "expertise_domain_scores": {
     "Infrastructure": 0.5998,
     "Mempool": 0.1096,
-    "Mining": 0.0716,
-    "L2": 0.2191
+    "L2": 0.2191,
+    "Mining": 0.0716
   },
   "p2016_posts": 5.0,
   "modern_posts": 0.0,

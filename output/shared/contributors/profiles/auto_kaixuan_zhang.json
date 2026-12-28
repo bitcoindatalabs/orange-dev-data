@@ -46,51 +46,48 @@
   "avg_pr_ack_velocity_days": null,
   "avg_concept_lead_time_days": null,
   "review_reciprocity": null,
-  "hybrid_score": 0.0,
-  "p2016_hybrid_score": 0.0,
-  "modern_hybrid_score": 0.0,
+  "hybrid_score": 0.0047,
+  "p2016_hybrid_score": 0.0067,
+  "modern_hybrid_score": 0.0159,
   "impact_score": 0.0,
   "p2016_impact_score": 0.0,
-  "modern_impact_score": 0.0,
-  "threads_started": 0.0,
-  "replies_sent": 4.0,
+  "modern_impact_score": 1.0,
+  "threads_started": 1.0,
+  "replies_sent": 6.0,
   "ml_threads": 0.0,
-  "delving_threads": 0.0,
+  "delving_threads": 1.0,
   "bnoc_threads": 0.0,
   "ml_responses": 0.0,
-  "delving_responses": 4.0,
+  "delving_responses": 6.0,
   "bnoc_responses": 0.0,
   "first_active": null,
   "last_active": null,
   "dev_type": "Participant",
   "expertise_domains": [
     "Consensus",
-    "Cryptography",
-    "Script"
+    "Cryptography"
   ],
   "expertise_by_source": {
     "discussion": {
-      "Consensus": 0.469,
-      "Cryptography": 0.327,
-      "Script": 0.204
+      "Consensus": 0.718,
+      "Cryptography": 0.282
     }
   },
   "expertise_domain_scores": {
-    "Consensus": 0.469,
-    "Cryptography": 0.327,
-    "Script": 0.204
+    "Consensus": 0.718,
+    "Cryptography": 0.282
   },
-  "p2016_posts": 4.0,
-  "modern_posts": 4.0,
+  "p2016_posts": 7.0,
+  "modern_posts": 7.0,
   "p2016_ml_posts": 0.0,
-  "p2016_delving_posts": 4.0,
+  "p2016_delving_posts": 7.0,
   "p2016_bnoc_posts": 0.0,
   "modern_ml_posts": 0.0,
-  "modern_delving_posts": 4.0,
+  "modern_delving_posts": 7.0,
   "modern_bnoc_posts": 0.0,
   "is_engineer": false,
   "is_reviewer": false,
-  "is_researcher": false,
+  "is_researcher": true,
   "is_bip_author": false,
   "global_first_active": null,
   "global_last_active": null,
@@ -100,7 +97,7 @@
   "github_twitter": null,
   "github_blog": null,
   "github_followers": null,
-  "activity_status": "",
+  "activity_status": "Active",
   "is_top_50": false,
   "delving_url": "https://delvingbitcoin.org/u/kaixuanz",
   "first_message": {
@@ -111,21 +108,21 @@
   },
   "last_message": {
     "source": "delving",
-    "subject": "Re: The need for an expectation of ECC disabling in new output types",
-    "date": "2026-12-13",
-    "link": "https://delvingbitcoin.org/t/the-need-for-an-expectation-of-ecc-disabling-in-new-output-types/3485/86"
+    "subject": "Re: Hashstone: Hashcover + P-521",
+    "date": "2026-12-26",
+    "link": "https://delvingbitcoin.org/t/hashstone-hashcover-p-521/3835/253"
   },
   "social_history": {
     "2026": {
-      "covenants": 3,
-      "other": 4,
-      "mining": 2,
-      "quantum": 4,
-      "segwit": 3,
-      "signatures-sighash": 3,
-      "soft-fork-activation": 2,
-      "spam-filtering": 2,
-      "taproot": 4
+      "bip-process": 3,
+      "covenants": 6,
+      "other": 21,
+      "lightning": 3,
+      "quantum": 7,
+      "script-opcodes": 4,
+      "segwit": 6,
+      "signatures-sighash": 6,
+      "taproot": 7
     }
   }
 }
