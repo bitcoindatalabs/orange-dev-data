@@ -314,6 +314,10 @@ def main():
                 run(f"git -C {rel_path} fetch origin", cwd=root_dir)
             else:
                 run(f"git -C {rel_path} pull origin {branch}", cwd=root_dir)
+        if rel_path == "data/sources/bitcoin":
+            # releases.py reads release tags. Pulling one branch does not bring them, and point
+            # releases are tagged on release branches that master never contains.
+            run(f"git -C {rel_path} fetch --tags origin", cwd=root_dir)
     print()
 
     # PHASE 1: Extraction (Source -> Raw)

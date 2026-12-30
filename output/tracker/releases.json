@@ -1268,11 +1268,11 @@
   },
   {
     "version": "32.2",
-    "status": "upcoming",
-    "last_active_date": "Dec 10, 2026",
+    "status": "released",
+    "last_active_date": "Dec 20, 2026",
     "summary": "Release notes and changes for Bitcoin Core 32.2.",
     "release_summary": "Bitcoin Core version 32.2 is a maintenance release that incorporates crucial bug fixes and stability improvements backported to the 32.x branch. Notably, this version enhances the built-in graphical interface to support Partially Signed Bitcoin Transactions (PSBT) version 0. These updates collectively ensure a more reliable node operation experience and streamline workflows for users interacting with external hardware signers.",
-    "total_prs_in_release": 9,
+    "total_prs_in_release": 39,
     "highlights": [
       "**For Wallet Users:** The graphical user interface has been updated to utilize Partially Signed Bitcoin Transactions (PSBT) version 0, significantly improving interoperability and transaction creation security with external hardware wallets.",
       "**For Node Runners:** A collection of critical backported bug fixes and stability improvements from the main development branch have been incorporated to ensure reliable long-term node operation on the 32.x series.",
@@ -1331,8 +1331,28 @@
     }
   },
   {
+    "version": "32.1",
+    "status": "released",
+    "last_active_date": "Oct 26, 2026",
+    "summary": "Release notes and changes for Bitcoin Core 32.1.",
+    "release_summary": "Bitcoin Core 32.1 delivers significant enhancements primarily focused on network privacy, node performance, and resource management. This release addresses a critical privacy vulnerability related to transaction broadcasting, while also introducing more robust rate-limiting for transaction relay to improve node stability under high load. Node operators will benefit from increased default connection limits and improved Tor integration, alongside updates for wallet developers to leverage modern PSBT features. This version also marks the official release after 32.0 was tagged but not fully announced.",
+    "total_prs_in_release": 2,
+    "highlights": [
+      "**For Node Runners:** A critical fix prevents a potential IP address leak when using `sendrawtransaction` with `-privatebroadcast=1` under specific network conditions, significantly bolstering user privacy.",
+      "**For Node Runners:** Enhanced transaction relay rate-limiting, now using a global backlog and an additional bandwidth limit, reduces memory and CPU usage during periods of high transaction volume.",
+      "**For Node Runners:** The default maximum number of automatic peer connections has increased from 125 to 200, providing additional inbound capacity, and automatically created Tor hidden services now support PoW defenses for improved DoS resistance.",
+      "**For Wallet Developers:** PSBTs created via RPCs like `createpsbt` now default to version 2, with an added `psbt_version` argument for explicit control, modernizing transaction construction workflows.",
+      "**For Wallet Developers:** The private broadcast queue for `sendrawtransaction` is now capped at 10,000 entries and limited to 1,000 send attempts per transaction, requiring callers to manage the queue and retry stuck transactions."
+    ],
+    "prs": [],
+    "milestone_progress": {
+      "open_prs": 0,
+      "closed_prs": 2
+    }
+  },
+  {
     "version": "32.0",
-    "status": "upcoming",
+    "status": "released",
     "last_active_date": "Oct 21, 2026",
     "summary": "Release notes and changes for Bitcoin Core 32.0.",
     "release_summary": "Bitcoin Core version 32.0 delivers major architectural advancements focused on networking independence, disk optimization, and enhanced transaction management. By replacing the legacy libevent dependency with a custom networking stack and introducing critical protocol implementations like BIP 370 PSBTv2, this release significantly strengthens node performance, wallet flexibility, and long-term maintainability. Users and developers alike benefit from smarter resource controls, improved database compaction, and robust new security defenses across both P2P and RPC interfaces.",
@@ -1488,8 +1508,8 @@
         "merge_time_days": 5,
         "review_count": 30,
         "categories": [
-          "Core Infrastructure",
-          "Consensus"
+          "Consensus",
+          "Core Infrastructure"
         ],
         "impact_category": "Strategic Initiatives",
         "public_summary": "This PR adds an accessor for the wtxid (witness transaction ID) within the Bitcoin Core kernel. This provides a standardized way for kernel components to retrieve this identifier, which is crucial for SegWit-enabled transactions.",
@@ -5365,9 +5385,44 @@
     }
   },
   {
+    "version": "31.4",
+    "status": "released",
+    "last_active_date": "Dec 20, 2026",
+    "summary": "Release notes and changes for Bitcoin Core 31.4.",
+    "release_summary": "Bitcoin Core version 31.4 has been officially tagged and released, serving as a maintenance update for the v31 release series. This version aggregates essential backports, stability fixes, and release candidate preparations to ensure continued reliability for production nodes. By consolidating these tested patches, the release minimizes disruptions and maintains consistent operational security across the network without introducing breaking protocol changes.",
+    "total_prs_in_release": 18,
+    "highlights": [
+      "**For Node Runners:** This release provides cumulative backports and maintenance fixes from the development tree to ensure long-term stability and predictable performance on v31 deployments.",
+      "**Core Stability:** The inclusion of finalized release candidates ensures that all bug fixes and regression tests have been thoroughly vetted prior to general availability.",
+      "**Network Operations:** Routine backporting efforts minimize the risk of unexpected software halts or synchronization discrepancies across participating nodes."
+    ],
+    "prs": [],
+    "milestone_progress": {
+      "open_prs": 0,
+      "closed_prs": 4
+    }
+  },
+  {
+    "version": "31.3",
+    "status": "released",
+    "last_active_date": "Nov 17, 2026",
+    "summary": "Release notes and changes for Bitcoin Core 31.3.",
+    "release_summary": "Bitcoin Core version 31.3 is a maintenance release that introduces targeted bug fixes and performance improvements for the network layer and continuous integration pipeline. Most notably, this release refines transaction inventory processing to optimize bandwidth and memory usage for node operators. Users are encouraged to upgrade to ensure continued network stability and optimal node performance.",
+    "total_prs_in_release": 3,
+    "highlights": [
+      "**For Node Runners:** Improved network processing efficiency by ensuring nodes only process unique transaction inventory (INVs) messages, reducing redundant data overhead.",
+      "**For Developers:** Streamlined the continuous integration (CI) pipeline with inline runner selection and optimized buildkit caching to improve overall development workflow reliability."
+    ],
+    "prs": [],
+    "milestone_progress": {
+      "open_prs": 0,
+      "closed_prs": 2
+    }
+  },
+  {
     "version": "31.2",
     "status": "released",
-    "last_active_date": "Oct 28, 2026",
+    "last_active_date": "Oct 26, 2026",
     "summary": "Release notes and changes for Bitcoin Core 31.2.",
     "release_summary": "Bitcoin Core version 31.2 is a maintenance release primarily focused on enhancing the stability, reliability, and performance of the node and its network interactions. It incorporates a curated set of bug fixes and upstream corrections, notably refining the experimental private broadcast feature to prevent resource exhaustion and clarify its operational status. This release also includes important preparatory work for future protocol developments by reserving specific version bits, ensuring a smoother and more robust evolution of the Bitcoin protocol.",
     "total_prs_in_release": 30,
@@ -5649,7 +5704,7 @@
   {
     "version": "31.0",
     "status": "released",
-    "last_active_date": "Apr 22, 2026",
+    "last_active_date": "Apr 15, 2026",
     "summary": "Release notes and changes for Bitcoin Core 31.0.",
     "release_summary": "Bitcoin Core version 31.0 represents a monumental milestone for network scalability and privacy, headlined by the integration of the cluster mempool architecture and advanced private transaction broadcasting. These foundational updates optimize block template construction, eliminate known fee-manipulation vectors, and shield transaction originators from IP correlation via anonymity networks. Furthermore, the release introduces a stable C kernel API and native MuSig2 wallet support, empowering developers to build more modular applications and privacy-preserving multi-party workflows.",
     "total_prs_in_release": 603,
@@ -6421,8 +6476,8 @@
         "merge_time_days": 12,
         "review_count": 24,
         "categories": [
-          "Core Infrastructure",
-          "Mempool & Fees"
+          "Mempool & Fees",
+          "Core Infrastructure"
         ],
         "impact_category": "Maintenance & Tech Debt",
         "public_summary": "This PR performs a minor code cleanup in the transaction graph component by removing an unnecessary move assignment operator. This refactoring improves code clarity and maintainability.",
@@ -6632,8 +6687,8 @@
         "merge_time_days": 5,
         "review_count": 32,
         "categories": [
-          "Core Infrastructure",
-          "Mempool & Fees"
+          "Mempool & Fees",
+          "Core Infrastructure"
         ],
         "impact_category": "Wallet & User Tools",
         "public_summary": "This PR provides new information through logs and RPC calls about how optimally transactions are structured within the mempool. This gives miners and users better insight into transaction selection, helping them make more informed decisions about fees and block inclusion.",
@@ -9039,6 +9094,24 @@
     }
   },
   {
+    "version": "30.6",
+    "status": "released",
+    "last_active_date": "Dec 21, 2026",
+    "summary": "Release notes and changes for Bitcoin Core 30.6.",
+    "release_summary": "Bitcoin Core version 30.6 has been finalized and released as a maintenance update for the v30 series. This release incorporates a targeted selection of backported fixes and stability improvements from development branches. Node runners and ecosystem participants upgrading to this version benefit from the latest reliability enhancements without introducing breaking changes.",
+    "total_prs_in_release": 16,
+    "highlights": [
+      "**For Node Runners:** Includes routine backported bug fixes and stability improvements to ensure reliable long-term node operation.",
+      "**Core Stability:** Incorporates targeted patches from active development branches to improve overall software reliability.",
+      "**Network Maintenance:** Finalizes the v30.6 release cycle, providing a stable target for production deployments."
+    ],
+    "prs": [],
+    "milestone_progress": {
+      "open_prs": 0,
+      "closed_prs": 4
+    }
+  },
+  {
     "version": "30.5",
     "status": "released",
     "last_active_date": "Nov 17, 2026",
@@ -9072,9 +9145,27 @@
     }
   },
   {
+    "version": "30.4",
+    "status": "released",
+    "last_active_date": "Oct 26, 2026",
+    "summary": "Release notes and changes for Bitcoin Core 30.4.",
+    "release_summary": "Bitcoin Core version 30.4 is a maintenance release that primarily focuses on enhancing network stability, improving resource management for node operators, and laying foundational groundwork for future protocol developments. This update includes refinements to how nodes interact on the P2P network and internal storage optimizations crucial for long-term scalability. A significant protocol-level change reserves specific version bits, aligning the client with future Bitcoin Improvement Proposals.",
+    "total_prs_in_release": 10,
+    "highlights": [
+      "**For Node Operators & Protocol Developers:** Bitcoin Core now ignores version bits 5-28 for soft fork signaling, reserving this space as an extra nonce as per BIP 323 and preventing unnecessary warnings about unknown deployments.",
+      "**For Node Operators:** P2P network improvements include assuming v2 transport for addresses obtained from seeds, which can enhance initial peer connections, and enforcing timeout intervals for paused send peers, improving resource management and overall network stability.",
+      "**Core Stability & Scalability:** Internal storage for flatfiles, such as block data, now uses 64-bit integers for positions, a critical enhancement for long-term scalability as the blockchain continues to grow."
+    ],
+    "prs": [],
+    "milestone_progress": {
+      "open_prs": 0,
+      "closed_prs": 4
+    }
+  },
+  {
     "version": "30.3",
     "status": "released",
-    "last_active_date": "Jul 08, 2026",
+    "last_active_date": "Jul 06, 2026",
     "summary": "Release notes and changes for Bitcoin Core 30.3.",
     "release_summary": "Bitcoin Core v30.3 is a maintenance release that integrates multiple bug fixes and performance enhancements. It addresses a critical transaction validation issue, improves node efficiency by reducing chainstate database disk I/O, and resolves several wallet-related defects.",
     "total_prs_in_release": 58,
@@ -9260,7 +9351,7 @@
   {
     "version": "30.2",
     "status": "released",
-    "last_active_date": "Jan 10, 2026",
+    "last_active_date": "Jan 09, 2026",
     "summary": "Release notes and changes for Bitcoin Core 30.2.",
     "release_summary": "Bitcoin Core version 30.2 is a maintenance release primarily focused on enhancing stability and reliability across the client. This update delivers crucial bug fixes, particularly addressing issues related to wallet management and node operation. Users can expect smoother upgrade processes for legacy wallets, improved cleanup after failed wallet imports, and more reliable shutdown behavior for `bitcoind` instances, contributing to a more robust and predictable user experience.",
     "total_prs_in_release": 12,
@@ -9294,7 +9385,7 @@
   {
     "version": "30.1",
     "status": "released",
-    "last_active_date": "Jan 02, 2026",
+    "last_active_date": "Dec 18, 2025",
     "summary": "Release notes and changes for Bitcoin Core 30.1.",
     "release_summary": "Bitcoin Core version 30.1 is a maintenance release primarily focused on enhancing the stability and reliability of the software. This update addresses several critical issues, including improving graceful shutdown behavior and making wallet spending more predictable by preventing issues with unconfirmed transactions. Node operators leveraging multi-process configurations will also find a streamlined setup and improved performance, contributing to a more robust and user-friendly experience across the board.",
     "total_prs_in_release": 19,
@@ -9434,7 +9525,7 @@
   {
     "version": "30.0",
     "status": "released",
-    "last_active_date": "Oct 11, 2025",
+    "last_active_date": "Oct 09, 2025",
     "summary": "Release notes and changes for Bitcoin Core 30.0.",
     "release_summary": "Bitcoin Core version 30.0 introduces major architectural advancements and policy updates designed to scale network throughput, enhance transaction efficiency, and streamline modular deployments. By uncapping data carrier limits, lowering default relay fee rates, and integrating native v3 transaction support alongside advanced output descriptors like MuSig2, this release empowers both node operators and developers to optimize performance and privacy. Furthermore, foundational updates to inter-process communication (IPC) and modular binaries lay the groundwork for future sandboxing and advanced mining client integrations.",
     "total_prs_in_release": 450,
@@ -11860,8 +11951,8 @@
         "merge_time_days": 213,
         "review_count": 37,
         "categories": [
-          "Core Infrastructure",
-          "Mempool & Fees"
+          "Mempool & Fees",
+          "Core Infrastructure"
         ],
         "impact_category": "Maintenance & Tech Debt",
         "public_summary": "This PR adds documentation to explain a specific edge case in Bitcoin Core's fee estimation algorithm. It helps users and developers understand situations where fee estimates might not behave as expected, improving transparency.",
@@ -12449,7 +12540,7 @@
   {
     "version": "29.5",
     "status": "released",
-    "last_active_date": "Oct 28, 2026",
+    "last_active_date": "Oct 26, 2026",
     "summary": "Release notes and changes for Bitcoin Core 29.5.",
     "release_summary": "Bitcoin Core version 29.5 is a maintenance release focused on enhancing the stability, performance, and robustness of the network layer and core infrastructure. Node operators will benefit from subtle but important improvements in peer discovery and network resource management, leading to a more efficient and resilient P2P experience. Additionally, internal refactorings lay groundwork for better scalability and ensure the continued reliability of the Bitcoin Core client.",
     "total_prs_in_release": 11,
@@ -12528,9 +12619,27 @@
     }
   },
   {
+    "version": "29.4",
+    "status": "released",
+    "last_active_date": "Jul 08, 2026",
+    "summary": "Release notes and changes for Bitcoin Core 29.4.",
+    "release_summary": "Bitcoin Core version 29.4 is a maintenance release that delivers crucial stability and performance enhancements for node operators. The most significant improvement addresses an issue causing excessive disk I/O by optimizing chainstate database operations, thereby reducing disk wear and improving node efficiency. This release also includes important memory management fixes to bolster the node's security and prevent potential crashes, ensuring a more robust and reliable experience.",
+    "total_prs_in_release": 16,
+    "highlights": [
+      "**For Node Runners:** This release significantly reduces disk I/O by fixing an issue where the chainstate database would repeatedly rewrite large portions of itself, leading to improved performance and reduced disk wear.",
+      "**Core Stability:** A critical memory management issue related to the lifetime of precomputed transaction data has been corrected, preventing potential memory corruption or crashes and enhancing node security.",
+      "**For Wallet Developers:** Wallet transaction input size estimation is improved by using outpoints, leading to more accurate fee calculations for constructed transactions."
+    ],
+    "prs": [],
+    "milestone_progress": {
+      "open_prs": 0,
+      "closed_prs": 7
+    }
+  },
+  {
     "version": "29.3",
     "status": "released",
-    "last_active_date": "Feb 11, 2026",
+    "last_active_date": "Feb 09, 2026",
     "summary": "Release notes and changes for Bitcoin Core 29.3.",
     "release_summary": "Bitcoin Core 29.3 is a maintenance release primarily focused on enhancing the stability, security, and performance of the network. It incorporates crucial bug fixes, including a critical security vulnerability patch, alongside significant improvements to wallet management and transaction validation. Node operators will benefit from more robust peer interactions and improved validation efficiency, while wallet users will experience greater reliability in wallet migration and data handling. This release ensures a more secure and stable foundation for all Bitcoin Core users.",
     "total_prs_in_release": 24,
@@ -12746,7 +12855,7 @@
   {
     "version": "29.2",
     "status": "released",
-    "last_active_date": "Oct 13, 2025",
+    "last_active_date": "Oct 10, 2025",
     "summary": "Release notes and changes for Bitcoin Core 29.2.",
     "release_summary": "Bitcoin Core version 29.2 is a point release that integrates various bug fixes and performance improvements. This version also incorporates updates to the Continuous Integration environment, enhancing automated testing capabilities.",
     "total_prs_in_release": 16,
@@ -12856,7 +12965,7 @@
   {
     "version": "29.1",
     "status": "released",
-    "last_active_date": "Sep 04, 2025",
+    "last_active_date": "Sep 03, 2025",
     "summary": "Release notes and changes for Bitcoin Core 29.1.",
     "release_summary": "Bitcoin Core version 29.1 is a maintenance release that focuses on enhancing network health, node stability, and developer experience. It introduces important mempool policy adjustments aimed at preventing pathological transactions and potentially lowering transaction costs, alongside a new logging rate-limiting feature to optimize node performance. This release also brings crucial bug fixes, build system improvements, and updated translations, ensuring a more robust and accessible Bitcoin Core for all users.",
     "total_prs_in_release": 71,
@@ -13268,7 +13377,7 @@
   {
     "version": "29.0",
     "status": "released",
-    "last_active_date": "Apr 15, 2025",
+    "last_active_date": "Apr 11, 2025",
     "summary": "Release notes and changes for Bitcoin Core 29.0.",
     "release_summary": "Bitcoin Core 29.0 introduces significant advancements across the board, focusing on enhanced network efficiency, improved wallet management, and a modernized development experience. Node operators will benefit from faster initial synchronization with the new `assumeutxo` mainnet parameter and more robust peer-to-peer connectivity, while wallet users and developers gain greater flexibility and security through descriptor enhancements and streamlined migration processes. This release also lays crucial groundwork for future mempool and transaction relay improvements, alongside critical security and build system updates, ensuring a more stable and trustworthy Bitcoin ecosystem.",
     "total_prs_in_release": 518,
@@ -14010,8 +14119,8 @@
         "merge_time_days": 1093,
         "review_count": 302,
         "categories": [
-          "Core Infrastructure",
           "Script & Covenants",
+          "Core Infrastructure",
           "Wallet & Keys"
         ],
         "impact_category": "Wallet & User Tools",
@@ -14328,8 +14437,8 @@
         "merge_time_days": 22,
         "review_count": 141,
         "categories": [
-          "Core Infrastructure",
-          "Consensus"
+          "Consensus",
+          "Core Infrastructure"
         ],
         "impact_category": "Wallet & User Tools",
         "public_summary": "This PR enhances the `getmininginfo` RPC command by adding the current mining difficulty target and details about the next block. This provides more comprehensive and useful information for miners and anyone monitoring the network's mining status.",
@@ -14885,8 +14994,8 @@
         "merge_time_days": 11,
         "review_count": 59,
         "categories": [
-          "Core Infrastructure",
-          "Script & Covenants"
+          "Script & Covenants",
+          "Core Infrastructure"
         ],
         "impact_category": "Maintenance & Tech Debt",
         "public_summary": "This PR significantly improves the documentation for the `asmap-tool`, providing clearer instructions and explanations for its commands. Better documentation helps users and network operators more effectively utilize this tool to improve P2P network privacy and resilience.",
@@ -15789,8 +15898,8 @@
         "merge_time_days": 1,
         "review_count": 38,
         "categories": [
-          "Ecosystem",
-          "Mempool & Fees"
+          "Mempool & Fees",
+          "Ecosystem"
         ],
         "impact_category": "Security & Consensus",
         "public_summary": "This PR corrects a critical bug in transaction validation by using the witness transaction ID (wtxid) instead of the traditional transaction ID (txid) when checking ephemeral spends. This ensures proper validation of transactions with segregated witness data.",
@@ -15984,6 +16093,24 @@
     }
   },
   {
+    "version": "28.4",
+    "status": "released",
+    "last_active_date": "Mar 17, 2026",
+    "summary": "Release notes and changes for Bitcoin Core 28.4.",
+    "release_summary": "Bitcoin Core 28.4 is a maintenance release primarily focused on enhancing the stability and reliability of the node software. This version consolidates critical bug fixes and improvements backported from later development series, ensuring a more robust experience for all users. Node operators can expect improved wallet functionality, including fixes for migration and `wallettool` operations. Additionally, minor adjustments have been made to the P2P network configuration to diversify peer discovery.",
+    "total_prs_in_release": 10,
+    "highlights": [
+      "**For Wallet Users & Developers:** Several critical issues related to unnamed legacy wallet migration failures and `wallettool` operations concerning wallet directory deletion have been resolved, preventing potential data loss and enhancing wallet management robustness.",
+      "**For Node Operators:** The `dnsseed.bitcoin.dashjr-list-of-p2p-nodes.us` DNS seed has been removed from the chain parameters, subtly adjusting the default peer discovery process.",
+      "**Core Stability:** This release integrates a comprehensive set of backported fixes and improvements, addressing various underlying bugs and regressions to significantly enhance the overall stability and performance of Bitcoin Core."
+    ],
+    "prs": [],
+    "milestone_progress": {
+      "open_prs": 0,
+      "closed_prs": 7
+    }
+  },
+  {
     "version": "28.3",
     "status": "released",
     "last_active_date": "Oct 16, 2025",
@@ -16172,7 +16299,7 @@
   {
     "version": "28.2",
     "status": "released",
-    "last_active_date": "Jun 23, 2025",
+    "last_active_date": "Jun 19, 2025",
     "summary": "Release notes and changes for Bitcoin Core 28.2.",
     "release_summary": "Bitcoin Core 28.2 is a maintenance release primarily focused on enhancing the integrity and security of the build and distribution process. It integrates crucial updates to the Guix build system, ensuring the continued determinism and verifiability of Bitcoin Core binaries, which is vital for supply chain security. This release also significantly improves the user experience and trust for macOS and Windows users by introducing notarized and codesigned official binaries, making installations more secure and straightforward. Overall, it reinforces the stability and reliability of the 28.x series through a collection of backported fixes and minor enhancements.",
     "total_prs_in_release": 15,
@@ -16206,7 +16333,7 @@
   {
     "version": "28.1",
     "status": "released",
-    "last_active_date": "Jan 13, 2025",
+    "last_active_date": "Jan 07, 2025",
     "summary": "Release notes and changes for Bitcoin Core 28.1.",
     "release_summary": "Bitcoin Core version 28.1 integrates various bug fixes and performance improvements, having undergone multiple release candidate phases to ensure stability. This update includes an enhancement to P2P network configuration for users of Tor hidden services and a security hardening measure related to key data handling.",
     "total_prs_in_release": 15,
@@ -16301,7 +16428,7 @@
   {
     "version": "28.0",
     "status": "released",
-    "last_active_date": "Oct 04, 2024",
+    "last_active_date": "Oct 01, 2024",
     "summary": "Release notes and changes for Bitcoin Core 28.0.",
     "release_summary": "Bitcoin Core 28.0 delivers substantial enhancements across the board, significantly boosting node synchronization and transaction processing speeds, particularly for initial block download and pruned nodes. This release also introduces critical updates to mempool policy, enabling more flexible transaction types and improving fee management for users and layer-two protocols. Furthermore, wallet functionality sees major upgrades, simplifying migration to modern descriptor wallets and offering finer control over transaction creation, alongside a more robust and developer-friendly RPC interface.",
     "total_prs_in_release": 582,
@@ -16819,8 +16946,8 @@
         "merge_time_days": 6,
         "review_count": 52,
         "categories": [
-          "Core Infrastructure",
-          "Consensus"
+          "Consensus",
+          "Core Infrastructure"
         ],
         "impact_category": "Performance & Optimization",
         "public_summary": "This PR refactors block validation functions to use `std::span` instead of `std::vector` for passing block headers, improving performance and reducing memory allocations. This is a crucial optimization for efficient block processing.",
@@ -19488,7 +19615,7 @@
   {
     "version": "27.2",
     "status": "released",
-    "last_active_date": "Nov 04, 2024",
+    "last_active_date": "Oct 31, 2024",
     "summary": "Release notes and changes for Bitcoin Core 27.2.",
     "release_summary": "Bitcoin Core version 27.2 includes a critical security fix for unsigned integer overflows within the Script interpreter. This release also features significant progress on the experimental 'cluster mempool' project to enhance transaction processing efficiency and facilitates wallet upgrades by enabling legacy wallet migration to descriptor wallets without requiring Berkeley DB. Further changes include new transaction policy rules and improvements to RPC functionality and network robustness.",
     "total_prs_in_release": 15,
@@ -19584,7 +19711,7 @@
   {
     "version": "27.1",
     "status": "released",
-    "last_active_date": "Jun 12, 2024",
+    "last_active_date": "Jun 11, 2024",
     "summary": "Release notes and changes for Bitcoin Core 27.1.",
     "release_summary": "This release delivers various performance enhancements and architectural improvements across the P2P network, RPC interface, and wallet. Key updates include new mempool policy rules and support for UNIX domain sockets for ZeroMQ notifications.",
     "total_prs_in_release": 21,
@@ -19695,7 +19822,7 @@
   {
     "version": "27.0",
     "status": "released",
-    "last_active_date": "Apr 16, 2024",
+    "last_active_date": "Apr 15, 2024",
     "summary": "Release notes and changes for Bitcoin Core 27.0.",
     "release_summary": "Bitcoin Core 27.0 mandates a C++20 compliant compiler for its build system, facilitating code modernization. The wallet gains enhanced functionality with improved tracking of conflicting transactions and new RPC commands for descriptor wallet management. Network robustness and security are also strengthened through refined block processing and updated P2P transport defaults.",
     "total_prs_in_release": 339,
@@ -20167,8 +20294,8 @@
         "merge_time_days": 6,
         "review_count": 14,
         "categories": [
-          "Core Infrastructure",
-          "Consensus"
+          "Consensus",
+          "Core Infrastructure"
         ],
         "impact_category": "Maintenance & Tech Debt",
         "public_summary": "This PR corrects misleading comments related to block index validation, improving the clarity and accuracy of the codebase. More precise comments help developers better interpret critical validation logic.",
@@ -21161,7 +21288,7 @@
   {
     "version": "26.2",
     "status": "released",
-    "last_active_date": "Jul 09, 2024",
+    "last_active_date": "Jul 03, 2024",
     "summary": "Release notes and changes for Bitcoin Core 26.2.",
     "release_summary": null,
     "total_prs_in_release": 15,
@@ -21188,7 +21315,7 @@
   {
     "version": "26.1",
     "status": "released",
-    "last_active_date": "Apr 02, 2024",
+    "last_active_date": "Mar 25, 2024",
     "summary": "Release notes and changes for Bitcoin Core 26.1.",
     "release_summary": "Bitcoin Core version 26.1 primarily focuses on stability improvements and critical bug fixes consolidated from the main development branch. This point release includes an optimization to the wallet's coin selection process and refined RPC behavior, particularly concerning authentication cookie file management.",
     "total_prs_in_release": 26,
@@ -21252,8 +21379,8 @@
         "merge_time_days": 4,
         "review_count": 54,
         "categories": [
-          "Core Infrastructure",
-          "Mempool & Fees"
+          "Mempool & Fees",
+          "Core Infrastructure"
         ],
         "impact_category": "Maintenance & Tech Debt",
         "public_summary": "This PR adds logging for the mempool loading process, providing better visibility into the startup phase of Bitcoin Core. This helps users and operators monitor node initialization and diagnose potential delays.",
@@ -21418,7 +21545,7 @@
   {
     "version": "26.0",
     "status": "released",
-    "last_active_date": "Dec 07, 2023",
+    "last_active_date": "Dec 04, 2023",
     "summary": "Release notes and changes for Bitcoin Core 26.0.",
     "release_summary": "This release incorporates key enhancements across wallet capabilities, network performance, and node synchronization. Wallet functionality is expanded with MiniTapscript for Taproot outputs and improved transaction fee management for unconfirmed ancestor transactions. Node operation benefits from parallel compact block downloads and refined AssumeUTXO features for faster initial synchronization.",
     "total_prs_in_release": 569,
@@ -22115,8 +22242,8 @@
         "merge_time_days": 316,
         "review_count": 52,
         "categories": [
-          "P2P Network",
-          "Consensus"
+          "Consensus",
+          "P2P Network"
         ],
         "impact_category": "Security & Consensus",
         "public_summary": "This PR updates the set of `MANDATORY_SCRIPT_VERIFY_FLAGS` used by Bitcoin Core. This ensures that all script evaluations consistently enforce the latest critical consensus rules.",
@@ -22747,8 +22874,8 @@
         "merge_time_days": 3,
         "review_count": 17,
         "categories": [
-          "Core Infrastructure",
-          "Mempool & Fees"
+          "Mempool & Fees",
+          "Core Infrastructure"
         ],
         "impact_category": "Maintenance & Tech Debt",
         "public_summary": "This PR introduces internal code refactorings to improve the modularity and structural organization of the Bitcoin Core codebase. These changes are foundational steps towards evaluating and potentially adopting a 'subpackage' architecture for better long-term maintainability.",
@@ -23080,8 +23207,8 @@
         "merge_time_days": 34,
         "review_count": 75,
         "categories": [
-          "Ecosystem",
-          "Consensus"
+          "Consensus",
+          "Ecosystem"
         ],
         "impact_category": "Security & Consensus",
         "public_summary": "This critical security fix addresses a bug where UTXOs could temporarily 'disappear' during transaction package validation, preventing unexpected behavior and ensuring mempool consistency. It fortifies the integrity of transaction processing and relay within the network.",
@@ -23413,8 +23540,8 @@
         "merge_time_days": 7,
         "review_count": 64,
         "categories": [
-          "Ecosystem",
-          "Mempool & Fees"
+          "Mempool & Fees",
+          "Ecosystem"
         ],
         "impact_category": "Security & Consensus",
         "public_summary": "This PR fixes a critical bug where virtual size limits for transaction packages were not properly enforced, preventing potential denial-of-service vectors. It significantly enhances the security and reliability of transaction processing within the mempool.",
@@ -23883,8 +24010,8 @@
         "merge_time_days": 47,
         "review_count": 44,
         "categories": [
-          "Core Infrastructure",
-          "Mempool & Fees"
+          "Mempool & Fees",
+          "Core Infrastructure"
         ],
         "impact_category": "Wallet & User Tools",
         "public_summary": "This PR introduces a new RPC command, `getprioritisedtransactions`, allowing users to inspect transactions with manual fee adjustments, and optimizes mempool internal data structures. This improves transparency and efficiency for fee management.",
@@ -24047,9 +24174,29 @@
     }
   },
   {
+    "version": "25.2",
+    "status": "released",
+    "last_active_date": "Apr 04, 2024",
+    "summary": "Release notes and changes for Bitcoin Core 25.2.",
+    "release_summary": "Bitcoin Core version 25.2 introduces significant enhancements across its P2P networking, transaction policy, and wallet components. Key updates include the default enablement of the V2 transport protocol and the introduction of a new v3 transaction policy to strengthen against pinning attacks. Wallet capabilities are expanded with greater flexibility in transaction creation, alongside important security and robustness improvements.",
+    "total_prs_in_release": 5,
+    "highlights": [
+      "**P2P:** The V2 transport protocol is now enabled by default, which improves peer-to-peer communication robustness and efficiency while enhancing network privacy and resilience.",
+      "**Transaction Policy:** A new v3 transaction policy has been introduced to mitigate transaction pinning attacks, specifically benefiting protocols like Lightning by making it harder to block unconfirmed transactions.",
+      "**Wallet:** A potential security vulnerability has been fixed by preventing sensitive master key data from being accessed without proper protection during wallet operations.",
+      "**Wallet:** Transaction creation flexibility has been enhanced by allowing users to specify `locktime` and input sequence numbers when creating custom transactions through RPC.",
+      "**Core:** The concept of \"adjusted time\" has been removed from Bitcoin's validation rules, simplifying the network's time synchronization mechanism."
+    ],
+    "prs": [],
+    "milestone_progress": {
+      "open_prs": 0,
+      "closed_prs": 4
+    }
+  },
+  {
     "version": "25.1",
     "status": "released",
-    "last_active_date": "Oct 17, 2023",
+    "last_active_date": "Oct 16, 2023",
     "summary": "Release notes and changes for Bitcoin Core 25.1.",
     "release_summary": "Bitcoin Core version 25.1 is a point release focused on stability and performance, incorporating various bug fixes, general performance enhancements, and security updates. This update includes an improvement to the initial block download process and optimizations to the build system. Additionally, the release integrates updated translations for the Qt GUI.",
     "total_prs_in_release": 28,
@@ -24218,7 +24365,7 @@
   {
     "version": "25.0",
     "status": "released",
-    "last_active_date": "May 26, 2023",
+    "last_active_date": "May 25, 2023",
     "summary": "Release notes and changes for Bitcoin Core 25.0.",
     "release_summary": "Bitcoin Core 25.0 incorporates enhancements to peer-to-peer network performance and efficiency, alongside adjustments for improved connectivity, particularly for privacy-preserving networks. This version also introduces significant advancements in wallet functionality, including support for signing Miniscript descriptors. Additionally, it features optimizations for node resource usage and addresses critical bugs in validation logic.",
     "total_prs_in_release": 540,
@@ -25143,8 +25290,8 @@
         "merge_time_days": 6,
         "review_count": 17,
         "categories": [
-          "Core Infrastructure",
-          "Mempool & Fees"
+          "Mempool & Fees",
+          "Core Infrastructure"
         ],
         "impact_category": "Maintenance & Tech Debt",
         "public_summary": "refactor: Move `txmempool_entry.h` --> `kernel/mempool_entry.h`",
@@ -25251,8 +25398,8 @@
         "merge_time_days": 36,
         "review_count": 47,
         "categories": [
-          "Ecosystem",
-          "Consensus"
+          "Consensus",
+          "Ecosystem"
         ],
         "impact_category": "Wallet & User Tools",
         "public_summary": "This bugfix enhances the clarity of error messages returned when a transaction is rejected by the mempool, providing users and developers with more precise reasons for rejection. This improves debugging and user feedback for invalid transactions.",
@@ -25780,8 +25927,8 @@
         "merge_time_days": 386,
         "review_count": 169,
         "categories": [
-          "Core Infrastructure",
-          "Script & Covenants"
+          "Script & Covenants",
+          "Core Infrastructure"
         ],
         "impact_category": "Maintenance & Tech Debt",
         "public_summary": "This PR adds crucial support for signing transactions using Miniscript descriptors, simplifying the use of complex spending conditions. This enables users and wallets to more easily and securely manage funds locked with advanced Miniscript policies.",
@@ -26703,9 +26850,9 @@
         "merge_time_days": 425,
         "review_count": 92,
         "categories": [
-          "Core Infrastructure",
           "Consensus",
-          "Mempool & Fees"
+          "Mempool & Fees",
+          "Core Infrastructure"
         ],
         "impact_category": "Maintenance & Tech Debt",
         "public_summary": "This PR refactors the `CheckSequenceLocksAtTip()` function by extracting its calculation logic, improving code clarity and testability. This makes the codebase easier to understand and reduces potential for future bugs.",
@@ -26943,9 +27090,29 @@
     }
   },
   {
+    "version": "24.2",
+    "status": "released",
+    "last_active_date": "Oct 23, 2023",
+    "summary": "Release notes and changes for Bitcoin Core 24.2.",
+    "release_summary": "Bitcoin Core version 24.2 integrates BIP324 to provide encrypted and authenticated peer-to-peer communication, significantly enhancing network privacy and security. Wallet performance for initial block download has been improved, and a critical bug preventing proper enforcement of transaction package virtual size limits was addressed. The release also includes further optimizations for network efficiency and new RPC capabilities.",
+    "total_prs_in_release": 10,
+    "highlights": [
+      "**P2P:** Integrated BIP324, enabling encrypted and authenticated peer-to-peer connections to enhance network privacy and security.",
+      "**Wallet:** Significantly improved initial block download (IBD) sync time for wallets by skipping block scanning prior to their creation date.",
+      "**Security:** Fixed a critical bug where virtual size limits for transaction packages were not properly enforced, enhancing mempool security and preventing potential denial-of-service vectors.",
+      "**P2P:** Enhanced network resilience by diversifying automatic outbound connections across various network types and optimizing traffic by not relaying non-mempool transactions.",
+      "**RPC:** Added `getprioritisedtransactions` RPC, allowing users to inspect transactions with manual fee adjustments."
+    ],
+    "prs": [],
+    "milestone_progress": {
+      "open_prs": 0,
+      "closed_prs": 5
+    }
+  },
+  {
     "version": "24.1",
     "status": "released",
-    "last_active_date": "May 18, 2023",
+    "last_active_date": "May 16, 2023",
     "summary": "Release notes and changes for Bitcoin Core 24.1.",
     "release_summary": "This release provides significant improvements across several core areas, enhancing the stability and efficiency of peer-to-peer communication, especially during initial block download. Key updates include critical security hardening for the wallet, architectural optimizations for UTXO management, and expanded RPC functionality. These changes collectively improve network interaction, wallet security, and overall node usability.",
     "total_prs_in_release": 25,
@@ -27227,7 +27394,7 @@
   {
     "version": "24.0",
     "status": "released",
-    "last_active_date": "Dec 06, 2022",
+    "last_active_date": "Nov 17, 2022",
     "summary": "Release notes and changes for Bitcoin Core 24.0.",
     "release_summary": "Bitcoin Core 24.0 focuses on advancements in wallet capabilities, including enhanced Taproot support and a path for migrating legacy wallets. This release also features improvements to network resilience and efficiency, new transaction policy options, and initiates foundational architectural modularization.",
     "total_prs_in_release": 783,
@@ -27646,9 +27813,9 @@
         "merge_time_days": 4,
         "review_count": 42,
         "categories": [
-          "Core Infrastructure",
           "Consensus",
-          "Mempool & Fees"
+          "Mempool & Fees",
+          "Core Infrastructure"
         ],
         "impact_category": "Maintenance & Tech Debt",
         "public_summary": "refactor: move policy constants to policy",
@@ -28104,8 +28271,8 @@
         "merge_time_days": 1144,
         "review_count": 315,
         "categories": [
-          "Ecosystem",
-          "Consensus"
+          "Consensus",
+          "Ecosystem"
         ],
         "impact_category": "Maintenance & Tech Debt",
         "public_summary": "Improve runtime performance of --reindex",
@@ -28198,8 +28365,8 @@
         "merge_time_days": 106,
         "review_count": 35,
         "categories": [
-          "Core Infrastructure",
-          "Consensus"
+          "Consensus",
+          "Core Infrastructure"
         ],
         "impact_category": "Maintenance & Tech Debt",
         "public_summary": "This PR removes an unused or redundant constant related to transaction locktime calculations, streamlining the codebase. This cleanup reduces technical debt by removing unnecessary definitions without altering any consensus rules or transaction validation behavior.",
@@ -28320,8 +28487,8 @@
         "merge_time_days": 135,
         "review_count": 51,
         "categories": [
-          "Core Infrastructure",
-          "Consensus"
+          "Consensus",
+          "Core Infrastructure"
         ],
         "impact_category": "Maintenance & Tech Debt",
         "public_summary": "This PR enhances code safety by ensuring that new soft fork deployment fields are always initialized. It prevents potential undefined behavior and improves software robustness.",
@@ -28428,8 +28595,8 @@
         "merge_time_days": 336,
         "review_count": 186,
         "categories": [
-          "Core Infrastructure",
           "Script & Covenants",
+          "Core Infrastructure",
           "Wallet & Keys"
         ],
         "impact_category": "Strategic Initiatives",
@@ -28445,8 +28612,8 @@
         "merge_time_days": 83,
         "review_count": 78,
         "categories": [
-          "Ecosystem",
-          "Consensus"
+          "Consensus",
+          "Ecosystem"
         ],
         "impact_category": "Maintenance & Tech Debt",
         "public_summary": "assumeutxo: snapshot initialization",
@@ -28477,8 +28644,8 @@
         "merge_time_days": 23,
         "review_count": 39,
         "categories": [
-          "Core Infrastructure",
-          "Mempool & Fees"
+          "Mempool & Fees",
+          "Core Infrastructure"
         ],
         "impact_category": "Maintenance & Tech Debt",
         "public_summary": "refactor: mempool: use CTxMemPool::Limits",
@@ -28523,9 +28690,9 @@
         "merge_time_days": 372,
         "review_count": 241,
         "categories": [
+          "Consensus",
           "Ecosystem",
-          "Core Infrastructure",
-          "Consensus"
+          "Core Infrastructure"
         ],
         "impact_category": "Maintenance & Tech Debt",
         "public_summary": "Improve Indices on pruned nodes via prune blockers",
@@ -29054,8 +29221,8 @@
         "merge_time_days": 170,
         "review_count": 116,
         "categories": [
-          "Core Infrastructure",
-          "Script & Covenants"
+          "Script & Covenants",
+          "Core Infrastructure"
         ],
         "impact_category": "Maintenance & Tech Debt",
         "public_summary": "Miniscript support in Output Descriptors",
@@ -29131,8 +29298,8 @@
         "merge_time_days": 147,
         "review_count": 18,
         "categories": [
-          "Core Infrastructure",
-          "Consensus"
+          "Consensus",
+          "Core Infrastructure"
         ],
         "impact_category": "Maintenance & Tech Debt",
         "public_summary": "doc: Clarify that CheckSequenceLocksAtTip is a validation function",
@@ -29328,8 +29495,8 @@
         "merge_time_days": 67,
         "review_count": 38,
         "categories": [
-          "Core Infrastructure",
-          "Consensus"
+          "Consensus",
+          "Core Infrastructure"
         ],
         "impact_category": "Maintenance & Tech Debt",
         "public_summary": "refactor: Replace m_params with chainman.GetParams()",
@@ -29434,9 +29601,9 @@
         "merge_time_days": 100,
         "review_count": 84,
         "categories": [
+          "Script & Covenants",
           "Ecosystem",
-          "Core Infrastructure",
-          "Script & Covenants"
+          "Core Infrastructure"
         ],
         "impact_category": "Maintenance & Tech Debt",
         "public_summary": "build: don't compress macOS DMG",
@@ -29631,8 +29798,8 @@
         "merge_time_days": 3,
         "review_count": 21,
         "categories": [
-          "Core Infrastructure",
-          "Mempool & Fees"
+          "Mempool & Fees",
+          "Core Infrastructure"
         ],
         "impact_category": "Maintenance & Tech Debt",
         "public_summary": "mempool clean up: replace update_* structs with lambdas",
@@ -29814,8 +29981,8 @@
         "merge_time_days": 236,
         "review_count": 64,
         "categories": [
-          "Core Infrastructure",
-          "Mempool & Fees"
+          "Mempool & Fees",
+          "Core Infrastructure"
         ],
         "impact_category": "Security & Consensus",
         "public_summary": "This PR fixes a critical bug in the `prioritisetransaction` RPC, preventing potential signed integer overflows. This ensures reliable and accurate transaction prioritization within the mempool.",
@@ -30058,8 +30225,8 @@
         "merge_time_days": 102,
         "review_count": 61,
         "categories": [
-          "Ecosystem",
-          "Consensus"
+          "Consensus",
+          "Ecosystem"
         ],
         "impact_category": "Maintenance & Tech Debt",
         "public_summary": "This PR resolves a critical data race issue that could lead to corrupt or inconsistent responses from Bitcoin Core's REST interface regarding the chain tip. It significantly improves the reliability and accuracy of chain tip information provided by the node, especially under concurrent access.",
@@ -30456,8 +30623,8 @@
         "merge_time_days": 336,
         "review_count": 46,
         "categories": [
-          "Core Infrastructure",
           "Script & Covenants",
+          "Core Infrastructure",
           "Wallet & Keys"
         ],
         "impact_category": "Maintenance & Tech Debt",
@@ -30580,8 +30747,8 @@
         "merge_time_days": 53,
         "review_count": 37,
         "categories": [
-          "Ecosystem",
-          "Consensus"
+          "Consensus",
+          "Ecosystem"
         ],
         "impact_category": "Maintenance & Tech Debt",
         "public_summary": "This PR improves memory management by giving `m_block_index` explicit ownership of `CBlockIndex` objects. This prevents memory leaks and enhances the reliability of the blockchain's in-memory index.",
@@ -30733,8 +30900,8 @@
         "merge_time_days": 325,
         "review_count": 157,
         "categories": [
-          "Core Infrastructure",
-          "Script & Covenants"
+          "Script & Covenants",
+          "Core Infrastructure"
         ],
         "impact_category": "Maintenance & Tech Debt",
         "public_summary": "script: add script to generate example bitcoin.conf",
@@ -30765,8 +30932,8 @@
         "merge_time_days": 40,
         "review_count": 38,
         "categories": [
-          "Ecosystem",
-          "Script & Covenants"
+          "Script & Covenants",
+          "Ecosystem"
         ],
         "impact_category": "Maintenance & Tech Debt",
         "public_summary": "contrib: macdeploy: make gen-sdk deterministic",
@@ -30904,9 +31071,9 @@
         "merge_time_days": 91,
         "review_count": 129,
         "categories": [
+          "Consensus",
           "Ecosystem",
-          "Core Infrastructure",
-          "Consensus"
+          "Core Infrastructure"
         ],
         "impact_category": "Maintenance & Tech Debt",
         "public_summary": "[kernel 2a/n] Split hashing/index `GetUTXOStats` codepaths, decouple from `coinstatsindex`",
@@ -31024,6 +31191,16 @@
     }
   },
   {
+    "version": "23.2",
+    "status": "released",
+    "last_active_date": "May 16, 2023",
+    "summary": "Release notes and changes for Bitcoin Core 23.2.",
+    "release_summary": null,
+    "total_prs_in_release": 10,
+    "highlights": [],
+    "prs": []
+  },
+  {
     "version": "23.1",
     "status": "released",
     "last_active_date": "Dec 16, 2022",
@@ -31061,7 +31238,7 @@
   {
     "version": "23.0",
     "status": "released",
-    "last_active_date": "Apr 25, 2022",
+    "last_active_date": "Apr 21, 2022",
     "summary": "Release notes and changes for Bitcoin Core 23.0.",
     "release_summary": "This release introduces descriptor wallets as the default, including `tr()` (Taproot) descriptors for newly created wallets. It also includes performance optimizations for ARMv8, enhanced network connectivity for non-default ports, and improved application security. Significant build system updates, such as the removal of Gitian and integration of the minisketch library, along with various Guix build process improvements for Windows and macOS, are also part of this version.",
     "total_prs_in_release": 885,
@@ -31205,8 +31382,8 @@
         "merge_time_days": 5,
         "review_count": 34,
         "categories": [
-          "Core Infrastructure",
-          "Consensus"
+          "Consensus",
+          "Core Infrastructure"
         ],
         "impact_category": "Performance & Optimization",
         "public_summary": "This PR optimizes the script validation process for CHECKSIGADD operations. It improves the performance of transaction and block validation, especially for complex Taproot scripts.",
@@ -31562,8 +31739,8 @@
         "merge_time_days": 9,
         "review_count": 29,
         "categories": [
-          "P2P Network",
-          "Consensus"
+          "Consensus",
+          "P2P Network"
         ],
         "impact_category": "Network & Privacy",
         "public_summary": "This PR updates the network configuration to use the official Signet DNS seed, facilitating easier and more reliable connections to the Signet test network. This is important for developers and testers working on Bitcoin Core.",
@@ -31868,8 +32045,8 @@
         "merge_time_days": 23,
         "review_count": 37,
         "categories": [
-          "Core Infrastructure",
-          "Consensus"
+          "Consensus",
+          "Core Infrastructure"
         ],
         "impact_category": "Maintenance & Tech Debt",
         "public_summary": "This PR moves the `amount.h` header file, which defines the `CAmount` type, into the `consensus` directory. This clarifies that `CAmount` is a fundamental consensus-critical data type, improving architectural clarity and reinforcing the strict boundaries of consensus code.",
@@ -31958,9 +32135,29 @@
     }
   },
   {
+    "version": "22.1",
+    "status": "released",
+    "last_active_date": "Dec 05, 2022",
+    "summary": "Release notes and changes for Bitcoin Core 22.1.",
+    "release_summary": "Bitcoin Core version 22.1 primarily focuses on enhancements to the P2P network, including the integration of full CJDNS support and optimizations for Initial Block Download performance. This release also addresses critical consensus-related issues with Tapscript and BIP-341 validation, ensuring improved network security and reliability. Additionally, it incorporates various bug fixes, performance improvements, and a new RPC command for advanced block retrieval.",
+    "total_prs_in_release": 32,
+    "highlights": [
+      "**Consensus:** An unsigned integer overflow bug in Tapscript validation weight calculation was fixed, and crucial BIP-341 specified constraints were added to `ComputeTaprootMerkleRoot`, ensuring reliable Taproot transaction validation and preventing potential consensus issues.",
+      "**P2P:** Full support for the CJDNS network protocol was integrated, enabling connections over the encrypted IPv6 CJDNS network.",
+      "**P2P:** Initial Block Download (IBD) process was optimized to sync more readily from inbound peers and ignore transactions during IBD, accelerating the experience for new nodes.",
+      "**P2P:** The address manager was upgraded with a new V4 format for disk storage and support for multiple ports per IP, enhancing peer discovery and network resilience.",
+      "**RPC and other APIs:** A new RPC command, `getblockfrompeer`, was added to explicitly request a specific block from a chosen peer."
+    ],
+    "prs": [],
+    "milestone_progress": {
+      "open_prs": 0,
+      "closed_prs": 14
+    }
+  },
+  {
     "version": "22.0",
     "status": "released",
-    "last_active_date": "Sep 14, 2021",
+    "last_active_date": "Sep 08, 2021",
     "summary": "Release notes and changes for Bitcoin Core 22.0.",
     "release_summary": "Bitcoin Core 22.0 introduces native support for the I2P anonymous network and removes support for Tor v2 hidden services, exclusively utilizing Tor v3. This release provides foundational Taproot support within descriptor wallets, including Bech32m address generation and basic signing capabilities. Significant improvements were made to the build system, transitioning official release binaries to a Guix-based reproducible process, along with enhanced verification tools.",
     "total_prs_in_release": 879,
@@ -32073,8 +32270,8 @@
         "merge_time_days": 363,
         "review_count": 200,
         "categories": [
-          "Core Infrastructure",
-          "Consensus"
+          "Consensus",
+          "Core Infrastructure"
         ],
         "impact_category": "Maintenance & Tech Debt",
         "public_summary": "This PR introduces a new RPC command or internal mechanism to report the deployment status of soft forks. This provides users and developers with clearer, programmatic information on the activation progress of network upgrades.",
@@ -32337,8 +32534,8 @@
         "merge_time_days": 508,
         "review_count": 44,
         "categories": [
-          "Core Infrastructure",
-          "Consensus"
+          "Consensus",
+          "Core Infrastructure"
         ],
         "impact_category": "Maintenance & Tech Debt",
         "public_summary": "This PR adds clarifying documentation to the `IsFinalTx` function, explaining its interaction with `nSequence` and `OP_CLTV`. This enhances developer understanding of transaction finality rules, improving code readability and maintainability.",
@@ -32430,8 +32627,8 @@
         "merge_time_days": 2,
         "review_count": 21,
         "categories": [
-          "P2P Network",
           "Consensus",
+          "P2P Network",
           "Script & Covenants"
         ],
         "impact_category": "Network & Privacy",
@@ -33077,8 +33274,8 @@
         "merge_time_days": 12,
         "review_count": 17,
         "categories": [
-          "Core Infrastructure",
-          "Consensus"
+          "Consensus",
+          "Core Infrastructure"
         ],
         "impact_category": "Maintenance & Tech Debt",
         "public_summary": "This PR corrects comments related to the `VerifyTaprootCommitment` function. It improves code clarity and accuracy for developers working with Taproot verification logic.",
@@ -33156,9 +33353,9 @@
         "merge_time_days": 9,
         "review_count": 109,
         "categories": [
-          "Core Infrastructure",
           "Consensus",
           "Script & Covenants",
+          "Core Infrastructure",
           "Wallet & Keys"
         ],
         "impact_category": "Strategic Initiatives",
@@ -33282,8 +33479,8 @@
         "merge_time_days": 42,
         "review_count": 82,
         "categories": [
-          "P2P Network",
           "Consensus",
+          "P2P Network",
           "Script & Covenants"
         ],
         "impact_category": "Maintenance & Tech Debt",
@@ -33330,10 +33527,10 @@
         "merge_time_days": 144,
         "review_count": 255,
         "categories": [
-          "P2P Network",
-          "Core Infrastructure",
           "Consensus",
-          "Mempool & Fees"
+          "P2P Network",
+          "Mempool & Fees",
+          "Core Infrastructure"
         ],
         "impact_category": "Wallet & User Tools",
         "public_summary": "This PR enhances the `testmempoolaccept` RPC to allow testing of transaction packages, where multiple dependent transactions can be submitted together. This is vital for developers and users to simulate and validate complex transaction scenarios, like those involving child-pays-for-parent (CPFP) or coinjoins, before broadcasting them.",
@@ -33485,8 +33682,8 @@
         "merge_time_days": 3,
         "review_count": 17,
         "categories": [
-          "Core Infrastructure",
-          "Consensus"
+          "Consensus",
+          "Core Infrastructure"
         ],
         "impact_category": "Performance & Optimization",
         "public_summary": "This PR optimizes the `VerifyTaprootCommitment` function by reducing temporary memory allocations. This refinement makes the Taproot verification process more efficient, contributing to overall node performance.",
@@ -33640,8 +33837,8 @@
         "review_count": 73,
         "categories": [
           "P2P Network",
-          "Ecosystem",
-          "Mempool & Fees"
+          "Mempool & Fees",
+          "Ecosystem"
         ],
         "impact_category": "Network & Privacy",
         "public_summary": "This PR includes two minor fixes to how nodes broadcast information, improving the reliability and efficiency of transaction and block propagation across the network. These changes contribute to smoother and more consistent network operation.",
@@ -33686,9 +33883,9 @@
         "merge_time_days": 17,
         "review_count": 51,
         "categories": [
-          "Core Infrastructure",
           "Consensus",
           "Script & Covenants",
+          "Core Infrastructure",
           "Wallet & Keys"
         ],
         "impact_category": "Wallet & User Tools",
@@ -33704,7 +33901,7 @@
   {
     "version": "0.21.2",
     "status": "released",
-    "last_active_date": "Sep 20, 2022",
+    "last_active_date": "Sep 23, 2021",
     "summary": "Release notes and changes for Bitcoin Core 0.21.2.",
     "release_summary": "This release of Bitcoin Core version 0.21.2 focuses on significant improvements to the peer-to-peer network for enhanced reliability, performance, and resilience. Key updates also include stability and accuracy improvements for the wallet and an important enhancement to the macOS build process.",
     "total_prs_in_release": 25,
@@ -33739,7 +33936,7 @@
   {
     "version": "0.21.1",
     "status": "released",
-    "last_active_date": "May 02, 2021",
+    "last_active_date": "Apr 29, 2021",
     "summary": "Release notes and changes for Bitcoin Core 0.21.1.",
     "release_summary": "This release primarily focuses on the technical implementation required for the upcoming Taproot soft fork, including its activation parameters and the new Bech32m address format. Additionally, it features security enhancements for wallet RPCs, architectural improvements for signature validation, and increased robustness in network message processing.",
     "total_prs_in_release": 27,
@@ -33820,7 +34017,7 @@
   {
     "version": "0.21.0",
     "status": "released",
-    "last_active_date": "Jan 15, 2021",
+    "last_active_date": "Jan 13, 2021",
     "summary": "Release notes and changes for Bitcoin Core 0.21.0.",
     "release_summary": "Bitcoin Core version 0.21.0 integrates foundational support for future protocol upgrades, introduces significant enhancements to P2P networking and user privacy, and implements architectural improvements to wallet management. The release further focuses on strengthening the node's security posture and improving wallet data integrity.",
     "total_prs_in_release": 1012,
@@ -33841,9 +34038,9 @@
         "merge_time_days": 55,
         "review_count": 137,
         "categories": [
+          "Consensus",
           "P2P Network",
-          "Core Infrastructure",
-          "Consensus"
+          "Core Infrastructure"
         ],
         "impact_category": "Maintenance & Tech Debt",
         "public_summary": "This PR refactors and cleans up the internal logic related to different peer connection types within the networking code. This makes the code managing inbound, outbound, and block-only connections more coherent and easier to understand.",
@@ -33903,8 +34100,8 @@
         "merge_time_days": 1,
         "review_count": 10,
         "categories": [
-          "Core Infrastructure",
-          "Consensus"
+          "Consensus",
+          "Core Infrastructure"
         ],
         "impact_category": "Maintenance & Tech Debt",
         "public_summary": "As a follow-up to the Taproot upgrade, this PR refactors internal signature computation functions to explicitly declare them as constant. This clarifies their behavior, assuring developers that they do not modify the object they operate on.",
@@ -33966,8 +34163,8 @@
         "merge_time_days": 16,
         "review_count": 46,
         "categories": [
-          "Core Infrastructure",
-          "Consensus"
+          "Consensus",
+          "Core Infrastructure"
         ],
         "impact_category": "Wallet & User Tools",
         "public_summary": "This PR enhances the `gettxoutsetinfo` RPC command by adding an option to specify the hashing algorithm used for the UTXO set hash. This offers more flexibility for verifying the UTXO set state.",
@@ -34940,9 +35137,9 @@
         "merge_time_days": 58,
         "review_count": 19,
         "categories": [
+          "Consensus",
           "P2P Network",
-          "Core Infrastructure",
-          "Consensus"
+          "Core Infrastructure"
         ],
         "impact_category": "Maintenance & Tech Debt",
         "public_summary": "This PR enhances logging for transactions rejected from the mempool, providing clearer and more consistent messages. This helps users and node operators diagnose transaction-related issues more effectively.",
@@ -35529,8 +35726,8 @@
         "review_count": 198,
         "categories": [
           "P2P Network",
-          "Ecosystem",
-          "Mempool & Fees"
+          "Mempool & Fees",
+          "Ecosystem"
         ],
         "impact_category": "Network & Privacy",
         "public_summary": "This PR updates the transaction relay mechanism to use 'wtxid' for transactions containing witness data. This improves network efficiency and security by ensuring the full transaction content is accounted for during relay, especially for SegWit transactions.",
@@ -35777,8 +35974,8 @@
         "merge_time_days": 17,
         "review_count": 26,
         "categories": [
-          "Core Infrastructure",
-          "Consensus"
+          "Consensus",
+          "Core Infrastructure"
         ],
         "impact_category": "Maintenance & Tech Debt",
         "public_summary": "This is a code refactoring that reorganizes internal consensus-critical script validation logic. It moves specific code for single-signature checking to a more appropriate, specialized function, improving the modularity and maintainability of the consensus engine.",
@@ -36106,7 +36303,7 @@
   {
     "version": "0.20.2",
     "status": "released",
-    "last_active_date": "Sep 20, 2022",
+    "last_active_date": "Oct 18, 2021",
     "summary": "Release notes and changes for Bitcoin Core 0.20.2.",
     "release_summary": "This minor release implements key components for future protocol upgrades, including Speedy Trial activation parameters for Taproot and the Bech32m address encoding standard. It also enhances the network's resilience, privacy, and performance through improvements to block relay, Tor v3, and I2P connectivity. Wallet functionality sees basic support for Taproot script descriptors and the `testmempoolaccept` RPC gains transaction package testing capabilities.",
     "total_prs_in_release": 24,
@@ -36143,8 +36340,8 @@
         "merge_time_days": 8,
         "review_count": 84,
         "categories": [
-          "P2P Network",
           "Consensus",
+          "P2P Network",
           "Mempool & Fees"
         ],
         "impact_category": "Security & Consensus",
@@ -36175,7 +36372,7 @@
   {
     "version": "0.20.1",
     "status": "released",
-    "last_active_date": "Aug 01, 2020",
+    "last_active_date": "Jul 31, 2020",
     "summary": "Release notes and changes for Bitcoin Core 0.20.1.",
     "release_summary": "This release primarily focuses on refining peer management, enhancing PSBT compatibility and accuracy, and correcting a mining template RPC error. It includes critical bug fixes and improvements to core functionality, improving network resilience and transaction processing reliability.",
     "total_prs_in_release": 17,
@@ -36403,8 +36600,8 @@
         "merge_time_days": 9,
         "review_count": 46,
         "categories": [
-          "Core Infrastructure",
-          "Consensus"
+          "Consensus",
+          "Core Infrastructure"
         ],
         "impact_category": "Maintenance & Tech Debt",
         "public_summary": "This PR refactors the codebase by systematically replacing C-style `const char*` strings with `std::string` objects. This modernization improves string handling safety, flexibility, and reduces potential memory management errors.",
@@ -36527,8 +36724,8 @@
         "merge_time_days": 14,
         "review_count": 89,
         "categories": [
-          "Core Infrastructure",
-          "Consensus"
+          "Consensus",
+          "Core Infrastructure"
         ],
         "impact_category": "Security & Consensus",
         "public_summary": "This PR adds a crucial overflow check when summing transaction outputs. This prevents potential vulnerabilities where large transaction values could wrap around, ensuring the integrity and security of transactions.",
@@ -36772,8 +36969,8 @@
         "merge_time_days": 16,
         "review_count": 32,
         "categories": [
-          "Core Infrastructure",
-          "Consensus"
+          "Consensus",
+          "Core Infrastructure"
         ],
         "impact_category": "Security & Consensus",
         "public_summary": "This PR clarifies a core consensus rule regarding duplicate transaction inputs and removes a redundant check. It ensures the codebase accurately reflects the necessary validation logic for Bitcoin's security.",
@@ -36788,8 +36985,8 @@
         "merge_time_days": 23,
         "review_count": 55,
         "categories": [
-          "P2P Network",
-          "Consensus"
+          "Consensus",
+          "P2P Network"
         ],
         "impact_category": "Maintenance & Tech Debt",
         "public_summary": "This PR refactors Bitcoin Core's validation state by removing an unused `REJECT` code from `CValidationState`, simplifying error handling. This improves code clarity and maintainability for future development.",
@@ -36804,8 +37001,8 @@
         "merge_time_days": 48,
         "review_count": 51,
         "categories": [
-          "Core Infrastructure",
-          "Consensus"
+          "Consensus",
+          "Core Infrastructure"
         ],
         "impact_category": "Strategic Initiatives",
         "public_summary": "This PR refactors the script validation logic by abstracting script execution out of the `VerifyWitnessProgram()` function. This improves code organization and modularity, making the script interpreter more flexible and easier to maintain.",
@@ -36834,9 +37031,29 @@
     }
   },
   {
+    "version": "0.19.2",
+    "status": "released",
+    "last_active_date": "Jan 07, 2021",
+    "summary": "Release notes and changes for Bitcoin Core 0.19.2.",
+    "release_summary": "This release primarily focuses on significant peer-to-peer network infrastructure updates and internal code hardening. It includes foundational work for future network capabilities, security enhancements across various subsystems, and introduces a new test network for development. Several consensus-related fixes and refactors are also integrated to improve stability and determinism.",
+    "total_prs_in_release": 20,
+    "highlights": [
+      "**Consensus/Testing:** Implemented Signet (BIP-325), a new test network providing a stable and controlled environment for testing Bitcoin features.",
+      "**P2P:** Added support for the new ADDRv2 network address format (BIP155), enabling communication and storage of a broader range of IP address types.",
+      "**P2P:** Updated the transaction relay mechanism to use 'wtxid' for transactions containing witness data, improving the efficiency and security of SegWit transaction propagation.",
+      "**P2P/Privacy:** Introduced foundational support for compact block filters (BIP157/BIP158), enabling nodes to signal support, request, and serve filter headers and checkpoints.",
+      "**Consensus:** Refactored cryptographic hash computation for transaction validation and fixed potential undefined behavior in the script interpreter to ensure deterministic script execution and safer script code."
+    ],
+    "prs": [],
+    "milestone_progress": {
+      "open_prs": 0,
+      "closed_prs": 9
+    }
+  },
+  {
     "version": "0.19.1",
     "status": "released",
-    "last_active_date": "Mar 09, 2020",
+    "last_active_date": "Mar 04, 2020",
     "summary": "Release notes and changes for Bitcoin Core 0.19.1.",
     "release_summary": "This release of Bitcoin Core version 0.19.1 addresses various technical issues across several components. It includes enhanced robustness for wallet transaction handling and resolves specific bugs within the RPC and ZeroMQ interfaces. Furthermore, the build system has been updated to support newer dependency versions.",
     "total_prs_in_release": 29,
@@ -36871,7 +37088,7 @@
   {
     "version": "0.19.0",
     "status": "released",
-    "last_active_date": "Nov 24, 2019",
+    "last_active_date": "Nov 08, 2019",
     "summary": "Release notes and changes for Bitcoin Core 0.19.0.",
     "release_summary": "Bitcoin Core 0.19.0 includes improvements to network performance, transaction policy, and wallet functionality. This release enhances block propagation, provides new controls for transaction fee rates, and strengthens network privacy defaults. Various RPC calls and internal processes have also been optimized for better performance and reduced resource usage.",
     "total_prs_in_release": 82,
@@ -36924,7 +37141,7 @@
   {
     "version": "0.19.0.1",
     "status": "released",
-    "last_active_date": "Nov 24, 2019",
+    "last_active_date": "Nov 18, 2019",
     "summary": "Release notes and changes for Bitcoin Core 0.19.0.1.",
     "release_summary": null,
     "total_prs_in_release": 554,
@@ -37091,8 +37308,8 @@
         "merge_time_days": 38,
         "review_count": 55,
         "categories": [
-          "Core Infrastructure",
-          "Consensus"
+          "Consensus",
+          "Core Infrastructure"
         ],
         "impact_category": "Maintenance & Tech Debt",
         "public_summary": "This PR removes an error-prone `CScript` constructor that was only used in conjunction with `FindAndDelete`. By eliminating this problematic constructor, the change improves code safety and reduces the likelihood of subtle bugs related to script manipulation.",
@@ -37153,8 +37370,8 @@
         "merge_time_days": 86,
         "review_count": 176,
         "categories": [
-          "Core Infrastructure",
-          "Consensus"
+          "Consensus",
+          "Core Infrastructure"
         ],
         "impact_category": "Maintenance & Tech Debt",
         "public_summary": "This PR effectively retires old BIP9 soft fork deployments by 'burying' them, meaning their state transitions are no longer actively evaluated. This cleans up the codebase and removes historical soft fork logic that is no longer relevant for consensus.",
@@ -37279,7 +37496,7 @@
   {
     "version": "0.18.1",
     "status": "released",
-    "last_active_date": "Aug 14, 2019",
+    "last_active_date": "Aug 02, 2019",
     "summary": "Release notes and changes for Bitcoin Core 0.18.1.",
     "release_summary": "Bitcoin Core 0.18.1 focuses on enhancing wallet reliability, RPC consistency, and network robustness. This release strengthens transaction fee limit enforcement, standardizes address generation for multisignature scripts, and refines error reporting for unspendable funds. Additionally, stability improvements have been made to Tor integration.",
     "total_prs_in_release": 35,
@@ -37377,7 +37594,7 @@
   {
     "version": "0.18.0",
     "status": "released",
-    "last_active_date": "May 02, 2019",
+    "last_active_date": "Apr 30, 2019",
     "summary": "Release notes and changes for Bitcoin Core 0.18.0.",
     "release_summary": "Bitcoin Core 0.18.0 introduces a new command-line tool for offline wallet management and significant enhancements to descriptor support and Partially Signed Bitcoin Transactions. The release improves P2P network performance, security, and communication through better random number generation, memory optimizations, and refined ban management. Additionally, the build system now supports RISC-V, and RPC and configuration options have been updated for improved functionality and robustness.",
     "total_prs_in_release": 621,
@@ -37778,9 +37995,29 @@
     }
   },
   {
+    "version": "0.17.2",
+    "status": "released",
+    "last_active_date": "Oct 02, 2019",
+    "summary": "Release notes and changes for Bitcoin Core 0.17.2.",
+    "release_summary": "Bitcoin Core 0.17.2 focuses on enhancing security, network reliability, and wallet management. Key updates include build process modifications to mitigate memory vulnerabilities and the introduction of a new cryptographic suite for P2P communication. The release also addresses transaction relay stability, prevents the creation of non-standard transactions via RPC, and refines wallet resource handling.",
+    "total_prs_in_release": 26,
+    "highlights": [
+      "**Build system:** The build process was updated to use the `-fstack-reuse=none` compiler flag, enhancing security against certain stack-related vulnerabilities.",
+      "**P2P:** Support for the ChaCha20-Poly1305 Authenticated Encryption with Associated Data (AEAD) cipher suite was added to enhance secure communication.",
+      "**P2P:** Network event handling was improved with the integration of the `poll()` system call, potentially leading to more efficient management of multiple network connections.",
+      "**P2P:** Transaction relay bugs were resolved, and a mechanism was introduced to expire in-flight transactions from peer maps, improving propagation reliability.",
+      "**RPC:** The RPC interface was modified to prevent the creation of non-standard raw transactions, aligning with network relay policies for improved transaction reliability."
+    ],
+    "prs": [],
+    "milestone_progress": {
+      "open_prs": 0,
+      "closed_prs": 34
+    }
+  },
+  {
     "version": "0.17.1",
     "status": "released",
-    "last_active_date": "Dec 25, 2018",
+    "last_active_date": "Dec 22, 2018",
     "summary": "Release notes and changes for Bitcoin Core 0.17.1.",
     "release_summary": "This minor version release of Bitcoin Core 0.17.1 primarily focuses on stability, security, and wallet functionality. It incorporates several bug fixes for transaction creation and wallet management, alongside security enhancements for network binding and wallet signing. Key improvements also extend to the Partially Signed Bitcoin Transaction (PSBT) interface and various RPC commands.",
     "total_prs_in_release": 45,
@@ -37832,7 +38069,7 @@
   {
     "version": "0.17.0",
     "status": "released",
-    "last_active_date": "Oct 07, 2018",
+    "last_active_date": "Oct 01, 2018",
     "summary": "Release notes and changes for Bitcoin Core 0.17.0.",
     "release_summary": "Bitcoin Core 0.17.0 introduces significant advancements in wallet management, including dynamic wallet creation and loading via RPC, and a new 'label' API that supersedes the legacy 'account' system. The release enhances network security and node stability through critical bug fixes, such as addressing crashes from duplicate transaction inputs, and by implementing protections against denial-of-service attacks. Further improvements include optimized resource utilization during block synchronization and streamlined build processes with updated dependencies.",
     "total_prs_in_release": 613,
@@ -38053,8 +38290,8 @@
         "merge_time_days": 21,
         "review_count": 81,
         "categories": [
-          "P2P Network",
-          "Consensus"
+          "Consensus",
+          "P2P Network"
         ],
         "impact_category": "Performance & Optimization",
         "public_summary": "This PR improves block serving efficiency by allowing nodes to serve historical blocks directly from disk when possible. This reduces memory usage and CPU load, especially for nodes handling many incoming block requests.",
@@ -38206,8 +38443,8 @@
         "merge_time_days": 0,
         "review_count": 14,
         "categories": [
-          "Ecosystem",
-          "Consensus"
+          "Consensus",
+          "Ecosystem"
         ],
         "impact_category": "Security & Consensus",
         "public_summary": "This critical bug fix resolves a crash that could occur in Bitcoin Core when processing transactions containing duplicate inputs. This significantly improves the robustness and stability of the node, preventing unexpected shutdowns and ensuring more reliable transaction handling.",
@@ -38267,7 +38504,7 @@
   {
     "version": "0.17.0.1",
     "status": "released",
-    "last_active_date": "Nov 06, 2018",
+    "last_active_date": "Oct 26, 2018",
     "summary": "Release notes and changes for Bitcoin Core 0.17.0.1.",
     "release_summary": null,
     "total_prs_in_release": 14,
@@ -38309,8 +38546,8 @@
         "merge_time_days": 0,
         "review_count": 26,
         "categories": [
-          "Ecosystem",
-          "Consensus"
+          "Consensus",
+          "Ecosystem"
         ],
         "impact_category": "Security & Consensus",
         "public_summary": "This PR fixes a critical crash bug in Bitcoin Core version 0.16 that could occur when processing transactions with duplicate inputs. This improves the stability and robustness of the client, preventing unexpected service interruptions.",
@@ -38319,9 +38556,29 @@
     ]
   },
   {
+    "version": "0.16.2",
+    "status": "released",
+    "last_active_date": "Jul 26, 2018",
+    "summary": "Release notes and changes for Bitcoin Core 0.16.2.",
+    "release_summary": "This release incorporates various bug fixes and stability improvements across core components. Key updates address critical wallet transaction management and enhance the security of RPC proof verification processes. Further improvements include platform-specific stability for Windows and essential corrections to the build system.",
+    "total_prs_in_release": 25,
+    "highlights": [
+      "**Wallet:** Fixed a critical bug where abandoning a transaction did not correctly abandon its dependent descendant transactions, improving wallet state consistency.",
+      "**RPC:** Enhanced the `verifytxoutproof` command to validate the number of transactions within a proof structure, improving security and correctness.",
+      "**Platform Support:** Added a dedicated shutdown handler for Bitcoin Core on Windows, ensuring graceful application exit and preventing potential data corruption.",
+      "**Build System:** Resolved a critical build error by correctly including the `<memory>` header for `std::unique_ptr`, ensuring successful compilation.",
+      "**Wallet:** Improved wallet memory management by correctly clearing pointers to removed transactions, preventing potential memory leaks during transaction pruning."
+    ],
+    "prs": [],
+    "milestone_progress": {
+      "open_prs": 0,
+      "closed_prs": 13
+    }
+  },
+  {
     "version": "0.16.1",
     "status": "released",
-    "last_active_date": "Jun 15, 2018",
+    "last_active_date": "Jun 13, 2018",
     "summary": "Release notes and changes for Bitcoin Core 0.16.1.",
     "release_summary": "This minor release of Bitcoin Core version 0.16.1 focuses on improving network stability, security, and node performance. Key updates include refined transaction standardness rules and critical fixes for concurrency issues within block validation. Additionally, the release enhances peer-to-peer network resilience and extends build system compatibility to support a wider range of hardware.",
     "total_prs_in_release": 40,
@@ -38357,7 +38614,7 @@
   {
     "version": "0.16.0",
     "status": "released",
-    "last_active_date": "Feb 26, 2018",
+    "last_active_date": "Feb 22, 2018",
     "summary": "Release notes and changes for Bitcoin Core 0.16.0.",
     "release_summary": "Bitcoin Core 0.16.0 introduces comprehensive Segregated Witness (SegWit) support within the wallet, including native Bech32 address generation and usage, and sets Hierarchical Deterministic (HD) wallets as the default for new installations. The release also includes significant performance enhancements through default SHA256 assembly optimizations and an improved mempool sorting algorithm. Additionally, various RPC methods were updated or deprecated for a more modular interface, alongside general stability and build system improvements.",
     "total_prs_in_release": 412,
@@ -38651,8 +38908,8 @@
         "merge_time_days": 24,
         "review_count": 58,
         "categories": [
-          "P2P Network",
-          "Consensus"
+          "Consensus",
+          "P2P Network"
         ],
         "impact_category": "Security & Consensus",
         "public_summary": "This PR enhances the stability and correctness of Bitcoin Core by ensuring that `ActivateBestChain` fully processes all pending validation interface notifications. This prevents race conditions during chain reorganizations and guarantees that all system components are synchronized with the latest blockchain state.",
@@ -38797,7 +39054,7 @@
   {
     "version": "0.15.2",
     "status": "released",
-    "last_active_date": "Sep 28, 2018",
+    "last_active_date": "Sep 19, 2018",
     "summary": "Release notes and changes for Bitcoin Core 0.15.2.",
     "release_summary": "Bitcoin Core version 0.15.2 delivers enhancements focused on network security and stability, wallet reliability, and correct consensus rule enforcement. The release addresses potential denial-of-service attack vectors and refines peer management, alongside introducing an upgrade path for non-HD wallets to Hierarchical Deterministic (HD) wallets. Various other bugfixes and improvements across P2P, RPC, and wallet components contribute to overall system robustness.",
     "total_prs_in_release": 16,
@@ -38833,7 +39090,7 @@
   {
     "version": "0.15.1",
     "status": "released",
-    "last_active_date": "Nov 11, 2017",
+    "last_active_date": "Nov 09, 2017",
     "summary": "Release notes and changes for Bitcoin Core 0.15.1.",
     "release_summary": "This release primarily focuses on enhancing network robustness and security against invalid or stale chain data, alongside improvements to wallet stability and mining configuration. Key updates include refined peer management to ensure nodes connect to healthy chains, preventing issues from misconfigured mining options, and safeguarding wallet data integrity.",
     "total_prs_in_release": 77,
@@ -39020,7 +39277,7 @@
   {
     "version": "0.15.0",
     "status": "released",
-    "last_active_date": "Jan 08, 2018",
+    "last_active_date": "Sep 10, 2017",
     "summary": "Release notes and changes for Bitcoin Core 0.15.0.",
     "release_summary": "Bitcoin Core version 0.15.0 introduces initial support for managing multiple independent wallets from a single node instance. This release also features significant performance improvements, particularly in transaction processing and cryptographic hashing, and refines transaction fee estimation for greater accuracy and user control. Further enhancements include improved wallet privacy mechanisms and the removal of coin age-based transaction priority.",
     "total_prs_in_release": 569,
@@ -39462,9 +39719,39 @@
     }
   },
   {
+    "version": "0.15.0.1",
+    "status": "released",
+    "last_active_date": "Sep 15, 2017",
+    "summary": "Release notes and changes for Bitcoin Core 0.15.0.1.",
+    "release_summary": null,
+    "total_prs_in_release": 1,
+    "highlights": [],
+    "prs": []
+  },
+  {
+    "version": "0.14.3",
+    "status": "released",
+    "last_active_date": "Sep 20, 2018",
+    "summary": "Release notes and changes for Bitcoin Core 0.14.3.",
+    "release_summary": "Bitcoin Core 0.14.3 includes a critical security update addressing a denial-of-service vulnerability (CVE-2018-17144) exploitable by miners. This release also integrates various bug fixes and performance enhancements, specifically improving network stability, efficiency, and the diagnostic capabilities of wallet RPC commands. These updates collectively contribute to a more robust and performant Bitcoin Core client.",
+    "total_prs_in_release": 13,
+    "highlights": [
+      "**Security:** This release addresses a denial-of-service vulnerability (CVE-2018-17144) exploitable by miners, found in previous versions.",
+      "**P2P Network:** A critical bug fix prevents potential NULL pointer dereferences during block download, enhancing node stability and reliability.",
+      "**P2P Network:** A resource leak in file reading functions was resolved, improving long-term client stability and preventing file descriptor exhaustion.",
+      "**P2P Network:** Network bootstrapping was optimized by avoiding unnecessary DNS queries, resulting in faster startup times and improved privacy for new nodes.",
+      "**RPC:** The `importmulti` RPC command now provides accurate error reporting for rescan failures, improving diagnostic capabilities for wallet imports."
+    ],
+    "prs": [],
+    "milestone_progress": {
+      "open_prs": 0,
+      "closed_prs": 6
+    }
+  },
+  {
     "version": "0.14.2",
     "status": "released",
-    "last_active_date": "Jun 18, 2017",
+    "last_active_date": "Jun 15, 2017",
     "summary": "Release notes and changes for Bitcoin Core 0.14.2.",
     "release_summary": "This version includes critical security updates to the bundled miniupnpc library, addressing a denial-of-service vulnerability. Network reliability and privacy are enhanced through improvements to Tor integration, more robust header synchronization, and optimized peer selection. Additionally, this release features refined network diagnostics and a more responsive graphical user interface.",
     "total_prs_in_release": 11,
@@ -39530,7 +39817,7 @@
   {
     "version": "0.14.1",
     "status": "released",
-    "last_active_date": "Apr 22, 2017",
+    "last_active_date": "Apr 20, 2017",
     "summary": "Release notes and changes for Bitcoin Core 0.14.1.",
     "release_summary": "This release delivers various bug fixes and performance improvements across the Bitcoin Core client. Key updates include refinements to memory management for the UTXO cache, optimizations for block creation, and enhanced stability in network operations. Several RPC interface changes, including argument renames and improved error handling, are also part of this update.",
     "total_prs_in_release": 25,
@@ -39597,7 +39884,7 @@
   {
     "version": "0.14.0",
     "status": "released",
-    "last_active_date": "Mar 08, 2017",
+    "last_active_date": "Mar 07, 2017",
     "summary": "Release notes and changes for Bitcoin Core 0.14.0.",
     "release_summary": "Bitcoin Core 0.14.0 introduces significant performance enhancements for initial block download and network synchronization through optimizations like assumed-valid blocks and compact block relay. This release also expands RPC capabilities with new commands for wallet management and improved fee handling, alongside various stability and security improvements.",
     "total_prs_in_release": 433,
@@ -39984,8 +40271,8 @@
         "review_count": 17,
         "categories": [
           "P2P Network",
-          "Ecosystem",
-          "Mempool & Fees"
+          "Mempool & Fees",
+          "Ecosystem"
         ],
         "impact_category": "Performance & Optimization",
         "public_summary": "This PR introduces a mechanism for nodes to inform peers if they don't accept free transactions by sending a fee filter. This helps optimize network resource usage by avoiding unnecessary transaction relay.",
@@ -40136,8 +40423,8 @@
         "merge_time_days": 25,
         "review_count": 136,
         "categories": [
-          "P2P Network",
-          "Consensus"
+          "Consensus",
+          "P2P Network"
         ],
         "impact_category": "Performance & Optimization",
         "public_summary": "This PR enables nodes to relay compact block messages to peers even before receiving the full block from the originating peer. This significantly reduces block propagation times across the network.",
@@ -40353,7 +40640,7 @@
   {
     "version": "0.13.2",
     "status": "released",
-    "last_active_date": "Jan 03, 2017",
+    "last_active_date": "Jan 02, 2017",
     "summary": "Release notes and changes for Bitcoin Core 0.13.2.",
     "release_summary": "This Bitcoin Core 0.13.2 release provides improvements to network protocol efficiency, transaction handling, and security. It includes updates to compact block relay and mempool admission policies, alongside a critical cryptography library update. Wallet transaction submission behavior has also been refined to improve reliability.",
     "total_prs_in_release": 60,
@@ -40374,8 +40661,8 @@
         "merge_time_days": 2,
         "review_count": 15,
         "categories": [
-          "Core Infrastructure",
-          "Consensus"
+          "Consensus",
+          "Core Infrastructure"
         ],
         "impact_category": "Maintenance & Tech Debt",
         "public_summary": "This PR backports an important improvement for Initial Block Download (IBD) to version 0.13, enabling the use of chainwork for progress tracking instead of just block height. This provides a more accurate and robust measure of synchronization progress for new nodes joining the network.",
@@ -40406,8 +40693,8 @@
         "merge_time_days": 2,
         "review_count": 42,
         "categories": [
-          "Core Infrastructure",
-          "Consensus"
+          "Consensus",
+          "Core Infrastructure"
         ],
         "impact_category": "Security & Consensus",
         "public_summary": "This PR significantly improves the Initial Block Download (IBD) process by prioritizing chainwork over block height and eliminating reliance on header timestamps for validation. This makes IBD more robust against potential timestamp manipulation and more accurate in identifying the heaviest chain.",
@@ -40791,7 +41078,7 @@
   {
     "version": "0.13.0",
     "status": "released",
-    "last_active_date": "Oct 18, 2016",
+    "last_active_date": "Aug 22, 2016",
     "summary": "Release notes and changes for Bitcoin Core 0.13.0.",
     "release_summary": "This release integrates foundational protocol upgrades, significant security enhancements, and improvements to node performance and wallet architecture. Key developments include the integration of Segregated Witness code and Compact Blocks for network efficiency, alongside the introduction of Hierarchical Deterministic wallets. Overall system robustness and security have been strengthened against various attack vectors.",
     "total_prs_in_release": 364,
@@ -41009,8 +41296,8 @@
         "merge_time_days": 18,
         "review_count": 99,
         "categories": [
-          "P2P Network",
-          "Consensus"
+          "Consensus",
+          "P2P Network"
         ],
         "impact_category": "Strategic Initiatives",
         "public_summary": "This PR represents a crucial rebase of the Segregated Witness (SegWit) implementation, a major protocol upgrade for Bitcoin. Rebasng ensures the SegWit code is up-to-date with the latest master branch, facilitating its eventual activation and integration.",
@@ -41589,7 +41876,7 @@
   {
     "version": "0.12.1",
     "status": "released",
-    "last_active_date": "Aug 23, 2016",
+    "last_active_date": "Apr 14, 2016",
     "summary": "Release notes and changes for Bitcoin Core 0.12.1.",
     "release_summary": null,
     "total_prs_in_release": 15,
@@ -41619,9 +41906,9 @@
         "merge_time_days": 47,
         "review_count": 36,
         "categories": [
-          "Ecosystem",
           "Consensus",
-          "Mempool & Fees"
+          "Mempool & Fees",
+          "Ecosystem"
         ],
         "impact_category": "Security & Consensus",
         "public_summary": "This PR backports the crucial BIP9 versionbits softfork mechanism along with BIP68, BIP112, and BIP113. It enables the activation of important new transaction features like relative lock-times and `CHECKLOCKTIMEVERIFY`.",
@@ -41647,7 +41934,7 @@
   {
     "version": "0.12.0",
     "status": "released",
-    "last_active_date": "Jun 11, 2019",
+    "last_active_date": "Feb 18, 2016",
     "summary": "Release notes and changes for Bitcoin Core 0.12.0.",
     "release_summary": "This release introduces significant performance and security enhancements to transaction validation, notably through libsecp256k1 integration. It also activates important consensus rule upgrades for new transaction features via BIP9, alongside major changes to mempool policy including opt-in Replace-by-Fee. Further improvements focus on P2P network efficiency, bandwidth control, and enhanced user privacy.",
     "total_prs_in_release": 618,
@@ -42399,6 +42686,26 @@
     }
   },
   {
+    "version": "0.11.3",
+    "status": "released",
+    "last_active_date": "Mar 09, 2017",
+    "summary": "Release notes and changes for Bitcoin Core 0.11.3.",
+    "release_summary": null,
+    "total_prs_in_release": 0,
+    "highlights": [],
+    "prs": []
+  },
+  {
+    "version": "0.11.2",
+    "status": "released",
+    "last_active_date": "Nov 12, 2015",
+    "summary": "Release notes and changes for Bitcoin Core 0.11.2.",
+    "release_summary": null,
+    "total_prs_in_release": 19,
+    "highlights": [],
+    "prs": []
+  },
+  {
     "version": "0.11.1",
     "status": "released",
     "last_active_date": "Oct 14, 2015",
@@ -42416,8 +42723,8 @@
         "merge_time_days": 4,
         "review_count": 15,
         "categories": [
-          "P2P Network",
-          "Consensus"
+          "Consensus",
+          "P2P Network"
         ],
         "impact_category": "Performance & Optimization",
         "public_summary": "This PR backports recent improvements related to handling rejected transactions and blocks to the v0.11 release branch, enhancing network robustness. It ensures older stable versions benefit from critical fixes that prevent re-downloading or re-processing known invalid data.",
@@ -42473,7 +42780,7 @@
   {
     "version": "0.11.0",
     "status": "released",
-    "last_active_date": "Aug 05, 2015",
+    "last_active_date": "Jul 10, 2015",
     "summary": "Release notes and changes for Bitcoin Core 0.11.0.",
     "release_summary": "This release introduces significant changes focused on node operational efficiency, network protocol enhancements, and foundational consensus rule preparation. Key updates include the introduction of automatic block file pruning to reduce disk space requirements, alongside various optimizations for P2P network performance, security, and privacy. The release also lays groundwork for advanced scripting with initial CHECKLOCKTIMEVERIFY (BIP65) support and refines transaction fee estimation.",
     "total_prs_in_release": 195,
@@ -42600,8 +42907,8 @@
         "merge_time_days": 3,
         "review_count": 20,
         "categories": [
-          "Core Infrastructure",
-          "Consensus"
+          "Consensus",
+          "Core Infrastructure"
         ],
         "impact_category": "Security & Consensus",
         "public_summary": "This PR updates the Bitcoin Core build configuration to detect and explicitly reject LibreSSL. This ensures that the software is only built with supported and thoroughly tested cryptographic backends, preventing potential compatibility or security issues from using an unsupported library.",
@@ -42660,9 +42967,19 @@
     }
   },
   {
+    "version": "0.10.5",
+    "status": "released",
+    "last_active_date": "Mar 09, 2017",
+    "summary": "Release notes and changes for Bitcoin Core 0.10.5.",
+    "release_summary": null,
+    "total_prs_in_release": 25,
+    "highlights": [],
+    "prs": []
+  },
+  {
     "version": "0.10.4",
     "status": "released",
-    "last_active_date": "Feb 18, 2016",
+    "last_active_date": "Nov 12, 2015",
     "summary": "Release notes and changes for Bitcoin Core 0.10.4.",
     "release_summary": null,
     "total_prs_in_release": 25,
@@ -42701,9 +43018,39 @@
     ]
   },
   {
+    "version": "0.10.3",
+    "status": "released",
+    "last_active_date": "Oct 14, 2015",
+    "summary": "Release notes and changes for Bitcoin Core 0.10.3.",
+    "release_summary": null,
+    "total_prs_in_release": 18,
+    "highlights": [],
+    "prs": []
+  },
+  {
+    "version": "0.10.2",
+    "status": "released",
+    "last_active_date": "May 16, 2015",
+    "summary": "Release notes and changes for Bitcoin Core 0.10.2.",
+    "release_summary": null,
+    "total_prs_in_release": 0,
+    "highlights": [],
+    "prs": []
+  },
+  {
+    "version": "0.10.1",
+    "status": "released",
+    "last_active_date": "Apr 26, 2015",
+    "summary": "Release notes and changes for Bitcoin Core 0.10.1.",
+    "release_summary": null,
+    "total_prs_in_release": 0,
+    "highlights": [],
+    "prs": []
+  },
+  {
     "version": "0.10.0",
     "status": "released",
-    "last_active_date": "Apr 01, 2015",
+    "last_active_date": "Feb 13, 2015",
     "summary": "Release notes and changes for Bitcoin Core 0.10.0.",
     "release_summary": "This release focuses on significant improvements to network synchronization, transaction fee estimation, and security enhancements for cryptographic operations. It also introduces new capabilities for interacting with the node via RPC and a REST interface.",
     "total_prs_in_release": 1616,

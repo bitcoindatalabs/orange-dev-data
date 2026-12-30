@@ -31,21 +31,39 @@ def load_cache(path):
     return {}
 
 import subprocess
-def get_git_commit_date(repo_path, file_path):
-    try:
-        result = subprocess.run(
-            ['git', 'log', '-1', '--format=%cI', file_path],
-            cwd=repo_path,
-            capture_output=True,
-            text=True,
-            check=True
-        )
-        date_str = result.stdout.strip()
-        if date_str:
-            return pd.to_datetime(date_str, utc=True)
-    except Exception as e:
-        print(f"Error getting git date for {file_path}: {e}")
-    return None
+
+FINAL_TAG_RE = re.compile(r'v(\d+(?:\.\d+)+)')  # v32.1, v0.19.0.1; not v32.1rc1, v22-final, v0.3.20.2_closest
+
+def load_release_tags(repo_path):
+    """version -> UTC date of its final release tag, read from the local bitcoin/bitcoin clone.
+
+    Tags are the only complete record of what shipped: point releases are cut on release branches,
+    and their notes reach master late or not at all.
+    """
+    result = subprocess.run(
+        ['git', 'for-each-ref', '--format=%(refname:strip=2) %(creatordate:iso-strict)', 'refs/tags/v*'],
+        cwd=repo_path, capture_output=True, text=True, check=True
+    )
+    tags = {}
+    for line in result.stdout.splitlines():
+        name, _, date = line.partition(' ')
+        match = FINAL_TAG_RE.fullmatch(name)
+        if match and date:
+            tags[match.group(1)] = pd.to_datetime(date, utc=True)
+    return tags
+
+def count_prs_in_notes(repo_path, version):
+    """PRs listed in a release's notes: the archived copy on master, else the copy at the tag."""
+    path = os.path.join(repo_path, "doc", "release-notes", f"release-notes-{version}.md")
+    if os.path.exists(path):
+        with open(path, 'r', encoding='utf-8') as f:
+            content = f.read()
+    else:
+        content = subprocess.run(
+            ['git', 'show', f'v{version}:doc/release-notes.md'],
+            cwd=repo_path, capture_output=True, text=True, encoding='utf-8', errors='replace'
+        ).stdout
+    return len(re.findall(r'^-\s+#\d+', content, re.MULTILINE))
 
 def is_high_signal(labels_str, is_recent, review_count=0):
     labels = str(labels_str).lower() if pd.notna(labels_str) else ""
@@ -72,6 +90,10 @@ def process_releases():
     if not os.path.exists(INPUT_PR_PARQUET):
         print(f"{INPUT_PR_PARQUET} does not exist. Run github_metadata.py first.")
         return
+
+    release_tags = load_release_tags(BITCOIN_SRC_DIR)
+    if not release_tags:
+        sys.exit(f"❌ No release tags in {BITCOIN_SRC_DIR}. Run: git -C {BITCOIN_SRC_DIR} fetch --tags origin")
 
     df = pd.read_parquet(INPUT_PR_PARQUET)
     
@@ -232,48 +254,30 @@ def process_releases():
         return expertise_domains.get('Ecosystem', 'Ecosystem')
 
     releases_data = []
-    grouped = df.groupby('milestone')
+    groups = dict(list(df.groupby('milestone')))
+
+    # A tagged release belongs in the list even when none of its PRs are high-signal (most point
+    # releases are backports). Start at the oldest release the PR data covers.
+    oldest = min((parse_version(ms) for ms in groups if ms in release_tags), default=None)
+    if oldest:
+        for version in release_tags:
+            if version not in groups and parse_version(version) >= oldest:
+                groups[version] = df.iloc[0:0]
     
-    for milestone, group in grouped:
+    for milestone, group in groups.items():
         merged_dates = group['merged_at'].dropna()
-        
-        # Check if official release notes exist for this milestone in the source repo
-        clean_ms = str(milestone).lstrip('v')
-        notes_path_1 = os.path.join(BITCOIN_SRC_DIR, "doc", "release-notes", f"release-notes-{clean_ms}.md")
-        notes_path_2 = os.path.join(BITCOIN_SRC_DIR, "doc", "release-notes", f"release-notes-{clean_ms}.0.md")
-        is_released = os.path.exists(notes_path_1) or os.path.exists(notes_path_2)
-        
         prs_in_notes = 0
-        if is_released:
-            actual_notes_path = notes_path_1 if os.path.exists(notes_path_1) else notes_path_2
-            
-            # Parse PR count from release notes for minor releases
-            try:
-                with open(actual_notes_path, 'r', encoding='utf-8') as rn_file:
-                    content = rn_file.read()
-                    prs = re.findall(r'^-\s+#\d+', content, re.MULTILINE)
-                    prs_in_notes = len(prs)
-            except Exception:
-                pass
-                
-            rel_path = os.path.relpath(actual_notes_path, BITCOIN_SRC_DIR)
-            git_date = get_git_commit_date(BITCOIN_SRC_DIR, rel_path)
-            
-            if pd.notna(git_date):
-                last_active_date = git_date.strftime("%b %d, %Y")
-            elif not merged_dates.empty:
-                max_date = pd.to_datetime(merged_dates, utc=True).max()
-                last_active_date = max_date.strftime("%b %d, %Y")
-            else:
-                last_active_date = "TBD"
+        
+        if milestone in release_tags:
             status = "released"
+            last_active_date = release_tags[milestone].strftime("%b %d, %Y")
+            prs_in_notes = count_prs_in_notes(BITCOIN_SRC_DIR, milestone)
         else:
+            status = "upcoming"
             if not merged_dates.empty:
-                max_date = pd.to_datetime(merged_dates, utc=True).max()
-                last_active_date = max_date.strftime("%b %d, %Y")
+                last_active_date = pd.to_datetime(merged_dates, utc=True).max().strftime("%b %d, %Y")
             else:
                 last_active_date = "TBD"
-            status = "upcoming"
              
         release_obj = {
             "version": milestone,
@@ -281,7 +285,7 @@ def process_releases():
             "last_active_date": last_active_date,
             "summary": f"Release notes and changes for Bitcoin Core {milestone}.",
             "release_summary": None,
-            "total_prs_in_release": max(total_prs_per_milestone.get(milestone, 0), prs_in_notes),
+            "total_prs_in_release": int(max(total_prs_per_milestone.get(milestone, 0), prs_in_notes)),
             "highlights": [],
             "prs": []
         }
