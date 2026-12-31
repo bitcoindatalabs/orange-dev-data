@@ -17,3 +17,19 @@ def is_bot(login) -> bool:
     (a substring match on 'bot' would also drop humans whose login contains it)."""
     u = str(login or "")
     return (not u) or u in BOT_LOGINS or u.endswith("[bot]")
+
+
+# The same accounts keyed by canonical id, for datasets where the bot has no GitHub login
+# (e.g. merge-script's own merge commits resolve through its noreply email: build_identities.py
+# skips bot noreply emails, and its login only appeared in passive (mentioned) events).
+BOT_UUIDS = {
+    'auto_bitcoin_core_merge_script',
+    'auto_90386131_bitcoin_core_merge_script_users_noreply_github_com',
+    'auto_github_actions_bot',
+    'auto_drahtbot',
+    'auto_dependabot',
+    'auto_dependabot_bot',
+    'auto_inclusive_coding_bot',
+    'auto_pull_bot',
+    'auto_github_project_automation_bot',
+}

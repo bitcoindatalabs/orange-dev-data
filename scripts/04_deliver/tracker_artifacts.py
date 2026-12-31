@@ -20,6 +20,7 @@ if PROCESS_DIR not in sys.path:
 import clean  # type: ignore
 import footprint  # type: ignore
 from scripts.utils.identity import resolver
+from scripts.utils.bots import BOT_UUIDS
 
 
 # --- Configuration ---
@@ -122,6 +123,11 @@ class MaintainerLookup:
     def get_all_maintainers(cls):
         """Returns list of all maintainer records."""
         return cls._maintainers
+
+    @classmethod
+    def by_canonical_id(cls):
+        """Maps canonical_id -> maintainer record, resolved by name exactly as badges.py does."""
+        return {resolver.resolve_git(m["name"], None): m for m in cls._maintainers}
 
     @classmethod
     def get_status(cls, email):
@@ -847,7 +853,11 @@ class MetricGenerators:
         
         # Sort by total_commits for ranking
         df = df.sort_values('total_commits', ascending=False)
-        
+
+        # Automation accounts are not contributors: same exclusion as contributors_unified.parquet.
+        # Their commits stay in the project-wide totals.
+        df = df[~df.index.isin(BOT_UUIDS)].copy()
+
         # Calculate Ranks and Percentiles
         df['rank'] = df['total_commits'].rank(ascending=False, method='min')
         df['percentile'] = df['total_commits'].rank(pct=True) # 0 to 1, higher is better (more commits)
@@ -863,17 +873,13 @@ class MetricGenerators:
             if pct > 0.50: return "🔭 The Explorers" # Top 50%
             return "🧱 The Scouts" # Bottom 50%
 
-        # Prepare maintainer lookup map for the loop
-        maintainer_info_map = {}
-        maintainer_ids = commits[commits['is_maintainer_action'] == True]['canonical_id'].unique()
-        for cid in maintainer_ids:
-             # Find any email associated with this CID that is in the whitelist
-             cid_emails = commits[commits['canonical_id'] == cid]['committer_email'].unique()
-             for email in cid_emails:
-                  m = MaintainerLookup.identify_maintainer(email)
-                  if m:
-                       maintainer_info_map[cid] = m
-                       break
+        # Maintainer status belongs to the person, so look it up by their own identity. Never by
+        # committer_email: that is whoever merged their work, i.e. usually another maintainer.
+        MaintainerLookup.load()
+        maintainer_info_map = MaintainerLookup.by_canonical_id()
+        unmatched = [m["id"] for cid, m in maintainer_info_map.items() if cid not in df.index]
+        if unmatched:
+            print(f"WARNING: maintainers missing from the contributor list: {unmatched}")
 
         # Build JSON list
         output_list = []

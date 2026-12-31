@@ -12,6 +12,7 @@ except Exception:
 sys.path.append(os.getcwd())
 import scripts.utils.identity 
 from scripts.utils.identity import resolver
+from scripts.utils.bots import BOT_UUIDS
 
 # --- Configuration ---
 BADGES_JSON = "metadata/badges.json"
@@ -467,20 +468,7 @@ def unify():
 
     # --- Bot Exclusion ---
     # Filter out known automation bots from the human developer dataset
-    KNOWN_BOTS = {
-        'auto_bitcoin_core_merge_script',
-        # merge-script's own merge commits resolve through its noreply email: build_identities.py
-        # skips bot noreply emails, and its login only appeared in passive (mentioned) events.
-        'auto_90386131_bitcoin_core_merge_script_users_noreply_github_com',
-        'auto_github_actions_bot',
-        'auto_drahtbot',
-        'auto_dependabot',
-        'auto_dependabot_bot',
-        'auto_inclusive_coding_bot',
-        'auto_pull_bot',
-        'auto_github_project_automation_bot'
-    }
-    df_unified = df_unified[~df_unified['uuid'].isin(KNOWN_BOTS)]
+    df_unified = df_unified[~df_unified['uuid'].isin(BOT_UUIDS)]
 
     # --- Geographic attribution (current location; history is built by build_geo_history.py) ---
     from scripts.utils.geo.attribution import enrich_unified_geography
