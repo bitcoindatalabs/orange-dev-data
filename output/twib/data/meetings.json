@@ -1,5 +1,82 @@
 [
   {
+    "date": "2026-12-31",
+    "url": "https://achow101.com/ircmeetings/2026/bitcoin-core-dev.2026-12-31_16_07.log.json",
+    "participant_count": 11,
+    "key_participants": [
+      "Murch[m]",
+      "sedited",
+      "darosior",
+      "abubakarsadiq",
+      "brunoerg",
+      "sipa"
+    ],
+    "active_participants": [
+      "Murch[m]",
+      "sedited",
+      "darosior",
+      "abubakarsadiq",
+      "brunoerg",
+      "sipa",
+      "Earnestly",
+      "hebasto",
+      "lightlike"
+    ],
+    "topics_discussed": [
+      "QA Working Group (brunoerg): Developing a repository PR dataset to serve as a Retrieval-Augmented Generation (RAG) source for mutation testing applicability and test selection.",
+      "Formal Methods (sedited): Published a collection of formal models (Lean for algorithmic code, TLA+ for stateful code) linked to Bitcoin Core via differential fuzzing and model checker verification, trialed in RalphBot.",
+      "Worst Case Runtime Finder (sedited): Built a runtime analysis tool tested across Bitcoin Core and Lightning nodes for worst-case execution profiling.",
+      "Waystone BIPs (Murch[m], darosior, sipa): Published first drafts for a stronger cryptography proposal introducing a P2MR output type, secp521r1 Schnorr signatures, and the SHRINCS signature scheme.",
+      "Formal Verification & Libraries (sipa, brunoerg): Developing a libsecp256k1 branch for secp521r1 with Rocq proofs matching the formal spec, alongside differential fuzzing for SHRINCS implementations via bitcoinfuzz PR #762."
+    ],
+    "decisions_made": [
+      "Prioritize immediate P-521 curve and script change support in Bitcoin Core development over SHRINCS for initial deployment stages, treating SHRINCS as a secondary risk mitigation layer."
+    ],
+    "action_items": [
+      "Request developer review and feedback on the Waystone BIP drafts published on GitHub under BitcoinWaystone.",
+      "Prepare prototype Python code and wallet support strategies for the new P2MR output type and secp521r1 signatures.",
+      "Contribute to and polish formal verification models in sedited's bitcoin-core-formal-methods repository."
+    ],
+    "mentioned_prs": [
+      762
+    ],
+    "card_topics": [
+      "QA Working Group: brunoerg is compiling a PR dataset as a RAG source for automated mutation testing selection and PR evaluation.",
+      "Formal Methods: sedited released a collection of Lean and TLA+ models linked to Bitcoin Core via differential fuzzing and model checking.",
+      "Waystone BIPs: Murch[m], darosior, and sipa published drafts for P2MR, secp521r1 Schnorr signatures, and the SHRINCS signature scheme.",
+      "Secp521r1 Verification: sipa announced an upcoming libsecp256k1 branch for secp521r1 featuring Rocq proofs verifying high-level sign and verify functions against the specification.",
+      "Fuzzing Integration: brunoerg highlighted bitcoinfuzz PR #762, which adds differential fuzzing for SHRINCS implementations."
+    ],
+    "spotlight_debate": "Waystone BIP Scope: Debate over whether to prioritize SHRINCS alongside P-521 for wallet support and consensus, with darosior arguing to focus on P-521 first to avoid high tech debt and complexity.",
+    "referenced_artifacts": [
+      {
+        "label": "BitcoinWaystone GitHub",
+        "icon": "code-branch"
+      },
+      {
+        "label": "bitcoinfuzz PR #762",
+        "icon": "code"
+      },
+      {
+        "label": "bitcoin-core-formal-methods",
+        "icon": "file-code"
+      },
+      {
+        "label": "libsecp256k1 secp521r1 branch",
+        "icon": "tag"
+      }
+    ],
+    "narrative_summary": "Bitcoin Core developer sync centered on the release of Waystone BIP drafts proposing post-quantum or stronger cryptographic primitives, presented by Murch[m], darosior, and sipa. The proposal introduces the P2MR output type, secp521r1 Schnorr signatures, and the SHRINCS signature scheme, alongside proposed stack limit adjustments in Wayscript. sipa noted an upcoming libsecp256k1 branch for secp521r1 equipped with Rocq proofs validating high-level sign and verify functions against the specification.\n\nWorking group updates featured brunoerg reporting on a repository PR dataset designed as a RAG source to automate mutation testing selection. Additionally, brunoerg flagged bitcoinfuzz PR #762 for differential fuzzing of SHRINCS implementations. sedited published a comprehensive formal verification suite containing Lean models for algorithmic code and TLA+ models for stateful components, directly linked to Bitcoin Core through differential fuzzing and model checking.\n\nTechnical debate focused on implementation sequencing. darosior and Murch[m] discussed deferring full SHRINCS wallet integration due to public key derivation complexities and potential script handling tech debt, prioritizing P-521 curve adoption as an intermediate risk-mitigation milestone. Developers scheduled follow-up design discussions and planned an Optech wallet workshop to assist external projects with integration.",
+    "x_priority_takeaway": "Review Waystone BIP drafts for P2MR, secp521r1, and SHRINCS.",
+    "x_bullet_points": [
+      "Waystone BIP drafts published",
+      "secp521r1 Rocq proofs incoming",
+      "Formal methods repo released"
+    ],
+    "linkedin_context": "Bitcoin Core developer sync centered on the release of Waystone BIP drafts proposing post-quantum or stronger cryptographic primitives, presented by Murch[m], darosior, and sipa. The proposal introduces the P2MR output type, secp521r1 Schnorr signatures, and the SHRINCS signature scheme, alongside proposed stack limit adjustments in Wayscript. sipa noted an upcoming libsecp256k1 branch for secp521r1 equipped with Rocq proofs validating high-level sign and verify functions against the specification.\n\nWorking group updates featured brunoerg reporting on a repository PR dataset designed as a RAG source to automate mutation testing selection. Additionally, brunoerg flagged bitcoinfuzz PR #762 for differential fuzzing of SHRINCS implementations. sedited published a comprehensive formal verification suite containing Lean models for algorithmic code and TLA+ models for stateful components, directly linked to Bitcoin Core through differential fuzzing and model checking.\n\nTechnical debate focused on implementation sequencing. darosior and Murch[m] discussed deferring full SHRINCS wallet integration due to public key derivation complexities and potential script handling tech debt, prioritizing P-521 curve adoption as an intermediate risk-mitigation milestone. Developers scheduled follow-up design discussions and planned an Optech wallet workshop to assist external projects with integration.",
+    "_text_hash": "63afb8a4b3c11d87da11f648cfaf4ac9"
+  },
+  {
     "date": "2026-12-24",
     "url": "https://achow101.com/ircmeetings/2026/bitcoin-core-dev.2026-12-24_17_00.log.json",
     "participant_count": 2,

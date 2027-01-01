@@ -53,34 +53,37 @@
   "p2016_impact_score": 0.0,
   "modern_impact_score": 0.0,
   "threads_started": 1.0,
-  "replies_sent": 1.0,
+  "replies_sent": 2.0,
   "ml_threads": 0.0,
   "delving_threads": 1.0,
   "bnoc_threads": 0.0,
   "ml_responses": 0.0,
-  "delving_responses": 1.0,
+  "delving_responses": 2.0,
   "bnoc_responses": 0.0,
   "first_active": null,
   "last_active": null,
   "dev_type": "Participant",
   "expertise_domains": [
-    "Cryptography"
+    "Cryptography",
+    "Consensus"
   ],
   "expertise_by_source": {
     "discussion": {
-      "Cryptography": 1.0
+      "Consensus": 0.33,
+      "Cryptography": 0.67
     }
   },
   "expertise_domain_scores": {
-    "Cryptography": 1.0
+    "Consensus": 0.33,
+    "Cryptography": 0.67
   },
-  "p2016_posts": 2.0,
-  "modern_posts": 2.0,
+  "p2016_posts": 3.0,
+  "modern_posts": 3.0,
   "p2016_ml_posts": 0.0,
-  "p2016_delving_posts": 2.0,
+  "p2016_delving_posts": 3.0,
   "p2016_bnoc_posts": 0.0,
   "modern_ml_posts": 0.0,
-  "modern_delving_posts": 2.0,
+  "modern_delving_posts": 3.0,
   "modern_bnoc_posts": 0.0,
   "is_engineer": false,
   "is_reviewer": false,
@@ -105,13 +108,14 @@
   },
   "last_message": {
     "source": "delving",
-    "subject": "Re: Satp521d1: a transparently generated replacement for P-521 in Hashstone and Waystone",
-    "date": "2026-12-24",
-    "link": "https://delvingbitcoin.org/t/satp521d1-a-transparently-generated-replacement-for-p-521-in-hashstone-and-waystone/3997/5"
+    "subject": "Re: Qsecp512k1: A 512-bit alternative to P-521 for Bitcoin",
+    "date": "2026-12-27",
+    "link": "https://delvingbitcoin.org/t/qsecp512k1-a-512-bit-alternative-to-p-521-for-bitcoin/4040/8"
   },
   "social_history": {
     "2026": {
-      "signatures-sighash": 2
+      "signatures-sighash": 2,
+      "taproot": 1
     }
   }
 }

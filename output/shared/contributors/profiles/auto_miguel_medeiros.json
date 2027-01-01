@@ -52,10 +52,10 @@
   "impact_score": 2.0,
   "p2016_impact_score": 2.0,
   "modern_impact_score": 0.0,
-  "threads_started": 2.0,
+  "threads_started": 3.0,
   "replies_sent": 1.0,
   "ml_threads": 0.0,
-  "delving_threads": 2.0,
+  "delving_threads": 3.0,
   "bnoc_threads": 0.0,
   "ml_responses": 0.0,
   "delving_responses": 1.0,
@@ -64,26 +64,29 @@
   "last_active": null,
   "dev_type": "Participant",
   "expertise_domains": [
+    "Cryptography",
     "Script",
     "Consensus"
   ],
   "expertise_by_source": {
     "discussion": {
-      "Consensus": 0.407,
-      "Script": 0.593
+      "Consensus": 0.208,
+      "Script": 0.292,
+      "Cryptography": 0.5
     }
   },
   "expertise_domain_scores": {
-    "Consensus": 0.407,
-    "Script": 0.593
+    "Consensus": 0.208,
+    "Script": 0.292,
+    "Cryptography": 0.5
   },
-  "p2016_posts": 3.0,
-  "modern_posts": 3.0,
+  "p2016_posts": 4.0,
+  "modern_posts": 4.0,
   "p2016_ml_posts": 0.0,
-  "p2016_delving_posts": 3.0,
+  "p2016_delving_posts": 4.0,
   "p2016_bnoc_posts": 0.0,
   "modern_ml_posts": 0.0,
-  "modern_delving_posts": 3.0,
+  "modern_delving_posts": 4.0,
   "modern_bnoc_posts": 0.0,
   "is_engineer": false,
   "is_reviewer": true,
@@ -110,8 +113,8 @@
   "last_message": {
     "source": "delving",
     "subject": "Re: Freestone: opt-in Tripwire per leaf on top of Hashstone?",
-    "date": "2026-12-23",
-    "link": "https://delvingbitcoin.org/t/freestone-opt-in-tripwire-per-leaf-on-top-of-hashstone/3953/3"
+    "date": "2026-12-27",
+    "link": "https://delvingbitcoin.org/t/freestone-opt-in-tripwire-per-leaf-on-top-of-hashstone/3953/4"
   },
   "social_history": {
     "2026": {
@@ -119,11 +122,11 @@
       "covenants": 1,
       "lightning": 1,
       "mempool-fees": 1,
-      "multisig-threshold": 1,
-      "privacy": 1,
-      "other": 5,
-      "script-opcodes": 3,
-      "testing-devtools": 2
+      "other": 7,
+      "quantum": 4,
+      "script-opcodes": 4,
+      "soft-fork-activation": 3,
+      "testing-devtools": 3
     }
   }
 }

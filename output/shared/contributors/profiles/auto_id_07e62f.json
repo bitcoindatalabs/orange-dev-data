@@ -48,45 +48,45 @@
   "review_reciprocity": null,
   "hybrid_score": 0.0047,
   "p2016_hybrid_score": 0.0067,
-  "modern_hybrid_score": 0.0159,
+  "modern_hybrid_score": 0.0158,
   "impact_score": 0.0,
   "p2016_impact_score": 0.0,
   "modern_impact_score": 1.0,
-  "threads_started": 2.0,
-  "replies_sent": 5.0,
+  "threads_started": 3.0,
+  "replies_sent": 7.0,
   "ml_threads": 0.0,
-  "delving_threads": 2.0,
+  "delving_threads": 3.0,
   "bnoc_threads": 0.0,
   "ml_responses": 0.0,
-  "delving_responses": 5.0,
+  "delving_responses": 7.0,
   "bnoc_responses": 0.0,
   "first_active": null,
   "last_active": null,
   "dev_type": "Participant",
   "expertise_domains": [
+    "Cryptography",
     "Consensus",
-    "Privacy",
-    "Wallet"
+    "Privacy"
   ],
   "expertise_by_source": {
     "discussion": {
-      "Consensus": 0.355,
-      "Privacy": 0.323,
-      "Wallet": 0.323
+      "Privacy": 0.25,
+      "Consensus": 0.312,
+      "Cryptography": 0.438
     }
   },
   "expertise_domain_scores": {
-    "Consensus": 0.3546,
-    "Privacy": 0.3227,
-    "Wallet": 0.3227
+    "Privacy": 0.25,
+    "Consensus": 0.312,
+    "Cryptography": 0.438
   },
-  "p2016_posts": 7.0,
-  "modern_posts": 7.0,
+  "p2016_posts": 10.0,
+  "modern_posts": 10.0,
   "p2016_ml_posts": 0.0,
-  "p2016_delving_posts": 7.0,
+  "p2016_delving_posts": 10.0,
   "p2016_bnoc_posts": 0.0,
   "modern_ml_posts": 0.0,
-  "modern_delving_posts": 7.0,
+  "modern_delving_posts": 10.0,
   "modern_bnoc_posts": 0.0,
   "is_engineer": false,
   "is_reviewer": false,
@@ -111,20 +111,20 @@
   },
   "last_message": {
     "source": "delving",
-    "subject": "Re: Qsecp512k1: A 512-bit alternative to P-521 for Bitcoin",
-    "date": "2026-12-27",
-    "link": "https://delvingbitcoin.org/t/qsecp512k1-a-512-bit-alternative-to-p-521-for-bitcoin/4040/4"
+    "subject": "Re: Freestone: opt-in Tripwire per leaf on top of Hashstone?",
+    "date": "2026-12-28",
+    "link": "https://delvingbitcoin.org/t/freestone-opt-in-tripwire-per-leaf-on-top-of-hashstone/3953/9"
   },
   "social_history": {
     "2026": {
-      "other": 23,
-      "covenants": 3,
-      "hard-fork-block-size": 3,
-      "mempool-fees": 4,
-      "multisig-threshold": 3,
-      "privacy": 5,
-      "signatures-sighash": 4,
-      "taproot": 5,
+      "other": 33,
+      "covenants": 4,
+      "mempool-fees": 5,
+      "privacy": 6,
+      "quantum": 6,
+      "script-opcodes": 6,
+      "signatures-sighash": 5,
+      "taproot": 7,
       "wallet-keys": 5
     }
   }

@@ -58,19 +58,19 @@
   "avg_pr_ack_velocity_days": null,
   "avg_concept_lead_time_days": null,
   "review_reciprocity": 10.5,
-  "hybrid_score": 0.5008,
-  "p2016_hybrid_score": 0.5246,
-  "modern_hybrid_score": 0.6403,
+  "hybrid_score": 0.5019,
+  "p2016_hybrid_score": 0.5264,
+  "modern_hybrid_score": 0.6495,
   "impact_score": 26.0,
   "p2016_impact_score": 27.0,
   "modern_impact_score": 32.0,
-  "threads_started": 53.0,
-  "replies_sent": 153.0,
+  "threads_started": 56.0,
+  "replies_sent": 170.0,
   "ml_threads": 4.0,
-  "delving_threads": 49.0,
+  "delving_threads": 52.0,
   "bnoc_threads": 0.0,
   "ml_responses": 25.0,
-  "delving_responses": 128.0,
+  "delving_responses": 145.0,
   "bnoc_responses": 0.0,
   "first_active": "2023-06-11T04:19:18",
   "last_active": null,
@@ -82,26 +82,26 @@
   ],
   "expertise_by_source": {
     "discussion": {
-      "Consensus": 0.371,
-      "Cryptography": 0.229,
-      "Script": 0.4
+      "Consensus": 0.361,
+      "Script": 0.389,
+      "Cryptography": 0.25
     },
     "bips": {
       "Consensus": 1.0
     }
   },
   "expertise_domain_scores": {
-    "Consensus": 0.8203,
-    "Cryptography": 0.0654,
-    "Script": 0.1143
+    "Consensus": 0.8174,
+    "Script": 0.1111,
+    "Cryptography": 0.0714
   },
-  "p2016_posts": 206.0,
-  "modern_posts": 196.0,
+  "p2016_posts": 226.0,
+  "modern_posts": 214.0,
   "p2016_ml_posts": 29.0,
-  "p2016_delving_posts": 177.0,
+  "p2016_delving_posts": 197.0,
   "p2016_bnoc_posts": 0.0,
   "modern_ml_posts": 25.0,
-  "modern_delving_posts": 171.0,
+  "modern_delving_posts": 189.0,
   "modern_bnoc_posts": 0.0,
   "is_engineer": false,
   "is_reviewer": true,
@@ -136,14 +136,15 @@
   },
   "last_message": {
     "source": "delving",
-    "subject": "Re: Implementing Opt-In Tripwire via UTXO Existence (`OP_UTXOEXISTS` / Canary Outpoints)",
-    "date": "2026-12-27",
-    "link": "https://delvingbitcoin.org/t/implementing-opt-in-tripwire-via-utxo-existence-op-utxoexists-canary-outpoints/3995/13"
+    "subject": "Re: Predicated SHRINCS",
+    "date": "2026-12-30",
+    "link": "https://delvingbitcoin.org/t/predicated-shrincs/4111/2"
   },
   "social_history": {
     "2023": {
       "covenants": 8,
-      "other": 11,
+      "other": 10,
+      "mining": 1,
       "privacy": 1,
       "quantum": 6,
       "script-opcodes": 6,
@@ -151,35 +152,36 @@
       "taproot": 7
     },
     "2024": {
-      "other": 95,
+      "other": 86,
       "covenants": 33,
       "mempool-fees": 16,
+      "mining": 19,
       "privacy": 15,
       "quantum": 7,
       "script-opcodes": 12,
       "segwit": 3,
-      "taproot": 21,
-      "wallet-keys": 10
+      "taproot": 21
     },
     "2025": {
-      "other": 62,
+      "other": 56,
       "covenants": 30,
       "mempool-fees": 8,
+      "mining": 6,
       "quantum": 4,
       "script-opcodes": 8,
       "segwit": 4,
       "taproot": 11
     },
     "2026": {
-      "other": 231,
-      "covenants": 50,
-      "mempool-fees": 46,
-      "privacy": 35,
-      "quantum": 53,
-      "script-opcodes": 45,
-      "segwit": 49,
-      "taproot": 62,
-      "wallet-keys": 42
+      "other": 324,
+      "covenants": 60,
+      "mempool-fees": 58,
+      "mining": 33,
+      "privacy": 47,
+      "quantum": 67,
+      "script-opcodes": 55,
+      "segwit": 56,
+      "taproot": 76
     }
   }
 }

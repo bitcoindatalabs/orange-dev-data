@@ -54,22 +54,22 @@
   "avg_pr_ack_velocity_days": 6.189934640522876,
   "avg_concept_lead_time_days": 12.159468981481481,
   "review_reciprocity": 6.326086956521739,
-  "hybrid_score": 0.6886,
+  "hybrid_score": 0.6888,
   "p2016_hybrid_score": 0.7844,
   "modern_hybrid_score": 0.4971,
   "impact_score": 34.0,
   "p2016_impact_score": 38.0,
   "modern_impact_score": 26.0,
   "threads_started": 125.0,
-  "replies_sent": 312.0,
+  "replies_sent": 313.0,
   "ml_threads": 60.0,
   "delving_threads": 64.0,
   "bnoc_threads": 1.0,
-  "ml_responses": 305.0,
+  "ml_responses": 306.0,
   "delving_responses": 7.0,
   "bnoc_responses": 0.0,
   "first_active": "2020-02-09T16:32:41",
-  "last_active": null,
+  "last_active": "2026-12-30T16:52:57",
   "dev_type": "Builder",
   "expertise_domains": [
     "Infrastructure",
@@ -78,31 +78,31 @@
   ],
   "expertise_by_source": {
     "discussion": {
-      "Mempool": 0.607,
-      "Script": 0.393
+      "Script": 0.393,
+      "Mempool": 0.607
     },
     "code": {
       "Infrastructure": 0.451,
+      "Wallet": 0.426,
       "Network": 0.067,
       "Consensus": 0.053,
-      "Wallet": 0.426,
       "Mempool": 0.004
     }
   },
   "expertise_domain_scores": {
     "Infrastructure": 0.2704,
-    "Consensus": 0.0318,
-    "Mempool": 0.2451,
-    "Script": 0.1571,
     "Wallet": 0.2554,
-    "Network": 0.0402
+    "Consensus": 0.0318,
+    "Network": 0.0402,
+    "Script": 0.1571,
+    "Mempool": 0.2451
   },
-  "p2016_posts": 437.0,
-  "modern_posts": 225.0,
-  "p2016_ml_posts": 365.0,
+  "p2016_posts": 438.0,
+  "modern_posts": 226.0,
+  "p2016_ml_posts": 366.0,
   "p2016_delving_posts": 71.0,
   "p2016_bnoc_posts": 1.0,
-  "modern_ml_posts": 154.0,
+  "modern_ml_posts": 155.0,
   "modern_delving_posts": 70.0,
   "modern_bnoc_posts": 1.0,
   "is_engineer": true,
@@ -110,7 +110,7 @@
   "is_researcher": true,
   "is_bip_author": false,
   "global_first_active": "2018-09-04T10:52:18",
-  "global_last_active": "2026-12-01T00:46:28",
+  "global_last_active": "2026-12-30T16:52:57",
   "github_location": null,
   "github_company": null,
   "github_bio": "A5A6 868D 7AA9 1DD0 0AC1 A67F 817F FA02 8EF6 1C94",
@@ -160,10 +160,10 @@
     "link": "https://gnusha.org/pi/bitcoindev/CALZpt+HRuxNxKsdwtyMD=+hE-Tq+8Wt9mLVP0vj9Z+yENg_UJg@mail.gmail.com"
   },
   "last_message": {
-    "source": "delving",
-    "subject": "Re: Patent disclosure/license policy discussion",
-    "date": "2026-12-14",
-    "link": "https://delvingbitcoin.org/t/patent-disclosure-license-policy-discussion/3600/2"
+    "source": "mailing_list",
+    "subject": "Re: [bitcoindev] Re: Joint statement on post-quantum signature prioritization",
+    "date": "2026-12-30",
+    "link": "https://gnusha.org/pi/bitcoindev/CALZpt+FoJy38tNDXqRv+4XLV90aQtoXe8=_Y2hqxUmjU-FRvKA@mail.gmail.com"
   },
   "social_history": {
     "2020": {
@@ -229,8 +229,8 @@
       "taproot": 9
     },
     "2026": {
-      "other": 65,
-      "consensus-cleanup": 15,
+      "other": 66,
+      "consensus-cleanup": 16,
       "covenants": 2,
       "lightning": 6,
       "mempool-fees": 10,

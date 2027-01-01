@@ -46,9 +46,9 @@
   "avg_pr_ack_velocity_days": 0.11799768518518519,
   "avg_concept_lead_time_days": 0.11799768518518519,
   "review_reciprocity": 6.5,
-  "hybrid_score": 0.1024,
+  "hybrid_score": 0.1023,
   "p2016_hybrid_score": 0.1043,
-  "modern_hybrid_score": 0.1136,
+  "modern_hybrid_score": 0.1135,
   "impact_score": 6.0,
   "p2016_impact_score": 6.0,
   "modern_impact_score": 7.0,
@@ -65,17 +65,17 @@
   "dev_type": "Reviewer",
   "expertise_domains": [
     "Privacy",
-    "Script"
+    "Consensus"
   ],
   "expertise_by_source": {
     "discussion": {
       "Privacy": 0.5,
-      "Script": 0.5
+      "Consensus": 0.5
     }
   },
   "expertise_domain_scores": {
     "Privacy": 0.5,
-    "Script": 0.5
+    "Consensus": 0.5
   },
   "p2016_posts": 3.0,
   "modern_posts": 3.0,
@@ -118,14 +118,15 @@
       "bitvm": 1,
       "covenants": 1,
       "lightning": 1,
-      "other": 3,
-      "segwit": 1
+      "other": 2,
+      "segwit": 1,
+      "taproot": 1
     },
     "2026": {
       "bip-process": 1,
       "privacy": 1,
-      "signatures-sighash": 1,
-      "other": 2
+      "other": 2,
+      "taproot": 1
     }
   }
 }

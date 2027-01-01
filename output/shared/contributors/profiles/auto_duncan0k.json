@@ -47,8 +47,8 @@
   "avg_concept_lead_time_days": null,
   "review_reciprocity": 2.0,
   "hybrid_score": 0.0515,
-  "p2016_hybrid_score": 0.0546,
-  "modern_hybrid_score": 0.0698,
+  "p2016_hybrid_score": 0.0545,
+  "modern_hybrid_score": 0.0696,
   "impact_score": 3.0,
   "p2016_impact_score": 3.0,
   "modern_impact_score": 4.0,
@@ -71,14 +71,14 @@
   "expertise_by_source": {
     "discussion": {
       "Consensus": 0.246,
-      "Cryptography": 0.449,
-      "Mining": 0.304
+      "Mining": 0.304,
+      "Cryptography": 0.449
     }
   },
   "expertise_domain_scores": {
     "Consensus": 0.2462,
-    "Cryptography": 0.4494,
-    "Mining": 0.3043
+    "Mining": 0.3043,
+    "Cryptography": 0.4494
   },
   "p2016_posts": 20.0,
   "modern_posts": 20.0,
@@ -121,11 +121,11 @@
       "core-dev": 3,
       "mining": 12,
       "multisig-threshold": 1,
-      "other": 3,
+      "other": 4,
       "quantum": 11,
+      "script-opcodes": 1,
       "signatures-sighash": 9,
-      "taproot": 11,
-      "testing-devtools": 1
+      "taproot": 11
     }
   }
 }

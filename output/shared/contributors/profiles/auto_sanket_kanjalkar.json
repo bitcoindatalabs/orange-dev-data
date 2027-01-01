@@ -58,9 +58,9 @@
   "avg_pr_ack_velocity_days": 142.28496527777776,
   "avg_concept_lead_time_days": 2.968283179012346,
   "review_reciprocity": 2.25,
-  "hybrid_score": 0.5972,
-  "p2016_hybrid_score": 0.6024,
-  "modern_hybrid_score": 0.4825,
+  "hybrid_score": 0.5971,
+  "p2016_hybrid_score": 0.6023,
+  "modern_hybrid_score": 0.4815,
   "impact_score": 30.0,
   "p2016_impact_score": 30.0,
   "modern_impact_score": 25.0,
@@ -82,14 +82,14 @@
   ],
   "expertise_by_source": {
     "discussion": {
-      "Consensus": 0.205,
-      "Script": 0.513,
-      "Wallet": 0.282
+      "Consensus": 0.184,
+      "Script": 0.526,
+      "Wallet": 0.289
     },
     "code": {
       "Infrastructure": 0.5,
-      "Script": 0.333,
-      "Mempool": 0.167
+      "Mempool": 0.167,
+      "Script": 0.333
     },
     "bips": {
       "Script": 1.0
@@ -97,10 +97,10 @@
   },
   "expertise_domain_scores": {
     "Infrastructure": 0.15,
-    "Consensus": 0.041,
-    "Mempool": 0.0501,
-    "Script": 0.7025,
-    "Wallet": 0.0564
+    "Wallet": 0.0578,
+    "Consensus": 0.0368,
+    "Script": 0.7052,
+    "Mempool": 0.0501
   },
   "p2016_posts": 20.0,
   "modern_posts": 18.0,
@@ -171,13 +171,13 @@
     "2024": {
       "covenants": 1,
       "mempool-fees": 2,
-      "other": 2,
-      "multisig-threshold": 1
+      "other": 1,
+      "multisig-threshold": 1,
+      "privacy": 1
     },
     "2025": {
-      "bitvm": 2,
+      "other": 16,
       "covenants": 6,
-      "other": 14,
       "lightning": 3,
       "multisig-threshold": 2,
       "signatures-sighash": 4,
@@ -185,9 +185,10 @@
       "wallet-keys": 3
     },
     "2026": {
-      "other": 6,
+      "other": 5,
       "mempool-fees": 1,
       "multisig-threshold": 1,
+      "privacy": 2,
       "taproot": 1,
       "wallet-keys": 2
     }

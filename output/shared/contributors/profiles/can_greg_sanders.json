@@ -60,22 +60,22 @@
   "avg_pr_ack_velocity_days": 7.44376445473251,
   "avg_concept_lead_time_days": 14.452263812576312,
   "review_reciprocity": 3.867158671586716,
-  "hybrid_score": 1.5856,
-  "p2016_hybrid_score": 1.6974,
-  "modern_hybrid_score": 1.577,
+  "hybrid_score": 1.5893,
+  "p2016_hybrid_score": 1.7037,
+  "modern_hybrid_score": 1.5682,
   "impact_score": 61.0,
   "p2016_impact_score": 64.0,
   "modern_impact_score": 61.0,
-  "threads_started": 86.0,
+  "threads_started": 87.0,
   "replies_sent": 254.0,
-  "ml_threads": 6.0,
+  "ml_threads": 7.0,
   "delving_threads": 79.0,
   "bnoc_threads": 1.0,
   "ml_responses": 127.0,
   "delving_responses": 120.0,
   "bnoc_responses": 7.0,
   "first_active": "2014-08-03T12:23:07",
-  "last_active": null,
+  "last_active": "2026-12-30T14:43:26",
   "dev_type": "Protocol Designer",
   "expertise_domains": [
     "Consensus",
@@ -84,17 +84,17 @@
   ],
   "expertise_by_source": {
     "discussion": {
-      "Mempool": 0.542,
-      "L2": 0.229,
-      "Script": 0.229
+      "Script": 0.234,
+      "Mempool": 0.553,
+      "L2": 0.213
     },
     "code": {
       "Infrastructure": 0.611,
-      "Script": 0.024,
+      "Wallet": 0.243,
       "Network": 0.038,
       "Consensus": 0.036,
-      "Wallet": 0.243,
-      "Mempool": 0.048
+      "Mempool": 0.048,
+      "Script": 0.024
     },
     "bips": {
       "Infrastructure": 0.25,
@@ -103,19 +103,19 @@
   },
   "expertise_domain_scores": {
     "Infrastructure": 0.3083,
-    "Consensus": 0.3858,
-    "Mempool": 0.1228,
-    "L2": 0.0458,
-    "Script": 0.053,
     "Wallet": 0.0729,
-    "Network": 0.0114
+    "Consensus": 0.3858,
+    "Network": 0.0114,
+    "Script": 0.054,
+    "Mempool": 0.125,
+    "L2": 0.0426
   },
-  "p2016_posts": 336.0,
-  "modern_posts": 186.0,
-  "p2016_ml_posts": 129.0,
+  "p2016_posts": 337.0,
+  "modern_posts": 187.0,
+  "p2016_ml_posts": 130.0,
   "p2016_delving_posts": 199.0,
   "p2016_bnoc_posts": 8.0,
-  "modern_ml_posts": 16.0,
+  "modern_ml_posts": 17.0,
   "modern_delving_posts": 162.0,
   "modern_bnoc_posts": 8.0,
   "is_engineer": true,
@@ -123,7 +123,7 @@
   "is_researcher": true,
   "is_bip_author": true,
   "global_first_active": "2014-03-08T17:28:56",
-  "global_last_active": "2026-12-17T14:18:21",
+  "global_last_active": "2026-12-30T14:43:26",
   "github_location": null,
   "github_company": null,
   "github_bio": null,
@@ -284,10 +284,10 @@
     "link": "https://gnusha.org/pi/bitcoindev/loom.20140803T191541-941@post.gmane.org"
   },
   "last_message": {
-    "source": "delving",
-    "subject": "Re: SIGHASH_NOFEE: Safer Signatures in a PQAI world",
-    "date": "2026-12-22",
-    "link": "https://delvingbitcoin.org/t/sighash-nofee-safer-signatures-in-a-pqai-world/3916/2"
+    "source": "mailing_list",
+    "subject": "[bitcoindev] [BIP Proposal] Waystone: P2MR with secp521r1 and SHRINCs signatures",
+    "date": "2026-12-30",
+    "link": "https://gnusha.org/pi/bitcoindev/14a94ba0-fbb2-491e-9253-9fbcc6411d13n@googlegroups.com"
   },
   "social_history": {
     "2014": {
@@ -381,7 +381,7 @@
       "mempool-fees": 12,
       "mining": 3,
       "script-opcodes": 8,
-      "security": 8,
+      "security": 9,
       "segwit": 1,
       "taproot": 9
     }

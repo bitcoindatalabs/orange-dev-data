@@ -60,22 +60,22 @@
   "avg_pr_ack_velocity_days": 8.94121495627572,
   "avg_concept_lead_time_days": 11.727422839506172,
   "review_reciprocity": 3.424778761061947,
-  "hybrid_score": 1.5052,
-  "p2016_hybrid_score": 1.5527,
-  "modern_hybrid_score": 1.0406,
+  "hybrid_score": 1.5055,
+  "p2016_hybrid_score": 1.5529,
+  "modern_hybrid_score": 1.0043,
   "impact_score": 59.0,
   "p2016_impact_score": 61.0,
-  "modern_impact_score": 46.0,
-  "threads_started": 21.0,
+  "modern_impact_score": 45.0,
+  "threads_started": 22.0,
   "replies_sent": 58.0,
   "ml_threads": 7.0,
-  "delving_threads": 14.0,
+  "delving_threads": 15.0,
   "bnoc_threads": 0.0,
   "ml_responses": 52.0,
   "delving_responses": 6.0,
   "bnoc_responses": 0.0,
   "first_active": "2015-06-14T12:45:48",
-  "last_active": "2026-12-22T10:37:40",
+  "last_active": null,
   "dev_type": "Protocol Designer",
   "expertise_domains": [
     "Infrastructure",
@@ -84,9 +84,9 @@
   ],
   "expertise_by_source": {
     "discussion": {
-      "Consensus": 0.245,
-      "Cryptography": 0.434,
-      "Wallet": 0.321
+      "Consensus": 0.231,
+      "Wallet": 0.327,
+      "Cryptography": 0.442
     },
     "code": {
       "Infrastructure": 0.984,
@@ -99,24 +99,24 @@
   },
   "expertise_domain_scores": {
     "Infrastructure": 0.5952,
-    "Consensus": 0.249,
-    "Cryptography": 0.0868,
-    "Wallet": 0.069
+    "Wallet": 0.0702,
+    "Consensus": 0.2462,
+    "Cryptography": 0.0884
   },
-  "p2016_posts": 78.0,
-  "modern_posts": 48.0,
+  "p2016_posts": 79.0,
+  "modern_posts": 49.0,
   "p2016_ml_posts": 58.0,
-  "p2016_delving_posts": 20.0,
+  "p2016_delving_posts": 21.0,
   "p2016_bnoc_posts": 0.0,
   "modern_ml_posts": 28.0,
-  "modern_delving_posts": 20.0,
+  "modern_delving_posts": 21.0,
   "modern_bnoc_posts": 0.0,
   "is_engineer": true,
   "is_reviewer": true,
   "is_researcher": true,
   "is_bip_author": true,
   "global_first_active": "2015-03-11T23:42:40",
-  "global_last_active": "2026-12-22T10:37:40",
+  "global_last_active": "2026-12-12T19:19:20",
   "github_location": null,
   "github_company": null,
   "github_bio": "GPG 36C7 1A37 C9D9 88BD E825  08D9 B1A7 0E4F 8DCD 0366",
@@ -225,10 +225,10 @@
     "link": "https://gnusha.org/pi/bitcoindev/557DBDCC.5040106@student.ethz.ch"
   },
   "last_message": {
-    "source": "mailing_list",
-    "subject": "Re: [bitcoindev] Stateful signatures are the wrong tradeoff for Bitcoin",
-    "date": "2026-12-22",
-    "link": "https://gnusha.org/pi/bitcoindev/ae3ddbf6-1f8a-4ad4-8907-5ec9a810d939@gmail.com"
+    "source": "delving",
+    "subject": "Re: SHRINCS SF+SL Key Review",
+    "date": "2026-12-29",
+    "link": "https://delvingbitcoin.org/t/shrincs-sf-sl-key-review/3808/10"
   },
   "social_history": {
     "2015": {
@@ -241,12 +241,13 @@
       "taproot": 2
     },
     "2019": {
-      "other": 3,
+      "other": 2,
+      "privacy": 1,
       "script-opcodes": 1
     },
     "2020": {
       "mining": 1,
-      "other": 2,
+      "privacy": 2,
       "signatures-sighash": 3,
       "taproot": 3
     },
@@ -265,9 +266,10 @@
       "taproot": 2
     },
     "2024": {
-      "other": 5,
+      "other": 4,
       "covenants": 1,
-      "multisig-threshold": 2
+      "multisig-threshold": 2,
+      "privacy": 1
     },
     "2025": {
       "other": 7,
@@ -279,10 +281,11 @@
       "taproot": 3
     },
     "2026": {
-      "other": 14,
+      "other": 15,
       "covenants": 6,
       "mining": 2,
       "multisig-threshold": 1,
+      "privacy": 2,
       "quantum": 18,
       "script-opcodes": 6,
       "signatures-sighash": 2,

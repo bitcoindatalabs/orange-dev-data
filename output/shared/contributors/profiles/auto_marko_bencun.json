@@ -62,7 +62,7 @@
   "review_reciprocity": 1.72,
   "hybrid_score": 0.7353,
   "p2016_hybrid_score": 0.7378,
-  "modern_hybrid_score": 0.1981,
+  "modern_hybrid_score": 0.1852,
   "impact_score": 36.0,
   "p2016_impact_score": 36.0,
   "modern_impact_score": 11.0,
@@ -85,15 +85,15 @@
   "expertise_by_source": {
     "discussion": {
       "Consensus": 0.284,
-      "Wallet": 0.284,
-      "Mining": 0.432
+      "Mining": 0.432,
+      "Wallet": 0.284
     },
     "code": {
       "Infrastructure": 0.29,
-      "Script": 0.008,
+      "Wallet": 0.628,
       "Network": 0.072,
       "Consensus": 0.002,
-      "Wallet": 0.628
+      "Script": 0.008
     },
     "bips": {
       "Wallet": 1.0
@@ -101,8 +101,8 @@
   },
   "expertise_domain_scores": {
     "Infrastructure": 0.087,
-    "Consensus": 0.0574,
     "Wallet": 0.7452,
+    "Consensus": 0.0574,
     "Network": 0.0216,
     "Mining": 0.0864
   },

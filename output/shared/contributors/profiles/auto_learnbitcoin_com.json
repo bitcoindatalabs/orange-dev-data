@@ -52,13 +52,13 @@
   "impact_score": 0.0,
   "p2016_impact_score": 0.0,
   "modern_impact_score": 0.0,
-  "threads_started": 20.0,
-  "replies_sent": 6.0,
+  "threads_started": 24.0,
+  "replies_sent": 7.0,
   "ml_threads": 0.0,
-  "delving_threads": 20.0,
+  "delving_threads": 24.0,
   "bnoc_threads": 0.0,
   "ml_responses": 0.0,
-  "delving_responses": 6.0,
+  "delving_responses": 7.0,
   "bnoc_responses": 0.0,
   "first_active": null,
   "last_active": null,
@@ -66,27 +66,27 @@
   "expertise_domains": [
     "Cryptography",
     "Consensus",
-    "Mempool"
+    "Script"
   ],
   "expertise_by_source": {
     "discussion": {
-      "Consensus": 0.304,
-      "Mempool": 0.152,
-      "Cryptography": 0.543
+      "Consensus": 0.261,
+      "Script": 0.152,
+      "Cryptography": 0.587
     }
   },
   "expertise_domain_scores": {
-    "Consensus": 0.3043,
-    "Mempool": 0.1522,
-    "Cryptography": 0.5435
+    "Consensus": 0.261,
+    "Script": 0.152,
+    "Cryptography": 0.587
   },
-  "p2016_posts": 26.0,
-  "modern_posts": 26.0,
+  "p2016_posts": 31.0,
+  "modern_posts": 31.0,
   "p2016_ml_posts": 0.0,
-  "p2016_delving_posts": 26.0,
+  "p2016_delving_posts": 31.0,
   "p2016_bnoc_posts": 0.0,
   "modern_ml_posts": 0.0,
-  "modern_delving_posts": 26.0,
+  "modern_delving_posts": 31.0,
   "modern_bnoc_posts": 0.0,
   "is_engineer": false,
   "is_reviewer": false,
@@ -111,21 +111,21 @@
   },
   "last_message": {
     "source": "delving",
-    "subject": "Re: Anthropic's note on the December 7 design: a reader's map, with measured block-space data",
-    "date": "2026-12-24",
-    "link": "https://delvingbitcoin.org/t/anthropics-note-on-the-december-7-design-a-readers-map-with-measured-block-space-data/3972/6"
+    "subject": "Re: Unmigrated coins: getting the data on the table",
+    "date": "2026-12-29",
+    "link": "https://delvingbitcoin.org/t/unmigrated-coins-getting-the-data-on-the-table/3834/38"
   },
   "social_history": {
     "2026": {
-      "other": 32,
-      "covenants": 5,
+      "other": 33,
       "hard-fork-block-size": 14,
       "mempool-fees": 9,
       "mining": 6,
-      "multisig-threshold": 5,
-      "quantum": 15,
-      "script-opcodes": 4,
-      "security": 6
+      "multisig-threshold": 8,
+      "quantum": 20,
+      "script-opcodes": 10,
+      "security": 6,
+      "utxo-sync": 9
     }
   }
 }

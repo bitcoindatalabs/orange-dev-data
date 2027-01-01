@@ -52,10 +52,10 @@
   "impact_score": 30.0,
   "p2016_impact_score": 30.0,
   "modern_impact_score": 30.0,
-  "threads_started": 4.0,
+  "threads_started": 5.0,
   "replies_sent": 0.0,
   "ml_threads": 0.0,
-  "delving_threads": 4.0,
+  "delving_threads": 5.0,
   "bnoc_threads": 0.0,
   "ml_responses": 0.0,
   "delving_responses": 0.0,
@@ -66,36 +66,38 @@
   "expertise_domains": [
     "Infrastructure",
     "Ecosystem",
-    "Consensus"
+    "Privacy"
   ],
   "expertise_by_source": {
     "discussion": {
-      "Ecosystem": 1.0
+      "Ecosystem": 0.676,
+      "Privacy": 0.324
     },
     "code": {
       "Infrastructure": 0.827,
-      "Script": 0.009,
+      "Wallet": 0.022,
       "Network": 0.019,
       "Consensus": 0.104,
-      "Wallet": 0.022,
-      "Cryptography": 0.011,
-      "Mempool": 0.009
+      "Mempool": 0.009,
+      "Script": 0.009,
+      "Cryptography": 0.011
     }
   },
   "expertise_domain_scores": {
     "Infrastructure": 0.4959,
-    "Consensus": 0.0624,
-    "Ecosystem": 0.3998,
+    "Ecosystem": 0.2702,
+    "Privacy": 0.1295,
     "Wallet": 0.0132,
+    "Consensus": 0.0624,
     "Network": 0.0114
   },
-  "p2016_posts": 4.0,
-  "modern_posts": 4.0,
+  "p2016_posts": 5.0,
+  "modern_posts": 5.0,
   "p2016_ml_posts": 0.0,
-  "p2016_delving_posts": 4.0,
+  "p2016_delving_posts": 5.0,
   "p2016_bnoc_posts": 0.0,
   "modern_ml_posts": 0.0,
-  "modern_delving_posts": 4.0,
+  "modern_delving_posts": 5.0,
   "modern_bnoc_posts": 0.0,
   "is_engineer": true,
   "is_reviewer": true,
@@ -154,8 +156,8 @@
       "Node & RPC": 19.48,
       "P2P Network": 5.12,
       "Script": 0.64,
-      "Tests": 108.89,
-      "Utilities": 49.76,
+      "Tests": 112.39,
+      "Utilities": 51.26,
       "Wallet": 5.95
     }
   },
@@ -167,19 +169,24 @@
   },
   "last_message": {
     "source": "delving",
-    "subject": "Re: A Bitcoin-native LLM: dataset, architecture and open questions",
-    "date": "2026-06-08",
-    "link": "https://delvingbitcoin.org/t/a-bitcoin-native-llm-dataset-architecture-and-open-questions/2550/6"
+    "subject": "Re: Waystone in the Fog of War",
+    "date": "2026-12-30",
+    "link": "https://delvingbitcoin.org/t/waystone-in-the-fog-of-war/3980/74"
   },
   "social_history": {
     "2025": {
-      "utxo-sync": 1
+      "other": 1
     },
     "2026": {
+      "bip-process": 1,
       "lightning": 1,
       "mining": 1,
       "payment-protocol": 2,
-      "security": 1
+      "privacy": 1,
+      "security": 1,
+      "signatures-sighash": 1,
+      "soft-fork-activation": 1,
+      "other": 1
     }
   }
 }

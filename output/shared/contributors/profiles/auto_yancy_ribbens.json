@@ -1,7 +1,7 @@
 {
   "display_name": "Yancy Ribbens",
   "github_login_final": "yancyribbens",
-  "delving_username_final": null,
+  "delving_username_final": "yancy",
   "bnoc_username_final": null,
   "uuid": "auto_yancy_ribbens",
   "badges": null,
@@ -46,22 +46,22 @@
   "avg_pr_ack_velocity_days": 14.980576923076923,
   "avg_concept_lead_time_days": 22.585044367283952,
   "review_reciprocity": 3.8636363636363638,
-  "hybrid_score": 0.3391,
-  "p2016_hybrid_score": 0.3532,
-  "modern_hybrid_score": 0.3272,
+  "hybrid_score": 0.339,
+  "p2016_hybrid_score": 0.3531,
+  "modern_hybrid_score": 0.3009,
   "impact_score": 18.0,
   "p2016_impact_score": 19.0,
-  "modern_impact_score": 18.0,
+  "modern_impact_score": 17.0,
   "threads_started": 1.0,
-  "replies_sent": 21.0,
+  "replies_sent": 22.0,
   "ml_threads": 1.0,
   "delving_threads": 0.0,
   "bnoc_threads": 0.0,
   "ml_responses": 21.0,
-  "delving_responses": 0.0,
+  "delving_responses": 1.0,
   "bnoc_responses": 0.0,
   "first_active": "2021-03-12T16:37:23",
-  "last_active": "2026-12-09T13:47:46",
+  "last_active": null,
   "dev_type": "Builder",
   "expertise_domains": [
     "Infrastructure",
@@ -70,8 +70,9 @@
   ],
   "expertise_by_source": {
     "discussion": {
-      "Mempool": 0.7,
-      "Mining": 0.3
+      "Consensus": 0.094,
+      "Mining": 0.281,
+      "Mempool": 0.625
     },
     "code": {
       "Infrastructure": 0.667,
@@ -80,17 +81,18 @@
   },
   "expertise_domain_scores": {
     "Infrastructure": 0.4002,
-    "Mempool": 0.28,
     "Wallet": 0.1998,
-    "Mining": 0.12
+    "Consensus": 0.0376,
+    "Mining": 0.1124,
+    "Mempool": 0.25
   },
-  "p2016_posts": 22.0,
-  "modern_posts": 2.0,
+  "p2016_posts": 23.0,
+  "modern_posts": 3.0,
   "p2016_ml_posts": 22.0,
-  "p2016_delving_posts": 0.0,
+  "p2016_delving_posts": 1.0,
   "p2016_bnoc_posts": 0.0,
   "modern_ml_posts": 2.0,
-  "modern_delving_posts": 0.0,
+  "modern_delving_posts": 1.0,
   "modern_bnoc_posts": 0.0,
   "is_engineer": true,
   "is_reviewer": true,
@@ -107,6 +109,7 @@
   "activity_status": "Rising",
   "is_top_50": false,
   "github_url": "https://github.com/yancyribbens",
+  "delving_url": "https://delvingbitcoin.org/u/yancy",
   "commit_history": {
     "2020": {
       "Tests": 1.0
@@ -136,17 +139,17 @@
     "link": "https://gnusha.org/pi/bitcoindev/3d65-604bed00-17d-6093c680@171273340"
   },
   "last_message": {
-    "source": "mailing_list",
-    "subject": "Re: [bitcoindev] Re: Keeping the Hybrid Dream Alive w/ a Bigger Curve\n for Bitcoin",
-    "date": "2026-12-09",
-    "link": "https://gnusha.org/pi/bitcoindev/CAOLy5taHq9KauCf5H7xFbjcfJuqq1EZBs5mX7-ca5q2--3MmyQ@mail.gmail.com"
+    "source": "delving",
+    "subject": "Re: Hashstone: Hashcover + P-521",
+    "date": "2026-12-30",
+    "link": "https://delvingbitcoin.org/t/hashstone-hashcover-p-521/3835/277"
   },
   "social_history": {
     "2021": {
       "dlc": 1,
       "mining": 4,
-      "soft-fork-activation": 1,
-      "other": 1
+      "other": 1,
+      "taproot": 1
     },
     "2022": {
       "dlc": 1,
@@ -159,8 +162,12 @@
       "other": 1
     },
     "2026": {
-      "other": 1,
-      "quantum": 1
+      "other": 9,
+      "lightning": 1,
+      "mempool-fees": 1,
+      "mining": 1,
+      "quantum": 2,
+      "taproot": 1
     }
   }
 }

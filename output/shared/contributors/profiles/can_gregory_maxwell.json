@@ -71,12 +71,12 @@
   "p2016_impact_score": 53.0,
   "modern_impact_score": 27.0,
   "threads_started": 70.0,
-  "replies_sent": 854.0,
+  "replies_sent": 862.0,
   "ml_threads": 42.0,
   "delving_threads": 28.0,
   "bnoc_threads": 0.0,
   "ml_responses": 784.0,
-  "delving_responses": 70.0,
+  "delving_responses": 78.0,
   "bnoc_responses": 0.0,
   "first_active": "2011-06-30T21:07:50",
   "last_active": null,
@@ -93,11 +93,11 @@
     },
     "code": {
       "Infrastructure": 0.787,
-      "Script": 0.004,
+      "Wallet": 0.039,
       "Network": 0.109,
       "Consensus": 0.042,
-      "Wallet": 0.039,
-      "Mempool": 0.019
+      "Mempool": 0.019,
+      "Script": 0.004
     },
     "bips": {
       "Infrastructure": 0.5,
@@ -106,19 +106,19 @@
   },
   "expertise_domain_scores": {
     "Infrastructure": 0.4861,
-    "Consensus": 0.2626,
-    "Script": 0.087,
     "Wallet": 0.0117,
+    "Consensus": 0.2626,
     "Network": 0.0327,
+    "Script": 0.087,
     "Mining": 0.1142
   },
-  "p2016_posts": 370.0,
-  "modern_posts": 158.0,
+  "p2016_posts": 378.0,
+  "modern_posts": 166.0,
   "p2016_ml_posts": 272.0,
-  "p2016_delving_posts": 98.0,
+  "p2016_delving_posts": 106.0,
   "p2016_bnoc_posts": 0.0,
   "modern_ml_posts": 60.0,
-  "modern_delving_posts": 98.0,
+  "modern_delving_posts": 106.0,
   "modern_bnoc_posts": 0.0,
   "is_engineer": true,
   "is_reviewer": true,
@@ -248,9 +248,9 @@
   },
   "last_message": {
     "source": "delving",
-    "subject": "Re: Waystone: Bitcoin cryptography upgrade proposal",
-    "date": "2026-12-25",
-    "link": "https://delvingbitcoin.org/t/waystone-bitcoin-cryptography-upgrade-proposal/3789/246"
+    "subject": "Re: Hashstone: Hashcover + P-521",
+    "date": "2026-12-29",
+    "link": "https://delvingbitcoin.org/t/hashstone-hashcover-p-521/3835/271"
   },
   "social_history": {
     "2011": {
@@ -348,13 +348,14 @@
       "taproot": 6
     },
     "2026": {
-      "other": 303,
-      "mempool-fees": 36,
-      "mining": 7,
-      "script-opcodes": 42,
-      "segwit": 35,
-      "taproot": 44,
-      "wallet-keys": 33
+      "other": 337,
+      "mempool-fees": 42,
+      "mining": 32,
+      "p2p-network": 2,
+      "script-opcodes": 46,
+      "segwit": 39,
+      "taproot": 50,
+      "wallet-keys": 37
     }
   }
 }

@@ -1,8 +1,8 @@
 # 📰 This Week in Bitcoin (2026-12-21 to 2026-12-27)
 
 ## 📌 The TL;DR
-- Ongoing architectural discussions focused on long-term cryptographic upgrades and privacy primitives, specifically evaluating proposals like Waystone and Hashstone alongside the management of unmigrated coins and public-key confidentiality.
-- Engineering efforts prioritized codebase hardening and test robustness, including strict dependency hygiene (IWYU), deterministic test behavior via mocktime, and tightened macOS debug hardening flags.
+- Refining the deterministic build system and test suite robustness through dependency cleanup, removal of unnecessary PATH lookups, and improved mocktime utilization.
+- Advanced protocol-level discussions focusing on major long-term cryptography upgrade proposals (such as Waystone and Hashstone) alongside strategies for handling unmigrated coins and public-key confidentiality.
 
 ## 🚢 Core Code (Merged This Week)
 The most critical pull requests merged into Bitcoin Core, ordered by community review activity.
@@ -105,16 +105,16 @@ Summary of the core dev IRC meeting on 2026-12-24 with 2 participants.
 Top active threads across mailing lists and research forums.
 
 ### [Hashstone: Hashcover + P-521](https://delvingbitcoin.org/t/hashstone-hashcover-p-521/3835/35)
-**Source:** Delving | **Started By:** {'username': "James O'Beirne", 'uuid': 'can_james_o_beirne'} | **Messages:** 215
-> Bitcoin developers are actively debating how and when to adopt new cryptographic tools to protect users against future advances in quantum computing. The goal is to safely secure Bitcoin addresses while keeping the network simple and reliable.
+**Source:** Delving | **Started By:** {'username': "James O'Beirne", 'uuid': 'can_james_o_beirne'} | **Messages:** 219
+> Developers are debating whether to add the P-521 elliptic curve standard to Bitcoin via 'Hashstone' to meet diverse security demands. The discussion centers on balancing rapid feature requests with Bitcoin's core need for long-term stability and cautious upgrade cycles.
 
-**Technical Details:** The discussion centers on proposals like Hashstone (Hashcover with P-521) and Waystone as transitional solutions to address community demand for expanded elliptic curve options and post-quantum preparedness. Contributors like Kaixuan Zhang emphasize urgency balanced with conservatism regarding AI advancements, while Shinobi highlights user-experience nuances in tree-branch signing mechanisms at spend time rather than address creation. Adam Gibson proposes a compromise of adopting Waystone first while monitoring potential secp256k1 vulnerabilities. The debate weighs the timeline of quantum threats against the risk of premature architectural complexity.
+**Technical Details:** The thread explores the 'Hashstone' proposal—Hashcover extended with P-521 ECC support—prompting a debate over upgrade frequency and cryptographic agility. Critics argue against frequent soft forks due to trust accumulation risks, while supporters demand clear, objective criteria for future feature additions rather than vague delays. Proposals like a tripwire to potentially disable the secp256k1 spending path are being floated to mitigate risk. Ultimately, developers must decide the precise criteria and governance framework for introducing alternative curves and leaf types without destabilizing the protocol.
 
 ### [Waystone: Bitcoin cryptography upgrade proposal](https://delvingbitcoin.org/t/waystone-bitcoin-cryptography-upgrade-proposal/3789/131)
-**Source:** Delving | **Started By:** {'username': 'Pieter Wuille', 'uuid': 'can_pieter_wuille'} | **Messages:** 143
-> The community is discussing how Bitcoin's base layer handles transaction fees and scaling. The focus is on ensuring the network remains efficient and accessible as adoption grows.
+**Source:** Delving | **Started By:** {'username': 'Pieter Wuille', 'uuid': 'can_pieter_wuille'} | **Messages:** 150
+> Bitcoin developers are discussing proposals like Waystone to secure the network's long-term monetary foundation and prevent subtle technical tampering. These updates help protect the currency's integrity and ensure users retain full confidence in hard money.
 
-**Technical Details:** The discussion revolves around layer-1 scaling limitations, fee sensitivity among large versus small holders, and the architectural separation between base layer constraints and higher-layer payment solutions. Participants are debating whether base layer transaction economics adequately reflect historical assumptions about network capacity and everyday utility. Proposals continue to evaluate how upgrades, leaf types, and feature deprecation schedules impact overall network performance. Developers must balance these scaling realities with maintaining a secure, decentralized foundational ledger.
+**Technical Details:** The discussion revolves around the Waystone proposal, addressing consensus malleability and the implementation of specific tripwires for curve types like K1 and R1. Contributors are weighing the practical risks of protocol-level malleability against the philosophical resilience of monetary confidence. The architectural debate centers on how to safely upgrade leaf types and enforce expected deprecations without disrupting the network. Next steps involve refining these tripwire mechanisms based on community feedback to ensure robust consensus rules.
 
 ### [Waystone in the Fog of War](https://delvingbitcoin.org/t/waystone-in-the-fog-of-war/3980/1)
 **Source:** Delving | **Started By:** {'username': '7d5x9', 'uuid': 'auto_7d5x9'} | **Messages:** 64
@@ -123,10 +123,10 @@ Top active threads across mailing lists and research forums.
 **Technical Details:** The debate centers on whether treating public keys as cryptographic secrets is a viable baseline assumption for emergency scenarios or if it introduces critical fragility. Critics argue that real-world deployment realities conflict with theoretical threat models, leading to debates over false dichotomies and strawman interpretations. Meanwhile, participants are scrutinizing whether any demonstrated weakening of current primitives exists to justify the proposed architectural shifts. Moving forward, the community must rigorously test these cryptographic boundary conditions and reach consensus on practical key-management trade-offs.
 
 ### [Unmigrated coins: getting the data on the table](https://delvingbitcoin.org/t/unmigrated-coins-getting-the-data-on-the-table/3834/7)
-**Source:** Delving | **Started By:** {'username': 'Jonathan Bulkeley', 'uuid': 'auto_jonathan_bulkeley'} | **Messages:** 28
-> Bitcoin developers are discussing how to secure older, unmoving coins against future computer threats. The goal is to protect everyone's digital wealth for the long term.
+**Source:** Delving | **Started By:** {'username': 'Jonathan Bulkeley', 'uuid': 'auto_jonathan_bulkeley'} | **Messages:** 31
+> Developers are discussing how to handle old, inactive Bitcoin coins to ensure the network stays secure against future cryptographic risks. This proactive planning helps protect user funds and maintain long-term network stability.
 
-**Technical Details:** The discussion focuses on handling legacy coins that fail to migrate during an upcoming output-type transition and whether a precautionary freeze is necessary. Developers like Duncan0k, Ali.Mizani, and Jonathan Bulkeley analyzed independent coin-age splits using patches to evaluate risks in older blocks. Attention has turned to technical specifics like E2 reservation statuses, post-quantum recovery-key schemes, and how they integrate with new output types like E0. Resolving these dependencies is critical before any hard decisions on network upgrades and frozen coin policies can proceed.
+**Technical Details:** The discussion focuses on analyzing coin-age distribution data from recent blockchain snapshots, specifically examining older UTXOs across various script types like P2SH. Contributors are cross-validating pipeline scripts to ensure accurate metrics on dormant capital. These findings feed directly into the architectural debate regarding whether a protocol-level freeze or forced migration path is necessary for unmigrated coins before cryptographic breaks occur. Developers must establish reliable age-band classifications to model the economic and consensus impact of freezing stale outputs.
 
 ### [Is public-key confidentiality desirable, important, or even possible?](https://delvingbitcoin.org/t/is-public-key-confidentiality-desirable-important-or-even-possible/3802/18)
 **Source:** Delving | **Started By:** {'username': 'Jordi', 'uuid': 'auto_jordi'} | **Messages:** 15

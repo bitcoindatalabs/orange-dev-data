@@ -51,7 +51,7 @@
   "tier1_reviews_count": 380.0,
   "tier2_reviews_count": 35.0,
   "p2016_reviews_count": 415.0,
-  "modern_reviews_count": 222.0,
+  "modern_reviews_count": 220.0,
   "first_review_date": "2019-02-27T10:46:16",
   "last_review_date": "2026-12-03T15:10:49",
   "prs_authored": 150.0,
@@ -60,22 +60,22 @@
   "avg_pr_ack_velocity_days": 13.004754074839303,
   "avg_concept_lead_time_days": 16.39492642195767,
   "review_reciprocity": 2.7666666666666666,
-  "hybrid_score": 1.5762,
-  "p2016_hybrid_score": 1.712,
-  "modern_hybrid_score": 1.6713,
+  "hybrid_score": 1.5764,
+  "p2016_hybrid_score": 1.7121,
+  "modern_hybrid_score": 1.6342,
   "impact_score": 61.0,
   "p2016_impact_score": 64.0,
-  "modern_impact_score": 63.0,
-  "threads_started": 117.0,
-  "replies_sent": 209.0,
+  "modern_impact_score": 62.0,
+  "threads_started": 118.0,
+  "replies_sent": 211.0,
   "ml_threads": 29.0,
-  "delving_threads": 86.0,
+  "delving_threads": 87.0,
   "bnoc_threads": 2.0,
-  "ml_responses": 107.0,
-  "delving_responses": 78.0,
+  "ml_responses": 108.0,
+  "delving_responses": 79.0,
   "bnoc_responses": 24.0,
   "first_active": "2020-04-24T10:00:16",
-  "last_active": null,
+  "last_active": "2026-12-31T12:21:24",
   "dev_type": "Protocol Designer",
   "expertise_domains": [
     "Consensus",
@@ -84,16 +84,17 @@
   ],
   "expertise_by_source": {
     "discussion": {
-      "Consensus": 0.417,
-      "Mining": 0.583
+      "Consensus": 0.323,
+      "Mining": 0.452,
+      "Mempool": 0.226
     },
     "code": {
       "Infrastructure": 0.749,
-      "Script": 0.144,
+      "Wallet": 0.03,
       "Network": 0.017,
       "Consensus": 0.037,
-      "Wallet": 0.03,
-      "Mempool": 0.024
+      "Mempool": 0.024,
+      "Script": 0.144
     },
     "bips": {
       "Script": 0.25,
@@ -102,24 +103,25 @@
   },
   "expertise_domain_scores": {
     "Infrastructure": 0.2246,
-    "Consensus": 0.4694,
+    "Consensus": 0.4505,
     "Script": 0.1681,
-    "Mining": 0.1166
+    "Mining": 0.0904,
+    "Mempool": 0.0524
   },
-  "p2016_posts": 326.0,
-  "modern_posts": 283.0,
-  "p2016_ml_posts": 136.0,
-  "p2016_delving_posts": 164.0,
+  "p2016_posts": 329.0,
+  "modern_posts": 286.0,
+  "p2016_ml_posts": 137.0,
+  "p2016_delving_posts": 166.0,
   "p2016_bnoc_posts": 26.0,
-  "modern_ml_posts": 98.0,
-  "modern_delving_posts": 159.0,
+  "modern_ml_posts": 99.0,
+  "modern_delving_posts": 161.0,
   "modern_bnoc_posts": 26.0,
   "is_engineer": true,
   "is_reviewer": true,
   "is_researcher": true,
   "is_bip_author": true,
   "global_first_active": "2019-02-27T10:46:16",
-  "global_last_active": "2026-12-03T15:10:49",
+  "global_last_active": "2026-12-31T12:21:24",
   "github_location": null,
   "github_company": "@chaincodelabs",
   "github_bio": "590B 7292 695A FFA5 B672  CBB2 E13F C145 CD3F 4304 <darosior@protonmail.com>",
@@ -246,10 +248,10 @@
     "link": "https://gnusha.org/pi/bitcoindev/Dc8XgZU3_W8pUwgCBfL4uo9wLWlZOWBG9Q8iBUTcq9V4DRzItDzlEB5nNq8a6U64k2wVD4gPWrsYmnv3I2DEB7pXydGToN32UHUnrL5faa0=@protonmail.com"
   },
   "last_message": {
-    "source": "delving",
-    "subject": "Re: Waystone in the Fog of War",
-    "date": "2026-12-26",
-    "link": "https://delvingbitcoin.org/t/waystone-in-the-fog-of-war/3980/58"
+    "source": "mailing_list",
+    "subject": "Re: [bitcoindev] Re: [BIP Proposal] Waystone: P2MR with secp521r1 and\n SHRINCs signatures",
+    "date": "2026-12-31",
+    "link": "https://gnusha.org/pi/bitcoindev/LYibO_M2isc4qzNSNUFntDThcLIw1QKSrZHTgQ2794dltT6cmTB-EX8vrTGoW30H6l_nk4HG1Q32ALDRgImtLFQL2lNt7_5QO0iQ45JUwdQ=@protonmail.com"
   },
   "social_history": {
     "2020": {
@@ -297,11 +299,11 @@
       "utxo-sync": 22
     },
     "2026": {
-      "other": 203,
+      "other": 217,
       "consensus-cleanup": 40,
-      "mempool-fees": 38,
+      "mempool-fees": 39,
       "mining": 40,
-      "script-opcodes": 15,
+      "script-opcodes": 16,
       "security": 9,
       "soft-fork-activation": 16,
       "testing-devtools": 37,
